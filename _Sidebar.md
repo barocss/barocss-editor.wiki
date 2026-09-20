@@ -7,6 +7,7 @@
 - [제품 방향·결정 장부](Product-Strategy-and-Decisions)
 - [연구 관리 방식](Research-Operations)
 - [UI/UX 연구·공통 범위](UX-Research)
+- [사용자 검증 결과·사용 장애](UX-User-Validation)
 - [UI/UX 방향·공통 UI 판단표](UX-Decisions)
 - [UX-01 저장 위치 안내](UX-Research-2026-09-20-01)
 - [UX-02 제품별 저장 안내](UX-Research-2026-09-20-02)
