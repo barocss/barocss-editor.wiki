@@ -10,6 +10,7 @@ Note·Word·Slides·Site가 하나의 업무를 이어서 처리하도록 연구
 4. [연구·토론·구현 관리 방식](Research-Operations)
 5. [UI/UX 연구 질문과 공통 UI 범위](UX-Research)
 6. [UX-01: 저장 위치 안내 — 화면 관찰](UX-Research-2026-09-20-01)
+7. [UX-02: Note·Slides·Site 저장 안내 비교](UX-Research-2026-09-20-02)
 
 ## 이번 조사에서 나온 핵심
 
