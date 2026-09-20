@@ -38,12 +38,13 @@ last_updated: 2026-09-20
 | Operator — Note 수정 main 통합 | 준비 완료 | #283 병합 commit `0d97e1f00948aafd27bd6bdf4ac2b9a2f9f51e60`. [main CI 8개 job](https://github.com/barocss/barocss-editor/actions/runs/35509135333) 및 [문서 배포](https://github.com/barocss/barocss-editor/actions/runs/35509135308) 성공을 PM도 GitHub에서 확인 | 이 commit은 공식 출시 후보가 아님. 서버 인수로 확대하지 않음 | Operator가 후속 PR 통합 확인 |
 | Operator — 후보·운영 증거 | 미완료 | #322 증거 묶음 인계 기준 수락. 열린 PR 처리와 #329 안정성 작업 남음 | 후보 산출물·두 환경·운영 복원 근거 및 실제 사람 책임자/권한 미확인 | Operator가 증거 묶음 준비 → PM 범위 확인 → QA |
 | Architecture — 공통 계약 | 미확인 | [#262](https://github.com/barocss/barocss-editor/issues/262), #271~273 진행. 이번 취합의 최신 정형 회신 대기 | 편집 정책 작업과 WP-02 전체 인수를 혼동할 수 있음 | Architecture의 정확한 계약/버전 보고 → QA |
-| Backend Master — WP-05a 및 서버 인수 | 미완료 | [PR #333](https://github.com/barocss/barocss-editor/pull/333), head `9667f6abf9e7ef9912b6b1e22ac082db2a55b542`. 서버 검사 21개·로컬 사전 검사·[컨테이너 실행](https://github.com/barocss/barocss-editor/actions/runs/35508975568) 통과 보고 | PR 미병합. 인증·DB·tenant·파일·복원·제품 저장은 별도 미완료. 기동 성공이 설치 인수 아님 | Backend Master → Operator/QA |
+| Backend Master — API 실행 기반 검증 | 준비 완료 | PR #333 head `9667f6abf9e7ef9912b6b1e22ac082db2a55b542`. 서버 21개·패키징 2개·preflight 통과 보고. PM도 해당 head의 CI·컨테이너 성공 확인. [상세 인계](https://github.com/barocss/barocss-editor/issues/330#issuecomment-5749670002) | PR 미병합. deploy는 SKIPPED이며 실제 운영 배포 아님 | 기존 검토/병합 담당 → Operator/QA |
+| Backend Master — 서버 전체 인수 | 미완료 | 인증·DB·tenant·문서 저장·데이터 이전·백업/실제 복원·선택형 협업 연결은 미완료. 자체 협업 서버 개발은 사용자 결정상 해당 없음 | 예상 사용량·용량·실제 외부 운영 조건 미확인. ready 503이며 고객 트래픽 준비가 아님 | Backend Master 구현 → QA 검증 → Operator 운영 인계 |
 | QA Tester — 통합 alpha 인수 | 미완료 | [#322 QA 인계](https://github.com/barocss/barocss-editor/issues/322#issuecomment-5749637598). 개별 head 사전 검사와 통합 후보 검사를 분리 | 공식 후보·digest·환경 미확인. 제품 전체 통합 검사 미완료 | Operator 후보 묶음 → PM 범위 고정 → QA |
 | Developer — 기존 결함 수정 | 미완료 | 공통 규칙 반영 보고. 기존 #298/#299/#300 등과 연결 PR 재사용 | 개별 PR 완료가 최신 main의 통합 완료를 뜻하지 않음. 최신 정형 보고 보완 필요 | Developer → 검토/병합 역할 → QA |
 | Design Engineer — 공유 UI | 미완료 | #331/PR #340은 해당 PR 검사 완료 보고. [#332](https://github.com/barocss/barocss-editor/issues/332)는 수정·재열기 검증 중 | 미병합 변경과 통합 영향 | Design Engineer → QA |
 | Technical Writer — 기술·통합 문서 | 미완료 | PR #338 head `b1673123bf754ad305e16c00ddd7d5b1fc95d7fa`의 검사 완료 보고. #335/#324/#320/#315/#309/#304 열림. #341 조사 중 | 후보 버전과 게시 문서 정합성, 실제 설치 가이드 실행은 미확인 | Technical Writer → 후보 확정 후 Operator/QA |
-| UI/UX Researcher — 데스크톱 공통 여정 | 미완료 | [UX 연구](UX-Research). 실행 기준 `42e9a88a6cd8d3ffc002d14cd29ef6905a3769c1`. #314/#319/#325 재사용 | 최신 main 전체·실제 사용자·스크린리더 검증은 미확인 | 수정 역할/QA → UX 연구, 고객 관찰은 PM |
+| UI/UX Researcher — 실제 사용자 업무 검증 | 미완료 | [사용자 검증 인계](UX-User-Validation). 실제 대상 사용자 관찰 0건. 기존 연구자 합성 관찰 기준 `42e9a88a6cd8d3ffc002d14cd29ef6905a3769c1`, 범위 조회 main `0d97e1f00948aafd27bd6bdf4ac2b9a2f9f51e60` | 사용자 빈도·공식 후보 검증으로 확대하지 않음. 대상 고객·핵심 업무·모집 담당 미확인 | PM이 고객/과제/담당·후보 인계 → UX 관찰 설계·실행 기록 |
 | Product Designer — 전략 위험 | 미완료 | 개별 전략 점검은 완료 보고. #289/#296의 고객·구매자·비용 증거 부족 | 전략 점검 완료를 수요 검증으로 오인할 수 있음 | Product Designer·PMF → PM |
 | Product Market Fit — 시장·구매 근거 | 미완료 | [Market-Research](Market-Research), [#326](https://github.com/barocss/barocss-editor/issues/326). 공개 자료 연구 진행 | 고객 관찰·구매 의사·유료 실험 미확인. 시장 자료가 수요 증거는 아님 | Product Market Fit → PM, 외부 조사 담당 지정 필요 |
 | Mento — 역할 책임 지침 | 준비 완료 | 역할 분담과 공통 규칙 작성 보고. 특정 제품 버전 검사는 해당 없음 | 실제 담당 지정과 각 역할 적용 여부는 별도 | PM이 담당·보고 기준 유지 |
@@ -62,6 +63,7 @@ Operator 추가 보고: Node 22.22.0 사전 검사, 관련 단위 721개, 데스
 | 개인정보·데이터 취급 | 미확인 | 검토 책임자, 다룰 데이터·보관·접근·삭제와 적용 환경 | 실제 데이터 사용 범위 확정 전 PM → 사용자 지정 담당 |
 | 고객 지원 | 미확인 | 문의 경로, 실제 응대 책임자, 지원 범위와 인계 | 외부 고객 제공 전 PM → 사용자 지정 담당 |
 | 인프라 접근·장애 대응 | 미확인 | Operator 역할과 별도로 실제 접근 권한·연락 경로·복원 실행 책임 | 두 환경 검증·운영 인계 시 Operator → 사용자 확인 |
+| 사용량·용량·외부 운영 조건 | 미확인 | 예상 동시 사용자·문서 크기·업로드량, 운영 OIDC/S3/협업 공급자 조건. 측정 없이 서버 규모나 SLA를 확정하지 않음 | PM 사용량 가정 → Backend Master·Operator 측정/조건 확인 |
 | 고객 관찰 모집·진행 | 미확인 | 외부 접촉 권한, 모집·진행 책임자, 대상과 데이터 범위 | #289 외부 실행 전 PM → 사용자 지정 담당 |
 
 이 표는 법률 적합성 판단이 아니라 준비 책임의 확인 목록이다. 확인 전 외부 조건을 준비 완료로 표시하지 않는다. 적용이 없다는 근거가 확인된 경우만 해당 없음으로 바꾼다.
