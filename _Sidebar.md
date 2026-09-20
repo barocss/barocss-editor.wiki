@@ -30,3 +30,5 @@
 - [PMF 근거·기능 이슈 지도](PMF-Feature-Map)
 
 - [DOCX 검수 교환·기능 판단](DOCX-Review-Decision)
+
+- [이미지 검수 대상·재확인 계약](Image-Review-Contract)
