@@ -13,6 +13,7 @@
 - [UX-05 제품에서 자료함 복귀](UX-Research-2026-09-20-05)
 - [UX-06 원본 참조와 Site 사본](UX-Research-2026-09-20-06)
 - [UX-07 실패한 열기의 재시도 대상](UX-Research-2026-09-20-07)
+- [UX-08 본문 검색과 필터 복귀](UX-Research-2026-09-20-08)
 - [첫 고객 검증 계획·관찰 양식](Customer-Study-Protocol)
 - [공개 SDK·지원 범위 조사](SDK-Support-Inventory)
 - [유료 가치·비용 모델](Commercial-Model)

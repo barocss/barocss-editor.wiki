@@ -1,0 +1,39 @@
+[
+  {
+    "query": "14시",
+    "filter": "모든 제품",
+    "rows": [
+      "이름제품폴더수정일작업",
+      "NUX-06 원본Note—2026. 9. 20.관리",
+      "SUX-06 원본 · Site 사본연결 1Site—2026. 9. 20.관리"
+    ]
+  },
+  {
+    "query": "15시",
+    "filter": "모든 제품",
+    "rows": [
+      "이름제품폴더수정일작업",
+      "NUX-06 원본Note—2026. 9. 20.관리"
+    ]
+  },
+  {
+    "query": "15시",
+    "filter": "Site",
+    "snapshot": "- complementary:\n  - link \"wonffice 하나의 작업 공간\":\n    - /url: /\n    - text: wonffice\n    - generic: 하나의 작업 공간\n  - navigation \"자료함\":\n    - button \"전체 자료\" [pressed]\n    - button \"최근 자료\"\n    - button \"즐겨찾기\"\n    - button \"휴지통\"\n  - button \"백업 및 가져오기\"\n  - paragraph: 이 브라우저에 저장됩니다.\n- main:\n  - paragraph: WORKSPACE\n  - heading \"전체 자료\" [level=1]\n  - textbox \"자료 검색\":\n    - /placeholder: 이름과 본문 검색\n    - text: 15시\n  - generic \"제품별 새 자료\":\n    - button \"N Note 새 자료 만들기\":\n      - generic: \"N\"\n      - strong: Note\n      - generic: 새 자료 만들기\n    - button \"W Word 새 자료 만들기\":\n      - generic: W\n      - strong: Word\n      - generic: 새 자료 만들기\n    - button \"S Slides 새 자료 만들기\":\n      - generic: S\n      - strong: Slides\n      - generic: 새 자료 만들기\n    - button \"S Site 새 자료 만들기\":\n      - generic: S\n      - strong: Site\n      - generic: 새 자료 만들기\n  - generic \"제품 필터\":\n    - button \"모든 제품\"\n    - button \"Note\"\n    - button \"Word\"\n    - button \"Slides\"\n    - button \"Site\" [active] [pressed]\n    - generic: 0개\n    - button \"새로 고침\"\n  - status:\n    - strong: 검색 결과가 없습니다.\n    - generic: 검색어와 필터를 확인하거나 전체 자료를 보세요.\n  - button \"전체 자료 보기\""
+  },
+  {
+    "step": "Enter 전체 자료 보기",
+    "query": "",
+    "allProductsPressed": "true",
+    "rows": [
+      "이름제품폴더수정일작업",
+      "SUX-03 활성 SlidesSlides—2026. 9. 20.관리",
+      "NUX-06 원본Note—2026. 9. 20.관리",
+      "SUX-06 원본 · Site 사본연결 1Site—2026. 9. 20.관리",
+      "SUX-02 연구용 SiteSite—2026. 9. 20.관리",
+      "WUX 연구용 문서Word—2026. 9. 20.관리",
+      "NUX-02 연구용 NoteNote—2026. 9. 20.관리",
+      "SUX-02 연구용 SlidesSlides—2026. 9. 20.관리"
+    ]
+  }
+]
