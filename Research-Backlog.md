@@ -35,3 +35,7 @@
 첫 실행은 [PR-01](https://github.com/barocss/barocss-editor/issues/289)의 세 고객 후보 비교표와 인터뷰·실험 양식 작성이다. 외부 참여가 필요한 인수 기준은 증거가 확보될 때까지 열린 상태로 둔다. [PR-06](https://github.com/barocss/barocss-editor/issues/294)의 공개 SDK 목록과 [PR-08](https://github.com/barocss/barocss-editor/issues/296)의 비용 모델 틀은 고객 응답 없이 준비할 수 있다.
 
 이번 회차에서 위 이슈의 구현이나 고객 검증을 완료한 것은 아니다.
+
+## 2026-09-20 연구 준비 업데이트
+
+[첫 고객 검증 계획 v0.1](Customer-Study-Protocol)에 후보 비교, 인터뷰, 합성 과제, 측정·판정, 관찰 양식을 정리했다. PR-01은 연구 준비 진행 상태다. 참여자 0명이며 고객 검증은 미완료다. 다음 독립 준비는 PR-06의 SDK 지원 범위 목록이다.
