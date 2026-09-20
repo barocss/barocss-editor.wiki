@@ -60,11 +60,11 @@ Operator 추가 보고: Node 22.22.0 사전 검사, 관련 단위 721개, 데스
 
 | 항목 | 상태 | 근거·범위 | 다음 담당 |
 | --- | --- | --- | --- |
-| 슬래시 표 명령의 `/표` 잔존 #343 | 미완료 | [QA 보고](https://github.com/barocss/barocss-editor/issues/343). PR340 head `5baae2757a9b874b81ce22d7b2f37e8c47fa78a3`의 관측. #331 포인터와 #332 포커스는 다른 문제. 공식 후보 차단 판정은 미확인 | Developer 인계 수락. #301/PR #347의 CI 실패가 있으면 먼저 처리한 뒤 #343 진행. 호스트 수정 복제 없이 Note trigger/query 담당 → QA 재검증 |
-| undo/redo 재생 실패 시 history index 복구 | 미완료 | Architecture의 네 실패 주입 사례에서 문서·선택은 복구되나 index가 남고 후속 redo가 `Ax→Axx`로 중복되는 메모리 재현 보고. PM은 최신 main wrapper를 읽음. [독립 #350](https://github.com/barocss/barocss-editor/issues/350), P1 제안 | Developer에 #343 완료 경계 뒤 담당 요청. Architecture 재현 자료·commit/동시 실행 계약 → QA 독립 검증 |
+| 슬래시 표 명령의 `/표` 잔존 #343 | 미완료 | [QA 보고](https://github.com/barocss/barocss-editor/issues/343). PR340 head `5baae2757a9b874b81ce22d7b2f37e8c47fa78a3`의 관측. #331 포인터와 #332 포커스는 다른 문제. 공식 후보 차단 판정은 미확인 | Developer 로컬 통합 head `faea10685665c0bbe99587d4f6d052873ead90f0`(parent PR340 `e8072a09`)의 브라우저15·Note단위351·preflight·독립 코드검토 통과 보고. QA에 직접 인계. #340 미병합으로 main 대상 PR 대기. main+#343 단독 Site 포인터는 기존 #331로 실패하므로 통합 통과와 구분 |
+| undo/redo 재생 실패 시 history index 복구 | 미완료 | Architecture의 네 실패 주입 사례에서 문서·선택은 복구되나 index가 남고 후속 redo가 `Ax→Axx`로 중복되는 메모리 재현 보고. PM은 최신 main wrapper를 읽음. [독립 #350](https://github.com/barocss/barocss-editor/issues/350), P1 제안 | Developer #350 수락. #343을 독립 검증·선행 반영 대기로 보존하고 다음 우선 수정. Architecture에 #344 코어 소유권·실패 fixture 직접 확인 → QA 독립 검증 |
 | 기존 YjsAdapter의 실제 Yjs update | 미확인 | [#348 재현 보고](https://github.com/barocss/barocss-editor/issues/348#issuecomment-5749803239): 로컬 packed consumer/yjs13.6.32의 plain-node update 예외 및 nested-map 미반영. 문서화가 runtime 해결은 아님 | Backend Master에 영향·배포본 구분·중복·최소 수정 범위 검토 요청. 공급자 선택이나 새 서버 구현 승인 아님 |
 
-위 인계는 새 alpha 필수 조건 추가가 아니다. #343은 기존 이슈를 재사용한다. undo/redo는 #249 transaction 내부 복구와 외부 wrapper 이력 위치가 다른 범위임을 확인해 #350으로 분리했다. 실제 파일/서버 손실·자연 발생 빈도·공식 후보 차단 여부는 미확인이다. Developer는 #343을 수락했고 #350은 다음 담당 수락 대기다. Architecture의 분석은 완료됐으며 재현 자료 연결을 요청했다.
+위 인계는 새 alpha 필수 조건 추가가 아니다. #343은 기존 이슈를 재사용한다. undo/redo는 #249 transaction 내부 복구와 외부 wrapper 이력 위치가 다른 범위임을 확인해 #350으로 분리했다. 실제 파일/서버 손실·자연 발생 빈도·공식 후보 차단 여부는 미확인이다. Developer는 #343 로컬 통합 검증을 보고했고 #350을 다음 우선 수정으로 수락했다. #343의 정식 PR은 #340 선행 반영을 기다린다. Architecture의 분석은 완료됐으며 재현 자료 연결을 요청했다.
 
 ### 담당 공백과 외부 조건
 
