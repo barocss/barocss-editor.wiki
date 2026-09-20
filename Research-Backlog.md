@@ -1,0 +1,37 @@
+# 제품 연구 실행 과제
+
+기준일: 2026-09-20. P0/P1/P2는 이 연구 안의 제안 순서다. 기존 승인된 버그 수정·편집 정책·릴리스 순서를 바꾸지 않는다. 이슈의 최신 본문·댓글을 우선한다.
+
+| 이슈 | 우선순위 제안 | 과제 | 등록 시 상태 |
+| --- | --- | --- | --- |
+| [PR-01](https://github.com/barocss/barocss-editor/issues/289) | P0 | 첫 고객군·핵심 업무 시나리오와 성공 지표 검증 | 제안·미착수 |
+| [PR-02](https://github.com/barocss/barocss-editor/issues/290) | P1 | 네 제품의 자료를 업무 단위로 묶는 프로젝트 공간 | 제안·미착수 |
+| [PR-03](https://github.com/barocss/barocss-editor/issues/291) | P1 | Note→Site 사본의 원본 버전 추적과 안전한 갱신 | 제안·미착수 |
+| [PR-04](https://github.com/barocss/barocss-editor/issues/292) | P1 | Note→Word→Slides의 제한된 업무 변환 시제품 | 제안·미착수 |
+| [PR-05](https://github.com/barocss/barocss-editor/issues/293) | P2 | 제품 간 브랜드·업무 템플릿의 공통 계약 검증 | 제안·미착수 |
+| [PR-06](https://github.com/barocss/barocss-editor/issues/294) | P1 | 공개 SDK의 지원 범위와 개발자 도입 경로 정리 | 제안·미착수 |
+| [PR-07](https://github.com/barocss/barocss-editor/issues/295) | P2 | 새 제품군·연동·기능 모듈의 투자 판단 기준 수립 | 제안·미착수 |
+| [PR-08](https://github.com/barocss/barocss-editor/issues/296) | P0 | 오픈소스·클라우드·내부 설치의 유료 가치와 비용 모델 검증 | 제안·미착수 |
+| [PR-09](https://github.com/barocss/barocss-editor/issues/297) | P1 | 제품 간 업무 완료·반복 사용을 측정하는 최소 계측 | 제안·미착수 |
+
+## 권장 순서
+
+1. PR-01에서 고객·업무·비교 기준을 정한다. PR-06 공개 범위 조사와 PR-08 사업 가설·비용표 준비도 가능하다.
+2. PR-02 프로젝트 공간과 PR-03 출처/갱신의 작은 시제품을 검토한다. PR-09의 지표를 붙여 효과를 관찰한다.
+3. PR-04의 제한된 변환을 기존 #273 계약 위에 구현한다. 품질과 시간 절감을 함께 검증한다.
+4. PR-05 공통 브랜드와 PR-07 제품군 확장은 앞선 고객 증거로 범위를 정한다.
+
+## 의존 관계
+
+- PR-01 → PR-02·PR-04·PR-08·PR-09의 고객/지표 결정.
+- PR-03 → PR-04의 출처 버전 계약. PR-03은 기존 Note→Site 경로만 확장한다.
+- #262/#265/#271/#272/#273 → 관련 편집 적용 계약. 기존 구현과 중복 개발하지 않는다.
+- 기존 WP-05/06/07 → 팀 서버·권한·공유·게시. 로컬 시제품을 팀 서비스 출시로 표시하지 않는다.
+- PR-06 ↔ PR-08 → 공개 범위와 유료 가치. 서로의 조사 준비를 막는 순환 선행 조건은 아니다.
+- PR-01·PR-08 → PR-07의 투자 판단. 새 제품 코드는 채택 결정 이후다.
+
+## 다음 행동
+
+첫 실행은 [PR-01](https://github.com/barocss/barocss-editor/issues/289)의 세 고객 후보 비교표와 인터뷰·실험 양식 작성이다. 외부 참여가 필요한 인수 기준은 증거가 확보될 때까지 열린 상태로 둔다. [PR-06](https://github.com/barocss/barocss-editor/issues/294)의 공개 SDK 목록과 [PR-08](https://github.com/barocss/barocss-editor/issues/296)의 비용 모델 틀은 고객 응답 없이 준비할 수 있다.
+
+이번 회차에서 위 이슈의 구현이나 고객 검증을 완료한 것은 아니다.
