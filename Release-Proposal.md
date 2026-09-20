@@ -41,11 +41,12 @@ last_updated: 2026-09-20
 | Backend Master — API 실행 기반 검증 | 준비 완료 | PR #333 head `9667f6abf9e7ef9912b6b1e22ac082db2a55b542`. 서버 21개·패키징 2개·preflight 통과 보고. PM도 해당 head의 CI·컨테이너 성공 확인. [상세 인계](https://github.com/barocss/barocss-editor/issues/330#issuecomment-5749670002) | PR 미병합. deploy는 SKIPPED이며 실제 운영 배포 아님 | 기존 검토/병합 담당 → Operator/QA |
 | Backend Master — 서버 전체 인수 | 미완료 | 인증·DB·tenant·문서 저장·데이터 이전·백업/실제 복원·선택형 협업 연결은 미완료. 자체 협업 서버 개발은 사용자 결정상 해당 없음 | 예상 사용량·용량·실제 외부 운영 조건 미확인. ready 503이며 고객 트래픽 준비가 아님 | Backend Master 구현 → QA 검증 → Operator 운영 인계 |
 | QA Tester — 통합 alpha 인수 | 미완료 | [#322 QA 인계](https://github.com/barocss/barocss-editor/issues/322#issuecomment-5749637598). 개별 head 사전 검사와 통합 후보 검사를 분리 | 공식 후보·digest·환경 미확인. 제품 전체 통합 검사 미완료 | Operator 후보 묶음 → PM 범위 고정 → QA |
-| Developer — 기존 결함 수정 | 미완료 | 공통 규칙 반영 보고. 기존 #298/#299/#300 등과 연결 PR 재사용 | 개별 PR 완료가 최신 main의 통합 완료를 뜻하지 않음. 최신 정형 보고 보완 필요 | Developer → 검토/병합 역할 → QA |
-| Design Engineer — #331 모달 메뉴 수정 검사 | 준비 완료 | [PR #340](https://github.com/barocss/barocss-editor/pull/340), head `5baae2757a9b874b81ce22d7b2f37e8c47fa78a3`. preflight·단위 1,175개·브라우저 6개 통과 보고. PM은 해당 head CI 성공과 OPEN 확인 | 미병합. 통합 후보 및 OS IME·다른 브라우저·스크린리더 검증 아님. 모바일은 현재 범위 제외 | 기존 검토/병합 역할 → QA |
+| Developer — 기존 결함 수정 | 미완료 | #301/PR #347 게시 및 브라우저 14개·preflight 통과 보고. CI 완료 확인 후 다음 구현 #343 인계 수락 | #343 수정·검증 미완료. PR340/345는 미병합이며 호스트 수정 복제 금지. 정확한 통합 head 검증 필요 | Developer → 검토/병합 역할 → QA |
+| Design Engineer — #331 모달 메뉴 수정 검사 | 준비 완료 | [PR #340](https://github.com/barocss/barocss-editor/pull/340), head `5baae2757a9b874b81ce22d7b2f37e8c47fa78a3`. preflight·단위 1,175개·브라우저 6개 통과 보고. PM은 해당 head CI 성공과 OPEN 확인 | 미병합. QA의 독립 검사 중 검색어 잔존 #343 추가 보고. 긴 메뉴 키보드 이동과 실제 클릭은 #283 통합 후 확인 필요. 모바일은 범위 제외 | 기존 검토/병합 역할 → QA |
 | Design Engineer — #332 구현·로컬 검증 | 준비 완료 | [PR #345](https://github.com/barocss/barocss-editor/pull/345), head `262b286e68aabab22641154b6cf79fe2b5204cfe`, 기준 main `0d97e1f00948aafd27bd6bdf4ac2b9a2f9f51e60`. preflight·단위 997개·Chromium 4개 통과 보고. 별도 문서 재열기까지 내용·주소 보존 확인 보고 | PM은 로컬 검사를 재실행하지 않음. OS IME·다른 브라우저·스크린리더 미검증, 모바일은 현재 범위 제외 | 코드 검토·QA |
 | Design Engineer — #332 CI·통합 | 미완료 | PM 조회 시 PR #345 OPEN, 해당 head CI 진행 중. 최종 CI 결과는 미확인 | PR #339와 같은 호스트 파일 변경. 함께 반영한 commit에서 두 동작의 입력·저장·재열기 재검증 필요. 특정 검토자 미지정 | 기존 검토/병합 역할 → QA |
-| Technical Writer — 기술·통합 문서 | 미완료 | PR #338 head `b1673123bf754ad305e16c00ddd7d5b1fc95d7fa`의 검사 완료 보고. #335/#324/#320/#315/#309/#304 열림. #341 조사 중 | 후보 버전과 게시 문서 정합성, 실제 설치 가이드 실행은 미확인 | Technical Writer → 후보 확정 후 Operator/QA |
+| Technical Writer — #341 문서·로컬 검증 | 준비 완료 | [PR #346](https://github.com/barocss/barocss-editor/pull/346), head `fabdc7b628dea078eb4355009853641b241aac14`. preflight·집중 검사 132개(기존 skip 10)·packed 예제 36개/31패키지·사이트 빌드·브라우저 예제와 링크 검증 보고 | 소스 문서 기준이며 새 npm/제품 배포 아님. PM은 해당 로컬 검사를 재실행하지 않음 | Technical Writer → 코드 검토 |
+| Technical Writer — 문서 통합·게시 | 미완료 | PM 조회 시 #346 OPEN, CI 진행 중. 기존 #338 및 제품/확장 문서 PR 재사용 | 후보 버전 정합성·실제 게시·서비스 설치 가이드 실행 미확인 | Technical Writer·기존 검토/병합 역할 → Operator/QA |
 | UI/UX Researcher — 실제 사용자 업무 검증 | 미완료 | [사용자 검증 인계](UX-User-Validation). 실제 대상 사용자 관찰 0건. 기존 연구자 합성 관찰 기준 `42e9a88a6cd8d3ffc002d14cd29ef6905a3769c1`, 범위 조회 main `0d97e1f00948aafd27bd6bdf4ac2b9a2f9f51e60` | 사용자 빈도·공식 후보 검증으로 확대하지 않음. 대상 고객·핵심 업무·모집 담당 미확인 | PM이 고객/과제/담당·후보 인계 → UX 관찰 설계·실행 기록 |
 | Product Designer — 전략 위험 | 미완료 | 개별 전략 점검은 완료 보고. #289/#296의 고객·구매자·비용 증거 부족 | 전략 점검 완료를 수요 검증으로 오인할 수 있음 | Product Designer·PMF → PM |
 | Product Market Fit — 시장·구매 근거 | 미완료 | [Market-Research](Market-Research), [#326](https://github.com/barocss/barocss-editor/issues/326). 공개 자료 연구 진행 | 고객 관찰·구매 의사·유료 실험 미확인. 시장 자료가 수요 증거는 아님 | Product Market Fit → PM, 외부 조사 담당 지정 필요 |
@@ -53,6 +54,15 @@ last_updated: 2026-09-20
 | Product Master PM — 출시 판단 | 미완료 | 이 제안, 기존 #322 연결, 11개 관련 역할에 공통 규칙 전달. 5분 반복 작업 갱신 | 후보·외부 조건·책임자 미확인 | PM이 새 근거 취합 → 사용자 출시 결정 |
 
 Operator 추가 보고: Node 22.22.0 사전 검사, 관련 단위 721개, 데스크톱 Note 시나리오 16개 통과 및 #282·#278·#280 종료를 보고했다. 로컬 검사는 Operator 보고이며 PM이 재실행하지 않았다. PM이 직접 확인한 것은 위 main의 병합 상태와 두 GitHub 실행의 성공 상태다. 제품 alpha 전체 상태는 미완료를 유지한다.
+
+### 추가 결함·계약 검토 인계
+
+| 항목 | 상태 | 근거·범위 | 다음 담당 |
+| --- | --- | --- | --- |
+| 슬래시 표 명령의 `/표` 잔존 #343 | 미완료 | [QA 보고](https://github.com/barocss/barocss-editor/issues/343). PR340 head `5baae2757a9b874b81ce22d7b2f37e8c47fa78a3`의 관측. #331 포인터와 #332 포커스는 다른 문제. 공식 후보 차단 판정은 미확인 | Developer 인계 수락. #301/PR #347의 CI 실패가 있으면 먼저 처리한 뒤 #343 진행. 호스트 수정 복제 없이 Note trigger/query 담당 → QA 재검증 |
+| undo/redo 재생 실패 시 history index 복구 | 미확인 | [PR346의 문서 제한](https://github.com/barocss/barocss-editor/pull/346). 재생 전 index 이동과 실패 시 미복구 보고. 실제 제품 영향·데이터 손실 여부·기존 #249/#262/#271과의 중복은 추가 분석 필요 | PM이 Architecture에 읽기·계약 분석 요청 → 최소 범위/검증/구현 담당 제안 → PM 판단 |
+
+위 인계는 새 alpha 필수 조건 추가가 아니다. #343은 기존 이슈를 재사용한다. undo/redo는 중복과 범위를 확인하기 전 새 이슈·구현에 착수하지 않는다. Developer는 #343 인계를 수락했다. 수정·검증은 미완료다. Architecture는 검토 요청을 보냈으며 회신 대기다.
 
 ### 담당 공백과 외부 조건
 
@@ -63,8 +73,9 @@ Operator 추가 보고: Node 22.22.0 사전 검사, 관련 단위 721개, 데스
 | 계약·이용 조건·고객 약속 | 미확인 | 검토 책임자, 제공 범위와 약속을 검토한 근거 | 외부 고객 제공 전 PM → 사용자 지정 담당 |
 | 결제·청구·환불 | 미확인 | 유료 제공 여부, 사업 책임자, 처리 절차 | 유료 제공을 선택할 때. 내부 alpha에 결제 개발을 새 필수로 넣지 않음 |
 | 개인정보·데이터 취급 | 미확인 | 검토 책임자, 다룰 데이터·보관·접근·삭제와 적용 환경 | 실제 데이터 사용 범위 확정 전 PM → 사용자 지정 담당 |
-| 고객 지원 | 미확인 | 문의 경로, 실제 응대 책임자, 지원 범위와 인계 | 외부 고객 제공 전 PM → 사용자 지정 담당 |
-| 인프라 접근·장애 대응 | 미확인 | Operator 역할과 별도로 실제 접근 권한·연락 경로·복원 실행 책임 | 두 환경 검증·운영 인계 시 Operator → 사용자 확인 |
+| 고객 지원 | 미확인 | 문의 접수 채널, 실제 응대 책임자, 지원 범위와 인계 | 외부 고객 제공 전 PM → 사용자 지정 담당 |
+| 인프라 접근·장애 대응 | 미확인 | Operator 역할과 별도로 실제 환경·접근 권한·연락 경로·복원 실행 책임·장애 대응 권한 | 두 환경 검증·운영 인계 시 Operator → 사용자 확인 |
+| 운영 비용·모니터링 | 미확인 | 운영 예산·실제 비용, 관측 절차와 경보 수신자. Operator 역할만으로 실제 담당 지정이 된 것은 아님 | Operator가 환경/비용/관측 근거 → PM이 사용자 결정 항목 취합 |
 | 사용량·용량·외부 운영 조건 | 미확인 | 예상 동시 사용자·문서 크기·업로드량, 운영 OIDC/S3/협업 공급자 조건. 측정 없이 서버 규모나 SLA를 확정하지 않음 | PM 사용량 가정 → Backend Master·Operator 측정/조건 확인 |
 | 고객 관찰 모집·진행 | 미확인 | 외부 접촉 권한, 모집·진행 책임자, 대상과 데이터 범위 | #289 외부 실행 전 PM → 사용자 지정 담당 |
 
@@ -95,7 +106,7 @@ Operator 추가 보고: Node 22.22.0 사전 검사, 관련 단위 721개, 데스
 ## 4. 사용자 결정이 필요한 항목
 
 1. 계약·결제·개인정보·고객 지원의 책임자가 이미 있으면 역할 또는 담당자를 확인한다. 없으면 사용자가 지정한다. 내부 연락처나 계약 원문은 공개 Wiki에 기록하지 않는다.
-2. 운영의 실제 접근·장애 대응 책임자와 외부 고객 조사 담당을 확인한다. AI 역할 배정만으로 사람의 책임·계정 권한이 생기지 않는다.
+2. 운영의 실제 접근·장애 대응 책임자와 외부 고객 조사 담당, 운영 예산과 경보 수신자를 확인한다. AI 역할 배정만으로 사람의 책임·계정 권한이 생기지 않는다.
 3. 내부 alpha 인수 이후 외부 beta의 고객군·무료/유료 여부·사용 데이터 범위를 결정한다. 현재는 교육 반복 제작팀을 우선 검증하는 가설이며 확정 고객이 아니다.
 4. 출시일과 최종 출시는 후보 증거를 갖춘 뒤 결정한다. 지금은 배포 승인을 요청하는 단계가 아니다.
 
