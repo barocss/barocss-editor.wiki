@@ -1,0 +1,41 @@
+{
+  "evidence_kind": "synthetic_contract_calculation_only",
+  "runtime_executed": false,
+  "participants": 0,
+  "raw_events": 23,
+  "unique_events": 22,
+  "duplicate_events": 1,
+  "task_attempts": 4,
+  "activation_candidates": 2,
+  "independent_completions": 1,
+  "technical_failures": 1,
+  "cancellations": 1,
+  "assisted_completions": 1,
+  "failed_save_attempts": 1,
+  "tasks": [
+    {
+      "task": "T1",
+      "saved_then_reopened_products": 2,
+      "activation_candidate": true,
+      "observed_outcome": "independent_complete"
+    },
+    {
+      "task": "T2",
+      "saved_then_reopened_products": 1,
+      "activation_candidate": false,
+      "observed_outcome": "technical_failure"
+    },
+    {
+      "task": "T3",
+      "saved_then_reopened_products": 2,
+      "activation_candidate": true,
+      "observed_outcome": "assisted_complete"
+    },
+    {
+      "task": "T4",
+      "saved_then_reopened_products": 1,
+      "activation_candidate": false,
+      "observed_outcome": "cancelled"
+    }
+  ]
+}

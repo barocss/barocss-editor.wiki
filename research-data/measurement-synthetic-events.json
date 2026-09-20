@@ -1,0 +1,163 @@
+[
+  {
+    "event_id": "e01",
+    "task_attempt_id": "T1",
+    "kind": "task_started"
+  },
+  {
+    "event_id": "e02",
+    "task_attempt_id": "T1",
+    "kind": "save_result",
+    "product": "word",
+    "document_token": "T1-W",
+    "outcome": "committed"
+  },
+  {
+    "event_id": "e03",
+    "task_attempt_id": "T1",
+    "kind": "reopen_result",
+    "product": "word",
+    "document_token": "T1-W",
+    "outcome": "opened"
+  },
+  {
+    "event_id": "e04",
+    "task_attempt_id": "T1",
+    "kind": "save_result",
+    "product": "slides",
+    "document_token": "T1-S",
+    "outcome": "failed"
+  },
+  {
+    "event_id": "e05",
+    "task_attempt_id": "T1",
+    "kind": "save_result",
+    "product": "slides",
+    "document_token": "T1-S",
+    "outcome": "committed"
+  },
+  {
+    "event_id": "e06",
+    "task_attempt_id": "T1",
+    "kind": "reopen_result",
+    "product": "slides",
+    "document_token": "T1-S",
+    "outcome": "opened"
+  },
+  {
+    "event_id": "e07",
+    "task_attempt_id": "T1",
+    "kind": "task_ended",
+    "outcome": "independent_complete"
+  },
+  {
+    "event_id": "e08",
+    "task_attempt_id": "T2",
+    "kind": "task_started"
+  },
+  {
+    "event_id": "e09",
+    "task_attempt_id": "T2",
+    "kind": "save_result",
+    "product": "word",
+    "document_token": "T2-W",
+    "outcome": "conflict_draft"
+  },
+  {
+    "event_id": "e10",
+    "task_attempt_id": "T2",
+    "kind": "save_result",
+    "product": "slides",
+    "document_token": "T2-S",
+    "outcome": "committed"
+  },
+  {
+    "event_id": "e11",
+    "task_attempt_id": "T2",
+    "kind": "reopen_result",
+    "product": "slides",
+    "document_token": "T2-S",
+    "outcome": "opened"
+  },
+  {
+    "event_id": "e12",
+    "task_attempt_id": "T2",
+    "kind": "task_ended",
+    "outcome": "technical_failure"
+  },
+  {
+    "event_id": "e13",
+    "task_attempt_id": "T3",
+    "kind": "task_started"
+  },
+  {
+    "event_id": "e14",
+    "task_attempt_id": "T3",
+    "kind": "save_result",
+    "product": "word",
+    "document_token": "T3-W",
+    "outcome": "committed"
+  },
+  {
+    "event_id": "e15",
+    "task_attempt_id": "T3",
+    "kind": "reopen_result",
+    "product": "word",
+    "document_token": "T3-W",
+    "outcome": "opened"
+  },
+  {
+    "event_id": "e16",
+    "task_attempt_id": "T3",
+    "kind": "save_result",
+    "product": "slides",
+    "document_token": "T3-S",
+    "outcome": "committed"
+  },
+  {
+    "event_id": "e17",
+    "task_attempt_id": "T3",
+    "kind": "reopen_result",
+    "product": "slides",
+    "document_token": "T3-S",
+    "outcome": "opened"
+  },
+  {
+    "event_id": "e18",
+    "task_attempt_id": "T3",
+    "kind": "task_ended",
+    "outcome": "assisted_complete"
+  },
+  {
+    "event_id": "e19",
+    "task_attempt_id": "T4",
+    "kind": "task_started"
+  },
+  {
+    "event_id": "e20",
+    "task_attempt_id": "T4",
+    "kind": "save_result",
+    "product": "word",
+    "document_token": "T4-W",
+    "outcome": "committed"
+  },
+  {
+    "event_id": "e21",
+    "task_attempt_id": "T4",
+    "kind": "reopen_result",
+    "product": "word",
+    "document_token": "T4-W",
+    "outcome": "opened"
+  },
+  {
+    "event_id": "e22",
+    "task_attempt_id": "T4",
+    "kind": "task_ended",
+    "outcome": "cancelled"
+  },
+  {
+    "event_id": "e01",
+    "task_attempt_id": "T1",
+    "kind": "task_started"
+  }
+]
