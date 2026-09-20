@@ -1,0 +1,24 @@
+[
+  {
+    "step": "Word empty name create",
+    "url": "http://127.0.0.1:5196/products/word/index.html?workspace=fb4cc07b-a12c-4d5d-9612-56fed6fbab36#word=062bb654-524c-4bbd-af0e-9eb564e1336d",
+    "title": "새 Word"
+  },
+  {
+    "step": "Word renamed and reopened",
+    "url": "http://127.0.0.1:5196/products/word/index.html?workspace=fb4cc07b-a12c-4d5d-9612-56fed6fbab36#word=062bb654-524c-4bbd-af0e-9eb564e1336d",
+    "title": "UX-10 빈 이름 Word",
+    "sameUrl": true
+  },
+  {
+    "step": "Site whitespace name create",
+    "url": "http://127.0.0.1:5196/products/site/index.html?workspace=fb4cc07b-a12c-4d5d-9612-56fed6fbab36#site=ad431fa0-5756-4a96-ab3f-823606104184",
+    "header": "- banner:\n  - navigation \"Wonffice 작업 공간\":\n    - menubar \"작업 공간 메뉴\":\n      - menuitem \"Site\"\n  - generic: 새 Site\n  - menubar \"사이트 메뉴\":\n    - menuitem \"파일\"\n    - menuitem \"편집\"\n  - generic \"문서 작업\":\n    - button \"명령 검색\":\n      - generic: 명령 검색\n    - status:\n      - generic: 저장됨\n    - button \"최근 자료\"\n    - button \"열기\"\n    - button \"사이트 파일\"\n- navigation \"관리\":\n  - strong: 새 Site\n  - generic: 주소 없음\n  - button \"페이지 1\":\n    - generic: 페이지\n    - emphasis: \""
+  },
+  {
+    "step": "Site renamed and reopened",
+    "url": "http://127.0.0.1:5196/products/site/index.html?workspace=fb4cc07b-a12c-4d5d-9612-56fed6fbab36#site=ad431fa0-5756-4a96-ab3f-823606104184",
+    "sameUrl": true,
+    "header": "- banner:\n  - navigation \"Wonffice 작업 공간\":\n    - menubar \"작업 공간 메뉴\":\n      - menuitem \"Site\"\n  - generic: UX-10 공백 이름 Site\n  - menubar \"사이트 메뉴\":\n    - menuitem \"파일\"\n    - menuitem \"편집\"\n  - generic \"문서 작업\":\n    - button \"명령 검색\":\n      - generic: 명령 검색\n    - status:\n      - generic: 저장됨\n    - button \"최근 자료\"\n    - button \"열기\"\n    - button \"사이트 파일\"\n- navigation \"관리\":\n  - strong: UX-10 공백 이름 Site\n  - generic: 주소 없음\n  - button \"페이지 1\":\n    - generic: 페"
+  }
+]
