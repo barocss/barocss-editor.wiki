@@ -13,3 +13,4 @@
 - [첫 고객 검증 계획·관찰 양식](Customer-Study-Protocol)
 - [공개 SDK·지원 범위 조사](SDK-Support-Inventory)
 - [유료 가치·비용 모델](Commercial-Model)
+- [Note→Site 출처·새 사본 계약](Note-Site-Provenance)
