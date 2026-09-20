@@ -27,3 +27,5 @@
 - [Note→Word→Slides 첫 변환 범위](Conversion-Pilot-Scope)
 - [공통 브랜드·템플릿 계약](Brand-Template-Contract)
 - [PMF 근거·기능 이슈 지도](PMF-Feature-Map)
+
+- [DOCX 검수 교환·기능 판단](DOCX-Review-Decision)
