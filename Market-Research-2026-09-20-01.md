@@ -143,3 +143,5 @@ Tiptap은 편집 기능과 플랫폼·지원·배포 옵션을 판매한다. 이
 - Node 22.22.0에서 `pnpm preflight` 종료 코드 0을 확인했다. 저장소가 허용한 기존 진단 기준으로 통과했다. lint 출력에는 기존 540 errors·7,208 warnings와 신규/증가 0이 표시됐다. 진단 0이라는 뜻이 아니다. 제품 코드는 변경하지 않았다.
 - GitHub 인증 계정 `easylogic`, Wiki 작성자·커미터 이메일 `cyberuls@gmail.com`을 게시 전에 확인했다.
 - 제품 UI·고객 과제·유료 도입은 이번에 검증하지 않았다.
+
+회차 완료 기록(UTC): `2026-09-20T10:58:16.299730+00:00`. [고객군 논의에 남긴 추천과 반대 근거](https://github.com/barocss/barocss-editor/discussions/287#discussioncomment-18526433). 다음 질문은 MR-02다.
