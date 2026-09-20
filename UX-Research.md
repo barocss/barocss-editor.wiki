@@ -13,6 +13,8 @@ last_updated: 2026-09-20
 
 [기존 연구 운영](Research-Operations)을 따른다. 이 페이지는 UI/UX 연구의 질문과 공통 UI 범위만 관리한다. 고객군 선택은 [#289](https://github.com/barocss/barocss-editor/issues/289), 업무 계측은 [#297](https://github.com/barocss/barocss-editor/issues/297), 제품 회귀 검사는 [#303](https://github.com/barocss/barocss-editor/issues/303)에 연결한다.
 
+현재 근거와 우선 검토 사항은 [UI/UX 방향·공통 UI 판단표](UX-Decisions)에 모았다. 기능 실행, 코드 확인, 다른 역할의 보고, 사용자 검증 가설을 구분한다.
+
 ## 공통 UI는 어디까지 설계할까
 
 아래는 기존 패키지 경계를 바탕으로 한 연구 권고다. 구현 계약 변경이나 신규 패키지 승인이 아니다.
@@ -36,7 +38,7 @@ last_updated: 2026-09-20
 | --- | --- | --- |
 | 저장 위치와 저장 완료의 범위를 설명할 수 있는가 | 네 제품 정상 화면 비교 완료. 실패·충돌과 실제 사용자 이해는 후속 검증 | [UX-01 첫 관찰](UX-Research-2026-09-20-01), [UX-02 제품 비교](UX-Research-2026-09-20-02), [제안 #306](https://github.com/barocss/barocss-editor/issues/306) |
 | 자료함·최근 자료·문서 보관함의 이름과 목록 범위가 맞는가 | 범위·정렬 확인. Slides 최근 자료의 휴지통 항목과 일반 오류 재현 | [UX-03 관찰](UX-Research-2026-09-20-03), [#314](https://github.com/barocss/barocss-editor/issues/314) |
-| 제품 보관함을 키보드로 닫으면 시작 버튼으로 돌아오는가 | Slides·Site 복귀 실패, Word Escape 정상 관찰. 비동기 호출 요소 보존 검토 | [UX-04 관찰](UX-Research-2026-09-20-04), [#319](https://github.com/barocss/barocss-editor/issues/319) |
+| 제품 보관함을 키보드로 닫으면 시작 버튼으로 돌아오는가 | Slides·Site 실패 관찰. Word의 단일 정상 관찰과 PR #323의 실패 보고를 구분. 수정·재검증 대기 | [UX-04 관찰](UX-Research-2026-09-20-04), [#319](https://github.com/barocss/barocss-editor/issues/319) |
 | 제품 메뉴에서 자료함으로 돌아가는 길을 찾는가 | 네 제품 정상 자료의 메뉴 키보드 복귀 확인. 처음 쓰는 사람의 발견성은 고객 연구에서 관찰 | [UX-05 관찰](UX-Research-2026-09-20-05), #289 연결 |
 | 제목에 없는 본문과 제품 필터로 자료를 다시 찾을 수 있는가 | Note·Site 본문 검색과 빈 결과 초기화 확인. 실제 선택 정확성은 미검증 | [UX-08 관찰](UX-Research-2026-09-20-08). 신규 이슈 없음 |
 | Note와 Word 중 무엇으로 시작해야 하는지 아는가 | 같은 업무 설명에 대한 선택 이유와 첫 결과물 작성 관찰 | #289 고객군·업무 선정과 연결 |
