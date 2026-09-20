@@ -35,7 +35,8 @@ last_updated: 2026-09-20
 
 | 역할·대상 | 상태 | 확인 결과·근거 | 남은 위험 | 다음 담당 |
 | --- | --- | --- | --- | --- |
-| Operator — 후보·운영 증거 | 미완료 | #283 병합 보고. main 후속 확인 진행. [#322](https://github.com/barocss/barocss-editor/issues/322) 재사용 | 후보 산출물·두 환경·운영 복원 근거 미확인 | Operator가 증거 묶음 준비 → PM 범위 확인 → QA |
+| Operator — Note 수정 main 통합 | 준비 완료 | #283 병합 commit `0d97e1f00948aafd27bd6bdf4ac2b9a2f9f51e60`. [main CI 8개 job](https://github.com/barocss/barocss-editor/actions/runs/35509135333) 및 [문서 배포](https://github.com/barocss/barocss-editor/actions/runs/35509135308) 성공을 PM도 GitHub에서 확인 | 이 commit은 공식 출시 후보가 아님. 서버 인수로 확대하지 않음 | Operator가 후속 PR 통합 확인 |
+| Operator — 후보·운영 증거 | 미완료 | #322 증거 묶음 인계 기준 수락. 열린 PR 처리와 #329 안정성 작업 남음 | 후보 산출물·두 환경·운영 복원 근거 및 실제 사람 책임자/권한 미확인 | Operator가 증거 묶음 준비 → PM 범위 확인 → QA |
 | Architecture — 공통 계약 | 미확인 | [#262](https://github.com/barocss/barocss-editor/issues/262), #271~273 진행. 이번 취합의 최신 정형 회신 대기 | 편집 정책 작업과 WP-02 전체 인수를 혼동할 수 있음 | Architecture의 정확한 계약/버전 보고 → QA |
 | Backend Master — WP-05a 및 서버 인수 | 미완료 | [PR #333](https://github.com/barocss/barocss-editor/pull/333), head `9667f6abf9e7ef9912b6b1e22ac082db2a55b542`. 서버 검사 21개·로컬 사전 검사·[컨테이너 실행](https://github.com/barocss/barocss-editor/actions/runs/35508975568) 통과 보고 | PR 미병합. 인증·DB·tenant·파일·복원·제품 저장은 별도 미완료. 기동 성공이 설치 인수 아님 | Backend Master → Operator/QA |
 | QA Tester — 통합 alpha 인수 | 미완료 | [#322 QA 인계](https://github.com/barocss/barocss-editor/issues/322#issuecomment-5749637598). 개별 head 사전 검사와 통합 후보 검사를 분리 | 공식 후보·digest·환경 미확인. 제품 전체 통합 검사 미완료 | Operator 후보 묶음 → PM 범위 고정 → QA |
@@ -47,6 +48,8 @@ last_updated: 2026-09-20
 | Product Market Fit — 시장·구매 근거 | 미완료 | [Market-Research](Market-Research), [#326](https://github.com/barocss/barocss-editor/issues/326). 공개 자료 연구 진행 | 고객 관찰·구매 의사·유료 실험 미확인. 시장 자료가 수요 증거는 아님 | Product Market Fit → PM, 외부 조사 담당 지정 필요 |
 | Mento — 역할 책임 지침 | 준비 완료 | 역할 분담과 공통 규칙 작성 보고. 특정 제품 버전 검사는 해당 없음 | 실제 담당 지정과 각 역할 적용 여부는 별도 | PM이 담당·보고 기준 유지 |
 | Product Master PM — 출시 판단 | 미완료 | 이 제안, 기존 #322 연결, 11개 관련 역할에 공통 규칙 전달. 5분 반복 작업 갱신 | 후보·외부 조건·책임자 미확인 | PM이 새 근거 취합 → 사용자 출시 결정 |
+
+Operator 추가 보고: Node 22.22.0 사전 검사, 관련 단위 721개, 데스크톱 Note 시나리오 16개 통과 및 #282·#278·#280 종료를 보고했다. 로컬 검사는 Operator 보고이며 PM이 재실행하지 않았다. PM이 직접 확인한 것은 위 main의 병합 상태와 두 GitHub 실행의 성공 상태다. 제품 alpha 전체 상태는 미완료를 유지한다.
 
 ### 담당 공백과 외부 조건
 
