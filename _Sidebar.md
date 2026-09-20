@@ -5,3 +5,5 @@
 - [개별 이슈·우선순위](Research-Backlog)
 - [제품 방향·결정 장부](Product-Strategy-and-Decisions)
 - [연구 관리 방식](Research-Operations)
+- [UI/UX 연구·공통 범위](UX-Research)
+- [UX-01 저장 위치 안내](UX-Research-2026-09-20-01)

@@ -8,6 +8,8 @@ Note·Word·Slides·Site가 하나의 업무를 이어서 처리하도록 연구
 2. [개별 이슈와 실행 순서](Research-Backlog)
 3. [제품 연결·사업 가설과 결정 기록](Product-Strategy-and-Decisions)
 4. [연구·토론·구현 관리 방식](Research-Operations)
+5. [UI/UX 연구 질문과 공통 UI 범위](UX-Research)
+6. [UX-01: 저장 위치 안내 — 화면 관찰](UX-Research-2026-09-20-01)
 
 ## 이번 조사에서 나온 핵심
 
