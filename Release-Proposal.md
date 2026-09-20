@@ -42,7 +42,8 @@ last_updated: 2026-09-20
 | Backend Master — 서버 전체 인수 | 미완료 | 인증·DB·tenant·문서 저장·데이터 이전·백업/실제 복원·선택형 협업 연결은 미완료. 자체 협업 서버 개발은 사용자 결정상 해당 없음 | 예상 사용량·용량·실제 외부 운영 조건 미확인. ready 503이며 고객 트래픽 준비가 아님 | Backend Master 구현 → QA 검증 → Operator 운영 인계 |
 | QA Tester — 통합 alpha 인수 | 미완료 | [#322 QA 인계](https://github.com/barocss/barocss-editor/issues/322#issuecomment-5749637598). 개별 head 사전 검사와 통합 후보 검사를 분리 | 공식 후보·digest·환경 미확인. 제품 전체 통합 검사 미완료 | Operator 후보 묶음 → PM 범위 고정 → QA |
 | Developer — 기존 결함 수정 | 미완료 | 공통 규칙 반영 보고. 기존 #298/#299/#300 등과 연결 PR 재사용 | 개별 PR 완료가 최신 main의 통합 완료를 뜻하지 않음. 최신 정형 보고 보완 필요 | Developer → 검토/병합 역할 → QA |
-| Design Engineer — 공유 UI | 미완료 | #331/PR #340은 해당 PR 검사 완료 보고. [#332](https://github.com/barocss/barocss-editor/issues/332)는 수정·재열기 검증 중 | 미병합 변경과 통합 영향 | Design Engineer → QA |
+| Design Engineer — #331 모달 메뉴 수정 검사 | 준비 완료 | [PR #340](https://github.com/barocss/barocss-editor/pull/340), head `5baae2757a9b874b81ce22d7b2f37e8c47fa78a3`. preflight·단위 1,175개·브라우저 6개 통과 보고. PM은 해당 head CI 성공과 OPEN 확인 | 미병합. 통합 후보 및 OS IME·다른 브라우저·스크린리더 검증 아님. 모바일은 현재 범위 제외 | 기존 검토/병합 역할 → QA |
+| Design Engineer — #332 표 셀 포커스 | 미완료 | [#332](https://github.com/barocss/barocss-editor/issues/332). main `0d97e1f00948aafd27bd6bdf4ac2b9a2f9f51e60` 반영 후 단위 997개·브라우저 4개·소스 타입 통과 보고. 테스트 타입 검사 진행 | PR #339와 호스트 파일 변경이 겹친다는 담당 보고. 최신 통합 뒤 입력·저장·재열기 재확인 필요. 특정 검토자 미지정 | Design Engineer 검사/PR → 코드 검토·QA |
 | Technical Writer — 기술·통합 문서 | 미완료 | PR #338 head `b1673123bf754ad305e16c00ddd7d5b1fc95d7fa`의 검사 완료 보고. #335/#324/#320/#315/#309/#304 열림. #341 조사 중 | 후보 버전과 게시 문서 정합성, 실제 설치 가이드 실행은 미확인 | Technical Writer → 후보 확정 후 Operator/QA |
 | UI/UX Researcher — 실제 사용자 업무 검증 | 미완료 | [사용자 검증 인계](UX-User-Validation). 실제 대상 사용자 관찰 0건. 기존 연구자 합성 관찰 기준 `42e9a88a6cd8d3ffc002d14cd29ef6905a3769c1`, 범위 조회 main `0d97e1f00948aafd27bd6bdf4ac2b9a2f9f51e60` | 사용자 빈도·공식 후보 검증으로 확대하지 않음. 대상 고객·핵심 업무·모집 담당 미확인 | PM이 고객/과제/담당·후보 인계 → UX 관찰 설계·실행 기록 |
 | Product Designer — 전략 위험 | 미완료 | 개별 전략 점검은 완료 보고. #289/#296의 고객·구매자·비용 증거 부족 | 전략 점검 완료를 수요 검증으로 오인할 수 있음 | Product Designer·PMF → PM |
@@ -85,6 +86,7 @@ Operator 추가 보고: Node 22.22.0 사전 검사, 관련 단위 721개, 데스
 | 서로 다른 PR 검사 결과를 통합 완료로 오인 | 검사마다 head·환경·범위를 유지 | 불변 후보 commit·산출물·환경을 묶은 QA 결과 |
 | 고객 가치와 운영 비용 미확인 | PMF 연구를 가설로 유지 | 실제 업무 관찰·구매자 응답·지원/운영 측정 |
 | 계약·결제·개인정보·지원 담당 미확인 | 사용자 결정 항목으로 노출 | 책임자 지정과 대상 범위별 검토 기록 |
+| 공유 호스트 변경의 통합 회귀 | #332와 PR #339의 같은 파일 변경을 연결. #314 진행은 PR #323 통합 상태 고려 | 해당 수정들이 반영된 commit에서 입력·포커스·저장·재열기 검사. 각 PR 단독 통과로 대체하지 않음 |
 | 연구가 출시 범위를 계속 늘림 | 범위 변경 제안은 별도로 관리 | PM의 영향 분석과 사용자의 범위 결정 |
 
 후보 준비 순서: 기술 핵심 조건 준비 → Operator가 commit·포함 PR·산출물 digest·두 환경·실행/복원 기록 제출 → PM이 대상 범위와 미지원 범위를 고정 → QA 통합 인수 → PM이 출시/보류 영향 정리 → 사용자 결정 → 승인 범위에서 Operator 실행과 QA 확인. 아직 존재하지 않는 이미지·환경을 임의로 지정하지 않는다.
