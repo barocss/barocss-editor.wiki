@@ -17,6 +17,7 @@
 - [UX-08 본문 검색과 필터 복귀](UX-Research-2026-09-20-08)
 - [UX-10 빈 이름 생성·재열기](UX-Research-2026-09-20-10)
 - [UX-11 백업 안내·파일 오류](UX-Research-2026-09-20-11)
+- [UX-12 Site 원본·출력 안내](UX-Research-2026-09-20-12)
 - [첫 고객 검증 계획·관찰 양식](Customer-Study-Protocol)
 - [공개 SDK·지원 범위 조사](SDK-Support-Inventory)
 - [유료 가치·비용 모델](Commercial-Model)

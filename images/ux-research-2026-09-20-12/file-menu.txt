@@ -1,0 +1,94 @@
+- banner:
+  - navigation "Wonffice 작업 공간":
+    - menubar "작업 공간 메뉴":
+      - menuitem "Site"
+  - generic: UX-06 원본 · Site 사본
+  - menubar "사이트 메뉴":
+    - menuitem "파일" [expanded]
+    - menuitem "편집"
+  - generic "문서 작업":
+    - button "명령 검색":
+      - generic: 명령 검색
+    - status:
+      - generic: 저장됨
+    - button "최근 자료"
+    - button "열기"
+    - button "사이트 파일"
+- navigation "관리":
+  - strong: UX-06 원본 · Site 사본
+  - generic: 주소 없음
+  - button "페이지 1":
+    - generic: 페이지
+    - emphasis: "1"
+  - button "데이터 0":
+    - generic: 데이터
+    - emphasis: "0"
+  - button "컴포넌트 0":
+    - generic: 컴포넌트
+    - emphasis: "0"
+  - button "발행 0":
+    - generic: 발행
+    - emphasis: "0"
+  - button "파일 0":
+    - generic: 파일
+    - emphasis: "0"
+  - button "설정":
+    - generic: 설정
+  - button "아직 발행하지 않았습니다":
+    - generic: 아직 발행하지 않았습니다
+- banner:
+  - heading "페이지 1" [level=2]:
+    - text: 페이지
+    - generic: "1"
+  - paragraph: 주소와 틀, 그리고 무엇이 이 페이지를 가리키는지
+  - button "새 페이지"
+- searchbox "페이지 찾기"
+- table:
+  - rowgroup:
+    - row "이름 주소 틀 블록 가리킴 색인":
+      - columnheader "이름"
+      - columnheader "주소"
+      - columnheader "틀"
+      - columnheader "블록"
+      - columnheader "가리킴"
+      - columnheader "색인"
+      - columnheader
+  - rowgroup:
+    - row "홈 / — 1 0 — 편집 홈 위로 홈 복제 홈 삭제":
+      - rowheader "홈":
+        - textbox "홈 이름": 홈
+      - cell /:
+        - textbox "홈 주소": /
+      - cell "—"
+      - cell "1"
+      - cell "0"
+      - cell "—"
+      - cell "편집 홈 위로 홈 복제 홈 삭제":
+        - button "편집"
+        - button "홈 위로" [disabled]:
+        - button "홈 복제":
+        - button "홈 삭제" [disabled]:
+- menu "파일":
+  - menuitem "새 사이트" [active]:
+    - generic: 새 사이트
+  - menuitem "열기…":
+    - generic: 열기…
+  - menuitem "저장 ⌘S":
+    - generic: 저장
+    - generic: ⌘S
+  - separator
+  - menuitem "이 페이지 내보내기":
+    - generic: 이 페이지 내보내기
+  - menuitem "사이트 전체 내보내기":
+    - generic: 사이트 전체 내보내기
+  - menuitem "발행하기":
+    - generic: 발행하기
+  - separator
+  - menuitem "새 페이지":
+    - generic: 새 페이지
+  - menuitem "페이지 복제":
+    - generic: 페이지 복제
+  - menuitem "템플릿으로 페이지 만들기…" [disabled]:
+    - generic: 템플릿으로 페이지 만들기…
+  - menuitem "페이지 삭제" [disabled]:
+    - generic: 페이지 삭제
