@@ -1,0 +1,16 @@
+[
+  {
+    "step": "before failed target open",
+    "url": "http://127.0.0.1:5196/products/slides/index.html?workspace=fb4cc07b-a12c-4d5d-9612-56fed6fbab36#slides=2f259c83-5a63-4bcc-944e-1147524988f2"
+  },
+  {
+    "step": "failed target open then close",
+    "url": "http://127.0.0.1:5196/products/slides/index.html?workspace=fb4cc07b-a12c-4d5d-9612-56fed6fbab36#slides=2f259c83-5a63-4bcc-944e-1147524988f2",
+    "header": "- banner:\n  - navigation \"Wonffice 작업 공간\":\n    - menubar \"작업 공간 메뉴\":\n      - menuitem \"Slides\"\n  - generic: UX-03 활성 Slides\n  - menubar \"덱 메뉴\":\n    - menuitem \"파일\"\n    - menuitem \"편집\"\n    - menuitem \"슬라이드\"\n    - menuitem \"보기\"\n  - generic \"문서 작업\":\n    - button \"명령 검색\":\n      - generic: 명령 검색\n    - status:\n      - generic: 복원 실패\n    - button \"복원 다시 시도\"\n    - button \"최근 자료\"\n    - alert: 작업을 완료하지 못했습니다. 현재 자료는 유지됩니다. 다시 시도하세요.\n    - button \"슬라이드 파일\"\n    - button \"발표\"\n  - generic \"보기 도구\":\n    - generic: 1 / 1\n    - button \"축소\":\n    - textbox \"확대/축소\": 54%\n    - button \"확대\":\n    - button \"화면에 맞춤\":\n    - button \"캔버스 보기\"\n- toolbar \"슬라이드 서식\":\n  - group \"실행 기록\":\n    - button \"실행 취소\" [disabled]:\n    - b"
+  },
+  {
+    "step": "restore retry",
+    "url": "http://127.0.0.1:5196/products/slides/index.html?workspace=fb4cc07b-a12c-4d5d-9612-56fed6fbab36#slides=2f259c83-5a63-4bcc-944e-1147524988f2",
+    "header": "- banner:\n  - navigation \"Wonffice 작업 공간\":\n    - menubar \"작업 공간 메뉴\":\n      - menuitem \"Slides\"\n  - generic: UX-03 활성 Slides\n  - menubar \"덱 메뉴\":\n    - menuitem \"파일\"\n    - menuitem \"편집\"\n    - menuitem \"슬라이드\"\n    - menuitem \"보기\"\n  - generic \"문서 작업\":\n    - button \"명령 검색\":\n      - generic: 명령 검색\n    - status:\n      - generic: 저장됨\n    - button \"최근 자료\"\n    - button \"슬라이드 파일\"\n    - button \"발표\"\n  - generic \"보기 도구\":\n    - generic: 1 / 1\n    - button \"축소\":\n    - textbox \"확대/축소\": 54%\n    - button \"확대\":\n    - button \"화면에 맞춤\":\n    - button \"캔버스 보기\"\n- toolbar \"슬라이드 서식\":\n  - group \"실행 기록\":\n    - button \"실행 취소\" [disabled]:\n    - button \"다시 실행\" [disabled]:\n  - group \"슬라이드\":\n    - menubar \"slide 도구\":\n      - m"
+  }
+]
