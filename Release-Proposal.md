@@ -38,11 +38,11 @@ last_updated: 2026-09-20
 | Operator — Note 수정 main 통합 | 준비 완료 | #283 병합 commit `0d97e1f00948aafd27bd6bdf4ac2b9a2f9f51e60`. [main CI 8개 job](https://github.com/barocss/barocss-editor/actions/runs/35509135333) 및 [문서 배포](https://github.com/barocss/barocss-editor/actions/runs/35509135308) 성공을 PM도 GitHub에서 확인 | 이 commit은 공식 출시 후보가 아님. 서버 인수로 확대하지 않음 | Operator가 후속 PR 통합 확인 |
 | Operator — 후보·운영 증거 | 미완료 | #322 증거 묶음 인계 기준 수락. 열린 PR 처리와 #329 안정성 작업 남음 | 후보 산출물·두 환경·운영 복원 근거 및 실제 사람 책임자/권한 미확인 | Operator가 증거 묶음 준비 → PM 범위 확인 → QA |
 | Architecture — 공통 계약 | 미확인 | [#262](https://github.com/barocss/barocss-editor/issues/262), #271~273 진행. 이번 취합의 최신 정형 회신 대기 | 편집 정책 작업과 WP-02 전체 인수를 혼동할 수 있음 | Architecture의 정확한 계약/버전 보고 → QA |
-| Backend Master — API 실행 기반 검증 | 준비 완료 | PR #333 head `9667f6abf9e7ef9912b6b1e22ac082db2a55b542`. 서버 21개·패키징 2개·preflight 통과 보고. PM도 해당 head의 CI·컨테이너 성공 확인. [상세 인계](https://github.com/barocss/barocss-editor/issues/330#issuecomment-5749670002) | PR 미병합. deploy는 SKIPPED이며 실제 운영 배포 아님 | 기존 검토/병합 담당 → Operator/QA |
+| Backend Master — API 실행 기반 검증 | 준비 완료 | PR #333 최신 head `e92fb3b3ee911aabda1348e1c1d8ece0cbcb06fd`. [최신 main 반영 보고](https://github.com/barocss/barocss-editor/pull/333#issuecomment-5749772455). PM도 해당 head CI·컨테이너·문서 빌드 성공 확인 | PM 재조회 시 병합 commit `895f0cf20582ccfe5aa0d797121740befa825365` 확인. 해당 PR head의 deploy는 SKIPPED이며 운영 배포 아님. 병합 후 main 검증은 별도. 이전 head `9667f6ab` 증거와 구분 | Operator main 확인 → Backend 저장 기반 |
 | Backend Master — 서버 전체 인수 | 미완료 | 인증·DB·tenant·문서 저장·데이터 이전·백업/실제 복원·선택형 협업 연결은 미완료. 자체 협업 서버 개발은 사용자 결정상 해당 없음 | 예상 사용량·용량·실제 외부 운영 조건 미확인. ready 503이며 고객 트래픽 준비가 아님 | Backend Master 구현 → QA 검증 → Operator 운영 인계 |
 | QA Tester — 통합 alpha 인수 | 미완료 | [#322 QA 인계](https://github.com/barocss/barocss-editor/issues/322#issuecomment-5749637598). 개별 head 사전 검사와 통합 후보 검사를 분리 | 공식 후보·digest·환경 미확인. 제품 전체 통합 검사 미완료 | Operator 후보 묶음 → PM 범위 고정 → QA |
 | Developer — 기존 결함 수정 | 미완료 | #301/PR #347 게시 및 브라우저 14개·preflight 통과 보고. CI 완료 확인 후 다음 구현 #343 인계 수락 | #343 수정·검증 미완료. PR340/345는 미병합이며 호스트 수정 복제 금지. 정확한 통합 head 검증 필요 | Developer → 검토/병합 역할 → QA |
-| Design Engineer — #331 모달 메뉴 수정 검사 | 준비 완료 | [PR #340](https://github.com/barocss/barocss-editor/pull/340), head `5baae2757a9b874b81ce22d7b2f37e8c47fa78a3`. preflight·단위 1,175개·브라우저 6개 통과 보고. PM은 해당 head CI 성공과 OPEN 확인 | 미병합. QA의 독립 검사 중 검색어 잔존 #343 추가 보고. 긴 메뉴 키보드 이동과 실제 클릭은 #283 통합 후 확인 필요. 모바일은 범위 제외 | 기존 검토/병합 역할 → QA |
+| Design Engineer — #331 새 head 로컬 검증 | 준비 완료 | [PR #340](https://github.com/barocss/barocss-editor/pull/340), 새 head `e8072a09f6b9e693d51ef1620dde8665098f71ac`. main `0d97e1f00948aafd27bd6bdf4ac2b9a2f9f51e60` 동기화 후 preflight·단위 1,184개·Chromium 8개 통과 보고 | PM 조회 시 OPEN, CI 진행 중. 최종 CI·새 head 독립 QA는 미확인. 이전 head의 CI 성공을 전용하지 않음 | Developer #343 통합 → QA 정확한 head 검증 |
 | Design Engineer — #332 구현·로컬 검증 | 준비 완료 | [PR #345](https://github.com/barocss/barocss-editor/pull/345), head `262b286e68aabab22641154b6cf79fe2b5204cfe`, 기준 main `0d97e1f00948aafd27bd6bdf4ac2b9a2f9f51e60`. preflight·단위 997개·Chromium 4개 통과 보고. 별도 문서 재열기까지 내용·주소 보존 확인 보고 | PM은 로컬 검사를 재실행하지 않음. OS IME·다른 브라우저·스크린리더 미검증, 모바일은 현재 범위 제외 | 코드 검토·QA |
 | Design Engineer — #332 CI·통합 | 미완료 | PM 조회 시 PR #345 OPEN, 해당 head CI 진행 중. 최종 CI 결과는 미확인 | PR #339와 같은 호스트 파일 변경. 함께 반영한 commit에서 두 동작의 입력·저장·재열기 재검증 필요. 특정 검토자 미지정 | 기존 검토/병합 역할 → QA |
 | Technical Writer — #341 문서·로컬 검증 | 준비 완료 | [PR #346](https://github.com/barocss/barocss-editor/pull/346), head `fabdc7b628dea078eb4355009853641b241aac14`. preflight·집중 검사 132개(기존 skip 10)·packed 예제 36개/31패키지·사이트 빌드·브라우저 예제와 링크 검증 보고 | 소스 문서 기준이며 새 npm/제품 배포 아님. PM은 해당 로컬 검사를 재실행하지 않음 | Technical Writer → 코드 검토 |
@@ -136,3 +136,8 @@ MR-06의 뉴스레터 후보는 채택 시 발행 주기별 유지 관찰을 제
 - **해당 없음:** 선택한 단계/범위에 적용하지 않는 이유가 확인됐다.
 
 새 아이디어는 범위 변경을 PM에게 제안한다. 확인하지 않은 외부 조건을 완료로 표시하지 않는다. 담당 공백과 담당 미확인을 구분해 PM에게 알린다. 최종 결과는 항상 출시 제안·준비 상태·남은 위험·사용자 결정 항목을 포함한다.
+
+
+### 역할 간 직접 협업
+
+기존 승인 범위의 자료·질문·검토·검증·수정 협업은 필요한 역할 작업끼리 직접 메시지로 진행한다. PM은 범위·우선순위·일정 변경, 담당 충돌과 출시 차단 문제를 종합한다. 메시지에는 이슈/PR/정확한 버전, 범위, 완료 기준 또는 필요한 답변, 선행 조건, 회신 대상을 넣는다. 기존 이슈와 상대 작업 상태·담당을 먼저 확인한다. 단순 수신 확인의 재회신과 같은 공지의 재전파는 하지 않는다. 협업 메시지로 구현·병합·배포 권한을 확대하지 않는다.
