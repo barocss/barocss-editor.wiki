@@ -11,3 +11,4 @@
 - [UX-03 보관함의 휴지통 상태](UX-Research-2026-09-20-03)
 - [첫 고객 검증 계획·관찰 양식](Customer-Study-Protocol)
 - [공개 SDK·지원 범위 조사](SDK-Support-Inventory)
+- [유료 가치·비용 모델](Commercial-Model)
