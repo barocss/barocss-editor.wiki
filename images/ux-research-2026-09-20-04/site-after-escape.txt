@@ -1,0 +1,78 @@
+Browser tab: 4, Title: "Wonffice Site", URL: "http://127.0.0.1:5196/products/site/index.html?workspace=fb4cc07b-a12c-4d5d-9612-56fed6fbab36#site=233019ed-1688-4176-8664-c9bf0e92c8fe".
+1 AXWebArea Wonffice Site, URL: 127.0.0.1:5196/products/site/index.html?workspace=fb4cc07b-a12c-4d5d-9612-56fed6fbab36#site=233019ed-1688-4176-8664-c9bf0e92c8fe
+	2 container root
+		3 container
+			4 container Wonffice 작업 공간
+				5 menu bar 작업 공간 메뉴
+					6 (collapsed) Site, Secondary Actions: Expand
+						7 text Site
+			8 text UX-02 연구용 Site
+			9 menu bar 사이트 메뉴
+				10 (collapsed) 파일, Secondary Actions: Expand
+				11 (collapsed) 편집, Secondary Actions: Expand
+			12 container 문서 작업
+				13 button 명령 검색
+				14 text 저장됨
+				15 button 최근 자료
+				16 button 열기, Help: 파일 열기
+				17 button 사이트 파일
+		18 container
+			19 container 관리
+				20 text UX-02 연구용 Site
+				21 text 주소 없음
+				22 button 페이지 1
+					23 text 페이지
+					24 text 1
+				25 button 데이터 0
+					26 text 데이터
+					27 text 0
+				28 button 컴포넌트 0
+					29 text 컴포넌트
+					30 text 0
+				31 button 발행 0
+					32 text 발행
+					33 text 0
+				34 button 파일 0
+					35 text 파일
+					36 text 0
+				37 button 설정
+				38 button 아직 발행하지 않았습니다
+			39 heading 페이지 1, Value: 2
+				40 text 페이지 1
+			41 text 주소와 틀, 그리고 무엇이 이 페이지를 가리키는지
+			42 button 새 페이지
+			43 search text field (settable) 페이지 찾기
+			44 table
+				45 row
+					46 cell
+						47 text 이름
+					48 cell
+						49 text 주소
+					50 cell
+						51 text 틀
+					52 cell
+						53 text 블록
+					54 cell
+						55 text 가리킴
+					56 cell
+						57 text 색인
+				58 row
+					59 cell
+						60 text field (settable) Description: 홈 이름, Value: 홈
+					61 cell
+						62 text field (settable) Description: 홈 주소, Value: /
+					63 cell
+						64 text —
+					65 cell
+						66 text 1
+					67 cell 이 페이지를 가리키는 것이 없습니다.
+						68 text 0
+					69 cell
+						70 text —
+					71 cell
+						72 button 편집
+						73 button (disabled) 홈 위로
+						74 button 홈 복제
+						75 button (disabled) 홈 삭제
+
+The focused UI element is 1 AXWebArea Wonffice Site, URL: 127.0.0.1:5196/products/site/index.html?workspace=fb4cc07b-a12c-4d5d-9612-56fed6fbab36#site=233019ed-1688-4176-8664-c9bf0e92c8fe

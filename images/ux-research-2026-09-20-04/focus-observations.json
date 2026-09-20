@@ -1,0 +1,76 @@
+[
+  {
+    "product": "Slides",
+    "action": "Enter open -> Escape",
+    "focus": {
+      "label": null,
+      "tag": "BODY",
+      "text": null
+    }
+  },
+  {
+    "product": "Slides",
+    "action": "after screenshot stable",
+    "focus": {
+      "label": null,
+      "tag": "BODY",
+      "text": null
+    }
+  },
+  {
+    "product": "Slides",
+    "action": "next Tab",
+    "focus": {
+      "role": null,
+      "tag": "BODY",
+      "text": null
+    },
+    "note": "Next Tab destination not established; excluded from conclusion."
+  },
+  {
+    "product": "Slides",
+    "action": "Enter open -> Close Enter",
+    "focus": {
+      "label": "닫기",
+      "tag": "BUTTON",
+      "text": ""
+    },
+    "note": "Immediate transition sample only; excluded from result. Repeated after close settled."
+  },
+  {
+    "product": "Word",
+    "action": "Enter open -> Escape settled",
+    "focus": {
+      "label": null,
+      "tag": "BUTTON",
+      "text": "문서 보관함"
+    }
+  },
+  {
+    "product": "Site",
+    "action": "Enter open -> Escape settled",
+    "focus": {
+      "label": null,
+      "tag": "BODY",
+      "text": null
+    }
+  },
+  {
+    "product": "Site",
+    "action": "Enter open -> Close Enter settled",
+    "focus": {
+      "label": null,
+      "tag": "BODY",
+      "text": null
+    }
+  },
+  {
+    "product": "Slides",
+    "action": "Enter open -> Close Enter settled repeat",
+    "focus": {
+      "label": null,
+      "tag": "BODY",
+      "text": null
+    }
+  }
+]

@@ -1,0 +1,138 @@
+Browser tab: 4, Title: "Wonffice Slides", URL: "http://127.0.0.1:5196/products/slides/index.html?workspace=fb4cc07b-a12c-4d5d-9612-56fed6fbab36#slides=2f259c83-5a63-4bcc-944e-1147524988f2".
+1 AXWebArea Wonffice Slides, URL: 127.0.0.1:5196/products/slides/index.html?workspace=fb4cc07b-a12c-4d5d-9612-56fed6fbab36#slides=2f259c83-5a63-4bcc-944e-1147524988f2
+	2 container root
+		3 container
+			4 container Wonffice 작업 공간
+				5 menu bar 작업 공간 메뉴
+					6 (collapsed) Slides, Secondary Actions: Expand
+						7 text Slides
+			8 text UX-03 활성 Slides
+			9 menu bar 덱 메뉴
+				10 (collapsed) 파일, Secondary Actions: Expand
+				11 (collapsed) 편집, Secondary Actions: Expand
+				12 (collapsed) 슬라이드, Secondary Actions: Expand
+				13 (collapsed) 보기, Secondary Actions: Expand
+			14 container 문서 작업
+				15 button 명령 검색
+				16 text 저장됨
+				17 button 최근 자료
+				18 button 슬라이드 파일
+				19 button 발표, Help: 처음부터 발표
+			20 container 보기 도구
+				21 text 1 / 1
+				22 button 축소
+				23 text field (settable) Description: 확대/축소, Value: 54%
+				24 button 확대
+				25 button 화면에 맞춤
+				26 button 캔버스 보기, Help: 한 장만 보기 / 전체 보기
+		27 toolbar 슬라이드 서식
+			28 container 실행 기록
+				29 checkbox (disabled) Description: 실행 취소, Value: 0
+				30 checkbox (disabled) Description: 다시 실행, Value: 0
+			31 container 슬라이드
+				32 menu bar slide 도구
+					33 (collapsed) 슬라이드, Secondary Actions: Expand
+			34 container 삽입
+				35 checkbox Description: 텍스트 상자, Value: 0
+				36 checkbox Description: 사각형, Value: 0
+				37 checkbox Description: 타원, Value: 0
+				38 checkbox Description: 선, Value: 0
+				39 checkbox (disabled) Description: 표 삽입, Value: 0
+				40 checkbox Description: 프레임, Value: 0
+				41 checkbox (disabled) Description: 연결선, Value: 0
+				42 checkbox Description: 그림 삽입, Value: 0
+				43 checkbox Description: 동영상 삽입, Value: 0
+				44 checkbox Description: 오디오 삽입, Value: 0
+		45 container
+			46 container 슬라이드 탐색
+				47 heading 탐색, Value: 2
+					48 text 탐색
+				49 tab group 탐색 방식
+					50 tab (selected, settable, boolean) 슬라이드, Value: 1
+					51 tab (selectable, settable, boolean) 레이어, Value: 0
+				52 text 전체 슬라이드
+				53 text 1
+				54 container 슬라이드
+					55 container 슬라이드
+						56 content list
+							57 button 1 슬라이드 1
+								58 text 1
+								59 text 슬라이드 1
+			60 splitter 가로 눈금자 — 안내선을 끌어낼 수 있습니다
+			61 splitter 세로 눈금자 — 안내선을 끌어낼 수 있습니다
+			62 container
+				63 container ﻿
+
+﻿
+					64 container
+						65 container
+							66 text 제목을 입력하세요 제목을 입력하세요
+						67 text ﻿
+						68 container
+							69 text 부제목을 입력하세요 부제목을 입력하세요
+						70 text ﻿
+			71 container 발표자 노트
+				72 heading 발표자 노트, Value: 2
+					73 text 발표자 노트
+				74 text 이 슬라이드에는 노트가 없습니다. 아래를 눌러 추가하세요.
+				75 button 노트 추가
+			76 container 속성
+				77 heading 속성, Value: 2
+					78 text 속성
+				79 pop up button (collapsed, settable) Description: 단위, Value: cm, Secondary Actions: Expand
+					80 menu
+						81 (selected) cm
+						82 mm
+						83 in
+						84 pt
+						85 px
+				86 container
+					87 tab group 속성 탭
+						88 tab (selected, settable, boolean) 속성, Value: 1
+						89 tab (selectable, settable, boolean) 모션, Value: 0
+					90 container 속성
+						91 container
+							92 heading 슬라이드 1, Value: 3
+								93 text 슬라이드 1
+							94 container 레이아웃
+								95 text 레이아웃
+								96 text layout-title
+							97 container 마스터
+								98 text 마스터
+								99 text Office
+							100 container 테마
+								101 text 테마
+								102 pop up button (collapsed, settable) Description: 테마, Value: Office, Secondary Actions: Expand
+									103 menu
+										104 (selected) Office
+										105 Slate
+										106 Ember
+										107 Forest
+								108 button 편집, Help: 테마 색 편집
+							109 container 발표
+								110 text 발표
+								111 text 표시
+							112 container 전환
+								113 text 전환
+								114 pop up button (collapsed, settable) Description: 화면 전환, Value: 없음, Secondary Actions: Expand
+									115 menu
+										116 (selected) 없음
+										117 흐리게
+										118 왼쪽으로 밀기
+										119 오른쪽으로 밀기
+										120 위로 밀기
+										121 닦아내기
+										122 확대
+							123 text 상자를 클릭하면 위치와 크기가 여기에 나옵니다.
+		124 container
+			125 button (collapsed) Description: 타임라인 펼치기, Secondary Actions: Expand
+			126 heading 타임라인, Value: 2
+				127 text 타임라인
+			128 text —
+			129 button (disabled) 처음으로
+			130 button (disabled) 한 프레임 뒤로
+			131 button (disabled) 미리 보기
+			132 button (disabled) 한 프레임 앞으로
+			133 text 0.00s
+
+The focused UI element is 1 AXWebArea Wonffice Slides, URL: 127.0.0.1:5196/products/slides/index.html?workspace=fb4cc07b-a12c-4d5d-9612-56fed6fbab36#slides=2f259c83-5a63-4bcc-944e-1147524988f2
