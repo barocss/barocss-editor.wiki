@@ -9,3 +9,4 @@
 - [UX-01 저장 위치 안내](UX-Research-2026-09-20-01)
 - [UX-02 제품별 저장 안내](UX-Research-2026-09-20-02)
 - [첫 고객 검증 계획·관찰 양식](Customer-Study-Protocol)
+- [공개 SDK·지원 범위 조사](SDK-Support-Inventory)
