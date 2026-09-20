@@ -1,0 +1,340 @@
+Browser tab: 6, Title: "Wonffice Site", URL: "http://127.0.0.1:5196/products/site/index.html?workspace=fb4cc07b-a12c-4d5d-9612-56fed6fbab36#site=66ad7deb-bd49-460e-aeba-4fd8325b08a8".
+1 AXWebArea Wonffice Site, URL: 127.0.0.1:5196/products/site/index.html?workspace=fb4cc07b-a12c-4d5d-9612-56fed6fbab36#site=66ad7deb-bd49-460e-aeba-4fd8325b08a8
+	2 container root
+		3 container
+			4 container Wonffice 작업 공간
+				5 menu bar 작업 공간 메뉴
+					6 (collapsed) Site, Secondary Actions: Expand
+						7 text Site
+			8 text UX-06 원본 · Site 사본
+			9 menu bar 사이트 메뉴
+				10 (collapsed) 파일, Secondary Actions: Expand
+				11 (collapsed) 편집, Secondary Actions: Expand
+				12 (collapsed) 삽입, Secondary Actions: Expand
+				13 (collapsed) 표, Secondary Actions: Expand
+				14 (collapsed) 보기, Secondary Actions: Expand
+			15 container 문서 작업
+				16 button 명령 검색
+				17 text 저장됨
+				18 button 최근 자료
+				19 button 열기, Help: 파일 열기
+				20 button 사이트 파일
+			21 container 보기 도구
+				22 checkbox Description: 글만 고칩니다 — 배치는 잠깁니다, Value: 0
+				23 checkbox Description: 색을 빼고 구조만 봅니다, Value: 0
+				24 checkbox 미리보기, Help: 방문자가 보는 대로 봅니다, Value: 0
+				25 button 축소
+				26 text field (settable) Description: 확대/축소, Value: 48%
+				27 button 확대
+				28 button 맞춤
+		29 toolbar 사이트 도구
+			30 container 편집 모드
+				31 포인터 모드
+					32 radio button 선택, Value: 1
+					33 radio button 텍스트, Value: 0
+				34 button 넣을 것 고르기
+			35 container 배치
+				36 menu bar 배치 도구
+					37 (collapsed) 배치, Secondary Actions: Expand
+			38 container 현재 페이지
+				39 button 관리로
+				40 text 홈 /
+		41 container
+			42 splitter 도구 영역 경계
+			43 container 도구
+				44 heading 탐색, Value: 2
+					45 text 탐색
+				46 tab group 탐색 방식
+					47 tab (selected, settable, boolean) 추가, Value: 1
+					48 tab (selectable, settable, boolean) 구성, Value: 0
+					49 tab (selectable, settable, boolean) 페이지, Value: 0
+					50 tab (selectable, settable, boolean) 컴포넌트, Value: 0
+					51 tab (selectable, settable, boolean) 데이터, Value: 0
+				52 container 추가
+					53 container
+						54 heading 담는 것, Value: 3
+							55 text 담는 것
+						56 button 섹션, Help: 세로로 쌓는 섹션
+						57 button 가로 스택, Help: 가로로 늘어놓는 스택
+						58 button 그리드, Help: 3열 그리드
+						59 button 두 칸, Help: 나란한 두 칸 — 좁은 화면에서는 위아래로
+						60 button 카드 셋, Help: 제목과 설명이 있는 카드 세 장
+						61 button 단계, Help: 번호가 붙은 단계 목록
+						62 button 아코디언, Help: 눌러서 펼치는 항목들
+						63 button 탭, Help: 한 번에 하나만 보이는 탭
+						64 button 폼, Help: 방문자가 보내는 폼
+					65 container
+						66 heading 넣는 것, Value: 3
+							67 text 넣는 것
+						68 button 제목, Help: 제목을 넣습니다
+						69 button 본문, Help: 본문을 넣습니다
+						70 button 이미지, Help: 이미지를 넣습니다
+						71 button 목록, Help: 글머리 목록을 넣습니다
+						72 button 번호 목록, Help: 번호 목록을 넣습니다
+						73 button 인용, Help: 인용문을 넣습니다
+						74 button 글, Help: 여러 문단을 쓰는 글을 넣습니다
+						75 button 코드, Help: 코드 블록을 넣습니다 — 안에서 Enter는 줄바꿈입니다
+						76 button 구분선, Help: 가로 구분선을 넣습니다
+						77 button 표, Help: 표를 넣습니다 — 비교표처럼 칸이 뜻을 갖는 곳에
+						78 button 버튼, Help: 버튼을 넣습니다
+						79 button 영상, Help: 영상을 넣습니다
+						80 button 넣은 것, Help: 영상·지도 등 다른 곳의 것을 넣습니다
+					81 text 고른 스택 안에 들어갑니다. 아무것도 고르지 않았으면 커서가 있는 블록 다음입니다.
+				82 text 아직 발행하지 않았습니다
+				83 button (collapsed) 문제 1개, Secondary Actions: Expand
+					84 text 문제 
+					85 text 1
+					86 text 개
+			87 container
+				88 container
+					89 text 데스크톱 1280 px
+				90 container
+					91 container UX06 첫 내용: 회의 시간은 14시입니다.
+						92 text UX06 첫 내용: 회의 시간은 14시입니다.
+				93 container
+					94 text 태블릿 834 px
+				95 container
+					96 container UX06 첫 내용: 회의 시간은 14시입니다.
+						97 text UX06 첫 내용: 회의 시간은 14시입니다.
+				98 container
+					99 text 모바일 390 px
+				100 container
+					101 container UX06 첫 내용: 회의 시간은 14시입니다.
+						102 text UX06 첫 내용: 회의 시간은 14시입니다.
+			103 container 속성
+				104 heading 속성, Value: 2
+					105 text 속성
+				106 button 데스크톱에서 편집
+				107 button 태블릿에서 편집
+				108 button 모바일에서 편집
+				109 container
+					110 search text field (settable) 속성 찾기
+					111 button (expanded) 폭, Secondary Actions: Collapse
+						112 heading 폭, Value: 3
+							113 text 폭
+					114 container
+						115 button Description: 데스크톱에서 편집, Help: 데스크톱에서 편집 · 노트북
+						116 text field (settable) Description: 데스크톱 이름, Value: 데스크톱
+						117 radio button Description: 데스크톱을 기준으로, Help: 기준 폭, Value: 1
+						118 button (disabled) Description: 데스크톱 위로, Help: 위로
+						119 button Description: 데스크톱 아래로, Help: 아래로
+						120 button Description: 데스크톱 삭제, Help: 이 폭 삭제
+						121 text W
+						122 stepper (settable, integer) Description: 데스크톱 폭, Value: 1280
+						123 text px H
+						124 stepper (settable, integer) Description: 데스크톱 창 높이, Value: 800
+						125 text px
+						126 button Description: 태블릿에서 편집, Help: 태블릿에서 편집 · 태블릿
+						127 text field (settable) Description: 태블릿 이름, Value: 태블릿
+						128 radio button Description: 태블릿을 기준으로, Help: 이 폭을 기준으로, Value: 0
+						129 button Description: 태블릿 위로, Help: 위로
+						130 button Description: 태블릿 아래로, Help: 아래로
+						131 button Description: 태블릿 삭제, Help: 이 폭 삭제
+						132 text W
+						133 stepper (settable, integer) Description: 태블릿 폭, Value: 834
+						134 text px H
+						135 stepper (settable, integer) Description: 태블릿 창 높이, Value: 1112
+						136 text px
+						137 button Description: 모바일에서 편집, Help: 모바일에서 편집 · 휴대폰
+						138 text field (settable) Description: 모바일 이름, Value: 모바일
+						139 radio button Description: 모바일을 기준으로, Help: 이 폭을 기준으로, Value: 0
+						140 button Description: 모바일 위로, Help: 위로
+						141 button (disabled) Description: 모바일 아래로, Help: 아래로
+						142 button Description: 모바일 삭제, Help: 이 폭 삭제
+						143 text W
+						144 stepper (settable, integer) Description: 모바일 폭, Value: 390
+						145 text px H
+						146 stepper (settable, integer) Description: 모바일 창 높이, Value: 844
+						147 text px
+						148 button 폭 추가
+					149 button (expanded) 사이트, Secondary Actions: Collapse
+						150 heading 사이트, Value: 3
+							151 text 사이트
+					152 container
+						153 container 주소
+							154 text 주소
+							155 text field (settable) 사이트 주소
+						156 container 탭 그림
+							157 text 탭 그림
+							158 pop up button (collapsed) Description: 브라우저 탭 그림, Secondary Actions: Expand
+							159 button 파일 넣기
+							160 button 그림 파일 넣기
+						161 container 사이트 전체 제외
+							162 text 사이트 전체 제외
+							163 checkbox (settable, integer) Description: 검색 엔진에서 사이트 전체를 제외, Value: 0
+					164 button (expanded) 페이지, Secondary Actions: Collapse
+						165 heading 페이지, Value: 3
+							166 text 페이지
+					167 container
+						168 container 이름
+							169 text 이름
+							170 text field (settable) Description: 페이지 이름, Value: 홈
+						171 container 주소
+							172 text 주소
+							173 text field (settable) Description: 페이지 주소, Value: /
+						174 container 설명
+							175 text 설명
+							176 text field (settable) 페이지 설명
+						177 container 템플릿
+							178 text 템플릿
+							179 pop up button (collapsed, settable) Description: 이 페이지를 그리는 템플릿, Value: 없음, Secondary Actions: Expand
+								180 menu
+									181 (selected) 없음
+						182 container 없는 주소용
+							183 text 없는 주소용
+							184 checkbox (settable, integer) Description: 주소가 틀렸을 때 보일 페이지, Value: 0
+						185 container 이 페이지만 제외
+							186 text 이 페이지만 제외
+							187 checkbox (settable, integer) Description: 이 페이지를 검색에서 제외, Value: 0
+						188 container 공유 그림
+							189 text 공유 그림
+							190 text field (settable) 공유했을 때 보이는 그림
+					191 button (expanded) 서체, Secondary Actions: Collapse
+						192 heading 서체, Value: 3
+							193 text 서체
+					194 container
+						195 container 본문
+							196 text 본문
+							197 pop up button (collapsed, settable) Description: 본문 글꼴, Value: 기본 (산세리프), Secondary Actions: Expand
+								198 menu
+									199 (selected) 기본 (산세리프)
+									200 세리프
+									201 둥근 산세리프
+									202 고정폭
+						203 container 제목
+							204 text 제목
+							205 pop up button (collapsed, settable) Description: 제목 글꼴, Value: 본문과 같게, Secondary Actions: Expand
+								206 menu
+									207 (selected) 본문과 같게
+									208 세리프
+									209 둥근 산세리프
+									210 고정폭
+						211 container 글자 크기
+							212 text 글자 크기
+							213 stepper (settable) 본문 글자 크기
+							214 text px
+						215 container 제목 단계
+							216 text 제목 단계
+							217 pop up button (collapsed, settable) Description: 제목 크기 단계, Value: 보통 (1.25), Secondary Actions: Expand
+								218 menu
+									219 (selected) 보통 (1.25)
+									220 차분하게 (1.2)
+									221 또렷하게 (1.333)
+									222 크게 (1.5)
+					223 button (expanded) 바탕, Secondary Actions: Collapse
+						224 heading 바탕, Value: 3
+							225 text 바탕
+					226 container
+						227 container 배경
+							228 text 배경
+							229 button (collapsed) Description: 페이지 배경, Secondary Actions: Expand
+							230 text 없음
+							231 button (disabled) 페이지 배경 지우기
+						232 container 글자
+							233 text 글자
+							234 button (collapsed) Description: 페이지 블록 안 글자 색, Secondary Actions: Expand
+							235 text 없음
+							236 button (disabled) 페이지 블록 안 글자 색 지우기
+						237 container 그라디언트
+							238 text 그라디언트
+							239 button (collapsed) Description: 페이지 그라디언트 시작 색, Secondary Actions: Expand
+							240 text 없음
+							241 button (disabled) 페이지 그라디언트 시작 색 지우기
+							242 button (collapsed) Description: 페이지 그라디언트 끝 색, Secondary Actions: Expand
+							243 text 없음
+							244 button (disabled) 페이지 그라디언트 끝 색 지우기
+							245 text 각도
+							246 stepper (disabled, settable, integer) Description: 페이지 그라디언트 각도, Value: 180
+							247 pop up button (disabled, collapsed, settable) Description: 페이지 그라디언트 모양, Value: 선형, Secondary Actions: Expand
+								248 menu
+									249 (disabled) 선형
+									250 (disabled) 원형
+						251 container 배경 그림
+							252 text 배경 그림
+							253 text field (settable) 페이지 배경 그림 주소
+							254 pop up button (disabled, collapsed, settable) Description: 페이지 배경 그림 맞춤, Value: Cover, Secondary Actions: Expand
+								255 menu
+									256 (disabled) Cover
+									257 (disabled) Contain
+									258 (disabled) Tile
+							259 text 진하기
+							260 stepper (disabled, settable, integer) Description: 페이지 배경 그림 진하기, Value: 1
+						261 container 덮개
+							262 text 덮개
+							263 button (collapsed) Description: 페이지 배경 덮개 색, Secondary Actions: Expand
+							264 text 없음
+							265 button (disabled) 페이지 배경 덮개 색 지우기
+							266 text 진하기
+							267 stepper (disabled, settable, integer) Description: 페이지 배경 덮개 진하기, Value: 1
+						268 container 배경
+							269 text 배경
+							270 button (collapsed) Description: 배경, Secondary Actions: Expand
+							271 text 없음
+							272 button (disabled) 배경 지우기
+						273 container 글자
+							274 text 글자
+							275 button (collapsed) Description: 블록 안 글자 색, Secondary Actions: Expand
+							276 text 없음
+							277 button (disabled) 블록 안 글자 색 지우기
+						278 container 그라디언트
+							279 text 그라디언트
+							280 button (collapsed) Description: 그라디언트 시작 색, Secondary Actions: Expand
+							281 text 없음
+							282 button (disabled) 그라디언트 시작 색 지우기
+							283 button (collapsed) Description: 그라디언트 끝 색, Secondary Actions: Expand
+							284 text 없음
+							285 button (disabled) 그라디언트 끝 색 지우기
+							286 text 각도
+							287 stepper (disabled, settable, integer) Description: 그라디언트 각도, Value: 180
+							288 pop up button (disabled, collapsed, settable) Description: 그라디언트 모양, Value: 선형, Secondary Actions: Expand
+								289 menu
+									290 (disabled) 선형
+									291 (disabled) 원형
+						292 container 배경 그림
+							293 text 배경 그림
+							294 text field (settable) 배경 그림 주소
+							295 pop up button (disabled, collapsed, settable) Description: 배경 그림 맞춤, Value: Cover, Secondary Actions: Expand
+								296 menu
+									297 (disabled) Cover
+									298 (disabled) Contain
+									299 (disabled) Tile
+							300 text 진하기
+							301 stepper (disabled, settable, integer) Description: 배경 그림 진하기, Value: 1
+						302 container 덮개
+							303 text 덮개
+							304 button (collapsed) Description: 배경 덮개 색, Secondary Actions: Expand
+							305 text 없음
+							306 button (disabled) 배경 덮개 색 지우기
+							307 text 진하기
+							308 stepper (disabled, settable, integer) Description: 배경 덮개 진하기, Value: 1
+					309 button (expanded) 그림자, Secondary Actions: Collapse
+						310 heading 그림자, Value: 3
+							311 text 그림자
+					312 container
+						313 container 색
+							314 text 색
+							315 button (collapsed) Description: 페이지 그림자 색, Secondary Actions: Expand
+							316 text 없음
+							317 button (disabled) 페이지 그림자 색 지우기
+							318 text 번짐
+							319 stepper (disabled, settable) 페이지 그림자 번짐
+							320 text 거리
+							321 stepper (disabled, settable) 페이지 그림자 거리
+							322 text 방향
+							323 stepper (disabled, settable, integer) Description: 페이지 그림자 방향, Value: 180
+						324 container 색
+							325 text 색
+							326 button (collapsed) Description: 그림자 색, Secondary Actions: Expand
+							327 text 없음
+							328 button (disabled) 그림자 색 지우기
+							329 text 번짐
+							330 stepper (disabled, settable) 그림자 번짐
+							331 text 거리
+							332 stepper (disabled, settable) 그림자 거리
+							333 text 방향
+							334 stepper (disabled, settable, integer) Description: 그림자 방향, Value: 180
+					335 heading 블록, Value: 3
+						336 text 블록
+					337 text 블록을 선택하면 그 블록의 속성이 여기에 나옵니다.
+
+The focused UI element is 1 AXWebArea Wonffice Site, URL: 127.0.0.1:5196/products/site/index.html?workspace=fb4cc07b-a12c-4d5d-9612-56fed6fbab36#site=66ad7deb-bd49-460e-aeba-4fd8325b08a8

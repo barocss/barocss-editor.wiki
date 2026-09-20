@@ -11,6 +11,7 @@
 - [UX-03 보관함의 휴지통 상태](UX-Research-2026-09-20-03)
 - [UX-04 보관함 닫기와 포커스](UX-Research-2026-09-20-04)
 - [UX-05 제품에서 자료함 복귀](UX-Research-2026-09-20-05)
+- [UX-06 원본 참조와 Site 사본](UX-Research-2026-09-20-06)
 - [첫 고객 검증 계획·관찰 양식](Customer-Study-Protocol)
 - [공개 SDK·지원 범위 조사](SDK-Support-Inventory)
 - [유료 가치·비용 모델](Commercial-Model)

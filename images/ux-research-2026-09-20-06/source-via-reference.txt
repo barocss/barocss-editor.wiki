@@ -1,0 +1,44 @@
+- banner:
+  - navigation "Wonffice 작업 공간":
+    - menubar "작업 공간 메뉴":
+      - menuitem "Note"
+  - generic: UX-06 원본
+  - menubar "노트 메뉴":
+    - menuitem "파일"
+    - menuitem "편집"
+    - menuitem "보기"
+  - generic "문서 작업":
+    - status:
+      - generic: 저장됨
+    - button "내보내기"
+    - button "페이지 설정"
+- complementary "노트 보관함":
+  - heading "페이지" [level=2]
+  - button "새 노트":
+  - searchbox "노트 검색"
+  - generic "보관함 보기":
+    - button "모든 페이지" [pressed]
+    - button "즐겨찾기"
+    - button "휴지통"
+  - button "템플릿으로 만들기":
+    - text: 템플릿으로 만들기
+  - navigation "노트 목록":
+    - button "UX-06 원본":
+      - generic: UX-06 원본
+    - button "UX-02 연구용 Note":
+      - generic: UX-02 연구용 Note
+  - button "보관함 백업 및 복원":
+    - text: 백업 및 복원
+  - paragraph:
+    - text: 이 브라우저에 자동 저장됩니다.
+    - text: 보관함 백업으로 다른 기기에 옮길 수 있습니다.
+- main:
+  - region "노트 편집":
+    - textbox "노트 제목":
+      - /placeholder: 제목 없는 노트
+      - text: UX-06 원본
+    - paragraph: / 로 블록을 추가하고, [[ 로 다른 페이지를 연결하세요.
+    - paragraph:
+      - generic: "UX06 첫 내용: 회의 시간은 14시입니다. UX06 원본 수정: 회의 시간은 15시입니다."
+    - text: ⊞
+    - button "블록 추가":
