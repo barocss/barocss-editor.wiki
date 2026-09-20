@@ -1,0 +1,62 @@
+[
+  {
+    "product": "Note",
+    "step": "Enter menu",
+    "focus": {
+      "role": "menuitem",
+      "tag": "BUTTON",
+      "text": "자료함"
+    }
+  },
+  {
+    "product": "Note",
+    "step": "Return on focused 자료함",
+    "result": "전체 자료 heading visible",
+    "url": "http://127.0.0.1:5196/?workspace=fb4cc07b-a12c-4d5d-9612-56fed6fbab36"
+  },
+  {
+    "product": "Word",
+    "step": "Enter menu",
+    "focus": {
+      "role": "menuitem",
+      "tag": "BUTTON",
+      "text": "자료함"
+    }
+  },
+  {
+    "product": "Word",
+    "step": "Return on focused 자료함",
+    "result": "전체 자료 heading visible",
+    "url": "http://127.0.0.1:5196/?workspace=fb4cc07b-a12c-4d5d-9612-56fed6fbab36"
+  },
+  {
+    "product": "Slides",
+    "step": "Enter menu",
+    "focus": {
+      "role": "menuitem",
+      "tag": "BUTTON",
+      "text": "자료함"
+    }
+  },
+  {
+    "product": "Slides",
+    "step": "Return on focused 자료함",
+    "result": "전체 자료 heading visible",
+    "url": "http://127.0.0.1:5196/?workspace=fb4cc07b-a12c-4d5d-9612-56fed6fbab36"
+  },
+  {
+    "product": "Site",
+    "step": "Enter menu",
+    "focus": {
+      "role": "menuitem",
+      "tag": "BUTTON",
+      "text": "자료함"
+    }
+  },
+  {
+    "product": "Site",
+    "step": "Return on focused 자료함",
+    "result": "전체 자료 heading visible",
+    "url": "http://127.0.0.1:5196/?workspace=fb4cc07b-a12c-4d5d-9612-56fed6fbab36"
+  }
+]
