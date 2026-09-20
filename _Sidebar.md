@@ -18,3 +18,5 @@
 - [Note→Site 출처·새 사본 계약](Note-Site-Provenance)
 - [프로젝트 공간·폴더 비교](Project-Space-Contract)
 - [업무 완료·반복 사용 측정 계약](Measurement-Contract)
+
+- [시장 발굴·콘텐츠 수익 연구](Market-Research)
