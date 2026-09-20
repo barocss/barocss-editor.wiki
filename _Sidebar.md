@@ -23,3 +23,5 @@
 
 - [시장 발굴·콘텐츠 수익 연구](Market-Research)
 - [Note→Word→Slides 첫 변환 범위](Conversion-Pilot-Scope)
+- [공통 브랜드·템플릿 계약](Brand-Template-Contract)
+- [PMF 근거·기능 이슈 지도](PMF-Feature-Map)
