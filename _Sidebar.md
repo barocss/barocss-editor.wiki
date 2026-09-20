@@ -15,3 +15,4 @@
 - [공개 SDK·지원 범위 조사](SDK-Support-Inventory)
 - [유료 가치·비용 모델](Commercial-Model)
 - [Note→Site 출처·새 사본 계약](Note-Site-Provenance)
+- [프로젝트 공간·폴더 비교](Project-Space-Contract)
