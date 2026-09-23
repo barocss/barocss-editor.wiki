@@ -80,3 +80,5 @@ Zenodo [이용 약관](https://about.zenodo.org/terms/)은 조직화된 데이�
 | Z7 | [이용 약관](https://about.zenodo.org/terms/) | 조건부 무상 업로드, 업로더 책임 |
 
 검사: Wiki 상대 링크·DOI 의미·30/45일 표현의 불일치·비용 산식·상태를 게시 전 확인한다. 제품 코드 변경이 없어 `pnpm preflight`는 **해당 없음**. Wiki 커밋 작성자/커미터는 `easylogic <cyberuls@gmail.com>`으로 지정하고 검사한다.
+
+회차 조사 완료 시각(UTC): `2026-09-23T06:44:13Z`. 게시 기록: [#326 근거 보완](https://github.com/barocss/barocss-editor/issues/326#issuecomment-5790322956), [#287 추천·반대 근거](https://github.com/barocss/barocss-editor/discussions/287#discussioncomment-18562930). 다음 MR-32는 색인에 후보로만 남겼고 MR-02·MR-07 중복을 먼저 확인한다.
