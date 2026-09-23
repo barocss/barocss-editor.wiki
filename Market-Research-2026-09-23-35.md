@@ -66,4 +66,4 @@
 | 실제 사용·지불 의사, 정정/재작업 빈도, 실제 사람 배정 | 미확인 | 인터뷰·업무 관찰·유료 실험 각 0건. 기존 #289 assignee 0명. | Product Master PM이 증거 확보 담당·배정 근거 지정. |
 | 제품 전체 출시 준비 | 미확인 | 이번 시장 조사 준비 완료를 제품 출시 준비 완료로 대체하지 않음. | Product Master PM, 기술 추적 #322. |
 
-**회차 게시 기록:** UTC 완료 시각·이슈·토론 댓글 링크는 원격 게시 확인 뒤 채운다. 다음 후보는 독립 게임 스튜디오의 라이브 이벤트 규칙 수정 뒤 게임 내 공지·FAQ·스토어 이벤트 설명 대조 업무다. 기존 [MR-21](Market-Research-2026-09-23-21) 보드게임 규칙과 구분한다.
+**회차 게시 기록:** 2026-09-23 07:53 UTC. [시장 추적 댓글](https://github.com/barocss/barocss-editor/issues/326#issuecomment-5791143834) · [고객군 토론 댓글](https://github.com/barocss/barocss-editor/discussions/287#discussioncomment-18563589). 다음 후보는 독립 게임 스튜디오의 라이브 이벤트 규칙 수정 뒤 게임 내 공지·FAQ·스토어 이벤트 설명 대조 업무다. 기존 [MR-21](Market-Research-2026-09-23-21) 보드게임 규칙과 구분한다.
