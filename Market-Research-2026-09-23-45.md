@@ -64,4 +64,6 @@
 
 **출처·제한:** 위 링크는 모두 2026-09-23 UTC 확인한 공급자/공식 문서다. Podbean 같은 파일명 유지와 Spotify 다른 URL 권고는 해결 조건이 다르므로 특정 쇼의 URL 변경을 처방하지 않는다. Apple의 RSS 피드 새로고침과 실제 오디오 재생 반영은 구분한다. `main` 검색은 지정한 디렉터리/문구 범위다. npm은 최신 메타데이터만 확인했으며 설치·실행하지 않았다. 고객 개인정보·비공개 음원/계약은 조회하거나 공개하지 않았다. 다음 후보는 **MR-46: Gumroad 디지털 사진 상품의 라이선스 안내 정정과 이미 내려받은 파일 판본 확인**이다. MR-22 디지털 파일 갱신 및 MR-43 로컬 PDF 잔존과 중복을 먼저 확인한다. 실제 고객 접근 근거가 생기면 #289를 우선한다.
 
-게시 인계: [시장 연구 #326](https://github.com/barocss/barocss-editor/issues/326)·[고객군 Discussion #287](https://github.com/barocss/barocss-editor/discussions/287)를 재사용한다. Wiki·이슈·토론 URL과 완료 UTC는 게시 확인 후 기록한다.
+게시 인계: [시장 연구 #326 댓글](https://github.com/barocss/barocss-editor/issues/326#issuecomment-5793566708)과 [고객군 Discussion #287 댓글](https://github.com/barocss/barocss-editor/discussions/287#discussioncomment-18565678)을 재사용했다. 두 댓글 작성자는 `easylogic`으로 확인했다. Wiki 링크·산식·상태 및 이슈/토론 게시 확인: **2026-09-23T10:56:28Z**. 최종 Wiki commit·회차 완료 UTC는 로컬 운영 상태에 기록한다.
+
+게시 전 원격 `main`은 `c023f894db44e5365f96ee9c426be083982bec76`로 전진했다. 기준 `4cf34c4...`와 비교한 변경 파일은 `apps/office-api/`, `apps/office-service/`, `pnpm-lock.yaml`이며 이번에 인용한 Note·Site README와 LICENSE는 변경되지 않았다. 연구 소스 기준은 첫 문단의 commit으로 보존한다.
