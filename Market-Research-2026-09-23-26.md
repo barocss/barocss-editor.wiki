@@ -66,4 +66,4 @@
 
 출처 한계: 외부 URL은 위 각 행에서 2026-09-23 확인했다. 공급자 자료는 기능 설명이며 실제 고객 사용 증거가 아니다. beehiiv 게시·시험 메일 도움말은 갱신 중이라고 밝힌다. 기본 npm 캐시는 권한 오류가 나서 별도 임시 캐시로 버전 메타데이터만 다시 조회했다. tarball 설치·실행은 하지 않았다. GitHub 이슈·Wiki의 계획 기능은 `main`의 실사용 기능이 아니다. 고객의 광고 계약·소재·수신자 정보는 확보하거나 공개하지 않았다.
 
-게시 인계: [시장 연구 #326](https://github.com/barocss/barocss-editor/issues/326), [고객군 Discussion #287](https://github.com/barocss/barocss-editor/discussions/287). 댓글 상세 URL·최종 Wiki commit·완료 UTC는 게시 확인 후 로컬 상태에 남긴다.
+게시 인계: [시장 연구 #326 댓글](https://github.com/barocss/barocss-editor/issues/326#issuecomment-5789532052), [고객군 Discussion #287 댓글](https://github.com/barocss/barocss-editor/discussions/287#discussioncomment-18562176). 두 게시의 작성 계정 `easylogic`을 확인했다. 회차 문서·인계 확인: **2026-09-23T05:21:47Z**. 최종 Wiki commit·완료 UTC는 로컬 운영 상태에 기록한다.
