@@ -58,6 +58,20 @@ Mento가 전달한 사용자 결정에 따라 외부 alpha의 대상은 **Note·
 
 이 범위의 DB QA 통과는 제품 본문 저장이나 전체 alpha 준비 완료를 뜻하지 않는다. 출시 제안은 외부 alpha 보류를 유지한다. 사용자에게 필요한 배치·운영 결정은 아래 Yorkie 선택 및 담당 확인과 같다.
 
+### 제품별 개발 Work의 단일 담당 인계 — 2026-09-23
+
+사용자가 Note·Word·Slides·Site 제품별 개발 Work를 추가했다. 각 Work가 main `94a9496826d0ea5b1cd06714ff4da45aef7ec8af`에서 기존 이슈·PR과 파일 경계를 읽고 인계했다. 이는 역할 배분이며 네 제품 alpha 범위나 출시일 변경이 아니다. GitHub PR은 모두 `easylogic` 계정으로 게시되므로 계정만으로 역할 담당을 판별하지 않는다. 이미 진행한 PR은 **그 PR의 기존 작업 담당 한 곳**이 마무리하며 새 Work가 같은 파일을 다시 구현하지 않는다.
+
+| 제품/공통 | 기존 진행 작업의 단일 주 담당 | 새 Work가 맡을 후속 범위·선행 | 상태 |
+| --- | --- | --- | --- |
+| Note | #279/PR #305 기존 담당, #343 기존 Developer, #281 공통 선택 계약은 기존 Developer. [#357](https://github.com/barocss/barocss-editor/issues/357)은 구현 착수·PR이 없어 **Note Developer**로 인계 | Note Developer가 `apps/note`·`office-note`의 제품 저장/복구 UI·codec·제품 검사. #351/PR #352 DB, #355 인증, Backend 문서 API와 Architecture DTO/세션 계약이 먼저 필요. Yorkie 제품 adapter는 공통 계약 뒤 별도 기존 이슈 대조 | #357 및 네 제품 통합 미완료 |
+| Word | #300/PR #334와 #318/PR #320은 각 기존 PR 담당이 완료. #303 통합 사용자 여정은 QA Tester | Word Developer는 선행 계약 이후 Word 전용 UI·codec·DOCX/재열기·Yorkie 제품 경로를 맡음. 제품 연결 구현 이슈와 파일 소유는 계약 확정 뒤 중복 확인 | 서버·협업 통합 미완료 |
+| Slides | #298/PR #310, #301/PR #347, #302/PR #342는 각 기존 PR 담당. #314/PR #359는 Design Engineer, #321/PR #324는 문서 담당 | Slides Developer는 기존 PR 통합 뒤 덱 UI·codec·저장/재열기와 Yorkie 제품 경로. PR #347과 #342의 `slide-features.spec.ts` 충돌과 #359의 #347 선행을 먼저 처리. #303 독립 검증은 QA | 서버·협업 통합 미완료 |
+| Site | #299/PR #316, #325/PR #339, #331/PR #340, #332/PR #345는 각 기존 PR 담당. #343 공통 명령은 기존 Developer, #327/PR #335는 문서 담당 | Site Developer는 선행 PR 통합 뒤 Site UI·codec·행/페이지/중첩 Note·정적 출력의 제품 경로. 실제 게시·방문자 자료는 별도 범위·권한 결정 전 착수하지 않음 | 서버·협업 통합 미완료 |
+| 공통 자료함·문서 교체 | #319/PR #323 및 #314/PR #359는 기존 담당. [#361](https://github.com/barocss/barocss-editor/issues/361)의 **단일 구현 주 담당은 기존 Developer** | Architecture가 원자성·쓰기 차단 계약을 검토하고, 기존 Developer가 공통 `DocumentSession`/`Editor.loadDocument`를 소유. 제품 Work는 공통 수정 이후 각 adapter/UI 경로를 검증. #359와 공유 파일의 기준·소유를 합의한 후 #361을 수정 | #361 합성 위험 확인, 구현·독립 QA 미완료; 실제 발생·출시 차단 미확인 |
+
+공통 편집 엔진·공통 UI·제품 간 연결은 기존 Developer, PostgreSQL·Fastify·OIDC·Yorkie 서버 측은 Backend Master, 저장/협업 계약은 Architecture, 독립 통합 검증은 QA Tester가 계속 맡는다. PR #360은 계약 문서이고 PR #358은 인수 문서이며 제품 실행 증거가 아니다. 새 Word·Slides·Site alpha 구현 이슈는 Backend/Architecture/Note 선행 계약과 기존 이슈 중복을 확인한 뒤 최소 제품 단위로만 만든다. 새 역할만으로 자동 착수하지 않는다.
+
 ### Yorkie 배치 선택 제안 — 고객사 내부 설치의 독립 동작
 
 2026-09-23 확인한 [Yorkie 공식 자체 설치 문서](https://yorkie.dev/docs/self-hosted-server)는 기본 서버가 메모리에 저장해 재시작 내구성이 없고, 영속 저장에 MongoDB 연결을 사용한다고 설명한다. [Yorkie 제품 문서](https://yorkie.dev/docs)는 Cloud와 자체 설치를 별도 배치 형태로 제시한다. 기존 [플랫폼 설계](https://github.com/barocss/barocss-editor/blob/94a9496826d0ea5b1cd06714ff4da45aef7ec8af/docs/specs/wonffice-platform.md)는 고객사 내부 설치의 기본 편집·저장이 외부 연결 없이 가능해야 한다고 정했다. 공급자 문서 확인과 역할별 검토는 실행·복원·비용 검증이 아니다. [Architecture PR #360](https://github.com/barocss/barocss-editor/pull/360)과 [출시 문서 PR #358](https://github.com/barocss/barocss-editor/pull/358)은 해당 경계를 문서에 반영 중이며 아직 열린 상태다.
