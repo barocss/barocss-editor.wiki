@@ -150,6 +150,12 @@ PM은 첫 alpha에서 **가시성과 생성 권한이 일치한다고 Backend·S
 | Site | #299/PR #316, #325/PR #339, #331/PR #340, #332/PR #345는 각 기존 PR 담당. #343 공통 명령은 기존 Developer, #327/PR #335는 문서 담당 | Site Developer는 선행 PR 통합 뒤 Site UI·codec·행/페이지/중첩 Note·정적 출력의 제품 경로. 실제 게시·방문자 자료는 별도 범위·권한 결정 전 착수하지 않음 | 서버·협업 통합 미완료 |
 | 공통 자료함·문서 교체 | #319/PR #323 및 #314/PR #359는 기존 담당. [#361](https://github.com/barocss/barocss-editor/issues/361)의 **단일 구현 주 담당은 기존 Developer** | Architecture가 원자성·쓰기 차단 계약을 검토하고, 기존 Developer가 공통 `DocumentSession`/`Editor.loadDocument`를 소유. 제품 Work는 공통 수정 이후 각 adapter/UI 경로를 검증. #359와 공유 파일의 기준·소유를 합의한 후 #361을 수정 | #361 합성 위험 확인, 구현·독립 QA 미완료; 실제 발생·출시 차단 미확인 |
 
+### 제품별 서버·Yorkie 연결 소유 — 2026-09-23 대조
+
+최신 원격 `main` `41df1b8618d395d998de4402dee67760fdd564fa`와 [#322](https://github.com/barocss/barocss-editor/issues/322)의 네 제품 범위를 대조했다. Word·Slides·Site의 현행 `DocumentSession`은 브라우저 IndexedDB snapshot을 사용한다. 각 제품 담당의 코드 조사에서도 실제 인증 문서 서버 저장·Yorkie adapter는 확인되지 않았다. [#357](https://github.com/barocss/barocss-editor/issues/357)·[#368](https://github.com/barocss/barocss-editor/issues/368)은 Note 전용이며 [#303](https://github.com/barocss/barocss-editor/issues/303)은 검사, #322는 추적이다. 따라서 Word·Slides·Site에는 각 제품 담당의 독립 연결 구현 단위가 필요하다. 공통 Backend [#367](https://github.com/barocss/barocss-editor/issues/367) 문서/저장 mode와 [#366](https://github.com/barocss/barocss-editor/issues/366) Yorkie 권한, Office [#369](https://github.com/barocss/barocss-editor/issues/369) 진입, Note 첫 통합 계약을 선행으로 둔다. Backend·Architecture의 DTO·초기화 제안은 확정 계약이 아니므로 구현 착수·완료로 세지 않는다. Word → Slides → Site 순서와 각 제품 두 계정·재접속·회수·구조/사용자별 undo·서버 저장 확인을 #322에서 따로 판정한다. 현재 세 제품은 **미완료**다.
+
+[#355 PR #370](https://github.com/barocss/barocss-editor/pull/370)의 2026-09-23 08:29 UTC head `7397dd685cb96e22c2365d00a02df7fedec4e1e2`는 현재 CI 실행 검사 성공(문서 deploy skip)이지만 draft이고 이 head의 독립 QA·Security/최종 인수는 미완료다. 앞의 `7bd3531` 실패 CI는 그 과거 head 상태다. 로컬 Yorkie의 합성 수렴·재접속·재시작 보존은 [Operator 내부 보고](https://github.com/barocss/barocss-editor/issues/322)의 구성 요소 증거로만 기록하며 제품 권한·Cloud·네 제품 인수와 합치지 않는다. 외부 alpha는 보류한다.
+
 공통 편집 엔진·공통 UI·제품 간 연결은 기존 Developer, PostgreSQL·Fastify·OIDC·Yorkie 서버 측은 Backend Master, 저장/협업 계약은 Architecture, 독립 통합 검증은 QA Tester가 계속 맡는다. PR #360은 계약 문서이고 PR #358은 인수 문서이며 제품 실행 증거가 아니다. 새 Word·Slides·Site alpha 구현 이슈는 Backend/Architecture/Note 선행 계약과 기존 이슈 중복을 확인한 뒤 최소 제품 단위로만 만든다. 새 역할만으로 자동 착수하지 않는다.
 
 ### Yorkie 배치 선택 제안 — 고객사 내부 설치의 독립 동작
