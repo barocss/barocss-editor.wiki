@@ -69,11 +69,11 @@ Mento가 전달한 사용자 결정에 따라 외부 alpha의 대상은 **Note·
 | 범위·단계 | 준비 상태 | 다음 담당·의존 관계 |
 | --- | --- | --- |
 | #352 tenant DB | 정확한 head CI·독립 PostgreSQL QA와 `main` 병합은 **이 DB 기반 범위 준비 완료** | Backend 완료. 제품 인증·전체 저장 인수는 아님 |
-| 첫 제품의 Wonffice 로그인/역할 진입 | **미완료**. 현재 5186 화면은 로컬 브라우저 자료함이며 인증된 서비스 화면이 아님 | Backend Master #355 OIDC·membership·초기 owner 계약 → Product Designer가 관리자 유형 확인 뒤 UX → 기존 Developer가 Office 호스트 UI → QA·Security의 같은 후보 두 계정·tenant·회수 검증. #367 문서 API 뒤 제품 자료 연결 |
+| 첫 제품의 Wonffice 로그인/역할 진입 | **미완료**. 현재 5186 화면은 로컬 브라우저 자료함이며 인증된 서비스 화면이 아님 | Backend Master #355 OIDC·membership·초기 owner 계약 → Product Designer의 공통 진입 UX → [#369 Office 호스트 UI](https://github.com/barocss/barocss-editor/issues/369)를 기존 Developer가 구현 → QA·Security의 같은 후보 두 계정·tenant·회수 검증. 관리자 업무 메뉴는 사용자 답 뒤 확정. #367 문서 API 뒤 제품 자료 연결 |
 | 로컬 Yorkie 합성 공동편집 | 인증 없는 합성 수렴·재시작 검사는 **협업 기능 범위**. 실제 로컬 저장/재시작 보존은 미검증 | Operator가 분리한 로컬 Yorkie를 첫 내부 기능 후보 배치로 확인 → 제품 담당/QA. 원격 Cloud도 허용하나 필수 로컬 공급자로 고정하지 않음 |
 | 외부 alpha Yorkie Cloud 권한 | **미완료**. 로컬 합성 성공을 권한 완료로 전환하지 않음 | #355→#367→#366 capability/Auth Webhook·권한 회수, Operator의 안전한 Cloud callback, QA·Security 같은 후보 검증. [Operator의 발신자 인증 미확인 보고](https://github.com/barocss/barocss-editor/issues/366#issuecomment-5790190912)에 따라 인증 확인 전 공개 ingress 금지 |
 
-**관리 업무의 최소 범위는 사용자 답변 대기:** tenant 관리자의 구성원 보기·추가/정지·역할 변경과 플랫폼 운영자의 설치·키·장애 권한은 다른 경계다. 최초 tenant owner 부여는 Backend #355의 안전한 운영 계약으로 검토하고, 결제·전역 대시보드·고급 설정은 자동 포함하지 않는다. Product Designer의 진입 UX 초안은 **설계 제안 준비 완료**, 실제 관리자 유형·첫 행위와 구현 이슈/제품 UI는 **미확인/미완료**다. 범위를 확정한 뒤 기존 이슈와 중복을 다시 보고 독립 Office UI 단위를 만든다. 실제 운영 사람·비공개 지원 창구도 미확인이다. SaaS·내부 설치 동시 출시 결정과 외부 alpha 보류는 유지한다. 근거·정정은 [#355 PM 댓글](https://github.com/barocss/barocss-editor/issues/355#issuecomment-5790313433)과 [#366 PM 댓글](https://github.com/barocss/barocss-editor/issues/366#issuecomment-5790325771)이다.
+**관리 업무의 최소 범위는 사용자 답변 대기:** tenant 관리자의 구성원 보기·추가/정지·역할 변경과 플랫폼 운영자의 설치·키·장애 권한은 다른 경계다. 최초 tenant owner 부여는 Backend #355의 안전한 운영 계약으로 검토하고, 결제·전역 대시보드·고급 설정은 자동 포함하지 않는다. Product Designer의 진입 UX 초안은 **설계 제안 준비 완료**, 실제 관리자 유형·첫 행위와 구현 이슈/제품 UI는 **미확인/미완료**다. 공통 진입 UI는 중복 확인 후 [#369](https://github.com/barocss/barocss-editor/issues/369)로 분리했다. 관리자 업무 구현은 유형·첫 행위 답변과 중복 확인 뒤 정한다. 실제 운영 사람·비공개 지원 창구도 미확인이다. SaaS·내부 설치 동시 출시 결정과 외부 alpha 보류는 유지한다. 근거·정정은 [#355 PM 댓글](https://github.com/barocss/barocss-editor/issues/355#issuecomment-5790313433)과 [#366 PM 댓글](https://github.com/barocss/barocss-editor/issues/366#issuecomment-5790325771)이다.
 
 ### Yorkie Cloud Auth Webhook 토큰 경계 — PM 제안, 2026-09-23
 
