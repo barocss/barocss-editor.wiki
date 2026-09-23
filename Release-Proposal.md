@@ -17,7 +17,7 @@ last_updated: 2026-09-23
 
 ## 최신 사용자 결정: 외부 alpha 전 네 제품의 실제 저장·공동편집 인수
 
-Mento가 전달한 사용자 결정에 따라 외부 alpha의 대상은 **Note·Word·Slides·Site 네 제품 모두**다. 순서는 Note → Word → Slides → Site다. 각 제품에서 실제 로컬 PostgreSQL·Fastify API·제품 UI·서로 다른 두 계정·Yorkie 연결을 끝까지 실행해 검증한다. Note 한 제품의 성공을 네 제품의 성공으로 기록하지 않는다. 외부 alpha에서는 Yorkie Cloud를 사용한다. 내부 통합 테스트에서도 실제 Yorkie를 사용한다. 최신 사용자 정정에 따라 로컬 자체 설치는 필수가 아니며 외부 Yorkie도 허용한다. 최종 시험 배치·프로젝트 키·Auth Webhook 설정은 미확인이다. Cloud 연결 검사를 완전 오프라인 검사로 부르지 않는다.
+Mento가 전달한 사용자 결정에 따라 외부 alpha의 대상은 **Note·Word·Slides·Site 네 제품 모두**다. 순서는 Note → Word → Slides → Site다. 각 제품에서 실제 로컬 PostgreSQL·Fastify API·제품 UI·서로 다른 두 계정·Yorkie 연결을 끝까지 실행해 검증한다. Note 한 제품의 성공을 네 제품의 성공으로 기록하지 않는다. 외부 alpha에서는 Yorkie Cloud를 사용한다. 내부 통합 테스트에서도 실제 Yorkie를 사용한다. 첫 합성 기능 시험은 분리된 로컬 Yorkie를 우선 검토하되 자체 설치를 필수 공급자로 확정하지 않고 외부 Yorkie도 허용한다. 로컬 Yorkie 인증 없는 합성 수렴은 Wonffice 로그인·권한 인수가 아니다. 최종 통합 후보·프로젝트 키·Cloud Auth Webhook 설정은 미확인이다. Cloud 연결 검사를 완전 오프라인 검사로 부르지 않는다.
 
 데이터 경계: Yorkie가 동시편집 상태와 협업 원문을 소유한다. 자체 API/worker와 PostgreSQL은 사용자·회사·권한·문서 메타데이터 등 일반 업무 데이터를 소유한다. 이미지·첨부는 별도 파일 저장소를 쓴다. 인증과 접근 제어는 Wonffice 책임이다. PostgreSQL의 이전 snapshot 저장이 활성 협업 문서를 덮어쓰지 않아야 한다. 자체 협업 서버를 새로 만들지 않는다. 기존 Yjs/Automerge 코드를 자동 삭제하거나 병행 구현 대상으로 정하지 않는다.
 
@@ -60,19 +60,20 @@ Mento가 전달한 사용자 결정에 따라 외부 alpha의 대상은 **Note·
 
 [Mento의 #322 합성 두 클라이언트 검증 보고](https://github.com/barocss/barocss-editor/issues/322#issuecomment-5789674567)에 따르면, 사용자 제공 public key를 값 공개 없이 사용한 Yorkie Cloud 브라우저 SDK 0.7.23에서 서로 다른 client ID의 두 독립 브라우저가 합성 문서의 동시 변경을 수렴했고, 새 브라우저로 다시 연결해 내용을 확인했다. 이 **공급자 SDK·합성 문서 범위는 준비 완료**다. 로그인 사용자를 구분하거나 제품 UI를 실행한 검사는 아니다. public key만으로 합성 문서 연결·수정이 가능했으므로 OIDC·Auth Webhook·PostgreSQL/API 권한·회수, 네 제품 UI·같은 후보의 두 로그인 사용자·제품 재접속/영속성은 **미완료/미검증**이다. Node SDK 직접 실행의 HTTP 464 원인은 미확인이다. 키 값은 Wiki에 기록하지 않는다.
 
-### 관리자 화면과 초기 관리자 — PM 범위 제안, 2026-09-23
+### Wonffice 로그인 후 사용자·관리자 진입 — 최신 사용자 결정, 2026-09-23
 
-질문: `Office` 화면과 별도의 서비스 관리자 화면이 첫 alpha에 필요한가? [플랫폼 설계](https://github.com/barocss/barocss-editor/blob/e8f2821b779540f60f1f452e9cbb8b67725e29e8/docs/specs/wonffice-platform.md)는 tenant owner/admin/editor/viewer와 서버 측 현재 membership·권한 검사를 정의한다. [WP 인수 문서](https://github.com/barocss/barocss-editor/blob/e8f2821b779540f60f1f452e9cbb8b67725e29e8/docs/specs/wonffice-platform-delivery.md)는 새 환경의 초기 관리자·로그인을 두 배포 형태의 필수 검사로 두면서, 첫 좁은 구현에 **고급 관리자 화면을 포함하지 않는다**. 현재 Site의 페이지·데이터·발행 `Admin`은 Site 제품 관리 UI이며 서비스 tenant·사용자 권한 관리 화면의 증거가 아니다.
+사용자는 **로컬 Yorkie의 합성 공동편집 시험에는 Yorkie 자체 인증이 필수가 아니며, Wonffice 서비스에는 실제 인증과 사용자/관리자 진입 구분이 필요하다**고 명시했다. PM의 이전 “첫 내부 alpha 관리자 화면 제외” 제안은 이 진입 범위에서 철회한다. 사용자에게 확인 중인 항목은 여기서 말하는 관리자가 **고객사 tenant 관리자, Wonffice 플랫폼 운영자, 둘 다** 중 무엇인가이다. 확인 전 이 권한을 한 화면·역할로 합치지 않는다. Site 제품의 페이지·데이터·발행 `Admin`은 서비스 권한 관리 화면이 아니다.
 
-**[PM 제안 #355](https://github.com/barocss/barocss-editor/issues/355#issuecomment-5790180878):** 내부 alpha에는 별도 범용 관리자 화면을 만들지 않는다. #355의 두 합성 계정·tenant membership·역할/회수와 Operator의 비밀 제외 초기 owner 부여 절차를 실제 DB/API에서 검증한다. 제한 고객 alpha의 초기 계정/권한 관리도 담당 운영자가 안전한 절차로 수행할 수 있는지 먼저 시험한다. 사용자에게 보여줄 최소 정보는 현재 계정·선택 tenant/workspace·권한 거부 상태이며, 실제 권한 판정은 서버가 맡는다. SaaS·내부 설치 각각에서 초기 관리자 생성과 로그인·회수·재시작을 확인한다. UI를 열지 않아도 안전하게 수행할 수 없거나 실제 고객이 직접 초대/권한 변경을 반복해야 한다는 증거가 생기면 tenant owner용 좁은 관리 UI를 독립 과제로 제안한다. 결제·전사 운영 대시보드·고객 문서 내용 열람·고급 설정은 이번 제안에서 제외한다.
+[플랫폼 설계](https://github.com/barocss/barocss-editor/blob/e8f2821b779540f60f1f452e9cbb8b67725e29e8/docs/specs/wonffice-platform.md)는 tenant owner/admin/editor/viewer와 서버 측 현재 membership을 정의한다. [WP 인수 문서](https://github.com/barocss/barocss-editor/blob/e8f2821b779540f60f1f452e9cbb8b67725e29e8/docs/specs/wonffice-platform-delivery.md)는 두 배포 형태의 초기 관리자·로그인을 요구한다. 고급 관리 기능의 동시 구현 제외는 유지하되, **로그인 후 역할별 목적지 선택/거부 UI는 첫 제품 요구**로 제안한다. 로그인 전 `사용자`/`관리자` 선택은 이동 의도일 뿐 권한이 아니다. 같은 OIDC 로그인 뒤 #355 서버가 신원·현재 회사별 역할과 별도 플랫폼 운영 권한을 각각 검증해 화면/API 접근을 결정한다. 단일 역할은 허용된 목적지로, 복수 역할은 허용된 목적지만 전환한다. 플랫폼 운영 권한만으로 고객 문서를 열 수 없게 한다. 직접 URL·캐시·브라우저 입력으로 관리자 권한을 얻지 못한다. 만료·회수·다른 회사 전환을 재검사한다.
 
-| 단계 | 상태·범위 | 다음 담당 |
+| 범위·단계 | 준비 상태 | 다음 담당·의존 관계 |
 | --- | --- | --- |
-| 내부 alpha | #352 tenant DB 기반은 범위 한정 준비 완료. 초기 owner 부여·두 계정 로그인/#355 권한 회수, Operator 절차와 QA 실행은 미완료 | Backend Master #355 → Operator → QA·Security |
-| 제한 고객 alpha | 운영자 수동 관리의 안전성·지원 시간과 고객의 직접 관리 필요는 미확인. 별도 플랫폼 관리자 UI는 아직 출시 필수로 결정하지 않음 | PM·Support가 실제 업무/담당 확인. 필요하면 Product Designer UX → Developer UI, Backend 권한 API → QA |
-| RC·정식 출시 | 두 배포 형태의 초기 관리자·로그인 인수는 기존 gate. 고객 자가 관리 UI의 범위·출시 시점은 실제 이용/지원 근거 뒤 결정 | PM이 범위 제안, 사용자 최종 출시 결정 |
+| #352 tenant DB | 정확한 head CI·독립 PostgreSQL QA와 `main` 병합은 **이 DB 기반 범위 준비 완료** | Backend 완료. 제품 인증·전체 저장 인수는 아님 |
+| 첫 제품의 Wonffice 로그인/역할 진입 | **미완료**. 현재 5186 화면은 로컬 브라우저 자료함이며 인증된 서비스 화면이 아님 | Backend Master #355 OIDC·membership·초기 owner 계약 → Product Designer가 관리자 유형 확인 뒤 UX → 기존 Developer가 Office 호스트 UI → QA·Security의 같은 후보 두 계정·tenant·회수 검증. #367 문서 API 뒤 제품 자료 연결 |
+| 로컬 Yorkie 합성 공동편집 | 인증 없는 합성 수렴·재시작 검사는 **협업 기능 범위**. 실제 로컬 저장/재시작 보존은 미검증 | Operator가 분리한 로컬 Yorkie를 첫 내부 기능 후보 배치로 확인 → 제품 담당/QA. 원격 Cloud도 허용하나 필수 로컬 공급자로 고정하지 않음 |
+| 외부 alpha Yorkie Cloud 권한 | **미완료**. 로컬 합성 성공을 권한 완료로 전환하지 않음 | #355→#367→#366 capability/Auth Webhook·권한 회수, Operator의 안전한 Cloud callback, QA·Security 같은 후보 검증. [Operator의 발신자 인증 미확인 보고](https://github.com/barocss/barocss-editor/issues/366#issuecomment-5790190912)에 따라 인증 확인 전 공개 ingress 금지 |
 
-**남은 위험과 결정 조건:** 운영 담당자·비공개 지원 창구가 미확인이다. 최초 owner를 누가 승인·부여하는지, 권한 회수와 감사 근거를 어떻게 남기는지, 고객이 초대/역할 변경을 얼마나 자주 직접 해야 하는지 검증해야 한다. 운영 절차나 관리자 UI 어느 쪽도 현재 준비 완료로 표시하지 않는다. 기존 #322·#355를 재사용하고 새 구현 이슈는 만들지 않는다. MR-29 공개 팟캐스트 조사는 고객 증거 0건이므로 관리자 범위나 alpha 우선순위를 바꾸지 않는다.
+**관리 업무의 최소 범위는 사용자 답변 대기:** tenant 관리자의 구성원 보기·추가/정지·역할 변경과 플랫폼 운영자의 설치·키·장애 권한은 다른 경계다. 최초 tenant owner 부여는 Backend #355의 안전한 운영 계약으로 검토하고, 결제·전역 대시보드·고급 설정은 자동 포함하지 않는다. Product Designer의 진입 UX 초안은 **설계 제안 준비 완료**, 실제 관리자 유형·첫 행위와 구현 이슈/제품 UI는 **미확인/미완료**다. 범위를 확정한 뒤 기존 이슈와 중복을 다시 보고 독립 Office UI 단위를 만든다. 실제 운영 사람·비공개 지원 창구도 미확인이다. SaaS·내부 설치 동시 출시 결정과 외부 alpha 보류는 유지한다. 근거·정정은 [#355 PM 댓글](https://github.com/barocss/barocss-editor/issues/355#issuecomment-5790313433)과 [#366 PM 댓글](https://github.com/barocss/barocss-editor/issues/366#issuecomment-5790325771)이다.
 
 ### Yorkie Cloud Auth Webhook 토큰 경계 — PM 제안, 2026-09-23
 
