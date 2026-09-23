@@ -15,6 +15,12 @@ last_updated: 2026-09-23
 
 제품 방향 갱신: [단일 전략 기준](Product-Strategy-and-Decisions)에 사용자 비전을 반영했다. 가까운 사업 목표는 첫 alpha 완성 후 소수 실제 사용자에게 외부 서비스로 제공하는 것이다. 현재 표의 내부 alpha는 기술 인수 관리 단계이며 외부 제공 목표를 취소하는 뜻이 아니다. 외부 제공 시의 단계 명칭·대상 기능·운영 약속은 실제 후보를 바탕으로 정리한다. 기존 인수 조건과 SaaS·내부 설치 결정을 유지하며 새 beta 요구를 자동으로 추가하지 않는다. 첫 고객군·핵심 업무는 미확정이고 교육팀은 준비 가설이다.
 
+## #379 병합 이후 #367→#380 선행 재확인 — 2026-09-23 10:42 UTC
+
+[Note 코덱 PR #379](https://github.com/barocss/barocss-editor/pull/379)은 `main` `4cf34c45e118fb8808a14ea2f94d21ecdb02a993`에 병합됐다. [#367 문서 API draft PR #382](https://github.com/barocss/barocss-editor/pull/382)는 현재 기존 로컬 QA 후보 `aad0ad94f18eb5664e4ab41636cd6bc773ccf9ca` head다. 10:42 UTC의 PostgreSQL·API container CI는 성공했지만 다른 검사는 진행 중이었으며, #379가 포함된 **새 main 기준 최종 head 재검증**이 필요하다. 이전 #367 문단의 “공개 PR 없음”과 #379 draft 표기는 그 문단 작성 시점 기록이다.
+
+[#380](https://github.com/barocss/barocss-editor/pull/380) head `ca10a0d460ccc08d55534c8028237c59d8e10fbe`의 녹색 CI는 이전 main 기준이다. #382의 `0004_document_snapshots`가 먼저 병합된 뒤 `0005_platform_operators`를 정확한 새 main에서 다시 검증한다. 합성 DB 복원 보고는 유지되지만 현재 결합 후보·실제 설치 복원·독립 QA/Security·사람 승인 절차는 **미완료/미확인**이다. 내부 alpha 준비 지속·외부 alpha 보류, SaaS·내부 설치 동시 출시 방향은 유지한다.
+
 ## #367 문서 API 로컬 독립 QA — 2026-09-23 10:25 UTC
 
 [Mento의 #367 QA 요약](https://github.com/barocss/barocss-editor/issues/367#issuecomment-5793123329)은 **로컬 clean commit `aad0ad94f18eb5664e4ab41636cd6bc773ccf9ca`**에 한정된다. Node 22·격리 PostgreSQL `0001–0004`·실제 Keycloak 두 합성 PKCE 계정·14102 API에서 Note 문서 생성/동일 idempotency 재시도/receipt/list/open, 같은 회사 다른 계정 읽기, 다른 회사·viewer 쓰기 거부, 오래된 revision·잘못된 receipt·공동편집 mode 충돌, API 재시작과 같은 token membership 회수를 통과했다고 보고했다. 원문은 `output/mentor/wonffice-367-document-api-qa.md`; PM은 재실행하지 않았다.
