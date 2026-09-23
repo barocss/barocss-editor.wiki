@@ -71,3 +71,5 @@
 | T7 | [2026 가격 변경 안내](https://support.thinkific.com/hc/en-us/articles/41582716364567-Thinkific-s-2026-Plan-Pricing-Update-What-It-Means-for-You) | 적용 시점·갱신·할인 예외 |
 
 검사: 링크·산식·상태·기준 commit·중복 범위를 게시 전 대조한다. 제품 코드 변경 없음으로 `pnpm preflight`는 해당 없음. Wiki 작성자·커미터를 `easylogic <cyberuls@gmail.com>`으로 지정해 커밋을 검사한다.
+
+회차 조사 완료 시각(UTC): `2026-09-23T06:27:23Z`. 게시 기록: [#326 근거 보완](https://github.com/barocss/barocss-editor/issues/326#issuecomment-5790153502), [#287 추천·반대 근거](https://github.com/barocss/barocss-editor/discussions/287#discussioncomment-18562773). 다음 후보는 색인의 MR-31이며 중복부터 확인한다.
