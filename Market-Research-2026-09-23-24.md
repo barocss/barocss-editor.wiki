@@ -67,4 +67,4 @@
 
 출처·실패 메모: 위 외부 자료는 모두 2026-09-23에 확인했다. 가격은 영어/USD 공개 안내이고 실제 레이블 지역·세금·계약은 미확인이다. 최초 DDEX Release Delivery 페이지 열람은 시간 초과였고, 링크한 DDEX KB의 roles와 RIN FAQ로 범위를 제한했다. npm은 메타데이터 버전만 조회했고 tarball 실행 증거가 아니다. 유통사 계정·Spotify 실제 크레딧은 열람·수정하지 않았다. 고객의 사용·지불 의사 자료를 찾거나 만들지 않았다.
 
-게시 인계: 기존 [시장 연구 추적 #326](https://github.com/barocss/barocss-editor/issues/326), [고객군 논의 #287](https://github.com/barocss/barocss-editor/discussions/287)에 새 근거만 보완한다. 게시 URL·완료 UTC·최종 Wiki commit은 게시 확인 뒤 로컬 상태에 기록한다.
+게시 인계: [시장 연구 추적 이슈 댓글](https://github.com/barocss/barocss-editor/issues/326#issuecomment-5789210569), [제품 방향 Discussion 댓글](https://github.com/barocss/barocss-editor/discussions/287#discussioncomment-18561850). 두 게시의 작성 계정 `easylogic`을 확인했다. 회차 문서 작성·인계 확인: **2026-09-23T04:46:31Z**. 최종 Wiki 게시 commit과 완료 UTC는 로컬 운영 상태에 기록한다.
