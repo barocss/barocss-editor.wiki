@@ -15,6 +15,14 @@ last_updated: 2026-09-23
 
 제품 방향 갱신: [단일 전략 기준](Product-Strategy-and-Decisions)에 사용자 비전을 반영했다. 가까운 사업 목표는 첫 alpha 완성 후 소수 실제 사용자에게 외부 서비스로 제공하는 것이다. 현재 표의 내부 alpha는 기술 인수 관리 단계이며 외부 제공 목표를 취소하는 뜻이 아니다. 외부 제공 시의 단계 명칭·대상 기능·운영 약속은 실제 후보를 바탕으로 정리한다. 기존 인수 조건과 SaaS·내부 설치 결정을 유지하며 새 beta 요구를 자동으로 추가하지 않는다. 첫 고객군·핵심 업무는 미확정이고 교육팀은 준비 가설이다.
 
+## #367 문서 API 로컬 독립 QA — 2026-09-23 10:25 UTC
+
+[Mento의 #367 QA 요약](https://github.com/barocss/barocss-editor/issues/367#issuecomment-5793123329)은 **로컬 clean commit `aad0ad94f18eb5664e4ab41636cd6bc773ccf9ca`**에 한정된다. Node 22·격리 PostgreSQL `0001–0004`·실제 Keycloak 두 합성 PKCE 계정·14102 API에서 Note 문서 생성/동일 idempotency 재시도/receipt/list/open, 같은 회사 다른 계정 읽기, 다른 회사·viewer 쓰기 거부, 오래된 revision·잘못된 receipt·공동편집 mode 충돌, API 재시작과 같은 token membership 회수를 통과했다고 보고했다. 원문은 `output/mentor/wonffice-367-document-api-qa.md`; PM은 재실행하지 않았다.
+
+**준비 상태:** 이 로컬 후보의 검사한 문서 API 시나리오만 **준비 완료**다. 공개 #367 PR/최종 CI·Yorkie key/권한·[#357 Note UI](https://github.com/barocss/barocss-editor/issues/357)와 네 제품 동일 후보 인수는 **미완료**다. 로컬 후보는 코덱 `3bb61e99`를 포함하지만 [draft PR #379](https://github.com/barocss/barocss-editor/pull/379) 현 head `a45a45c0` 이후 #367 통합 새 head 검사는 별도로 필요하다. 추가 diff가 타입/패키지 선언뿐이라는 소스 대조를 QA 전용으로 사용하지 않는다.
+
+**출시 제안·남은 위험·담당:** 외부 alpha 보류. Backend Master는 #367 `0004_document_snapshots` 공개 후보를 정하고 #379과 합친 head를 QA/Security에 인계한다. #367 `0004`가 main에 들어간 뒤 #380 `0005`를 새 main에서 재검증한다. Security의 receipt snapshot 사본 보관/삭제·tenant 종료·백업 복원 정책과 실제 담당은 미확인이다. 합성 자료 정리는 실제 고객 데이터 수명 결정이 아니다. 사용자/전문 담당이 그 정책 책임과 승인 절차를 정해야 한다.
+
 ## 플랫폼 운영자 PR #380과 #367 migration 순서 — 2026-09-23 10:12 UTC
 
 [#376/draft PR #380](https://github.com/barocss/barocss-editor/pull/380) head `ea865e6ac78c1e08bf7a9d139402cb4cbd77c5fd`는 별도 OIDC 운영자 grant·회수·감사와 최소 조회 API 후보를 제안한다. Backend의 합성 PostgreSQL/OIDC HTTP·preflight 통과는 담당 보고다. 10:13 UTC 동일 head의 실행 CI는 모두 성공했지만 draft·승인 리뷰와 독립 QA/Security 인수는 남았다. #367의 `0004_document_snapshots`가 먼저 main에 들어간 뒤 #380의 `0005_platform_operators`를 **그 main 기준으로 재검증**해야 기존 DB migration 순서가 맞는다. #367 자체 구현·검증과 #380 독립 QA/Security·새 grant/audit 테이블 복원은 미완료다. 이 순서 제안은 병합 승인이 아니다.
