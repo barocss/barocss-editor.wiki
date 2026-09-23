@@ -73,6 +73,12 @@ Mento가 전달한 사용자 결정에 따라 외부 alpha의 대상은 **Note·
 | 로컬 Yorkie 합성 공동편집 | 인증 없는 합성 수렴·재시작 검사는 **협업 기능 범위**. 실제 로컬 저장/재시작 보존은 미검증 | Operator가 분리한 로컬 Yorkie를 첫 내부 기능 후보 배치로 확인 → 제품 담당/QA. 원격 Cloud도 허용하나 필수 로컬 공급자로 고정하지 않음 |
 | 외부 alpha Yorkie Cloud 권한 | **미완료**. 로컬 합성 성공을 권한 완료로 전환하지 않음 | #355→#367→#366 capability/Auth Webhook·권한 회수, Operator의 안전한 Cloud callback, QA·Security 같은 후보 검증. [Operator의 발신자 인증 미확인 보고](https://github.com/barocss/barocss-editor/issues/366#issuecomment-5790190912)에 따라 인증 확인 전 공개 ingress 금지 |
 
+### #355→#369 공통 진입 계약 — 2026-09-23 보완
+
+최신 원격 `main` `f0ad4c7b1c6c06b8ecf2405f9de87e18a76f0908`에서 Office `main.tsx`는 `WorkspaceHome`을 즉시 mount하고, `host.tsx`의 제품 직접 주소는 서버 인증 전에 로컬 본문을 읽는다. 이는 현재 **로컬 미리보기 구현 사실**이며 인증된 서비스의 통과 근거가 아니다. [Design Engineer의 코드 검토](https://github.com/barocss/barocss-editor/issues/369#issuecomment-5790472169)와 [#369 보완 기준](https://github.com/barocss/barocss-editor/issues/369)에 따라 인증 후보의 홈과 네 제품 직접 URL은 서버의 신원·활성 tenant/역할·해당 문서 접근 확인 전에 목록·본문을 mount·읽기·잠깐 표시하지 않아야 한다. 401, 로그인한 사용자의 403, 네트워크/5xx, 활성 회사 0개, 허용 회사의 문서 0개는 각각 구분한다. #347의 테스트 PR 병합은 이 실행 검증을 대신하지 않는다.
+
+[#355 PM 계약 보완](https://github.com/barocss/barocss-editor/issues/355#issuecomment-5790695018)은 현재 사용자에게 허용된 **활성 회사 목록과 회사별 역할**을 서버가 제공하도록 요청한다. Mento의 미커밋 작업본 보고에서는 현재 `/v1/me` 신원과 알려진 ID 한 건의 접근 확인만 있어 목록 계약이 아직 미확인이다. 이 보고는 게시된 PR 검증이 아니다. 선택한 회사와 문서 접근은 매번 서버가 다시 확인한다. Security가 미커밋 owner grant의 마지막 owner 감소 가능성을 Backend에 직접 전달했다. #355 PR 전에 owner 불변식·회수/재부여 회귀 근거가 필요하며, 이를 현재 제품 취약점이나 검증 완료로 부르지 않는다. Backend #355 DTO → Developer #369 호스트 gate → QA·Security 같은 후보 인수 순서는 유지한다. 이 보완으로 관리자 업무 메뉴나 외부 alpha 범위를 늘리지 않는다.
+
 **관리 업무의 최소 범위는 사용자 답변 대기:** tenant 관리자의 구성원 보기·추가/정지·역할 변경과 플랫폼 운영자의 설치·키·장애 권한은 다른 경계다. 최초 tenant owner 부여는 Backend #355의 안전한 운영 계약으로 검토하고, 결제·전역 대시보드·고급 설정은 자동 포함하지 않는다. Product Designer의 진입 UX 초안은 **설계 제안 준비 완료**, 실제 관리자 유형·첫 행위와 구현 이슈/제품 UI는 **미확인/미완료**다. 공통 진입 UI는 중복 확인 후 [#369](https://github.com/barocss/barocss-editor/issues/369)로 분리했다. 관리자 업무 구현은 유형·첫 행위 답변과 중복 확인 뒤 정한다. 실제 운영 사람·비공개 지원 창구도 미확인이다. SaaS·내부 설치 동시 출시 결정과 외부 alpha 보류는 유지한다. 근거·정정은 [#355 PM 댓글](https://github.com/barocss/barocss-editor/issues/355#issuecomment-5790313433)과 [#366 PM 댓글](https://github.com/barocss/barocss-editor/issues/366#issuecomment-5790325771)이다.
 
 ### Yorkie Cloud Auth Webhook 토큰 경계 — PM 제안, 2026-09-23
