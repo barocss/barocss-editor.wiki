@@ -73,3 +73,5 @@ Product Master PM이 #289에서 적격 팀 접근·권한·증거 확보 담당�
 다음 후보 질문: 독립 출판사의 유료 온라인 강연에서 강연 자료 개정 후 구매자 다운로드 링크와 녹화 설명이 맞는지. 기존 MR-16 행사 변경, MR-30 강의 PDF, MR-31 학회 PDF와 중복을 먼저 확인한다.
 
 연구 추적: [시장 연구 #326](https://github.com/barocss/barocss-editor/issues/326), [제품 방향 Discussion #287](https://github.com/barocss/barocss-editor/discussions/287), [시장 연구 색인](Market-Research). 확인한 공식 출처는 위 Steamworks 문서 5개이며 모두 2026-09-23 UTC에 열람했다. 고객 개인정보·비공개 게임 파일·계약·청구 자료는 사용하지 않았다. MR-35의 Site 버전 오기는 해당 회차에 명시적으로 정정했다. 최신 main `41df1b8618d395d998de4402dee67760fdd564fa`에서 인용한 workspace/export/package/LICENSE가 직전 `f0ad4c7b1c6c06b8ecf2405f9de87e18a76f0908`과 같음을 확인했다.
+
+원격 게시 확인: [#326 인계 댓글](https://github.com/barocss/barocss-editor/issues/326#issuecomment-5791394429), [Discussion #287 판단 댓글](https://github.com/barocss/barocss-editor/discussions/287#discussioncomment-18563831). 작성자는 모두 `easylogic`으로 확인했다. Wiki 초기 게시 커밋 `257260d4e6e39fa24f9e3c784fef827523abf605`은 작성자·커미터가 모두 `easylogic <cyberuls@gmail.com>`이며 일반 push 후 공개 회차 HTTP 200, 원격 HEAD 일치를 확인했다. 연구 기록 완료 시각: 2026-09-23T08:14:06Z.
