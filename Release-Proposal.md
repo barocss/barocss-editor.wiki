@@ -15,6 +15,19 @@ last_updated: 2026-09-23
 
 제품 방향 갱신: [단일 전략 기준](Product-Strategy-and-Decisions)에 사용자 비전을 반영했다. 가까운 사업 목표는 첫 alpha 완성 후 소수 실제 사용자에게 외부 서비스로 제공하는 것이다. 현재 표의 내부 alpha는 기술 인수 관리 단계이며 외부 제공 목표를 취소하는 뜻이 아니다. 외부 제공 시의 단계 명칭·대상 기능·운영 약속은 실제 후보를 바탕으로 정리한다. 기존 인수 조건과 SaaS·내부 설치 결정을 유지하며 새 beta 요구를 자동으로 추가하지 않는다. 첫 고객군·핵심 업무는 미확정이고 교육팀은 준비 가설이다.
 
+## 첫 alpha의 두 관리자 실제 업무 — 2026-09-23 09:30 UTC
+
+사용자는 첫 alpha에 **회사 관리자와 별도 Wonffice 전체 서비스 운영자 둘 다** 필요하다고 확정했다. 기준 원격 `main`은 `0ffcd77f535c4e4cd080cef65c0178c2cfbd9c78`. [#355/PR #370](https://github.com/barocss/barocss-editor/pull/370)은 09:24 UTC 병합돼 OIDC 신원·현재 tenant membership 백엔드 단위가 준비 완료다. [#369/draft PR #374](https://github.com/barocss/barocss-editor/pull/374) head `a0ca106b9bb3892f0286253284f736d47e0dbc37`은 공통 로그인·회사 역할 진입 후보이며 실제 관리 업무와 별도 서비스 운영자 grant는 미완료다. 아래의 “관리자 유형/첫 업무 답 대기”는 이 사용자 결정 이전 상태다.
+
+| 첫 alpha 최소 업무 제안 | 완료 경계 | 담당·선행 |
+| --- | --- | --- |
+| 회사 owner/admin: 자기 회사의 기존 구성원·역할 확인, editor/viewer 역할의 제한 변경·회수 | 현재 회사 membership을 매 요청 재조회하고 다른 회사·회수 계정은 거부한다. owner 강등·admin 승격·새 계정 초대는 이번 화면에서 제외한다. 변경과 거부를 고객 원문·token 없이 감사한다 | Backend Master의 제한된 구성원 API → 기존 Developer의 Office 관리 화면 → QA·Security 동일 후보 |
+| 플랫폼 운영자: 기존 감사 CLI로 준비된 tenant의 상태와 서비스 health 확인 | `(issuer,subject)`에 묶인 별도 서버 grant를 매 요청 확인하고 회수 직후 거부한다. tenant owner/admin과 상호 자동 승격하지 않고, 운영 권한만으로 고객 문서에 접근하지 못한다 | Backend Master의 독립 grant·상태 API → 기존 Developer의 Office 운영 화면 → QA·Security 동일 후보. 최초 grant의 사람 승인권자 미확인 |
+
+초기 tenant/owner 부여는 #355의 비공개 감사 CLI와 사람 승인 절차를 재사용한다. 배포·장애 조치와 운영 로그는 Operator의 별도 절차로 추적하며 이번 화면에 전체 로그나 고객 자료를 추가하지 않는다. 결제·전역 고객 문서 열람·고급 관리 대시보드도 제외한다. 공통 #369/#374는 로그인 뒤 서버가 허용한 회사 관리자·플랫폼 운영자 범위 선택과 직접 URL 차단을 맡는다. 새 Backend 구현 단위 둘과 Office UI 단위 하나가 필요하며, 중복 확인 후 개별 이슈로 연결한다. #367 문서 API와 서버 파일 소유를 조율한다.
+
+**출시 제안:** 내부 alpha 통합 준비를 계속하고 외부 alpha 제공을 보류한다. 두 관리 경로의 실제 권한 변경·회수·401/403/5xx·계정 전환, 네 제품 동일 후보 저장/협업, Yorkie Cloud와 SaaS/내부 설치 운영 인수는 미완료다. 최초 플랫폼 운영자 grant의 실제 승인권자·담당, 고객 자료 예외 접근 허용 여부(기본 금지), 지원·계약·결제·개인정보 책임, 환경·예산은 사용자 결정/담당 확인이 필요하다. 사람 승인 절차 전 실제 운영자 계정 발급을 하지 않는다. SaaS·내부 설치 동시 출시 결정은 유지한다.
+
 ## 최신 사용자 결정: 외부 alpha 전 네 제품의 실제 저장·공동편집 인수
 
 Mento가 전달한 사용자 결정에 따라 외부 alpha의 대상은 **Note·Word·Slides·Site 네 제품 모두**다. 순서는 Note → Word → Slides → Site다. 각 제품에서 실제 로컬 PostgreSQL·Fastify API·제품 UI·서로 다른 두 계정·Yorkie 연결을 끝까지 실행해 검증한다. Note 한 제품의 성공을 네 제품의 성공으로 기록하지 않는다. 외부 alpha에서는 Yorkie Cloud를 사용한다. 내부 통합 테스트에서도 실제 Yorkie를 사용한다. 첫 합성 기능 시험은 분리된 로컬 Yorkie를 우선 검토하되 자체 설치를 필수 공급자로 확정하지 않고 외부 Yorkie도 허용한다. 로컬 Yorkie 인증 없는 합성 수렴은 Wonffice 로그인·권한 인수가 아니다. 최종 통합 후보·프로젝트 키·Cloud Auth Webhook 설정은 미확인이다. Cloud 연결 검사를 완전 오프라인 검사로 부르지 않는다.
