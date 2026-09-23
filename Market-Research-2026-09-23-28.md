@@ -63,4 +63,4 @@
 
 **출처 제한:** 공식 자료는 2026-09-23 확인했고 링크·지역·조건을 위에 명시했다. 공급자 설명은 고객 경험이 아니다. IngramSpark 자체 피드가 이 고객의 ONIX 직접 사용을 입증하지 않는다. npm은 버전 메타데이터만 확인했고 tarball은 실행하지 않았다. 공개 라이선스와 호스팅·연동·운영·지원 원가를 후보 총비용에 포함했다. 고객 자료는 조회하지 않았다.
 
-게시 인계: 시장 연구 [#326](https://github.com/barocss/barocss-editor/issues/326), 고객군 [Discussion #287](https://github.com/barocss/barocss-editor/discussions/287). 댓글 링크와 완료 UTC는 게시·검증 후 보완한다.
+게시 인계: [시장 연구 #326 댓글](https://github.com/barocss/barocss-editor/issues/326#issuecomment-5789793682), [고객군 Discussion #287 댓글](https://github.com/barocss/barocss-editor/discussions/287#discussioncomment-18562420). 두 게시의 작성 계정 `easylogic`을 확인했다. 회차 문서·인계 확인: **2026-09-23T05:52:33Z**. 최종 Wiki commit·완료 UTC는 로컬 운영 상태에 기록한다.
