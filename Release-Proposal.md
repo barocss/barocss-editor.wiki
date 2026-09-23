@@ -17,7 +17,7 @@ last_updated: 2026-09-23
 
 ## 첫 alpha의 두 관리자 실제 업무 — 2026-09-23 09:30 UTC
 
-사용자는 첫 alpha에 **회사 관리자와 별도 Wonffice 전체 서비스 운영자 둘 다** 필요하다고 확정했다. 기준 원격 `main`은 `0ffcd77f535c4e4cd080cef65c0178c2cfbd9c78`. [#355/PR #370](https://github.com/barocss/barocss-editor/pull/370)은 09:24 UTC 병합돼 OIDC 신원·현재 tenant membership 백엔드 단위가 준비 완료다. [#369/draft PR #374](https://github.com/barocss/barocss-editor/pull/374)의 현재 head `8522dc18b02f8cbb549ed0042de57dd63c0fdcba`는 09:37 UTC 일부 CI가 진행 중이다. 앞선 `a0ca106b`의 UI QA를 이 head의 통과로 전용하지 않는다. #374는 공통 로그인·회사 역할 진입 후보이며 실제 관리 업무와 별도 서비스 운영자 grant는 미완료다. 아래의 “관리자 유형/첫 업무 답 대기”는 이 사용자 결정 이전 상태다.
+사용자는 첫 alpha에 **회사 관리자와 별도 Wonffice 전체 서비스 운영자 둘 다** 필요하다고 확정했다. 기준 원격 `main`은 `0ffcd77f535c4e4cd080cef65c0178c2cfbd9c78`. [#355/PR #370](https://github.com/barocss/barocss-editor/pull/370)은 09:24 UTC 병합돼 OIDC 신원·현재 tenant membership 백엔드 단위가 준비 완료다. [#369/draft PR #374](https://github.com/barocss/barocss-editor/pull/374)의 현재 head `8522dc18b02f8cbb549ed0042de57dd63c0fdcba`는 09:45 UTC 실행 CI가 모두 성공했으나 draft·승인 리뷰 없음이다. 앞선 `a0ca106b`의 UI QA를 이 head의 독립 인수로 전용하지 않는다. #374는 공통 로그인·회사 역할 진입 후보이며 실제 관리 업무와 별도 서비스 운영자 grant는 미완료다. 아래의 “관리자 유형/첫 업무 답 대기”는 이 사용자 결정 이전 상태다.
 
 | 첫 alpha 최소 업무 제안 | 완료 경계 | 담당·선행 |
 | --- | --- | --- |
