@@ -61,3 +61,5 @@
 | 기능 구현, 가격·계약·출시 결정, 제품 전체 준비 판정 | 해당 없음 | PM이 별도 범위 판단 |
 
 다음 후보: **MR-22 — 독립 TRPG 출판사의 개정 규칙 PDF와 유료 구매자 업데이트 전달에 별도 가치가 있는가?** 규칙 판별 가설과 겹치므로, 시작 전 중복을 다시 확인한다. [시장 연구 #326](https://github.com/barocss/barocss-editor/issues/326)과 [고객군 Discussion #287](https://github.com/barocss/barocss-editor/discussions/287)에서 이어간다.
+
+조사 문서 완료 시각(UTC): `2026-09-23T03:52:10Z`. 게시 기록: [시장 연구 이슈 보완](https://github.com/barocss/barocss-editor/issues/326#issuecomment-5788659676), [기존 고객군 토론](https://github.com/barocss/barocss-editor/discussions/287#discussioncomment-18561499).
