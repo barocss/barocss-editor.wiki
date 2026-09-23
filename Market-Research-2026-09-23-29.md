@@ -65,4 +65,4 @@
 
 **출처·제한:** 외부 공식 자료는 2026-09-23 확인했으며 미국 영어 화면과 USD·요금제 조건을 위에 적었다. Apple·Spotify의 24시간과 Podbean의 몇 시간은 공급자 일반 안내이지 특정 고객의 보장/실측이 아니다. 후원사 인계는 실제 문서가 없으면 범위 밖이다. npm은 버전 메타데이터만 조회했고 tarball 설치/실행과 `main` 동일성은 미검증이다. 고객·후원사 비공개 자료는 조회하거나 공개하지 않았다. 공개 MIT 권리와 호스팅·연동·운영·지원 비용을 함께 반영했다.
 
-게시 인계: 시장 연구 [#326](https://github.com/barocss/barocss-editor/issues/326), 고객군 [Discussion #287](https://github.com/barocss/barocss-editor/discussions/287). 댓글 링크와 완료 UTC는 게시·검증 후 보완한다.
+게시 인계: [시장 연구 #326 댓글](https://github.com/barocss/barocss-editor/issues/326#issuecomment-5789985471), [고객군 Discussion #287 댓글](https://github.com/barocss/barocss-editor/discussions/287#discussioncomment-18562603). 두 게시의 작성 계정 `easylogic`을 확인했다. 게시 전 원격 `main`이 `e8f2821b779540f60f1f452e9cbb8b67725e29e8`로 전진했으나 비교 결과 변경 파일은 백엔드/문서/설정이며 이번에 인용한 Note·Site README와 LICENSE는 변경되지 않았다. 연구 소스 기준은 위 `b59a844...`로 보존한다. 회차 문서·인계 확인: **2026-09-23T06:10:54Z**. 최종 Wiki commit·완료 UTC는 로컬 운영 상태에 기록한다.
