@@ -15,6 +15,14 @@ last_updated: 2026-09-23
 
 제품 방향 갱신: [단일 전략 기준](Product-Strategy-and-Decisions)에 사용자 비전을 반영했다. 가까운 사업 목표는 첫 alpha 완성 후 소수 실제 사용자에게 외부 서비스로 제공하는 것이다. 현재 표의 내부 alpha는 기술 인수 관리 단계이며 외부 제공 목표를 취소하는 뜻이 아니다. 외부 제공 시의 단계 명칭·대상 기능·운영 약속은 실제 후보를 바탕으로 정리한다. 기존 인수 조건과 SaaS·내부 설치 결정을 유지하며 새 beta 요구를 자동으로 추가하지 않는다. 첫 고객군·핵심 업무는 미확정이고 교육팀은 준비 가설이다.
 
+## 플랫폼 운영자 PR #380과 #367 migration 순서 — 2026-09-23 10:12 UTC
+
+[#376/draft PR #380](https://github.com/barocss/barocss-editor/pull/380) head `ea865e6ac78c1e08bf7a9d139402cb4cbd77c5fd`는 별도 OIDC 운영자 grant·회수·감사와 최소 조회 API 후보를 제안한다. Backend의 합성 PostgreSQL/OIDC HTTP·preflight 통과는 담당 보고이고 게시 시 CI 일부 진행 중이다. #367의 `0004_document_snapshots`가 먼저 main에 들어간 뒤 #380의 `0005_platform_operators`를 **그 main 기준으로 재검증**해야 기존 DB migration 순서가 맞는다. #367 자체 구현·검증과 #380 독립 QA/Security·새 grant/audit 테이블 복원은 미완료다. 이 순서 제안은 병합 승인이 아니다.
+
+**#378 인계용 최소 상태:** `/v1/operator/tenants`의 tenant ID·이름·`owner_provisioned/owner_missing`은 첫 owner bootstrap 여부만 나타낸다. 전체 tenant·문서·Yorkie 준비 완료로 표시하지 않는다. `/v1/operator/status`는 기존 live/ready probe를 반영한다. 바깥 HTTP 200이어도 본문 `ready.httpStatus=503`, `ready.status=service_not_configured`면 미준비다. #378 운영 화면은 조회 시각·재확인과 실패를 분리하고 고객 문서·전체 로그·배포 조치를 노출하지 않는다. tenant 이름은 고객 메타데이터라 실제 운영자의 최소 접근·감사·보존을 Security/Operator가 검토한다.
+
+**출시 제안·위험·결정:** 내부 alpha 준비 지속, 외부 alpha 보류. 실제 첫 운영자 grant의 사람 승인권자·담당과 고객 자료 예외 접근 여부는 사용자 결정이 필요하다. 현재 기본값은 문서 접근 금지이며 승인 절차 전 실제 계정 발급은 보류한다. Backend는 #367→#380 순서·재검증, Operator는 신규 테이블 복원·비공개 절차, QA/Security는 정확한 후보의 권한 회수·감사·문서 차단을 맡는다. #377 회사 관리 API와 네 제품 인수는 별개 미완료다.
+
 ## Site 첫 데이터 생성과 #373 인수 선행 — 2026-09-23 09:55 UTC
 
 [#375](https://github.com/barocss/barocss-editor/issues/375)는 `main` `41df1b86` 독립 브라우저에서 새 빈 Site의 `데이터 → 새 데이터`가 자료를 만들지 않는데 `저장됨`을 보인 재현이다. 최신 `main` `0ffcd77f`의 관련 Site 소스는 같지만 최신 commit의 UI 재실행은 미확인이다. 기존 데이터의 빈 본문 편집 [#325/PR #339](https://github.com/barocss/barocss-editor/pull/339)와 다르다.
