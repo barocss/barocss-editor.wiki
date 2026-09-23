@@ -65,3 +65,5 @@
 새 이슈·출시 필수 조건은 추가하지 않는다. 다음 질문 후보: **MR-24 — 독립 음악 레이블의 곡 크레딧·발매 메타데이터 수정과 플랫폼별 최종본 대조에 구매 이유가 있는가?** 기존 배포 대안과 발매자 접근을 먼저 확인한다.
 
 출처 메모: 모든 외부 URL은 위 해당 행에서 2026-09-23 확인했다. GOV.UK는 잉글랜드·웨일스, Canva는 영어 글로벌 공개 안내·개별 국가/기관 적격 확인 필요, WaterAid/Oxfam은 영국 공개 사례다. npm 조회는 버전 메타데이터뿐이며 설치·실행 증거는 아니다. Site 버전 첫 조회는 로컬 npm 캐시 권한 오류로 실패했고 `/private/tmp`의 별도 캐시로 재조회했다. WaterAid 보고서 링크 직접 열람 실패를 보존하며 PDF 안의 수치 일치는 검증하지 않았다.
+
+게시 인계: [시장 연구 추적 이슈 댓글](https://github.com/barocss/barocss-editor/issues/326#issuecomment-5789060658), [제품 방향 Discussion 댓글](https://github.com/barocss/barocss-editor/discussions/287#discussioncomment-18561749). 두 게시의 작성 계정 `easylogic`을 확인했다. 회차 문서 작성·인계 확인: **2026-09-23T04:29:32Z**. 최종 Wiki 게시 commit과 완료 UTC는 로컬 운영 상태에 기록한다.
