@@ -11,7 +11,7 @@
 | 반복 업무·현재 대안 | 공식 사실/공급자 설명 — 2026-09-23 확인 | 추론·한계 |
 | --- | --- | --- |
 | 옵션별 안내 파일 관리 | [Gumroad Versions](https://gumroad.com/help/article/126-setting-up-versions-on-a-digital-product)는 옵션별 다른 파일/내용을 허용한다. 옵션 삭제 시 연결 콘텐츠를 지우고 기존 구매자는 현재 가장 저렴한 옵션의 콘텐츠를 보게 된다. 구매자의 옵션을 재배정하면 새 옵션 파일 접근이 생기며 별도 청구·환불은 없다. | 운영자가 한 옵션의 안내문만 고쳤는지, 다른 옵션의 파일이나 기존 구매자 접근을 바꿨는지 검수할 필요가 있다는 **가설**이다. 옵션 삭제·재배정은 접근을 바꾸므로 정정 수단으로 자동 권고하지 않는다. |
-| 구매 전 사용 안내 동의 | [Gumroad 체크아웃](https://gumroad.com/help/article/101-designing-your-product-page)은 `Terms` 사용자 정의 필드에 URL을 넣으면 구매 전 수락이 필수이고, 선택한 상품에 적용할 수 있으며 정보는 Sales 화면/CSV에서 볼 수 있다고 한다. | 현재 링크와 현 구매 흐름의 검수는 가능할 수 있다. **과거 구매 시 어떤 문서 내용이 노출됐는지** 또는 수정된 약관의 소급 효력은 이 문서로 확인되지 않는다. 버전 고정 보관·법률 검토는 별도 업무다. |
+| 구매 전 사용 안내 동의 | [Gumroad 체크아웃](https://gumroad.com/help/article/101-designing-your-product-page)은 `Terms` 사용자 정의 필드에 URL을 넣으면 구매 전 수락이 필수이고, 선택한 **상품**에 적용할 수 있으며 정보는 Sales 화면/CSV에서 볼 수 있다고 한다. | 같은 상품의 판매 옵션마다 서로 다른 Terms URL을 지정할 수 있다는 근거는 찾지 못했다. 현재 링크와 현 구매 흐름의 검수는 가능할 수 있다. **과거 구매 시 어떤 문서 내용이 노출됐는지** 또는 수정된 약관의 소급 효력은 이 문서로 확인되지 않는다. 버전 고정 보관·법률 검토는 별도 업무다. |
 | 기존 구매자의 현재 접근 | [Gumroad 구매자 안내](https://gumroad.com/help/article/282-how-do-purchases-work-for-my-customers)는 영수증 링크와 계정 Library 접근을 설명한다. [업데이트 안내](https://gumroad.com/help/article/211-im-not-receiving-updates)는 Library에서 최신 파일과 글을 볼 수 있고, 구매자가 제작자 이메일을 수신 거부할 수 있다고 한다. | 현재 Library의 파일, 알림 수신, 구매자가 과거에 저장한 ZIP은 서로 다른 증거다. 모든 과거 구매자가 새 파일을 읽거나 새 조건에 동의했다고 주장할 수 없다. |
 | 판매 대안의 공개 수수료 | [Gumroad 수수료](https://gumroad.com/help/article/66-gumroads-fees)는 사이트 직접 거래 10% + USD 0.50에 카드 처리비 2.9% + USD 0.30 등을 별도로 설명하고, Discover 거래는 처리비 포함 30%라고 한다. 월 고정료는 없다고 한다. | 미국/USD 공개 조건이다. 판매자의 실제 계약·세금·환불·지역별 지급은 확인하지 않았다. 이는 플랫폼 비용 비교 자료이지 Wonffice의 가격·구매 의사·매출 증거가 아니다. |
 
@@ -58,4 +58,4 @@
 
 실제 출시 후 자료가 생기면 같은 대상·버전·기간의 관찰 결과를 위 가설과 비교하고 유지·수정·보류 이유를 기록한다. 현재 조회 범위는 공식 도움말·원격 main·npm 메타데이터·관련 이슈/PR/Wiki/Discussion이며 실제 고객 성과 자료는 없었다. 다음 후보는 **MR-47: 실제 참여자·자료 권한이 여전히 없으면 새로운 플랫폼 사례 대신 #289의 접근/배정 증거를 재점검**이다. 고객 일정은 만들지 않는다.
 
-게시 인계: 시장 연구 [#326](https://github.com/barocss/barocss-editor/issues/326)과 고객군 [Discussion #287](https://github.com/barocss/barocss-editor/discussions/287)를 재사용한다. 게시 댓글 링크와 회차 완료 시각은 로컬 상태에 기록한다.
+게시 인계: 시장 연구 [#326 댓글](https://github.com/barocss/barocss-editor/issues/326#issuecomment-5795007080)과 고객군 [Discussion #287 댓글](https://github.com/barocss/barocss-editor/discussions/287#discussioncomment-18566786)을 재사용했다. 회차 완료 시각과 Wiki commit은 로컬 상태에 기록한다.
