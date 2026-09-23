@@ -36,7 +36,7 @@ Mento가 전달한 사용자 결정에 따라 외부 alpha의 대상은 **Note·
 
 | 순서 | 범위 | 다음 담당·상태 |
 | --- | --- | --- |
-| 1 | #351/PR #352의 tenant DB·migration·복원 기반과 #355의 실제 OIDC·membership | PR #352 최신 head `84d56f4a`의 CI와 [독립 DB QA](https://github.com/barocss/barocss-editor/issues/351#issuecomment-5789850585)는 해당 DB 범위에서 준비 완료다. PR은 일반 PR·미병합이며 최종 승인 정책과 제품 통합 인수는 남았다. Backend Master가 #355를 연결한다. WP-05 전체 미완료 |
+| 1 | #351/PR #352의 tenant DB·migration·복원 기반과 #355의 실제 OIDC·membership | [#352](https://github.com/barocss/barocss-editor/pull/352)는 `main` `e8f2821b`에 병합됐고 #351은 닫혔다. 정확한 head `84d56f4a`의 CI·독립 DB QA는 tenant DB 기반 범위에서 준비 완료다. #355 인증과 제품 통합 인수는 남았다. WP-05 전체 미완료 |
 | 2 | Note 본문/API/UI/인증과 Yorkie 저장·동시편집·권한 경계 | Backend Master·Architecture가 계약과 소유 범위를 합의하고 Developer/UI와 연결. 미완료 |
 | 3 | 같은 계약을 Word → Slides → Site에 적용 | 각 제품 기존 담당·이슈와 대조 후 최소 구현 단위로 연결. 미완료 |
 | 4 | 네 제품 로컬 통합 후보의 독립 인수와 사용자 실행 가이드 | QA Tester·Operator·Technical Writer. 후보 미지정, 검사 미완료 |
@@ -52,13 +52,27 @@ Mento가 전달한 사용자 결정에 따라 외부 alpha의 대상은 **Note·
 
 | 단계·담당 경계 | 진입/인계 기준 | 현재 상태 |
 | --- | --- | --- |
-| Backend Master: #351/PR #352 → #355 → #367 문서 API → #366 Yorkie 권한 | DB 기반 초안 PR의 리뷰·병합 정책 뒤 실제 OIDC/membership, 본문/revision/멱등 receipt/권한 API와 Yorkie snapshot 금지 계약. Architecture·Security 검토를 받는다 | #352 최신 head `84d56f4a45593b9cb4fa33955c98eed3b832681f`: 일반 PR·미병합, GitHub CI 성공. [이 head 독립 QA](https://github.com/barocss/barocss-editor/issues/351#issuecomment-5789850585)는 DB 13/13·단위 3/3으로 범위 한정 준비 완료. Security 최종 delta 검토는 역할 보고 기준 신규 P0/P1 없음; 최종 승인 정책은 미확인. #355/#367/#366 구현 미완료 |
+| Backend Master: #351/PR #352 → #355 → #367 문서 API → #366 Yorkie 권한 | 병합된 DB 기반 뒤 실제 OIDC/membership, 본문/revision/멱등 receipt/권한 API와 Yorkie snapshot 금지 계약. Architecture·Security 검토를 받는다 | #352 최신 head `84d56f4a45593b9cb4fa33955c98eed3b832681f`: `main` `e8f2821b` 병합. GitHub CI와 [이 head 독립 QA](https://github.com/barocss/barocss-editor/issues/351#issuecomment-5789850585)의 DB 13/13·단위 3/3 준비 완료. 이는 DB 기반만 해당한다. #355/#367/#366 구현 미완료 |
 | Note Developer: #357 | 확정 Backend DTO/API 뒤 **단일 작성자 snapshot**의 저장·재열기·실패/복구·로컬 원본 보존·C 사본/링크 제한. #357은 Yorkie 공동편집을 포함하지 않는다. 공통 세션 #361은 기존 Developer 소유 | snapshot UI/API 미완료 |
 | 후속 WP-09 Note Yorkie: #366 서버 권한과 #368 제품 adapter | Backend는 #366의 문서↔Yorkie ID·Auth Webhook·권한/회수, 기존 Developer는 #361 공통 모델/undo, Note Developer는 #368 Note adapter/UI를 소유한다. #367 문서 API와 #357 snapshot UI가 선행한다. #360 문서 계약은 main에 병합됨 | #366/#368 이슈는 열려 있고 구현·검증 미완료. 다른 역할의 진행 과제를 중복 배정하지 않음 |
 | QA Tester: 동일 후보의 독립 인수 | Backend의 기동·합성 계정/권한, #357 snapshot UI와 별도 WP-09 Note 제품 재현 절차를 받아 실제 DB/API/UI/Yorkie 두 계정의 저장·동시편집·재접속, 브라우저/API 재시작 뒤 영속성, 선택한 Yorkie 배치에서 가능한 장애·복원, 실패·중복 요청·undo/redo·권한 회수·오래된 snapshot 차단을 검사. 제품별 로그를 #322에 연결 | 후보·실행 미완료 |
 | Operator: 시험 환경·증거 묶음 | 같은 후보의 DB·선택한 Yorkie 공급자 배치/버전, 로컬 구성의 기동/종료·백업/복원, 외부 구성의 안전한 연결·비밀 제외 설정과 로그를 QA/PM에 연결. 실제 제품 배포는 별도 | 로컬 Yorkie/DB의 분리·기동 확인 절차만 범위 한정 준비 완료. 시험 시 접근 경계·서비스 상태를 다시 확인해야 하며 공식 후보·복원 증거 미확인 |
 
 [Mento의 #322 합성 두 클라이언트 검증 보고](https://github.com/barocss/barocss-editor/issues/322#issuecomment-5789674567)에 따르면, 사용자 제공 public key를 값 공개 없이 사용한 Yorkie Cloud 브라우저 SDK 0.7.23에서 서로 다른 client ID의 두 독립 브라우저가 합성 문서의 동시 변경을 수렴했고, 새 브라우저로 다시 연결해 내용을 확인했다. 이 **공급자 SDK·합성 문서 범위는 준비 완료**다. 로그인 사용자를 구분하거나 제품 UI를 실행한 검사는 아니다. public key만으로 합성 문서 연결·수정이 가능했으므로 OIDC·Auth Webhook·PostgreSQL/API 권한·회수, 네 제품 UI·같은 후보의 두 로그인 사용자·제품 재접속/영속성은 **미완료/미검증**이다. Node SDK 직접 실행의 HTTP 464 원인은 미확인이다. 키 값은 Wiki에 기록하지 않는다.
+
+### 관리자 화면과 초기 관리자 — PM 범위 제안, 2026-09-23
+
+질문: `Office` 화면과 별도의 서비스 관리자 화면이 첫 alpha에 필요한가? [플랫폼 설계](https://github.com/barocss/barocss-editor/blob/e8f2821b779540f60f1f452e9cbb8b67725e29e8/docs/specs/wonffice-platform.md)는 tenant owner/admin/editor/viewer와 서버 측 현재 membership·권한 검사를 정의한다. [WP 인수 문서](https://github.com/barocss/barocss-editor/blob/e8f2821b779540f60f1f452e9cbb8b67725e29e8/docs/specs/wonffice-platform-delivery.md)는 새 환경의 초기 관리자·로그인을 두 배포 형태의 필수 검사로 두면서, 첫 좁은 구현에 **고급 관리자 화면을 포함하지 않는다**. 현재 Site의 페이지·데이터·발행 `Admin`은 Site 제품 관리 UI이며 서비스 tenant·사용자 권한 관리 화면의 증거가 아니다.
+
+**[PM 제안 #355](https://github.com/barocss/barocss-editor/issues/355#issuecomment-5790180878):** 내부 alpha에는 별도 범용 관리자 화면을 만들지 않는다. #355의 두 합성 계정·tenant membership·역할/회수와 Operator의 비밀 제외 초기 owner 부여 절차를 실제 DB/API에서 검증한다. 제한 고객 alpha의 초기 계정/권한 관리도 담당 운영자가 안전한 절차로 수행할 수 있는지 먼저 시험한다. 사용자에게 보여줄 최소 정보는 현재 계정·선택 tenant/workspace·권한 거부 상태이며, 실제 권한 판정은 서버가 맡는다. SaaS·내부 설치 각각에서 초기 관리자 생성과 로그인·회수·재시작을 확인한다. UI를 열지 않아도 안전하게 수행할 수 없거나 실제 고객이 직접 초대/권한 변경을 반복해야 한다는 증거가 생기면 tenant owner용 좁은 관리 UI를 독립 과제로 제안한다. 결제·전사 운영 대시보드·고객 문서 내용 열람·고급 설정은 이번 제안에서 제외한다.
+
+| 단계 | 상태·범위 | 다음 담당 |
+| --- | --- | --- |
+| 내부 alpha | #352 tenant DB 기반은 범위 한정 준비 완료. 초기 owner 부여·두 계정 로그인/#355 권한 회수, Operator 절차와 QA 실행은 미완료 | Backend Master #355 → Operator → QA·Security |
+| 제한 고객 alpha | 운영자 수동 관리의 안전성·지원 시간과 고객의 직접 관리 필요는 미확인. 별도 플랫폼 관리자 UI는 아직 출시 필수로 결정하지 않음 | PM·Support가 실제 업무/담당 확인. 필요하면 Product Designer UX → Developer UI, Backend 권한 API → QA |
+| RC·정식 출시 | 두 배포 형태의 초기 관리자·로그인 인수는 기존 gate. 고객 자가 관리 UI의 범위·출시 시점은 실제 이용/지원 근거 뒤 결정 | PM이 범위 제안, 사용자 최종 출시 결정 |
+
+**남은 위험과 결정 조건:** 운영 담당자·비공개 지원 창구가 미확인이다. 최초 owner를 누가 승인·부여하는지, 권한 회수와 감사 근거를 어떻게 남기는지, 고객이 초대/역할 변경을 얼마나 자주 직접 해야 하는지 검증해야 한다. 운영 절차나 관리자 UI 어느 쪽도 현재 준비 완료로 표시하지 않는다. 기존 #322·#355를 재사용하고 새 구현 이슈는 만들지 않는다. MR-29 공개 팟캐스트 조사는 고객 증거 0건이므로 관리자 범위나 alpha 우선순위를 바꾸지 않는다.
 
 ### Yorkie Cloud Auth Webhook 토큰 경계 — PM 제안, 2026-09-23
 
@@ -75,7 +89,7 @@ Mento가 전달한 사용자 결정에 따라 외부 alpha의 대상은 **Note·
 | 범위 | 상태 | 남은 위험·다음 담당 |
 | --- | --- | --- |
 | head `01b576ca`의 DB 격리·migration·새 DB 복원 QA | 준비 완료 | QA의 실행 보고에 한정. Backend Master가 보고와 [PR #352](https://github.com/barocss/barocss-editor/pull/352)를 검토하고 승인·최신 main 반영을 처리 |
-| PR #352 병합과 WP-05의 실제 로그인·API·문서 저장 | 미완료 | PR은 draft·main 대비 BEHIND·승인 없음. #355 인증과 #357 UI를 Backend Master·Developer가 연결 |
+| PR #352 병합 | 준비 완료 | `main` `e8f2821b`에 병합. 이 행은 tenant DB 기반만 해당. #355 인증·#367 API·#357 UI는 미완료 |
 | 네 제품 PostgreSQL/API/UI/Yorkie 동일 후보 인수와 SaaS·내부 설치 실행 | 미완료 | 공식 후보 commit·이미지 digest·환경 식별자는 미확인. 후보 지정 뒤 QA Tester가 제품별 실제 두 계정·재시작·권한·복구를 별도 검증 |
 
 이 범위의 DB QA 통과는 제품 본문 저장이나 전체 alpha 준비 완료를 뜻하지 않는다. 출시 제안은 외부 alpha 보류를 유지한다. 사용자에게 필요한 배치·운영 결정은 아래 Yorkie 선택 및 담당 확인과 같다.
