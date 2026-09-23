@@ -71,4 +71,4 @@
 
 게시 전 링크·산식·상태·기준 commit·MR-41 중복을 대조한다. 코드 변경이 없어 제품 `pnpm preflight`는 **해당 없음**. Wiki 커밋 작성자·커미터 `easylogic <cyberuls@gmail.com>`을 검사한다.
 
-회차 완료 시각(UTC): 게시 후 기입. #326·#287 게시 URL: 확인 후 기입. 다음 후보는 색인에 기록한다.
+회차 조사 완료 시각(UTC): `2026-09-23T10:20:00Z`. 게시 기록: [#326 새 근거](https://github.com/barocss/barocss-editor/issues/326#issuecomment-5793062238), [#287 추천·대안·반대 근거](https://github.com/barocss/barocss-editor/discussions/287#discussioncomment-18565287). 두 댓글의 작성자는 `easylogic`으로 확인했다. 다음 후보는 색인의 MR-44이며 MR-11·MR-30 중복을 먼저 확인한다. 실제 고객 접근 근거가 생기면 #289를 우선한다.
