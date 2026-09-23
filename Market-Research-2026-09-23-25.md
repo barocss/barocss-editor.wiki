@@ -65,4 +65,4 @@
 
 출처·검증 한계: 외부 URL은 위 해당 행에서 2026-09-23 확인했다. Shopify 가격은 미국 영어/USD 공개 표시이며 국가·청구 방식·실제 계약이 다를 수 있다. FTC는 미국 적용 범위의 공식 규칙이며 개별 법률 자문이나 합격 판정이 아니다. Shopify Order Printer 앱 소개 페이지의 본문 직접 열람은 캐시 오류로 실패했다. 기능 판단은 접근 가능한 Shopify Help Center의 템플릿·변수 문서로 제한했다. npm은 버전 메타데이터만 조회했고 tarball 설치/실행 증거는 아니다.
 
-게시 인계: 기존 [시장 연구 #326](https://github.com/barocss/barocss-editor/issues/326)과 [고객군 Discussion #287](https://github.com/barocss/barocss-editor/discussions/287)에 새 근거만 보완한다. 게시 URL·완료 UTC·최종 Wiki commit은 게시 확인 뒤 로컬 상태에 기록한다.
+게시 인계: [시장 연구 #326 댓글](https://github.com/barocss/barocss-editor/issues/326#issuecomment-5789356077), [고객군 Discussion #287 댓글](https://github.com/barocss/barocss-editor/discussions/287#discussioncomment-18561974). 두 게시의 작성 계정 `easylogic`을 확인했다. 회차 문서 작성·인계 확인: **2026-09-23T05:02:37Z**. 최종 Wiki 게시 commit과 완료 UTC는 로컬 운영 상태에 기록한다.
