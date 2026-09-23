@@ -78,4 +78,4 @@ Wonffice 공개 [MIT 라이선스](https://github.com/barocss/barocss-editor/blo
 
 검사: Wiki 상대 링크·공식 URL·‘원본 보존 대 공개 제한’·‘내부 검색 대 외부 Google’·비용 산식·상태를 게시 전 확인. 제품 코드 변경이 없어 `pnpm preflight`는 **해당 없음**. Wiki 커밋의 작성자·커미터는 `easylogic <cyberuls@gmail.com>`으로 지정하고 검사한다.
 
-회차 조사 완료 시각(UTC): `2026-09-23T07:14:03Z`. 게시 기록: **게시 확인 후 기록**. 다음 MR-34 후보: 유료 웹소설 회차의 공개 후 오탈자 정정이 구매자 재열람 화면·정정 안내에 반영되는지 검수하는 업무. MR-03의 납품 전 교정과 중복을 먼저 확인한다.
+회차 조사 완료 시각(UTC): `2026-09-23T07:14:03Z`. 게시 기록: [#326 근거 보완](https://github.com/barocss/barocss-editor/issues/326#issuecomment-5790681178), [#287 추천·반대 근거](https://github.com/barocss/barocss-editor/discussions/287#discussioncomment-18563248). 다음 MR-34 후보: 유료 웹소설 회차의 공개 후 오탈자 정정이 구매자 재열람 화면·정정 안내에 반영되는지 검수하는 업무. MR-03의 납품 전 교정과 중복을 먼저 확인한다.
