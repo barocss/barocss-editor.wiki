@@ -15,6 +15,18 @@ last_updated: 2026-09-23
 
 제품 방향 갱신: [단일 전략 기준](Product-Strategy-and-Decisions)에 사용자 비전을 반영했다. 가까운 사업 목표는 첫 alpha 완성 후 소수 실제 사용자에게 외부 서비스로 제공하는 것이다. 현재 표의 내부 alpha는 기술 인수 관리 단계이며 외부 제공 목표를 취소하는 뜻이 아니다. 외부 제공 시의 단계 명칭·대상 기능·운영 약속은 실제 후보를 바탕으로 정리한다. 기존 인수 조건과 SaaS·내부 설치 결정을 유지하며 새 beta 요구를 자동으로 추가하지 않는다. 첫 고객군·핵심 업무는 미확정이고 교육팀은 준비 가설이다.
 
+## Site 첫 데이터 생성과 #373 인수 선행 — 2026-09-23 09:55 UTC
+
+[#375](https://github.com/barocss/barocss-editor/issues/375)는 `main` `41df1b86` 독립 브라우저에서 새 빈 Site의 `데이터 → 새 데이터`가 자료를 만들지 않는데 `저장됨`을 보인 재현이다. 최신 `main` `0ffcd77f`의 관련 Site 소스는 같지만 최신 commit의 UI 재실행은 미확인이다. 기존 데이터의 빈 본문 편집 [#325/PR #339](https://github.com/barocss/barocss-editor/pull/339)와 다르다.
+
+**출시 제안·준비 상태:** 기존 Site Developer를 #375 주 담당으로 연결한다. P2 제안은 유지하되 [#373](https://github.com/barocss/barocss-editor/issues/373)의 dataset 생성·행·저장/재열기 인수 전에 해결할 Site 경로 선행 조건이다. #375 로컬 첫 사용 경로와 #373 인증 서버·Yorkie 통합은 별도 검증한다. #367/#366 선행 및 Note→Word→Slides→Site 순서는 바꾸지 않는다. 정확한 수정 후보의 새 Site UI QA와 네 제품 동일 후보 두 계정 인수는 **미완료**다. 공식 통합 후보가 없어 지금은 제품 전체 출시 차단 여부 **미확인**이며, 공식 후보에서 같은 문제가 남으면 Site dataset·외부 alpha 인수는 미완료다.
+
+**남은 위험·다음 담당·결정:** `저장됨` 오표시는 데이터 생성 실패를 숨긴다. Site Developer는 기존 PR 파일 소유를 조율해 #375를 고치고, QA는 실제 새 Site 생성→행 입력→저장·재열기·출력과 #373 통합 후보의 같은 경로를 검증한다. PM은 #322에 후보별 결과를 연결한다. 현재 범위를 바꾸거나 #376~#378 관리자 업무를 재배정할 사용자 결정은 없다.
+
+## #374 공통 진입의 현 head QA 보고 — 2026-09-23 09:54 UTC
+
+Mento는 [draft PR #374](https://github.com/barocss/barocss-editor/pull/374) head `8522dc18b02f8cbb549ed0042de57dd63c0fdcba`에서 실제 합성 Keycloak·API 두 계정 로그인/로그아웃, viewer 관리 거부→사용자 허용, 계정 전환, BFCache 이전 본문 차단, Note 직접 URL fail closed, Node 22 preflight와 CI 8/8 통과를 보고했다. PM은 원시 QA 로그를 재실행하지 않았고 공개 인수 링크는 미확인이다. 이 보고는 **검사한 공통 진입 경로에 한정**한다. #367 문서 권한·#378 실제 두 관리자 업무·네 제품 저장/협업 인수는 미완료이며 draft·승인 리뷰 부재로 외부 alpha 제안은 보류다.
+
 ## 첫 alpha의 두 관리자 실제 업무 — 2026-09-23 09:30 UTC
 
 사용자는 첫 alpha에 **회사 관리자와 별도 Wonffice 전체 서비스 운영자 둘 다** 필요하다고 확정했다. 기준 원격 `main`은 `0ffcd77f535c4e4cd080cef65c0178c2cfbd9c78`. [#355/PR #370](https://github.com/barocss/barocss-editor/pull/370)은 09:24 UTC 병합돼 OIDC 신원·현재 tenant membership 백엔드 단위가 준비 완료다. [#369/draft PR #374](https://github.com/barocss/barocss-editor/pull/374)의 현재 head `8522dc18b02f8cbb549ed0042de57dd63c0fdcba`는 09:45 UTC 실행 CI가 모두 성공했으나 draft·승인 리뷰 없음이다. 앞선 `a0ca106b`의 UI QA를 이 head의 독립 인수로 전용하지 않는다. #374는 공통 로그인·회사 역할 진입 후보이며 실제 관리 업무와 별도 서비스 운영자 grant는 미완료다. 아래의 “관리자 유형/첫 업무 답 대기”는 이 사용자 결정 이전 상태다.
