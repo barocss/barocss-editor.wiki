@@ -23,13 +23,15 @@ last_updated: 2026-09-23
 
 **출시 제안·남은 위험·담당:** 외부 alpha 보류. Backend Master는 #367 `0004_document_snapshots` 공개 후보를 정하고 #379과 합친 head를 QA/Security에 인계한다. #367 `0004`가 main에 들어간 뒤 #380 `0005`를 새 main에서 재검증한다. Security의 receipt snapshot 사본 보관/삭제·tenant 종료·백업 복원 정책과 실제 담당은 미확인이다. 합성 자료 정리는 실제 고객 데이터 수명 결정이 아니다. 사용자/전문 담당이 그 정책 책임과 승인 절차를 정해야 한다.
 
-## 플랫폼 운영자 PR #380과 #367 migration 순서 — 2026-09-23 10:12 UTC
+## 플랫폼 운영자 PR #380 정확한 head·복원 경계 — 2026-09-23 10:38 UTC
 
-[#376/draft PR #380](https://github.com/barocss/barocss-editor/pull/380) head `ea865e6ac78c1e08bf7a9d139402cb4cbd77c5fd`는 별도 OIDC 운영자 grant·회수·감사와 최소 조회 API 후보를 제안한다. Backend의 합성 PostgreSQL/OIDC HTTP·preflight 통과는 담당 보고다. 10:13 UTC 동일 head의 실행 CI는 모두 성공했지만 draft·승인 리뷰와 독립 QA/Security 인수는 남았다. #367의 `0004_document_snapshots`가 먼저 main에 들어간 뒤 #380의 `0005_platform_operators`를 **그 main 기준으로 재검증**해야 기존 DB migration 순서가 맞는다. #367 자체 구현·검증과 #380 독립 QA/Security·새 grant/audit 테이블 복원은 미완료다. 이 순서 제안은 병합 승인이 아니다.
+대상은 원격 `main` `0ffcd77f535c4e4cd080cef65c0178c2cfbd9c78`와 [#376/draft PR #380](https://github.com/barocss/barocss-editor/pull/380) head `ca10a0d460ccc08d55534c8028237c59d8e10fbe`다. 운영자 grant·회수·감사와 최소 조회 API 후보의 **이 head 실행 CI 10개는 모두 성공**했다. Backend는 Node 22 preflight, 격리된 합성 PostgreSQL에서 새 grant·감사 테이블을 새 DB로 복원하고 회수된 grant가 복원 뒤에도 거부되는 검사를 통과했다고 PR에 보고했다. PM이 그 로컬 검사를 재실행한 것은 아니다. 따라서 **해당 head의 CI 범위는 준비 완료**, 합성 DB 복원은 **담당 실행 보고**, #376 전체와 실제 설치 운영은 **미완료**다.
 
-**#378 인계용 최소 상태:** `/v1/operator/tenants`의 tenant ID·이름·`owner_provisioned/owner_missing`은 첫 owner bootstrap 여부만 나타낸다. 전체 tenant·문서·Yorkie 준비 완료로 표시하지 않는다. `/v1/operator/status`는 기존 live/ready probe를 반영한다. 바깥 HTTP 200이어도 본문 `ready.httpStatus=503`, `ready.status=service_not_configured`면 미준비다. #378 운영 화면은 조회 시각·재확인과 실패를 분리하고 고객 문서·전체 로그·배포 조치를 노출하지 않는다. tenant 이름은 고객 메타데이터라 실제 운영자의 최소 접근·감사·보존을 Security/Operator가 검토한다.
+**병합 선행·재검증:** [#367](https://github.com/barocss/barocss-editor/issues/367)의 `0004_document_snapshots`를 먼저 main에 반영하고 #380의 `0005_platform_operators`를 그 main에서 다시 검증한다. 현재의 녹색 CI는 이 순서가 실제로 합쳐진 DB/서비스 후보의 결과가 아니다. #380은 draft이며 독립 QA/Security·Architecture/Operator 검토, 실제 설치 백업 보존·복구 절차는 **미완료**다. 새 합성 복원 결과로 실제 설치의 보존 기간이나 재해 복구를 완료 처리하지 않는다. Backend가 순서와 최종 후보를, Operator가 실제 설치 복원과 비공개 grant 절차를, QA/Security가 정확한 후보의 회수·감사·고객 문서 차단을 검증한다. [#377](https://github.com/barocss/barocss-editor/issues/377) 회사 구성원 API와 [#378](https://github.com/barocss/barocss-editor/issues/378) 운영 화면은 별도 미완료다.
 
-**출시 제안·위험·결정:** 내부 alpha 준비 지속, 외부 alpha 보류. 실제 첫 운영자 grant의 사람 승인권자·담당과 고객 자료 예외 접근 여부는 사용자 결정이 필요하다. 현재 기본값은 문서 접근 금지이며 승인 절차 전 실제 계정 발급은 보류한다. Backend는 #367→#380 순서·재검증, Operator는 신규 테이블 복원·비공개 절차, QA/Security는 정확한 후보의 권한 회수·감사·문서 차단을 맡는다. #377 회사 관리 API와 네 제품 인수는 별개 미완료다.
+**표시·사람 권한 경계:** `owner_provisioned`는 첫 owner bootstrap 여부만 뜻한다. `/v1/operator/status`의 바깥 HTTP 200이어도 본문 `ready.httpStatus=503`이면 서비스는 미준비다. #378은 조회 시각·재확인, 실패와 준비 상태를 구분한다. tenant 이름은 고객 메타데이터이므로 최소 노출·감사·보존 검토가 필요하다. 첫 실제 운영자 grant의 사람 승인권자·담당은 **미확인**이고 실제 계정은 발급하지 않았다. 고객 자료 예외 접근은 현재 기본 금지이며 변경은 사용자 결정과 Security 검토가 필요하다.
+
+**출시 제안:** 내부 alpha 통합 준비를 계속하고 외부 alpha는 보류한다. 네 제품의 실제 PostgreSQL/Fastify/UI/Yorkie 저장·두 계정 인수, SaaS·내부 설치 운영 검증과 사람 책임 결정이 완료되기 전 #380 단독 통과를 출시 준비 완료로 바꾸지 않는다. MR-44의 KDP 출판 후보는 고객 증거가 없는 별도 시장 가설이라 이번 alpha 범위에 넣지 않는다.
 
 ## Site 첫 데이터 생성과 #373 인수 선행 — 2026-09-23 09:55 UTC
 
