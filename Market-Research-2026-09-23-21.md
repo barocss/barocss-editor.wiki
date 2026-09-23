@@ -63,3 +63,7 @@
 다음 후보: **MR-22 — 독립 TRPG 출판사의 개정 규칙 PDF와 유료 구매자 업데이트 전달에 별도 가치가 있는가?** 규칙 판별 가설과 겹치므로, 시작 전 중복을 다시 확인한다. [시장 연구 #326](https://github.com/barocss/barocss-editor/issues/326)과 [고객군 Discussion #287](https://github.com/barocss/barocss-editor/discussions/287)에서 이어간다.
 
 조사 문서 완료 시각(UTC): `2026-09-23T03:52:10Z`. 게시 기록: [시장 연구 이슈 보완](https://github.com/barocss/barocss-editor/issues/326#issuecomment-5788659676), [기존 고객군 토론](https://github.com/barocss/barocss-editor/discussions/287#discussioncomment-18561499).
+
+### PM 후속 판단 · 2026-09-23T03:55:56Z
+
+Product Master PM의 이 작업 내 회신은 [#289](https://github.com/barocss/barocss-editor/issues/289)의 최신 본문·댓글에서 접근 가능한 출판사, 최근 정정 자료, 승인자·구매자·증거 확보 담당의 **실제 배정 근거가 확인되지 않았다**고 판정했다. 따라서 MR-21의 공개 조사만 **준비 완료**, 고객 검증은 **미확인**으로 유지한다. 첫 alpha·출시 필수·우선 고객 과제로 올리지 않는다. 기존 오피스 단일 문서 개정의 교육·운영 안내 후보는 동순위 가설로 보존한다. 출판사 참여와 공개 가능한 실제 정정 한 건이 확보되면 #289에서 비교 대상 승인본, 적격 정정·기간, 판별 불일치·시간·총비용, 중단선을 관찰 전에 고정한다. 이 회신으로 새 구현·가격·고객 연락을 배정하지 않았다. PM 회신은 별도 공개 URL이 없는 작업 내 전달이며, 고객 참여의 근거가 아니다.
