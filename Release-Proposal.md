@@ -93,6 +93,8 @@ PM은 첫 alpha에서 **가시성과 생성 권한이 일치한다고 Backend·S
 
 **준비 완료:** 소스·설계 상충과 선택안 작성. **미완료:** Backend 계약·Note 구현·동일 후보 QA. **미확인:** 고객의 기존 링크 의존, 부분 가시성 공간 사용, 실제 충돌 빈도와 출시 영향. 지원 범위와 고객 가치의 최종 선택은 PM이 증거를 받아 제안하며, 외부 alpha 제공과 사업 출시는 사용자 결정이다. 현재 네 제품 인수 **미완료**와 외부 alpha 보류를 유지한다.
 
+[후속 PM 진행 기준 — 2026-09-23 UTC](https://github.com/barocss/barocss-editor/issues/357#issuecomment-5789159714): Backend의 [#357 계약 검토](https://github.com/barocss/barocss-editor/issues/357#issuecomment-5789113014)와 [Security 보완](https://github.com/barocss/barocss-editor/issues/357#issuecomment-5789137034)을 근거로, **첫 alpha의 일반 생성·부분 가시성 공간은 C(원래 ID 점유 여부와 관계없이 항상 서버 난수 pageId의 명시적 사본)를 계약 후보**로 정했다. **B(기존 ID 보존 이전)는 첫 alpha 지원 범위로 약속하지 않는다.** 숨김·휴지통·복구를 포함한 namespace 전체 점유 가시성과 생성 권한이 검증되고 실제 고객이 교차 페이지 링크 보존을 필요로 할 때 재검토한다. 사본의 자기 참조만 옮기며 다른 페이지의 옛 링크 제한은 고지한다. 결정자는 Product Master PM이다. 후속은 Backend·Architecture·Security의 계약 검증 → Note Developer #357 UI → QA의 동일 후보 점유/미점유·두 계정·두 tenant 검증 → PM의 #322 재평가다. 고객의 링크 의존·지원 비용과 최종 외부 제공 범위는 **미확인**이며 실제 출시 결정은 사용자에게 있다. API·Note UI·QA **미완료**, 외부 alpha 보류는 유지한다.
+
 ### 제품별 개발 Work의 단일 담당 인계 — 2026-09-23
 
 사용자가 Note·Word·Slides·Site 제품별 개발 Work를 추가했다. 각 Work가 main `94a9496826d0ea5b1cd06714ff4da45aef7ec8af`에서 기존 이슈·PR과 파일 경계를 읽고 인계했다. 이는 역할 배분이며 네 제품 alpha 범위나 출시일 변경이 아니다. GitHub PR은 모두 `easylogic` 계정으로 게시되므로 계정만으로 역할 담당을 판별하지 않는다. 이미 진행한 PR은 **그 PR의 기존 작업 담당 한 곳**이 마무리하며 새 Work가 같은 파일을 다시 구현하지 않는다.
