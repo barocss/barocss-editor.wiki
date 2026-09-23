@@ -36,7 +36,7 @@ Mento가 전달한 사용자 결정에 따라 외부 alpha의 대상은 **Note·
 
 | 순서 | 범위 | 다음 담당·상태 |
 | --- | --- | --- |
-| 1 | #351/PR #352의 tenant DB·migration·복원 기반과 #355의 실제 OIDC·membership | PR #352 최신 head `84d56f4a`의 CI는 DB·코드 범위에서 통과했다. 이전 head의 독립 QA는 최신 head 인수가 아니다. Backend Master는 draft·승인 정책과 독립 QA·Security 검토를 처리한 뒤 #355를 연결한다. WP-05 전체 미완료 |
+| 1 | #351/PR #352의 tenant DB·migration·복원 기반과 #355의 실제 OIDC·membership | PR #352 최신 head `84d56f4a`의 CI와 [독립 DB QA](https://github.com/barocss/barocss-editor/issues/351#issuecomment-5789850585)는 해당 DB 범위에서 준비 완료다. PR은 일반 PR·미병합이며 최종 승인 정책과 제품 통합 인수는 남았다. Backend Master가 #355를 연결한다. WP-05 전체 미완료 |
 | 2 | Note 본문/API/UI/인증과 Yorkie 저장·동시편집·권한 경계 | Backend Master·Architecture가 계약과 소유 범위를 합의하고 Developer/UI와 연결. 미완료 |
 | 3 | 같은 계약을 Word → Slides → Site에 적용 | 각 제품 기존 담당·이슈와 대조 후 최소 구현 단위로 연결. 미완료 |
 | 4 | 네 제품 로컬 통합 후보의 독립 인수와 사용자 실행 가이드 | QA Tester·Operator·Technical Writer. 후보 미지정, 검사 미완료 |
@@ -52,7 +52,7 @@ Mento가 전달한 사용자 결정에 따라 외부 alpha의 대상은 **Note·
 
 | 단계·담당 경계 | 진입/인계 기준 | 현재 상태 |
 | --- | --- | --- |
-| Backend Master: #351/PR #352 → #355 → #367 문서 API → #366 Yorkie 권한 | DB 기반 초안 PR의 리뷰·병합 정책 뒤 실제 OIDC/membership, 본문/revision/멱등 receipt/권한 API와 Yorkie snapshot 금지 계약. Architecture·Security 검토를 받는다 | #352 최신 head `84d56f4a45593b9cb4fa33955c98eed3b832681f`: draft·미병합, GitHub CI 성공. Backend의 로컬 preflight·PG 13/13은 타인 보고. 이 head의 독립 QA·Security와 승인 정책은 미완료. 이전 head의 독립 QA는 승계하지 않는다. #355/#367/#366 구현 미완료 |
+| Backend Master: #351/PR #352 → #355 → #367 문서 API → #366 Yorkie 권한 | DB 기반 초안 PR의 리뷰·병합 정책 뒤 실제 OIDC/membership, 본문/revision/멱등 receipt/권한 API와 Yorkie snapshot 금지 계약. Architecture·Security 검토를 받는다 | #352 최신 head `84d56f4a45593b9cb4fa33955c98eed3b832681f`: 일반 PR·미병합, GitHub CI 성공. [이 head 독립 QA](https://github.com/barocss/barocss-editor/issues/351#issuecomment-5789850585)는 DB 13/13·단위 3/3으로 범위 한정 준비 완료. Security 최종 delta 검토는 역할 보고 기준 신규 P0/P1 없음; 최종 승인 정책은 미확인. #355/#367/#366 구현 미완료 |
 | Note Developer: #357 | 확정 Backend DTO/API 뒤 **단일 작성자 snapshot**의 저장·재열기·실패/복구·로컬 원본 보존·C 사본/링크 제한. #357은 Yorkie 공동편집을 포함하지 않는다. 공통 세션 #361은 기존 Developer 소유 | snapshot UI/API 미완료 |
 | 후속 WP-09 Note Yorkie: #366 서버 권한과 #368 제품 adapter | Backend는 #366의 문서↔Yorkie ID·Auth Webhook·권한/회수, 기존 Developer는 #361 공통 모델/undo, Note Developer는 #368 Note adapter/UI를 소유한다. #367 문서 API와 #357 snapshot UI가 선행한다. #360 문서 계약은 main에 병합됨 | #366/#368 이슈는 열려 있고 구현·검증 미완료. 다른 역할의 진행 과제를 중복 배정하지 않음 |
 | QA Tester: 동일 후보의 독립 인수 | Backend의 기동·합성 계정/권한, #357 snapshot UI와 별도 WP-09 Note 제품 재현 절차를 받아 실제 DB/API/UI/Yorkie 두 계정의 저장·동시편집·재접속, 브라우저/API 재시작 뒤 영속성, 선택한 Yorkie 배치에서 가능한 장애·복원, 실패·중복 요청·undo/redo·권한 회수·오래된 snapshot 차단을 검사. 제품별 로그를 #322에 연결 | 후보·실행 미완료 |
