@@ -158,6 +158,14 @@ PM은 첫 alpha에서 **가시성과 생성 권한이 일치한다고 Backend·S
 
 공통 편집 엔진·공통 UI·제품 간 연결은 기존 Developer, PostgreSQL·Fastify·OIDC·Yorkie 서버 측은 Backend Master, 저장/협업 계약은 Architecture, 독립 통합 검증은 QA Tester가 계속 맡는다. PR #360은 계약 문서이고 PR #358은 인수 문서이며 제품 실행 증거가 아니다. Word #371·Slides #372·Site #373은 기존 이슈 중복 대조 뒤 최소 제품 단위로 등록했다. Backend/Architecture/Note 선행 계약이 확정되기 전에는 각 제품 구현을 자동 착수하지 않는다.
 
+### #355 인증 후보의 최신 범위 판정 — 2026-09-23 08:55 UTC
+
+대상은 `main` `41df1b8618d395d998de4402dee67760fdd564fa` 위 [#355/PR #370](https://github.com/barocss/barocss-editor/pull/370) head `7a8e6ed2a123816f651b36c002c3ca7e7a93f1fe`다. 08:55 UTC 조회에서 실행된 GitHub CI는 PostgreSQL 격리·복원, API 컨테이너, lint·타입·단위, Note와 editor-react E2E, npm 소비자 모두 **성공**했다. 문서 deploy는 skip이다. **CI 상태는 이 head에서 준비 완료**이며 PR은 여전히 draft, 리뷰 승인 없음, #355는 열려 있다. 위 07:33 실패·08:37 진행 중 기록은 각 과거 head의 시점 기록이다.
+
+Mento의 `output/mentor/wonffice-355-mentor-evidence.md`에 따르면 독립 로컬 QA는 `dd28e6526ddbf7454400599b507c5dc04f086fe1` 코드 후보에서 두 실제 Keycloak PKCE 계정의 독립 브라우저 세션, tenant 격리, Bob의 admin 부여 뒤 같은 token 200→회수 뒤 403 및 `/v1/me` 목록 제거를 확인했다. PM의 커밋 비교에서 `dd28e652`→현재 head의 변경은 로컬 Office Keycloak callback·origin·logout redirect 등록 스크립트와 실행 문서뿐이며 인증/membership 런타임 코드는 같다. **이전 코드의 독립 인증 경계 증거는 확인됐지만, 새 스크립트와 #369 Office UI를 포함한 현재 head의 독립 재실행·Security 최종 리뷰는 미완료/미확인**이다. 별도 Operator 로컬 시험은 #369 작업본 5186의 `/api/me` 무인증 401과 원 preview 복원을 확인했으며, 두 계정 UI 로그인은 Developer 보고다. 작업본이므로 공식 통합 후보 인수로 세지 않는다.
+
+**출시 제안:** 내부 alpha 통합 준비를 계속하고 외부 alpha 제공은 보류한다. #355 단위의 CI 통과를 #367 문서 API·#366 Yorkie 권한·#369 직접 문서 URL 보호·Note/Word/Slides/Site 동일 후보 검증으로 확대하지 않는다. `ready` 503과 공식 통합 후보·SaaS/내부 설치 환경 미지정이 남는다. Backend는 #370의 최종 head와 새 로컬 설정을 QA·Security에 인계하고, QA·Security는 그 불변 후보의 로그인·회수·owner/tenant 경계를 확인한다. Developer는 #369의 실제 비관리자 거부와 직접 URL·계정 전환을 #367 선행 뒤 인수한다. Operator는 리뷰·필수 검사·보호 정책 충족 때만 병합을 판단한다. PM은 #322에 결과를 모은다. 관리자 유형·첫 업무 및 계약·결제·개인정보·지원 담당과 운영 환경은 사용자 결정/담당 확인이 필요하다. SaaS·내부 설치 동시 출시 결정은 유지한다.
+
 ### Yorkie 배치 선택 제안 — 고객사 내부 설치의 독립 동작
 
 2026-09-23 확인한 [Yorkie 공식 자체 설치 문서](https://yorkie.dev/docs/self-hosted-server)는 기본 서버가 메모리에 저장해 재시작 내구성이 없고, 영속 저장에 MongoDB 연결을 사용한다고 설명한다. [Yorkie 제품 문서](https://yorkie.dev/docs)는 Cloud와 자체 설치를 별도 배치 형태로 제시한다. 최신 [플랫폼 설계 `b59a8443`](https://github.com/barocss/barocss-editor/blob/b59a84432946541a5684ca40ed07d2342807c661/docs/specs/wonffice-platform.md)는 내부 설치의 기본 편집·저장 요구와 Yorkie 실행 형태를 함께 검증하도록 정했다. 내부 설치 Yorkie 구성은 아직 미검증이다. 공급자 문서 확인과 역할별 검토는 실행·복원·비용 검증이 아니다. [Architecture PR #360](https://github.com/barocss/barocss-editor/pull/360)은 2026-09-23 `main`에 병합된 **계약 문서**이고, [출시 문서 PR #358](https://github.com/barocss/barocss-editor/pull/358)은 아직 열려 있다. 문서 병합은 제품 인수 근거가 아니다.
