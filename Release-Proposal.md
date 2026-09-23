@@ -36,7 +36,7 @@ Mento가 전달한 사용자 결정에 따라 외부 alpha의 대상은 **Note·
 
 | 순서 | 범위 | 다음 담당·상태 |
 | --- | --- | --- |
-| 1 | #351/PR #352의 tenant DB·migration·복원 기반과 #355의 실제 OIDC·membership | Backend Master가 선행 병합 상태를 확인해 구현, QA·Security가 정확한 head 검증. 전체 미완료 |
+| 1 | #351/PR #352의 tenant DB·migration·복원 기반과 #355의 실제 OIDC·membership | PR #352 head `01b576ca`의 DB 범위 독립 QA 준비 완료(아래 근거). Backend Master는 draft·main 차이·승인 상태를 처리하고 #355를 연결한다. WP-05 전체 미완료 |
 | 2 | Note 본문/API/UI/인증과 Yorkie 저장·동시편집·권한 경계 | Backend Master·Architecture가 계약과 소유 범위를 합의하고 Developer/UI와 연결. 미완료 |
 | 3 | 같은 계약을 Word → Slides → Site에 적용 | 각 제품 기존 담당·이슈와 대조 후 최소 구현 단위로 연결. 미완료 |
 | 4 | 네 제품 로컬 통합 후보의 독립 인수와 사용자 실행 가이드 | QA Tester·Operator·Technical Writer. 후보 미지정, 검사 미완료 |
@@ -45,6 +45,18 @@ Mento가 전달한 사용자 결정에 따라 외부 alpha의 대상은 **Note·
 현재 제안은 준비를 계속하고 외부 alpha 제공을 보류하는 것이다. SaaS·내부 설치 동시 출시 결정은 유지한다. 다국가 소수 사용자와 월 약 5만 원의 DB·파일·협업 운영비는 검증할 제약이다. Railway/Render는 비교 후보이며 공급자·지역·요금제를 확정하지 않았다. 실제 공급자 한도·비용, 로컬 Yorkie 실행 위치, 비공개 지원 창구·사람 운영 책임자, 정확한 출시 후보와 실행 증거는 미확인이다. 외부 인프라 구매·계정·배포·고객 약속은 별도 사용자 결정 대상이다.
 
 이 단락은 이전의 '제품 범위 답변 대기'와 '협업 공급자 미선택/후속'이라는 과거 상태보다 최신이다. 아래 역할별 기록은 당시 확인한 범위를 보존하며 현재 통합 인수를 대신하지 않는다. 출시일은 정하지 않았다. 기존 #322의 WP-01/02/05/06과 두 배포 형태 조건을 함께 추적한다.
+
+### PostgreSQL 저장 기반 독립 QA — 2026-09-23
+
+대상은 [#351](https://github.com/barocss/barocss-editor/issues/351)의 tenant·migration·복원 **기반**과 [PR #352](https://github.com/barocss/barocss-editor/pull/352) head `01b576cab077349e202969cf528dbe6e12a38aad`다. [QA 결과 인계](https://github.com/barocss/barocss-editor/issues/351#issuecomment-5787632048)에 따르면 QA Tester가 별도 작업 공간에서 추적 파일 3,045개를 head와 대조하고 PostgreSQL 16.13 임시 DB에서 기존 `test:postgres` 13/13을 통과했다. migration 경합·rollback, tenant RLS·pool context, 새 DB dump/restore 뒤 내용 hash·RLS를 확인했다. PM이 검사를 재실행한 것은 아니다. [head의 PostgreSQL CI](https://github.com/barocss/barocss-editor/actions/runs/35512487758/job/106082703929)와 전체 CI도 성공했다. 초기 샌드박스 공유 메모리 거부는 추가 권한으로 같은 명령을 재실행해 통과했으며 제품 실패로 분류하지 않는다.
+
+| 범위 | 상태 | 남은 위험·다음 담당 |
+| --- | --- | --- |
+| head `01b576ca`의 DB 격리·migration·새 DB 복원 QA | 준비 완료 | QA의 실행 보고에 한정. Backend Master가 보고와 [PR #352](https://github.com/barocss/barocss-editor/pull/352)를 검토하고 승인·최신 main 반영을 처리 |
+| PR #352 병합과 WP-05의 실제 로그인·API·문서 저장 | 미완료 | PR은 draft·main 대비 BEHIND·승인 없음. #355 인증과 #357 UI를 Backend Master·Developer가 연결 |
+| 네 제품 PostgreSQL/API/UI/Yorkie 동일 후보 인수와 SaaS·내부 설치 실행 | 미완료 | 공식 후보 commit·이미지 digest·환경 식별자는 미확인. 후보 지정 뒤 QA Tester가 제품별 실제 두 계정·재시작·권한·복구를 별도 검증 |
+
+이 범위의 DB QA 통과는 제품 본문 저장이나 전체 alpha 준비 완료를 뜻하지 않는다. 출시 제안은 외부 alpha 보류를 유지한다. 사용자에게 필요한 배치·운영 결정은 아래 Yorkie 선택 및 담당 확인과 같다.
 
 ### Yorkie 배치 선택 제안 — 고객사 내부 설치의 독립 동작
 
