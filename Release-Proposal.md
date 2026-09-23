@@ -17,7 +17,7 @@ last_updated: 2026-09-23
 
 ## 최신 사용자 결정: 외부 alpha 전 네 제품의 실제 저장·공동편집 인수
 
-Mento가 전달한 사용자 결정에 따라 외부 alpha의 대상은 **Note·Word·Slides·Site 네 제품 모두**다. 순서는 Note → Word → Slides → Site다. 각 제품에서 실제 로컬 PostgreSQL·Fastify API·제품 UI·서로 다른 두 계정·Yorkie 연결을 끝까지 실행해 검증한다. Note 한 제품의 성공을 네 제품의 성공으로 기록하지 않는다. 외부 alpha에서는 Yorkie Cloud를 사용한다. 로컬 개발에서도 실제 Yorkie를 사용하되, 로컬 Yorkie 서버와 Yorkie Cloud 연결 중 실행 위치는 아직 결정되지 않았다. Cloud 연결 검사를 완전 오프라인 검사로 부르지 않는다.
+Mento가 전달한 사용자 결정에 따라 외부 alpha의 대상은 **Note·Word·Slides·Site 네 제품 모두**다. 순서는 Note → Word → Slides → Site다. 각 제품에서 실제 로컬 PostgreSQL·Fastify API·제품 UI·서로 다른 두 계정·Yorkie 연결을 끝까지 실행해 검증한다. Note 한 제품의 성공을 네 제품의 성공으로 기록하지 않는다. 외부 alpha에서는 Yorkie Cloud를 사용한다. 내부 통합 테스트에서도 실제 Yorkie를 사용한다. 최신 사용자 정정에 따라 로컬 자체 설치는 필수가 아니며 외부 Yorkie도 허용한다. 최종 시험 배치·프로젝트 키·Auth Webhook 설정은 미확인이다. Cloud 연결 검사를 완전 오프라인 검사로 부르지 않는다.
 
 데이터 경계: Yorkie가 동시편집 상태와 협업 원문을 소유한다. 자체 API/worker와 PostgreSQL은 사용자·회사·권한·문서 메타데이터 등 일반 업무 데이터를 소유한다. 이미지·첨부는 별도 파일 저장소를 쓴다. 인증과 접근 제어는 Wonffice 책임이다. PostgreSQL의 이전 snapshot 저장이 활성 협업 문서를 덮어쓰지 않아야 한다. 자체 협업 서버를 새로 만들지 않는다. 기존 Yjs/Automerge 코드를 자동 삭제하거나 병행 구현 대상으로 정하지 않는다.
 
@@ -42,7 +42,7 @@ Mento가 전달한 사용자 결정에 따라 외부 alpha의 대상은 **Note·
 | 4 | 네 제품 로컬 통합 후보의 독립 인수와 사용자 실행 가이드 | QA Tester·Operator·Technical Writer. 후보 미지정, 검사 미완료 |
 | 5 | SaaS·내부 설치의 별도 환경·비용·운영·지원 조건 | Operator·Security·Support 보고 → Product Master PM 종합 → 사용자 최종 결정. 미확인/미완료 |
 
-현재 제안은 준비를 계속하고 외부 alpha 제공을 보류하는 것이다. SaaS·내부 설치 동시 출시 결정은 유지한다. 다국가 소수 사용자와 월 약 5만 원의 DB·파일·협업 운영비는 검증할 제약이다. Railway/Render는 비교 후보이며 공급자·지역·요금제를 확정하지 않았다. 실제 공급자 한도·비용, 로컬 Yorkie 실행 위치, 비공개 지원 창구·사람 운영 책임자, 정확한 출시 후보와 실행 증거는 미확인이다. 외부 인프라 구매·계정·배포·고객 약속은 별도 사용자 결정 대상이다.
+현재 제안은 준비를 계속하고 외부 alpha 제공을 보류하는 것이다. SaaS·내부 설치 동시 출시 결정은 유지한다. 다국가 소수 사용자와 월 약 5만 원의 DB·파일·협업 운영비는 검증할 제약이다. Railway/Render는 비교 후보이며 공급자·지역·요금제를 확정하지 않았다. 실제 공급자 한도·비용, 내부 시험의 Yorkie 최종 배치·키/Webhook 설정, 비공개 지원 창구·사람 운영 책임자, 정확한 출시 후보와 실행 증거는 미확인이다. 외부 인프라 구매·계정·배포·고객 약속은 별도 사용자 결정 대상이다.
 
 이 단락은 이전의 '제품 범위 답변 대기'와 '협업 공급자 미선택/후속'이라는 과거 상태보다 최신이다. 아래 역할별 기록은 당시 확인한 범위를 보존하며 현재 통합 인수를 대신하지 않는다. 출시일은 정하지 않았다. 기존 #322의 WP-01/02/05/06과 두 배포 형태 조건을 함께 추적한다.
 
@@ -55,10 +55,10 @@ Mento가 전달한 사용자 결정에 따라 외부 alpha의 대상은 **Note·
 | Backend Master: #351/PR #352 → #355 → 별도 문서 API | DB 기반 초안 PR의 리뷰·병합 정책 후 실제 OIDC/membership, 본문/revision/멱등 receipt/권한·Yorkie snapshot 금지 계약. Architecture·Security 검토를 받는다 | #352 head `01b576ca` DB 범위 QA 준비 완료. PR은 초안·미병합; #355/API 미완료 |
 | Note Developer: #357 | 확정 Backend DTO/API 뒤 **단일 작성자 snapshot**의 저장·재열기·실패/복구·로컬 원본 보존·C 사본/링크 제한. #357은 Yorkie 공동편집을 포함하지 않는다. 공통 세션 #361은 기존 Developer 소유 | snapshot UI/API 미완료 |
 | 후속 WP-09 Note Yorkie: Backend·기존 Developer·Note Developer의 소유 파일 구분 | Backend는 문서↔Yorkie ID·인증/권한·원문과 snapshot 경계, 기존 Developer는 공통 모델 adapter/undo 계약, Note Developer는 Note 제품 adapter/UI. Architecture #360 계약 선행. 열린/닫힌 이슈·PR에서 독립 WP-09 구현 이슈는 확인되지 않아 #322에서 공백을 추적하고 API·공통 계약 뒤 중복 확인해 단일 제품 이슈를 정한다 | 공동편집 구현·검증 미완료; 지금 두 번째 큰 구현 과제는 배정하지 않음 |
-| QA Tester: 동일 후보의 독립 인수 | Backend의 기동·합성 계정/권한, #357 snapshot UI와 별도 WP-09 Note 제품 재현 절차를 받아 실제 DB/API/UI/Yorkie 두 계정의 저장·동시편집·재접속·재시작·실패·중복 요청·undo/redo·권한 회수·오래된 snapshot 차단을 검사. 제품별 로그를 #322에 연결 | 후보·실행 미완료 |
-| Operator: 로컬 환경·증거 묶음 | 같은 후보의 DB/Yorkie 배치·버전, 기동/종료·백업/복원·비밀 제외 설정과 로그를 QA/PM에 연결. 실제 제품 배포는 별도 | 환경 식별·복원 증거 미확인 |
+| QA Tester: 동일 후보의 독립 인수 | Backend의 기동·합성 계정/권한, #357 snapshot UI와 별도 WP-09 Note 제품 재현 절차를 받아 실제 DB/API/UI/Yorkie 두 계정의 저장·동시편집·재접속, 브라우저/API 재시작 뒤 영속성, 선택한 Yorkie 배치에서 가능한 장애·복원, 실패·중복 요청·undo/redo·권한 회수·오래된 snapshot 차단을 검사. 제품별 로그를 #322에 연결 | 후보·실행 미완료 |
+| Operator: 시험 환경·증거 묶음 | 같은 후보의 DB·선택한 Yorkie 공급자 배치/버전, 로컬 구성의 기동/종료·백업/복원, 외부 구성의 안전한 연결·비밀 제외 설정과 로그를 QA/PM에 연결. 실제 제품 배포는 별도 | 로컬 Yorkie/DB의 분리·기동 확인 절차만 범위 한정 준비 완료. 시험 시 접근 경계·서비스 상태를 다시 확인해야 하며 공식 후보·복원 증거 미확인 |
 
-[PR #359](https://github.com/barocss/barocss-editor/pull/359) head `15722e3a487322f79378d6b3af7aa5bc8c51f0f2`의 독립 Slides 휴지통 A 거부 뒤 B 보존·재열기 브라우저 여정 1/1은 **그 로컬 UI 범위에서 준비 완료**다. PR은 draft이고 #347 선행, #361 부분 교체 실패, 서버·Yorkie·두 계정 인수는 **미완료**다. [Design Engineer의 #322 검토](https://github.com/barocss/barocss-editor/issues/322#issuecomment-5789307357)에 따르면 현행 `저장됨`은 로컬 브라우저 저장만 뜻한다. 서버 확인 전 입력·재접속·권한 회수의 UI 계약은 **미완료**다. PMF [MR-24](Market-Research-2026-09-23-24)의 음악 크레딧 후보는 고객 증거가 없으므로 이 alpha 범위나 출시 필수 작업으로 올리지 않는다. Technical Writer의 [PR #358](https://github.com/barocss/barocss-editor/pull/358) 문서 CI는 범위 한정 **준비 완료**지만, 실제 DB/API/Yorkie 기동·재시작·합성 두 계정·제품별 저장/복구의 재현 안내는 Backend·Operator·QA 입력 전 **미완료**다. 로컬 통합 계획 작성은 **준비 완료**, 실행·네 제품 인수는 **미완료**다. Yorkie 로컬 실행 위치, 실제 운영자·외부 제공 조건은 **미확인**이다. 사용자에게 필요한 첫 외부 alpha의 고객사 내부 설치/배치 결정은 아래 기존 선택안에서 계속 추적한다.
+[PR #359](https://github.com/barocss/barocss-editor/pull/359) head `15722e3a487322f79378d6b3af7aa5bc8c51f0f2`의 독립 Slides 휴지통 A 거부 뒤 B 보존·재열기 브라우저 여정 1/1은 **그 로컬 UI 범위에서 준비 완료**다. PR은 draft이고 #347 선행, #361 부분 교체 실패, 서버·Yorkie·두 계정 인수는 **미완료**다. [Design Engineer의 #322 검토](https://github.com/barocss/barocss-editor/issues/322#issuecomment-5789307357)에 따르면 현행 `저장됨`은 로컬 브라우저 저장만 뜻한다. 서버 확인 전 입력·재접속·권한 회수의 UI 계약은 **미완료**다. PMF [MR-24](Market-Research-2026-09-23-24)의 음악 크레딧 후보는 고객 증거가 없으므로 이 alpha 범위나 출시 필수 작업으로 올리지 않는다. Technical Writer의 [PR #358](https://github.com/barocss/barocss-editor/pull/358) 문서 CI는 범위 한정 **준비 완료**지만, 실제 DB/API/Yorkie 기동·재시작·합성 두 계정·제품별 저장/복구의 재현 안내는 Backend·Operator·QA 입력 전 **미완료**다. [Backend의 분리된 로컬 Yorkie/MongoDB 실행 보고](https://github.com/barocss/barocss-editor/issues/322#issuecomment-5789474916)와 Operator 점검은 분리·기동·DB 연결 확인 절차에 한해 **준비 완료**다. 시험 시 Yorkie 서비스의 접근 경계·상태를 다시 확인해야 한다. 합성 문서의 재접속·재시작 보존, 공식 통합 환경, API/UI·두 계정·네 제품의 동일 후보 인수는 **미완료**다. 로컬 통합 계획 작성은 **준비 완료**지만 공식 후보는 **미확인**이다. 외부 Yorkie도 내부 시험에 사용할 수 있다. 최종 배치·키/Webhook 설정, 실제 운영자·외부 제공 조건은 **미확인**이다. 외부 서비스 사용 허용은 고객 데이터 사용이나 운영 배포 승인이 아니다. 사용자에게 필요한 첫 외부 alpha의 고객사 내부 설치/배치 결정은 아래 기존 선택안에서 계속 추적한다.
 
 ### PostgreSQL 저장 기반 독립 QA — 2026-09-23
 
