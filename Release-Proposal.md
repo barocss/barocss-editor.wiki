@@ -17,14 +17,14 @@ last_updated: 2026-09-23
 
 ## 첫 alpha의 두 관리자 실제 업무 — 2026-09-23 09:30 UTC
 
-사용자는 첫 alpha에 **회사 관리자와 별도 Wonffice 전체 서비스 운영자 둘 다** 필요하다고 확정했다. 기준 원격 `main`은 `0ffcd77f535c4e4cd080cef65c0178c2cfbd9c78`. [#355/PR #370](https://github.com/barocss/barocss-editor/pull/370)은 09:24 UTC 병합돼 OIDC 신원·현재 tenant membership 백엔드 단위가 준비 완료다. [#369/draft PR #374](https://github.com/barocss/barocss-editor/pull/374) head `a0ca106b9bb3892f0286253284f736d47e0dbc37`은 공통 로그인·회사 역할 진입 후보이며 실제 관리 업무와 별도 서비스 운영자 grant는 미완료다. 아래의 “관리자 유형/첫 업무 답 대기”는 이 사용자 결정 이전 상태다.
+사용자는 첫 alpha에 **회사 관리자와 별도 Wonffice 전체 서비스 운영자 둘 다** 필요하다고 확정했다. 기준 원격 `main`은 `0ffcd77f535c4e4cd080cef65c0178c2cfbd9c78`. [#355/PR #370](https://github.com/barocss/barocss-editor/pull/370)은 09:24 UTC 병합돼 OIDC 신원·현재 tenant membership 백엔드 단위가 준비 완료다. [#369/draft PR #374](https://github.com/barocss/barocss-editor/pull/374)의 현재 head `8522dc18b02f8cbb549ed0042de57dd63c0fdcba`는 09:37 UTC 일부 CI가 진행 중이다. 앞선 `a0ca106b`의 UI QA를 이 head의 통과로 전용하지 않는다. #374는 공통 로그인·회사 역할 진입 후보이며 실제 관리 업무와 별도 서비스 운영자 grant는 미완료다. 아래의 “관리자 유형/첫 업무 답 대기”는 이 사용자 결정 이전 상태다.
 
 | 첫 alpha 최소 업무 제안 | 완료 경계 | 담당·선행 |
 | --- | --- | --- |
 | 회사 owner/admin: 자기 회사의 기존 구성원·역할 확인, editor/viewer 역할의 제한 변경·회수 | 현재 회사 membership을 매 요청 재조회하고 다른 회사·회수 계정은 거부한다. owner 강등·admin 승격·새 계정 초대는 이번 화면에서 제외한다. 변경과 거부를 고객 원문·token 없이 감사한다 | Backend Master의 제한된 구성원 API → 기존 Developer의 Office 관리 화면 → QA·Security 동일 후보 |
 | 플랫폼 운영자: 기존 감사 CLI로 준비된 tenant의 상태와 서비스 health 확인 | `(issuer,subject)`에 묶인 별도 서버 grant를 매 요청 확인하고 회수 직후 거부한다. tenant owner/admin과 상호 자동 승격하지 않고, 운영 권한만으로 고객 문서에 접근하지 못한다 | Backend Master의 독립 grant·상태 API → 기존 Developer의 Office 운영 화면 → QA·Security 동일 후보. 최초 grant의 사람 승인권자 미확인 |
 
-초기 tenant/owner 부여는 #355의 비공개 감사 CLI와 사람 승인 절차를 재사용한다. 배포·장애 조치와 운영 로그는 Operator의 별도 절차로 추적하며 이번 화면에 전체 로그나 고객 자료를 추가하지 않는다. 결제·전역 고객 문서 열람·고급 관리 대시보드도 제외한다. 공통 #369/#374는 로그인 뒤 서버가 허용한 회사 관리자·플랫폼 운영자 범위 선택과 직접 URL 차단을 맡는다. 새 Backend 구현 단위 둘과 Office UI 단위 하나가 필요하며, 중복 확인 후 개별 이슈로 연결한다. #367 문서 API와 서버 파일 소유를 조율한다.
+초기 tenant/owner 부여는 #355의 비공개 감사 CLI와 사람 승인 절차를 재사용한다. 배포·장애 조치와 운영 로그는 Operator의 별도 절차로 추적하며 이번 화면에 전체 로그나 고객 자료를 추가하지 않는다. 결제·전역 고객 문서 열람·고급 관리 대시보드도 제외한다. 공통 [#369/PR #374](https://github.com/barocss/barocss-editor/pull/374)는 로그인 뒤 서버가 허용한 관리 범위 선택과 직접 URL 차단을 맡는다. 중복 확인 뒤 Backend [플랫폼 운영자 grant·상태 API #376](https://github.com/barocss/barocss-editor/issues/376), [회사 구성원 권한 API #377](https://github.com/barocss/barocss-editor/issues/377), Developer [두 관리자 Office 첫 업무 UI #378](https://github.com/barocss/barocss-editor/issues/378)을 별도 단위로 기록했다. 순서는 #376·#377 서버 계약과 #369 공통 진입 → #378 화면 → QA/Security 동일 후보 인수다. #367 문서 API와 서버 파일 소유를 조율한다. 이슈 등록은 구현·검증 완료가 아니다.
 
 **출시 제안:** 내부 alpha 통합 준비를 계속하고 외부 alpha 제공을 보류한다. 두 관리 경로의 실제 권한 변경·회수·401/403/5xx·계정 전환, 네 제품 동일 후보 저장/협업, Yorkie Cloud와 SaaS/내부 설치 운영 인수는 미완료다. 최초 플랫폼 운영자 grant의 실제 승인권자·담당, 고객 자료 예외 접근 허용 여부(기본 금지), 지원·계약·결제·개인정보 책임, 환경·예산은 사용자 결정/담당 확인이 필요하다. 사람 승인 절차 전 실제 운영자 계정 발급을 하지 않는다. SaaS·내부 설치 동시 출시 결정은 유지한다.
 
