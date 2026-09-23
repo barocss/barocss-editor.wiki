@@ -65,7 +65,8 @@ QA Tester가 별도 git archive `42e9a88a6cd8d3ffc002d14cd29ef6905a3769c1`의 No
 | 범위 | 상태 | 남은 위험·다음 담당 |
 | --- | --- | --- |
 | 제한된 Note 로컬 목록 실패→재시도 재현과 중복 구분 | 준비 완료 | QA의 합성 장애·실제 UI 관찰에 한정. #314/PR #359의 Office 휴지통 열기와 #357의 서버 저장·이전 UI와는 다른 경로 |
-| #364의 목록 재조회·오류 유지·기존 저장 재시도 회귀 | 미완료 | Note Developer가 단일 주 담당으로 수정 head·회귀 결과를 QA Tester에게 인계. 기존 버그 수정 순서를 자동으로 바꾸지 않음 |
+| [PR #365](https://github.com/barocss/barocss-editor/pull/365) head `19f3fd01e87750242c90bb5455dd46921ad20848`의 Note 로컬 수정·사전 검사 | 준비 완료 | Note Developer 보고: Note Chromium 5/5와 preflight 통과. 같은 head의 원격 CI 8개가 성공. 이 범위에 한정하며 PM이 로컬 검사를 재실행한 것은 아님 |
+| #364의 정확한 head 독립 QA·PR 승인/병합·통합 후보 회귀 | 미완료 | #365는 draft이고 review 없음. QA Tester가 실패→재실패→정상 재시도, 초안/원본 보존, 문서 저장 재시도를 독립 확인한 뒤 Note Developer와 Operator가 기존 정책을 처리. 기존 버그 수정 순서를 자동으로 바꾸지 않음 |
 | 실제 고객 발생률·서버/Yorkie 경로·공식 alpha 후보의 출시 차단 여부 | 미확인 | 정확한 후보와 제품 경로에서 QA가 재검증하고 PM이 #322의 복구 인수와 연결 |
 
 출시 제안은 내부 alpha 준비 지속·외부 alpha 제공 보류로 유지한다. 이 결함은 기존 복구 인수에 속하며 새 기능이나 별도 출시 필수 조건을 추가하지 않는다. 사용자 결정 대기는 위 Yorkie 배치·제공 단계와 실제 운영 책임자 확인으로 유지한다.
