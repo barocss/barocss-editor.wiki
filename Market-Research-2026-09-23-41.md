@@ -74,4 +74,4 @@
 
 게시 전 링크·산식·상태·기준 commit과 MR-30 중복을 대조한다. 코드 변경이 없으므로 제품 `pnpm preflight`는 해당 없음. Wiki 커밋의 작성자·커미터는 `easylogic <cyberuls@gmail.com>`으로 검사한다.
 
-회차 조사 완료 시각(UTC): 게시 검증 후 기록. 게시 댓글·다음 후보: 게시 검증 후 기록.
+회차 조사 완료 시각(UTC): `2026-09-23T09:45:20Z`. 게시 기록: [#326 새 근거](https://github.com/barocss/barocss-editor/issues/326#issuecomment-5792580568), [#287 추천·대안·반대 근거](https://github.com/barocss/barocss-editor/discussions/287#discussioncomment-18564896). 다음 후보는 색인의 MR-42이며 MR-08·MR-36 중복을 먼저 확인한다. 실제 고객 접근 근거가 생기면 #289를 우선한다.
