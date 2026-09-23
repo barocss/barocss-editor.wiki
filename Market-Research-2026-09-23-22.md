@@ -62,3 +62,5 @@
 | 유료 배포 연동 구현, 가격·계약·출시 결정, 제품 전체 준비 판정 | 해당 없음 | PM이 별도 범위 판단 |
 
 새 이슈·출시 필수 조건은 추가하지 않는다. 다음 후보: **MR-23 — 비영리단체의 연례 영향 보고서 웹·PDF 갱신 업무에 별도 구매 이유가 있는가?** 고객 접근과 MR-11/기존 문서 연구 중복을 먼저 확인한다. [시장 연구 #326](https://github.com/barocss/barocss-editor/issues/326)과 [고객군 Discussion #287](https://github.com/barocss/barocss-editor/discussions/287)에서 이어간다.
+
+조사 문서 완료 시각(UTC): `2026-09-23T04:13:24Z`. 게시 기록: [시장 연구 이슈 보완](https://github.com/barocss/barocss-editor/issues/326#issuecomment-5788910452), [기존 고객군 토론](https://github.com/barocss/barocss-editor/discussions/287#discussioncomment-18561650).
