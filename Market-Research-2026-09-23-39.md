@@ -20,7 +20,7 @@
 
 기준 main의 [Note 편집기 생성](https://github.com/barocss/barocss-editor/blob/41df1b8618d395d998de4402dee67760fdd564fa/packages/office-note/src/note-kit.ts#L155)은 승인 문구를 적는 **초안 편집** 후보이며, [Note 교환 코드](https://github.com/barocss/barocss-editor/blob/41df1b8618d395d998de4402dee67760fdd564fa/packages/office-note/src/note-exchange.ts)는 문서 교환 경계다. 확인한 `apps/`, `packages/`, `docs/`에서 `lyrics`, `Musixmatch`, `Spotify` 검색 결과가 없었다. 이 검색 범위에서 가사 공급자 인증·전송·수신 상태 조회·플레이어 표시 검수를 재사용할 기능으로 확인하지 못했다. 다른 이름의 호스트 연동이나 외부 운영 계정까지 없다고 단정하지 않는다. [#337](https://github.com/barocss/barocss-editor/issues/337)의 수동 전달 기록은 제안 단계이며 실제 공급자 반영 증명이 아니다. [#294](https://github.com/barocss/barocss-editor/issues/294)는 공개 SDK 도입 추적이지 음악 연동 승인 근거가 아니다.
 
-공개 npm 메타데이터는 `@barocss/office-note`, `@barocss/office-site` 모두 **0.1.2 / MIT**(`latest`, 2026-09-23 UTC 확인)다. 저장소 `package.json`의 0.1.0과 npm 0.1.2는 별도 버전 표시다. npm tarball의 설치·기능 동작 동일성은 시험하지 않았다. 공개 [MIT 라이선스](https://github.com/barocss/barocss-editor/blob/41df1b8618d395d998de4402dee67760fdd564fa/LICENSE)는 상용 사용을 허용하며 편집기 코드 자체를 독점 요금 근거로 삼지 않는다. 실제 상품에는 승인권한·저작권 취급, 안전한 보관/삭제, 접근 제어, 공급자 계정, 수동 재확인, 교육·지원 비용이 생긴다. 가사를 공개 Wiki·이슈·계측 이벤트에 넣지 않는다.
+공개 npm 메타데이터는 `@barocss/office-note`, `@barocss/office-site` 모두 **0.1.2 / MIT**(`latest`, 2026-09-23 UTC 확인)다. 기준 `main`의 두 `package.json` 선언도 **0.1.2**로, 확인한 npm 공개 메타데이터와 버전 숫자가 같다. 이 일치만으로 npm tarball의 실제 기능 동일성을 입증하지는 못한다. npm tarball의 설치·기능 동작 동일성은 시험하지 않았다. 공개 [MIT 라이선스](https://github.com/barocss/barocss-editor/blob/41df1b8618d395d998de4402dee67760fdd564fa/LICENSE)는 상용 사용을 허용하며 편집기 코드 자체를 독점 요금 근거로 삼지 않는다. 실제 상품에는 승인권한·저작권 취급, 안전한 보관/삭제, 접근 제어, 공급자 계정, 수동 재확인, 교육·지원 비용이 생긴다. 가사를 공개 Wiki·이슈·계측 이벤트에 넣지 않는다.
 
 **도입 경로 제안(미실행):** PM이 적격 레이블의 과거 비민감 정정 한 건 또는 합성 문구를 동의하에 확보한다. 실제 가사 원문은 승인된 비공개 장소에서만 다루고 공개 기록에는 항목 코드·일치 상태만 남긴다. Musixmatch 인증 여부, 미국 플레이어에 가사가 보이는지, 반영 전후에 어떤 위치를 볼지를 사전 고정한다. 무료 Pro+체크리스트를 기준으로 같은 종료 조건의 검수 기록을 비교한다. 이번 조사로 실제 가사 수정·계정 연결·고객 연락은 하지 않는다.
 
@@ -64,3 +64,5 @@
 다음 질문 후보: **독립 게임 팀이 Steam의 기발행 공지 본문을 정정한 뒤 스토어 공지와 자체 웹 공지의 표시를 대조할 구매 이유가 있는가?** MR-08·MR-36과의 중복을 먼저 확인한다. 실제 고객 접근 근거가 나오면 공개 후보보다 #289 고객 과제를 우선한다.
 
 연구·게시 완료: **2026-09-23T09:10:47Z**. 기준 main `41df1b8618d395d998de4402dee67760fdd564fa`. Wiki 본문·색인 최초 게시 커밋 `9cee321d42ffb5797d917bc017b506d18e74a81b`의 작성자·커미터는 모두 `easylogic <cyberuls@gmail.com>`이다. [#326 연구 댓글](https://github.com/barocss/barocss-editor/issues/326#issuecomment-5792111154)과 [Discussion #287 판단 댓글](https://github.com/barocss/barocss-editor/discussions/287#discussioncomment-18564560)은 작성자 `easylogic`을 확인했다. 실제 고객 수요·유료 전환은 **미확인**이다.
+
+**사실 정정(2026-09-23 UTC):** 첫 게시에서 기준 `main`의 Note·Site `package.json`을 0.1.0으로 잘못 적었다. 로컬 작업 HEAD와 원격 `main`을 혼동한 오류다. 원격 `main` `41df1b8`의 두 선언은 모두 0.1.2다. npm 공개 메타데이터도 0.1.2이며 설치 실행은 여전히 미검증이다. 이 정정은 고객 수요 판단을 바꾸지 않는다.
