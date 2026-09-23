@@ -65,4 +65,4 @@
 
 출처·제한: 외부 URL은 각 행에서 2026-09-23 확인했다. ReadMe 가격 문서는 Pro $250/월을 적지만 연 청구 여부를 표시하지 않는다. 상세 가격 페이지의 **연 청구** 조건을 적용했다. 공급자 기능은 특정 고객의 작업·구매 증거가 아니다. npm은 버전 메타데이터만 조회했고 tarball 설치/실행은 하지 않았다. 고객 API 키·계약·비공개 스펙·수신자 자료는 확보·공개하지 않았다.
 
-게시 인계: [시장 연구 #326](https://github.com/barocss/barocss-editor/issues/326), [고객군 Discussion #287](https://github.com/barocss/barocss-editor/discussions/287). 댓글 상세 URL·Wiki 최종 commit·완료 UTC는 게시 확인 뒤 로컬 상태에 기록한다.
+게시 인계: [시장 연구 #326 댓글](https://github.com/barocss/barocss-editor/issues/326#issuecomment-5789664500), [고객군 Discussion #287 댓글](https://github.com/barocss/barocss-editor/discussions/287#discussioncomment-18562288). 두 게시의 작성 계정 `easylogic`을 확인했다. 회차 문서·인계 확인: **2026-09-23T05:36:54Z**. 최종 Wiki commit·완료 UTC는 로컬 운영 상태에 기록한다.
