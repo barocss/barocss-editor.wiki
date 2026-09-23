@@ -17,7 +17,7 @@ last_updated: 2026-09-23
 
 ## 플랫폼 운영자 PR #380과 #367 migration 순서 — 2026-09-23 10:12 UTC
 
-[#376/draft PR #380](https://github.com/barocss/barocss-editor/pull/380) head `ea865e6ac78c1e08bf7a9d139402cb4cbd77c5fd`는 별도 OIDC 운영자 grant·회수·감사와 최소 조회 API 후보를 제안한다. Backend의 합성 PostgreSQL/OIDC HTTP·preflight 통과는 담당 보고이고 게시 시 CI 일부 진행 중이다. #367의 `0004_document_snapshots`가 먼저 main에 들어간 뒤 #380의 `0005_platform_operators`를 **그 main 기준으로 재검증**해야 기존 DB migration 순서가 맞는다. #367 자체 구현·검증과 #380 독립 QA/Security·새 grant/audit 테이블 복원은 미완료다. 이 순서 제안은 병합 승인이 아니다.
+[#376/draft PR #380](https://github.com/barocss/barocss-editor/pull/380) head `ea865e6ac78c1e08bf7a9d139402cb4cbd77c5fd`는 별도 OIDC 운영자 grant·회수·감사와 최소 조회 API 후보를 제안한다. Backend의 합성 PostgreSQL/OIDC HTTP·preflight 통과는 담당 보고다. 10:13 UTC 동일 head의 실행 CI는 모두 성공했지만 draft·승인 리뷰와 독립 QA/Security 인수는 남았다. #367의 `0004_document_snapshots`가 먼저 main에 들어간 뒤 #380의 `0005_platform_operators`를 **그 main 기준으로 재검증**해야 기존 DB migration 순서가 맞는다. #367 자체 구현·검증과 #380 독립 QA/Security·새 grant/audit 테이블 복원은 미완료다. 이 순서 제안은 병합 승인이 아니다.
 
 **#378 인계용 최소 상태:** `/v1/operator/tenants`의 tenant ID·이름·`owner_provisioned/owner_missing`은 첫 owner bootstrap 여부만 나타낸다. 전체 tenant·문서·Yorkie 준비 완료로 표시하지 않는다. `/v1/operator/status`는 기존 live/ready probe를 반영한다. 바깥 HTTP 200이어도 본문 `ready.httpStatus=503`, `ready.status=service_not_configured`면 미준비다. #378 운영 화면은 조회 시각·재확인과 실패를 분리하고 고객 문서·전체 로그·배포 조치를 노출하지 않는다. tenant 이름은 고객 메타데이터라 실제 운영자의 최소 접근·감사·보존을 Security/Operator가 검토한다.
 
@@ -34,6 +34,10 @@ last_updated: 2026-09-23
 ## #374 공통 진입의 현 head QA 보고 — 2026-09-23 09:54 UTC
 
 Mento는 [draft PR #374](https://github.com/barocss/barocss-editor/pull/374) head `8522dc18b02f8cbb549ed0042de57dd63c0fdcba`에서 실제 합성 Keycloak·API 두 계정 로그인/로그아웃, viewer 관리 거부→사용자 허용, 계정 전환, BFCache 이전 본문 차단, Note 직접 URL fail closed, Node 22 preflight와 CI 8/8 통과를 보고했다. PM은 원시 QA 로그를 재실행하지 않았고 공개 인수 링크는 미확인이다. 이 보고는 **검사한 공통 진입 경로에 한정**한다. #367 문서 권한·#378 실제 두 관리자 업무·네 제품 저장/협업 인수는 미완료이며 draft·승인 리뷰 부재로 외부 alpha 제안은 보류다.
+
+## #374 직접 URL 차단 제목 초점 — 2026-09-23 10:10 UTC
+
+[Design Engineer 실행 결과](https://github.com/barocss/barocss-editor/pull/374#issuecomment-5792942446)는 PR #374 head `8522dc18b02f8cbb549ed0042de57dd63c0fdcba`의 Note·Word·Slides·Site 직접 URL 차단 화면 4/4에서 첫 초점이 제목 대신 `body`에 남았음을 보였다. 첫 Tab으로 복귀 버튼 도달과 화면 이동은 4/4다. #369의 제목 초점 완료 기준은 **미완료**이므로 기존 Developer가 같은 PR 범위에서 수정하고 QA가 정확한 수정 head를 재검증한다. CI 8/8과 다른 두 계정 진입 통과 보고는 이 실패나 #367 문서 권한·#378 실제 두 관리자 업무·외부 alpha 인수를 대체하지 않는다.
 
 ## 첫 alpha의 두 관리자 실제 업무 — 2026-09-23 09:30 UTC
 
