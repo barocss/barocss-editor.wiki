@@ -2,12 +2,21 @@
 work_id: wonffice-release-master
 artifact_type: release_proposal
 status: 미완료
-owner_role: Product Master PM
+owner_role: Planner
 source_request: "출시 준비 전체 관리와 모든 역할의 공통 보고 규칙"
-last_updated: 2026-09-23
+last_updated: 2026-10-01
 ---
 
 # Wonffice 출시 제안과 준비 상태
+
+## Current owner workflow and verified local evidence — 2026-10-01
+
+The current execution/acceptance record is [Local Alpha Verification](Local-Alpha-Verification), linked to the existing [#322](https://github.com/barocss/barocss-editor/issues/322) tracker. Development remains local Git until final release; GitHub holds Issues/Wiki/Discussions. Planner and Execute are the active Works. Normal code PRs and the retired Review Work are not current local integration gates. Original acceptance, focused tests, Node/pnpm preflight, privacy/security and final release protections remain required.
+
+Verified bounded Note recovery and explicit C-copy milestones are integrated locally at `2a7f9de6` and `cb3f8cc7`. The latest exact integrated evidence is17 focused units,13 affected mocked desktop cases and2 real PostgreSQL save/copy cases, with final candidate preflight exit0. These results do not satisfy the full #357 two-writer/process-restart/fault/privacy matrix, all four product collaboration, admin or external alpha requirements. #357 and #322 remain open. Yorkie upstream/parser work stays paused; snapshot children #405/#406/#407 and admin foundation #408 preserve their parent requirements.
+
+The older dated sections below are retained historical records. Their specialist, main-only task PR and separate Review instructions are superseded by the current owner workflow; their original product/release criteria are not waived. No release date, deployed version, image digest or external launch approval is established here.
+
 
 이 문서는 Product Master PM의 단일 출시 제안이다. 기술 실행 증거의 기준은 기존 [#322](https://github.com/barocss/barocss-editor/issues/322)다. 새 출시 추적 이슈를 만들지 않는다. 날짜·버전·이미지 확정이나 배포 승인을 대신하지 않는다.
 

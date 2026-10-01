@@ -2,6 +2,10 @@
 
 Note·Word·Slides·Site가 하나의 업무를 이어서 처리하도록 연구한다. 공개 라이브러리, 클라우드, 내부 설치의 사업 방향도 함께 검증한다.
 
+## Current local alpha evidence
+
+[Local alpha verification and execution queue](Local-Alpha-Verification) records the current two-Work local workflow, exact inspected Note milestones and remaining original alpha gates. It is a development evidence record, not external release approval.
+
 ## 읽는 순서
 
 1. [첫 조사: 제품 현황과 경쟁 사례](Research-2026-09-20)
