@@ -63,6 +63,14 @@ The existing sample is `apps/gallery`: `/` shows DesignSystem; `/?catalogue` sho
 
 5. [#412 private document assets](https://github.com/barocss/barocss-editor/issues/412), queued after the ready product/admin priorities. Current service explicitly excludes S3 bytes from its DB-only recovery; this bounded child owns private object bytes/metadata, fixed upload recovery and current document ACL with real local OIDC/PostgreSQL/S3-compatible evidence. Product-native asset consumption, sharing/publication, retention and complete backup remain open parent scope. No external storage provisioning or parallel implementation.
 
+6. [#414 local DB/private-asset recovery](https://github.com/barocss/barocss-editor/issues/414), exclusively after #412. A versioned recovery bundle and actual fresh-destination DB/object/hash/state/ACL verification are implementation prerequisites for existing release recovery. They do not complete Yorkie, IdP/key custody, scheduled retention or actual SaaS/internal-install disaster recovery. No production traffic switch is assigned.
+
+Concrete product source handoffs are prepared for [#405 Word](https://github.com/barocss/barocss-editor/issues/405#issuecomment-5923758062), [#406 Slides](https://github.com/barocss/barocss-editor/issues/406#issuecomment-5924158349) and [#407 Site](https://github.com/barocss/barocss-editor/issues/407#issuecomment-5924193563). Their runtime/native-content/local-authority boundaries are source evidence, not passed integration tests. #405 remains the sole active implementation.
+
+The [#408 directory handoff](https://github.com/barocss/barocss-editor/issues/408#issuecomment-5924461437) maps current bounded member-list DTO, private owner provisioning, immutable migrations and transaction boundaries. Execute implements #408's directory contract first, then #377's actual stale-identification guard, then #378's visible confirmation and both administrator scopes. Reading a directory row before a separate role mutation does not prove a race-safe guard. No duplicate role API, invitation or parallel assignment is created.
+
+[#413 semantic company-document research](https://github.com/barocss/barocss-editor/issues/413) is tracked separately as research intake. It is not an assigned implementation, new alpha gate or authorization for another data platform. Current product and backend priorities remain unchanged.
+
 Existing [#331](https://github.com/barocss/barocss-editor/issues/331), [#332](https://github.com/barocss/barocss-editor/issues/332) and [#343](https://github.com/barocss/barocss-editor/issues/343) are bounded core/UI fallbacks or later release cleanup. Their retained old group fixes differ from the current integration; branch existence or old isolated passes cannot close them. No parallel active assignment is created.
 
 ## Goal and release boundary
