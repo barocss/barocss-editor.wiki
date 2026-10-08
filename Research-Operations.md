@@ -1,3 +1,5 @@
+> Current operating decision — 2026-10-08: [responsibility owners and serial Integration](Wonffice-Operating-Model), [transition #496](https://github.com/barocss/barocss-editor/issues/496). Historical single-Execute/main-per-task-PR/old cadence statements below are retained evidence, not current execution instructions. Original product/release acceptance remains unchanged. Current task state lives in its Issue.
+
 # 연구·토론·구현 관리 방식
 
 ## 기록 위치

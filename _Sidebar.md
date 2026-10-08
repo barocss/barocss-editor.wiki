@@ -1,3 +1,9 @@
+**Current operating model**
+
+- [Roles, Issues and Wiki](Wonffice-Operating-Model)
+- [Editor ownership and contracts](Editor-Ownership-and-Contracts)
+- [Workspace ownership and contracts](Workspace-Ownership-and-Contracts)
+
 **Wonffice 제품 연구**
 
 - [홈](Home)

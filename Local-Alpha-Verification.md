@@ -1,3 +1,5 @@
+> Current operating decision — 2026-10-08: [responsibility owners and serial Integration](Wonffice-Operating-Model), [transition #496](https://github.com/barocss/barocss-editor/issues/496). Historical single-Execute/main-per-task-PR/old cadence statements below are retained evidence, not current execution instructions. Original product/release acceptance remains unchanged. Current task state lives in its Issue.
+
 # Local alpha verification and execution queue
 
 Updated: 2026-10-01. Status: **incomplete; external alpha is not approved or deployed**. The acceptance tracker remains [#322](https://github.com/barocss/barocss-editor/issues/322). This page records inspected local evidence and current owner decisions; it does not replace any original product or release criterion.

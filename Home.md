@@ -1,3 +1,5 @@
+> Current operating decision — 2026-10-08: [responsibility owners and serial Integration](Wonffice-Operating-Model), [transition #496](https://github.com/barocss/barocss-editor/issues/496). Historical single-Execute/main-per-task-PR/old cadence statements below are retained evidence, not current execution instructions. Original product/release acceptance remains unchanged. Current task state lives in its Issue.
+
 # Wonffice 제품 연구
 
 Note·Word·Slides·Site가 하나의 업무를 이어서 처리하도록 연구한다. 공개 라이브러리, 클라우드, 내부 설치의 사업 방향도 함께 검증한다.
