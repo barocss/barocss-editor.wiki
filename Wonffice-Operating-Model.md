@@ -19,6 +19,10 @@ Human approved on 2026-10-08. [Transition and activation evidence #496](https://
 
 Role activation, current task/liveness and exact base are read from #496 and each task Issue, not inferred from this stable ownership table. A completed readonly proposal is not implementation authority. The initial #496 transition introduced no Agent role; the latest human directive now adds only the justified Execute Agent under #498. There is no permanent Review gate.
 
+## Execution role display names
+
+The latest human naming rule uses `Execute XXX` for every implementation/verification execution chat and its existing continuation automation. Current names: `Execute Editor`, `Execute Workspace`, `Execute Agent`, `Execute Integration`. The three existing execution continuation automations now use the same names. Current IDs/history/candidates/cadence/targets/status are preserved. A future split uses a clear functional suffix; a merge names its new responsibility and links preserved predecessors. Do not create duplicate chats or schedules to rename them. Planner and paused Research are coordination/intake identities.
+
 ## Global default and adaptive role transitions
 
 Each author owns approved functionality, checks, its Issue records and technical Wiki manuals. It selects the next actually ready approved Issue after completing its current acceptance, communicates directly for interfaces and defects, and sends one finished immutable candidate to Integration. Planner owns whole-goal direction, priorities, missing work/deduplication, capacity, cross-role conflicts and whole acceptance/release. Technical decisions and ordinary handoffs do not require a Planner approval or ACK relay.
