@@ -1,3 +1,6 @@
+- [Product delivery map and actual implementation owners](Product-Delivery-Map)
+- [Agent ownership and MCP implementation](Agent-Ownership-and-Contracts)
+
 **Current operating model**
 
 - [Roles, Issues and Wiki](Wonffice-Operating-Model)
