@@ -26,7 +26,7 @@ Implemented, verified, integrated, accepted and released are different. Close a 
 
 ## Wiki: durable contracts and useful manuals
 
-Planner owns this operating model, role boundaries, global roadmap/decisions and cross-role contracts. Editor and Workspace own their functional manuals, APIs, supported limits, real usage examples and evidence links. One writer per page; proposed cross-role edits are agreed before publication. Keep existing Research pages and source/history.
+Planner owns this operating model, role boundaries, global roadmap/decisions and cross-role contracts. Editor and Workspace own their functional manuals, APIs, supported limits, real usage examples and evidence links. One writer per page; proposed cross-role edits are agreed before publication. Each role may publish its own Wiki pages within this approved scope without a routine Planner relay. Check the latest remote parent, preserve concurrent edits and verify easylogic <cyberuls@gmail.com> as both author and committer; record the actual published SHA. Product code publication remains separately governed. Keep existing Research pages and source/history.
 
 Wiki links to Issues for current progress. It does not duplicate dynamic liveness tables or replace source contracts. Each capability states native/controlled/genuine/consumer/integrated/release stage and exact evidence. Record unsupported behavior and next owned Issue; do not claim release from a package configuration or local prototype. Old operational snapshots remain labelled history.
 
@@ -34,7 +34,7 @@ Wiki links to Issues for current progress. It does not duplicate dynamic livenes
 
 Authors use isolated managed worktrees and issue branches from then-current accepted local develop. The shared user checkout is preserved. No arbitrary checkout/reset/stash, simultaneous same-file writer or mid-producer source change. Worktree isolation is not runtime/database isolation.
 
-Integration is the sole local-develop and shared root/lock/config/policy writer. Shared browser/API/privatePG runs are serial with explicit owned processes, ports, databases and cleanup. Native/auth/current-ACL/PG/browser/recovery checks and actual Node22.22/pnpm8.15 preflight remain required where applicable. Reuse unaffected exact-source evidence only under the existing rule; do not weaken tests, fixtures or acceptance. Product commits remain local until separately authorized protected release; Wiki documentation publication is a distinct existing Planner operation.
+Integration is the sole local-develop and shared root/lock/config/policy writer. Shared browser/API/privatePG runs are serial with explicit owned processes, ports, databases and cleanup. Native/auth/current-ACL/PG/browser/recovery checks and actual Node22.22/pnpm8.15 preflight remain required where applicable. Reuse unaffected exact-source evidence only under the existing rule; do not weaken tests, fixtures or acceptance. Product commits remain local until separately authorized protected release; Scoped Wiki documentation publication is distinct from product code release. This role transition does not change saved model/reasoning-effort settings, supervisors or schedules; retain applicable latest human model instructions.
 
 ## Preserved boundaries and first cycle
 
