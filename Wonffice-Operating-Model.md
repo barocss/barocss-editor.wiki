@@ -1,3 +1,5 @@
+> Latest global human directive — 2026-10-08 / [#499](https://github.com/barocss/barocss-editor/issues/499): Apply responsibility owners to ALL Wonffice work. Planner may reduce, merge, split or reassign Execute roles when actual evidence warrants it. Current roles are the starting allocation, not a fixed quota. This supersedes earlier fixed-role/single-Execute/Planner-each-slice restrictions. Original product acceptance and release boundaries remain.
+
 > Latest human extension —2026-10-08: Planner must organize necessary Issues/Wiki AND create actual implementation Executes where an approved task lacks an owner. [#498](https://github.com/barocss/barocss-editor/issues/498) justifies Execute Agent for the missing authenticated MCP read. #496 remains closed for its original two-author transition. [Product delivery map](Product-Delivery-Map) and [Agent contract](Agent-Ownership-and-Contracts) record the extension; no new schedules, model changes or release authority.
 
 # Wonffice operating model — responsibility owners
@@ -16,6 +18,18 @@ Human approved on 2026-10-08. [Transition and activation evidence #496](https://
 | Research | Existing registered questions/evidence/intake; implementation is not automatic | Existing Research chats; no new schedules |
 
 Role activation, current task/liveness and exact base are read from #496 and each task Issue, not inferred from this stable ownership table. A completed readonly proposal is not implementation authority. The initial #496 transition introduced no Agent role; the latest human directive now adds only the justified Execute Agent under #498. There is no permanent Review gate.
+
+## Global default and adaptive role transitions
+
+Each author owns approved functionality, checks, its Issue records and technical Wiki manuals. It selects the next actually ready approved Issue after completing its current acceptance, communicates directly for interfaces and defects, and sends one finished immutable candidate to Integration. Planner owns whole-goal direction, priorities, missing work/deduplication, capacity, cross-role conflicts and whole acceptance/release. Technical decisions and ordinary handoffs do not require a Planner approval or ACK relay.
+
+Planner may consolidate duplicate work or idle dependency lanes, split independent ready implementation/check preparation, or add a role for an approved capability with no actual owner. Prefer existing owners and useful functional boundaries; neither package count nor an idle label justifies a new Execute. Record observed problem, exact Issue/base/files/API/dependencies, current producer, preserved candidate/evidence, safe transition point and successor owner before capacity changes. Finish or safely checkpoint atomic writes/checks first. Pause redundant continuation only after the successor accepts the preserved scope. Keep history/recoverable output; do not restart from elapsed time or create simultaneous writers.
+
+Keep exactly one named Integration function for serial local develop/shared config/package/lock/policy and shared API/privatePG/browser resources. A future merged role must explicitly transfer that unique responsibility; the current Integration owner remains unchanged. Independent owned implementation and check preparation may run alongside the shared serial work.
+
+This default covers the whole existing and future Wonffice backlog. Route each Issue when triaged or resumed; preserve current claims, original criteria and readiness. Do not bulk activate the backlog or rewrite human holds. Research categories and current PAUSED one-question lifecycle remain; evidence becomes planning intake, not automatic product work or release gates. All nine existing Wonffice automation instructions carry this policy while retaining complete historical prompts and exact cadence/target/status/notification. Latest direct author-continuation requests remain in effect. No model/effort/supervisor change is part of this rollout.
+
+Current capacity decision: Editor, Workspace, Agent and Integration already cover the active #495/#497/#498 functionality. Retain these four Executes while collecting actual overlap, dependency wait, shared-runtime wait, defects and acceptance evidence. No measured speedup or new role need is claimed. Repository policy synchronization is Integration's exact two-file #499 scope at its next safe checkpoint; Wiki/prompt publication is not a claim that this local integration has already passed.
 
 ## Issues: current work and accountable evidence
 

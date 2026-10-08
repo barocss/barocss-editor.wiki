@@ -1,3 +1,5 @@
+> Latest global human directive — 2026-10-08 / [#499](https://github.com/barocss/barocss-editor/issues/499): Apply responsibility owners to ALL Wonffice work. Planner may reduce, merge, split or reassign Execute roles when actual evidence warrants it. Current roles are the starting allocation, not a fixed quota. This supersedes earlier fixed-role/single-Execute/Planner-each-slice restrictions. Original product acceptance and release boundaries remain.
+
 # Product delivery map — people and Agents doing company work
 
 Planner owns this map. Updated2026-10-08 under the direct human instruction to keep creating necessary Issues/Wiki contracts and to create actual implementation Executes where responsibility is missing. Current task claims/results remain in Issues. This is neither a release commitment nor permission to discard original acceptance.
