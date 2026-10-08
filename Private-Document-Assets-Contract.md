@@ -16,10 +16,10 @@ This contract adds immutable bytes to an existing document. It does not change n
 
 One `document_assets` row contains `(tenant_id,id,document_id,identity_id,attempt_key,kind,media_type,byte_count,sha256,object_key,status,created_at,updated_at)`. `status` is `pending`, `failed`, or `ready`. The row has a composite FK to `documents`, a unique `(tenant_id,identity_id,attempt_key)`, a server-generated UUID and key, and private tenant RLS. `ready` is never inferred from a successful PUT alone.
 
-1. Check verified current membership, writer role, and existing document in one tenant transaction. Insert the immutable pending attempt, or read the matching prior attempt. Commit before external I/O.
+1. Apply the existing `DocumentStore.open` authority, including Note native2 policy. Check verified current membership, writer role, and existing document in one tenant transaction. Insert the immutable pending attempt, or read the matching prior attempt. Commit before external I/O.
 2. Read the exact private key. If absent, conditionally write the original bytes. Read it back and compare byte length and SHA256. A conflicting stored object remains evidence and never becomes ready.
-3. In a new transaction, check current membership, writer role, document, and the fixed row again. Commit `ready` only after the object comparison. Return the stored receipt. A response loss is recovered by the same attempt. `failed` records a known I/O or verification failure; uncertain outcomes may remain `pending`.
-4. A ready read checks current membership and exact document binding, then reads and verifies the object again. Missing or corrupt bytes return unavailable, never success.
+3. Apply `DocumentStore.open` again. In a new transaction, check current membership, writer role, document, and the fixed row again. Commit `ready` only after the object comparison. Return the stored receipt. A response loss is recovered by the same attempt. `failed` records a known I/O or verification failure; uncertain outcomes may remain `pending`.
+4. A ready read applies `DocumentStore.open`, checks current membership and exact document binding, then reads and verifies the object again. Missing or corrupt bytes return unavailable, never success.
 
 Database and object storage do not share a transaction. Failed or abandoned rows and objects remain for deliberate reconciliation. There is no automatic delete or retention job. No public bucket, direct browser URL, or durable download token is used.
 
