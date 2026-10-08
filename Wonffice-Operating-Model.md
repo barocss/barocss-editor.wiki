@@ -25,7 +25,7 @@ Role activation, current task/liveness and exact base are read from #496 and eac
 
 ## Execution role display names
 
-The latest human naming rule uses `Execute XXX` for every implementation/verification execution chat and its existing continuation automation. Current names: `Execute Editor`, `Execute Workspace`, `Execute Agent`, `Execute Integration`. The three existing execution continuation automations now use the same names. Current IDs/history/candidates/cadence/targets/status are preserved. A future split uses a clear functional suffix; a merge names its new responsibility and links preserved predecessors. Do not create duplicate chats or schedules to rename them. Planner and paused Research are coordination/intake identities.
+The latest human naming rule uses `Execute XXX` for every implementation/verification execution chat and its existing continuation automation. Current names: `Execute Editor`, `Execute Workspace`, `Execute Agent`, `Execute Integration`, `Execute Storage`, `Execute Verification`. The three existing execution continuation automations now use the same names. Current IDs/history/candidates/cadence/targets/status are preserved. A future split uses a clear functional suffix; a merge names its new responsibility and links preserved predecessors. Do not create duplicate chats or schedules to rename them. Planner and paused Research are coordination/intake identities.
 
 ## Global default and adaptive role transitions
 
