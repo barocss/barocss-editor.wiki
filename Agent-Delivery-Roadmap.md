@@ -337,6 +337,16 @@ Frozen `508-native2-agent-runtime-preparation-v1/PREPARATION-RESULT.json` SHA-25
 
 정확한 protected fixture JSON fields, private socket/role/policy 조건, token 비공개 보존과 명령은 frozen `ROOT-INPUTS.md`에 있다. 준비된 실행 명령은 actual Node22 아래 NATIVE2_AGENT_FIXTURE=보호된 absolute JSON, NATIVE2_AGENT_EVIDENCE=새 absolute directory와 `node apps/office-api/test/native2-agent-proposal.integration.mjs`다. Root만 실행하고 caller body/fixture JSON을 제품 권한으로 쓰지 않는다. 현재 **source preparation ready / runtime fixture·actual campaign incomplete**다. 새 대기 이슈나 controller/helper/config 수정은 만들지 않았다. #508을 닫거나 #512 UI·#497 DOM·whole493/495/Goal/출시를 완료하지 않는다.
 
+### 현재 수정본: authoritative snapshot JOIN과 두 실제 계정 단계
+
+독립 정적 검토에서 edd의 SQL이 snapshot 열을 documents에서 읽는 오류를 찾았다. 해당 SQL은 실행되지 않았으므로 runtime RED나 제품 실패가 아니다. 수정 전 계획은 SUCCESSOR-BEFORE-REPAIR.json으로 남겼고, 원래 edd·첫 로그·receipt·patch를 보존했다. 기존 snapshot 원문을 tenant_id/document_id로 documents→document_snapshots JOIN해 정확히 하나의 현재 head와 workspace/product/mode/page/fileFormat/version/revision/전체 raw/hash를 독립 대조하도록 수정했다. 제품·schema 파일은 바꾸지 않았다.
+
+현재 후보는 `bf7b100daedd4cccdf4a87b1781c4bc6008b9049`/tree `e118415eb619e48d8ae8011850987d5f16bc92e4`, parent edd다. 같은 ONE driver lease/clean/easylogic다. source SHA-256 `e00616fc80d058bcd72b8aeddaf26015d2fa387f37962ada111261c26dd52e84`; syntax/lint0/compiled missing-fixture negative guard 확인 및 **새 exact preflight61385 exit0**다. lint2692/기존533·7381/new0/source45known3/모든 test budgets 그대로다. 실제 producer 소스는5be 그대로라 completed API·Service build0을 재사용한다. SQL이나 계정 단계의 실제 PG 실행을 통과했다고 표시하지 않는다.
+
+Root가 확인한 실제 IdP 계정은 Alpha와 Beta 두 개다. 새 계약은 Alpha editor와 Beta viewer의 실제 토큰만 읽고 각각 서명/issuer/subject를 확인한다. Beta가 대상+외부 tenant의 viewer인 현재 상태를 실제 MembershipStore 및 모든 active membership rows로 먼저 확인한다. viewer403/no inference/all tables 무효과 검사 뒤, 별도 기록한 private retained-owner revoke로 Beta를 대상 tenant에서 철회한다. 새 baseline 이후 Beta가 **외부 tenant에만 현재 viewer이고 대상에는 없음**을 다시 확인한 뒤 같은 Beta token/subject로 대상403/no inference/all tables 무효과를 검사한다. 마지막에 대상 viewer를 복원하고 현재 두 scope를 재확인한다. 준비용 revoke/grant/event는 각 무효과 baseline 앞에 분리한다. 같은 current viewer403을 두 번 호출해 foreign 성공으로 이름만 바꾸지 않는다. 세 번째 실제 사용자/token/login/IdP 생성은 없다. 등록용 retained owner는 SETUP ONLY이며 실제 로그인 계정으로 주장하지 않는다.
+
+현재 protected input은 `SUCCESSOR-ROOT-INPUTS.md`다. viewer:{issuer,subject,role:viewer}와 별도 foreignTenantId를 포함한다. Frozen SUCCESSOR-RESULT SHA-256 `aaabbf76a9812d5e660a6100f81f51e6b5c2507abb4c97c348fa39eda0d5d989`, corrected full5be→ONE-file patch SHA-256 `f37892ab6d724e9240d9ae9ac139ccfbbe06c4271c3d85720df6880d09467810`. Root에는 수정 full patch 하나만 인계했다. 원래full+수정full을 중복 적용하지 않는다. Root의 새 `native2-agent-proposal.fixture.mjs`는 Integration 단독 준비 범위이며 Agent는 수정하지 않는다. Runtime DB/API/OIDC/model/browser 시작0·inference0, original6 OPEN이다. 앞 edd 설명의 세 token/actor 입력 가정은 이 두 계정 단계 계약으로 대체한다.
+
 ## 후속 사용자 결과 — 기존 #512 검토 전용 Project 화면
 
 Workspace가 중복 확인 후 [#512](https://github.com/barocss/barocss-editor/issues/512)를 사전 등록했다. 기존 #508은 exact native2 문단 제안 생산 경로이고, #512는 그 canonical 결과를 Project 작업 패널에서 읽는 별도 소비 경로다. Agent가 같은 UI 이슈를 만들거나 Workspace 파일을 수정하지 않는다. #512 등록 시 UI product edit는 아직 시작하지 않았다. #508 원래6 인수와 #512 원래6 인수는 서로 대체하지 않는다. #512 완료를 #508의 추가 완료 조건으로 만들지 않는다.
