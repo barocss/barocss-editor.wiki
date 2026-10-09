@@ -365,9 +365,11 @@ Workspace가 중복 확인 후 [#512](https://github.com/barocss/barocss-editor/
 | 사용자에게 필요한 결과 | 실제 확인 | 담당 연결 |
 |---|---|---|
 | A만 새 스키마를 쓰고 B는 기존 스키마 유지 | 실제 사용자 OIDC, 같은 API/PG, Note 재열기와 전체 native·핀·정의·renderer | Workspace/Editor 구현, Integration 실행; Agent는 실제 도구 결과 제공 |
-| 저장·복사·재시작·백업 복원에서도 핀 유지 | ordinary save/import/copy/restore의 exact 원문·새 identity·전체 bundle, older reader 명시적 거부 | 기존 native/저장 owner, Integration 운영 검사 |
+| 저장·복사·재시작·백업 복원에서도 핀 유지 | ordinary save/import/copy/restore의 exact 원문·새 identity·전체 bundle, older reader 명시적 거부 | 명시적 current Office native2 copy transport는 기존 [#513](https://github.com/barocss/barocss-editor/issues/513)의 Workspace2개 새 파일. native 설치/UI는 Editor, proxy/actual OIDC·PG·browser는 Integration. 일반 저장·백업·설치 전체는 별도 기존 owner/기준 유지 |
 | 기다리는 요청 중 권한 철회도 현재 권한으로 처리 | role/account retirement, held operation, late response와 영수증 무효과 | 현재 authority owner, Integration; Agent는 같은 session refusal 확인 |
 | 운영자가 독립 서버를 실행·종료·복구 | build/start/readiness/shutdown, 보호된 설정, durable PG restart, backup/restore 문서와 실제 실행 | Integration의 공통 설정·운영, Agent의 MCP host 문서 |
+
+Workspace가 사전 등록한 #513은 source-preparation 상태이며 frozen5078afadb02 base에서 새 native2-authenticated-copy.ts/.test.ts만 맡는다. 원래7 기준은 정확한 전체 A/B copy·새 ID/page/documentKey·supported self-reference remap·pin/definition 보존, lostACK/명시적 같은 key retry/GET-only historical receipt·현재 권한/late refusal 및 실제 통합 인수를 요구한다. source나 serialized receipt만으로 native/writer 권한을 만들지 않는다. #508의 모델 입력·영수증 검사와 다른 결과이며 Agent가 같은 이슈를 만들지 않는다. #513 등록/기존116 baseline은 구현·실제 copy/저장·whole495 인수가 아니다. #508 실제 모델 검사의 새 선행으로도 두지 않는다.
 
 이 단계는 #495의 8개 원래 기준에 결과를 연결한다. 전부 충족하기 전에는 #495, Goal13 또는 alpha를 완료로 바꾸지 않는다. 배포·설치·외부 발표는 별도의 출시 권한을 따른다.
 
