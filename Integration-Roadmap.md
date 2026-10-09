@@ -67,6 +67,14 @@ A separately forked actual compiled SchemaServer shares the private app role and
 
 The current setup/restart probe70734 passed exact source/registry/application-table audits, new API PID with the same DB generation, and current API/Schema child exit0/null/notforced plus PID absence. Earlier framing/import/cell/socket failures and reviewer-discovered cleanup evidence gaps remain preserved. The cleanup fix clears stale exit records and validates the current child even when already exited. This is actual fixture/process proof, not authenticated product read, manual hold, model, DOM/history/input or whole alpha acceptance. Verification authors only its reserved genuine authspec; Integration remains the sole runtime producer. Artifacts: `/Users/user/.codex/visualizations/2026/10/10/497-genuine-read-fixture-v1`.
 
+## First genuine read campaign — 2026-10-10
+
+Verification's sole authspec is fixed at `c408dfe8ca4176cee31f741a000d58c7ca749a9d` / tree `abedda17e0428dbea23ad1eed061c88938b994c8`, directly after f564. Its final unchanged-budget preflight86741 exited0. Integration independently verified the immutable owner source/evidence, consumed this one-file delta once, and ran the real OIDC/API/SchemaServer/private PostgreSQL/Office desktop campaign with one worker and no retry.
+
+The first campaign51088 FAILED before full A1 acceptance: the source native selection was already collapsed in the pre-read baseline, although the screenshot visibly shows one selected DOM character. The preservation comparisons at the actual held barrier used this invalid positive-range baseline and cannot prove range preservation. The sole Verification authspec owner must diagnose native-versus-DOM selection timing and read-button focus, retain the affirmative native SID/range and DOM oracle, and supply a minimal gated successor. No competing producer, lowered assertion or duplicate Issue is needed. Visible A after failure is cleanup release timing, not proof that staging occurred before the barrier.
+
+Actual current API and Schema child code0/signalnull/notforced, PID absence and private PostgreSQL shutdown are verified. The scenario remains failed. Full A1/A2/B, nested input, fixed request/later draft, current authority/retirement, original five criteria and serial develop integration remain incomplete. Artifacts: `/Users/user/.codex/visualizations/2026/10/10/497-genuine-read-fixture-v1/actual-auth-v1-7vmv2nvj`; selected eight-file manifest SHA `1aa3fb9f81784325a51bbcf0598c751bfe17d46a8f0c0f0479dbaeaca3427f31`. Preserve this first failure; use a fresh A1 fixture for the next exact-source run. This is not release acceptance.
+
 ## Integration order and verification
 
 1. Preserve immutable author candidates, first failures and exact file ownership. Readiness must cite an actual accepted result, not an open Issue or a future README.
