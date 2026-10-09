@@ -107,6 +107,12 @@
 5. **통합 검사:** 필요한 기존 domain/client/native/preview 검사와 필수 preflight를 실행한다. Integration이 실제 OIDC/API/전용PG 전체 auth를 순차 실행한다. 정확한 소스·terminal·실제 화면·정리를 기록한다.
 6. **완료와 다음:** 원래 6개 기준을 충족한 뒤 #428을 완료 처리한다. 즉시 다음 기존 이슈 #431을 확인하고 시작한다. 현재 actual restore/confirmation 검사는 아직 실행 전이다.
 
+현재 후보 e0d5f75a/tree9981e67은 accepted #502 이후 clean develop58ba를 기준으로 기존 검사 파일 2개만 바꿨다. preview6와 confirmation/domain/client/intent14가 통과했다. 고정 후보의 필수 preflight를 실행 중이며 실제 auth/restore는 아직 실행 전이다. 기존 original preview5 PASS/1 FAIL 기록은 보존했다.
+
+실제 경로는 현재 확인된 v1 원본의 서버 재시작·재열기 직후부터 검사한다. 한 순차 실행에서 auth5191과 같은 소스의 local5186을 사용한다. 로컬 UI에서 Word 원본 가져오기 → 실제 전체 백업 다운로드 → 새 ID 복원 → 로컬 화면 미확인 → 복원 후 실제 백업 다운로드를 수행한다. 이 마지막 백업에서 native 파일 bytes를 그대로 추출해 인증 화면의 명시적 서버 사본 만들기에 전달한다. 두 주소 사이의 bytes 전달은 controlled 검사 설정이다. 로컬 제품에 개별 native JSON 내보내기 UI가 있다는 주장은 하지 않는다.
+
+현재 server/store 관련 변경을 확인했다. 기존 confirmation store/migration/route/fixture는 유지되지만 document/membership 의존성이 바뀌었다. 기존 service7/API3 단위 검사와 실제 privatePG integrity7의 현재 실행도 준비한다. 공유 runtime과 compile·PG·브라우저 실행은 Integration이 맡는다.
+
 소유한 검사 파일은 기존 `apps/office/tests/criterion-confirmation-auth.spec.ts`, `apps/word/test/paragraph-proposal.test.ts`다. 제품 source 변경이 필요한지는 실패 근거로 판단한다. prepared plan이나 과거 실행 결과를 현재 실제 통과로 표시하지 않는다.
 
 ### 단계 4 — #431 실제 검사를 실행한 기록과 과거 판정
