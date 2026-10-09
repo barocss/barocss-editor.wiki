@@ -23,7 +23,8 @@
 | 완료 | [#449 실제 Word 결과 검증](https://github.com/barocss/barocss-editor/issues/449) | local develop a76f571d/tree ed056479의 원래 7개 기준을 Execute Verification이 대조하고 CLOSED로 재조회했다. 실제 v16/v9 증거, controlled17, mixed client 수정, button7/3 Chromium과 최종35-path gate/통합 회귀를 수락했다. final-tree genuine/mixed UI 재실행으로 표시하지 않는다. |
 | 완료 | [#423 native requirement–decision pair](https://github.com/barocss/barocss-editor/issues/423) | clean develop d33f06c5/tree33b1의 원래 7개 기준을 수락하고 CLOSED 재조회했다. 실제 auth1/local3, focused107, runtime 진단1, 필수 preflight0와 정확한 소스·compiled·증거 해시를 확인했다. 최초 실패와 한 파일 기대값 수정은 별도 이력으로 보존했다. |
 | 완료 | [#428 정확한 criterion 확인](https://github.com/barocss/barocss-editor/issues/428) | clean develop74ddee/tree970deb에서 원래6을 수락하고 CLOSED 재조회했다. 실제 auth1과 UI 백업·새 ID 복원·확인 기록 무상속, 현재 PG7·최종 preflight0·통합19+PG7을 확인했다. 원래 실패와 증거 범위를 유지했다. |
-| 현재 | [#431 실제 등록 검증 실행](https://github.com/barocss/barocss-editor/issues/431) | #449/#423/#428 완료 후 시작했다. 기존 실제 버튼 검증을 현재 source에 대조하고, trusted executed original에서 실제 backup/new-ID restore 후 confirmation/execution/private UI 무상속을 검사한다. |
+| 완료 | [#431 실제 등록 검증 실행](https://github.com/barocss/barocss-editor/issues/431) | clean develop4a737c63/treebb6eb0에서 원래6을 수락하고 CLOSED로 재조회했다. 현재 실제 auth1/backend11/등록PG7와 모든 출력6의 독립 수치·해시, 실제 새 ID 복원 후 확인·실행·private UI 무상속, 최종 preflight0을 확인했다. |
+| 현재 | [#497 Note 읽기·임시 표시](https://github.com/barocss/barocss-editor/issues/497) | #493/#290 Note 로드맵의 원래5 수락 대조를 시작한다. ready87f35640은 아직 공유develop에 통합되지 않았다. 기존 Office 브라우저 두 파일은 controlled 응답이다. 실제 OIDC/API/PG와 mounted 원본·model/history/input 보존 증거를 따로 확보한다. |
 | 이후 | [#493 Note 업무 흐름](https://github.com/barocss/barocss-editor/issues/493), [#290 연결 업무](https://github.com/barocss/barocss-editor/issues/290) | 현재 구현 상태를 확인하고 실제 업무 결과 검증을 맡은 기존 이슈를 우선한다. 빠진 최소 범위에만 새 이슈를 만든다. |
 
 다음 후보는 실행 시작 때 다시 확인한다. 다른 담당자가 이미 처리한 결과와 새 사용자 지시를 반영한다. 보류된 Yorkie와 #434, 별도 출시 인수 기준은 현재 후보로 추가하지 않는다.
@@ -117,33 +118,37 @@
 
 보존한 실패: original preview5 PASS/1 FAIL; PG58560의 옛0013/0014 catalog 준비 실패; actualauth7677의 native App 전 menu 요구 entry 실패. Root는 catalog 한 줄만0015/0016까지 보정했다. auth helper93ca는 기존 보이는 초기 가져오기 컨트롤 확인2줄만 추가했다. fixture·checksum/idempotency·원래 native/기록/권한 oracle·timeout은 유지했다. 초기/중단/과거 gate와 현재 final gate를 구분한다.
 
-### 단계 4 — #431 실제 검사를 실행한 기록과 과거 판정
+### 단계 4 — #431 실제 검사를 실행한 기록과 과거 판정: 완료
 
-사용자는 등록된 fictional button 조건의 not run/running/passed/failed/unsupported/error/historical 상태를 구분한다. 실제 terminal 검사만 판정을 만들 수 있어야 한다.
+정확한 clean local develop `4a737c633507b2eaf64fd1758d22ad0faea867db` / tree `bb6eb0da0069717c8678bcf454d32bde04d593b8`에서 원래6을 수락했다. 2026-10-09T13:53:55Z에 CLOSED로 재조회했다. accepted74ddee 이후 변경은 기존 auth spec 한 파일뿐이다.
 
-- 결과물: 실제 browser specimen 실행 출력, 독립 수치 판정, 확인한 조건·참조·confirmation·specimen·evaluator의 정확한 연결과 서버 영수증.
-- 결과 검사: 지원되는 실제 색을 읽어 기준을 독립 계산한다. 의도한 실패 specimen은 failed, 미지원 specimen은 unsupported가 된다. 통과를 위해 기준이나 assertion을 낮추지 않는다.
-- 신뢰 경계: client success/actor/time/output, ordinary save, imported/copied/restored fields로 신뢰된 execution record를 만들 수 없다. requester와 executor를 구분한다.
-- 과거·회복: criterion/reference/confirmation/specimen 변경, 응답 손실, 동시 duplicate, key conflict의 결과를 명시한다. 새 버전에 과거 passed를 상속하지 않는다.
-- 권한·저장: current writer/viewer/revoked/cross-tenant request/private lookup, 실제 API/PG 및 같은 DB 재시작에서 정확한 output bytes/digests를 확인한다.
-- 종료: #423/#428/#420 영향 검사, native editing/history/save/reopen 및 preflight를 정확한 candidate/통합 source에서 확인하고 원래 6개 기준을 마친다.
+#### 실제 사용자 경로와 결과물
 
-#### #431 현재 검사와 구현 순서
+1. 실제 로그인한 Word에서 full rich native requirement v2를 명시적으로 작성하고 확인한다. proposal·confirmation·execution은 별개의 사실이다.
+2. 등록된 실제 Chromium이 dark·low·transparent 표본을 실행한다. requester와 executor를 구분한다. unavailable executor는 durable error가 된다.
+3. 두 실제 passed 출력을 가진 원본을 native 파일로 내보낸다. 로컬 UI import → 실제 백업 download → 새 ID restore → mounted local Word에서 미확인 상태를 확인한다.
+4. 실제 두 번째 백업에서 native bytes를 그대로 꺼내 다른 origin으로 controlled 전달한다. 명시적으로 새 서버 사본을 저장·다시 연다. 새 문서의 confirmation/run 목록은 비고 UI는 미확인·미실행, 실행 버튼은 비활성이다. 원본 runID를 새 문서로 조회하면404이며 private 원본 출력이 나오지 않는다.
+5. 원본의 full native·pins·confirmation·immutable output bytes는 그대로다. 실패·unsupported·error·historical 기록, 같은 DB API/PG 재시작, lost ACK·fixed retry·중복·key conflict와 현재 역할·회수·cross-tenant 거부를 검사했다.
 
-1. **원래6과 현재 source:** #449/#423/#428 완료를 확인했다. 기존 #431 구현과3378-source/136-artifact/실제6-output의 과거 증거를 현재 통합 소스74ddee에 대조한다. 과거 실행을 현재 실행으로 바꾸지 않는다.
-2. **현재 UI helper:** 기존 `criterion-verification-auth.spec.ts`만 소유한다. #428에서 실제로 통과한 초기 가져오기 컨트롤·문서 메뉴·business panel·marks 생략 계약을 재사용한다. 독립 full native/history/상태/context/output/권한 기준과 기존 fixture를 유지한다.
-3. **실제 검사 결과:** 실제 등록 evaluator/browser의 지원 색을 읽고 기준을 독립 계산한다. 원래 passed/failed/unsupported/error/history와 저장·재시작·응답 손실·중복·권한 기준을 모두 검사한다.
-4. **실제 새 ID 복원:** 확인된 requirement v2와 실제 실행 기록이 있는 정확한 원본에서 #428의 실제 UI import/backup/newIDrestore 경로를 수행한다. 새 문서의 confirmation/execution/private output 목록과 화면은 상속된 확인/통과를 표시하면 안 된다. native/pins/ID/remap·원본 immutable receipt/output은 그대로여야 한다.
-5. **정확한 소스 수락:** 필요한 기존 focused 검사와 unchanged Node/pnpm preflight, Integration의 순차 actual OIDC/API/PG/등록browser 검사를 수행한다. source/specimen/output/screenshots/terminal/cleanup을 기록하고 원래6을 대조한다.
-6. **다음 이슈:** #431 완료 즉시 기존 #493/#290과 현재 Note/schema 선행 조건을 확인한다. 필요한 검증을 이미 소유한 이슈를 진행한다. 소유 이슈가 없는 최소 빠진 결과만 새 이슈로 등록하고 Planner에게 번호·목적·링크만 알린다.
+| 원래 기준 | 현재 실제 수락과 검사 |
+| --- | --- |
+| AC1 상태·문맥 | 실제 notrun/running/passed/failed/unsupported/error/historical UI와 정확한 연결. 읽기만으로 실행 POST가 발생하지 않는다. |
+| AC2 수치·원본 보존 | 출력6을 독립 대조했다. dark passed21/21, low failed1.2632533688247016, transparent unsupported, executor error, 다른 실제 requester passed21이다. fictional4.5 조건을 그대로 유지했다. |
+| AC3 신뢰·복원 | 실제 OIDC/API/privatePG/sameDB restart, forged fields 거부와 위 actual backup/newIDrestore 경로를 통과했다. 새 ID가 확인·실행·private output을 상속하지 않았다. |
+| AC4 과거·회복 | source/reference/confirmation/specimen 변경·모호함·historical, completed lostACK/frozenbody/reopen/concurrentduplicate/key reuse를 원래대로 검사했다. in-flight crash와 pool fairness를 추론하지 않는다. |
+| AC5 현재 권한 | 실제 별도 browser/requester, writer/viewer/revoked/cross-tenant private context/list/detail/POST·roleABA를 검사했다. 회사 승인이나 독립 인간 승인이 아니다. |
+| AC6 정확한 통합 | full preflight99336 EXIT0, current backend11/96105 EXIT0, 실제 compiled등록PG7/69425 EXIT0·browser3회, 전체 genuineauth1/93492 EXIT0. 기존 focused17/accepted423·428 native/history/preview/confirmation은 정확히 같은 product source의 영향 대조로 재사용했다. counts를 전체 matrix로 더하지 않는다. |
 
-현재 후보430ce42e/tree24f236b는 accepted74ddee를 기준으로 기존 auth spec 한 파일만 바꿨다. #428의 실제로 검증한 helper 본문이 그대로 같음을 독립 대조했다. 기존 domain/client/panel13과 current client4가 통과했다. 초기 잘못 지정한 jsdom의 파일 URL 준비 실패4는 남겼고, 소스 변경 없이 Node 환경에서4개가 통과했다. 고정된 전체 Node22.22.0/pnpm8.15.0 preflight38918 EXIT0/budget 유지까지 확인해 Integration에 전달했다.
+#### 증거와 보존한 실패·수정
 
-추가된 실제 경로는 확인된 requirementv2와 실제 통과한 immutable 출력2개가 있는 원본에서 시작한다. UI 가져오기·실제 백업·새 ID 복원·로컬 화면·두 번째 실제 백업과 unchanged native bytes의 controlled 전달 후 명시적 서버 사본을 저장·재연다. 새 confirmation/run 목록은 비고 화면은 미확인/미실행이며 실행 버튼은 비활성이어야 한다. 원본 runID를 새 문서로 조회하면404이고 원본 출력은 노출되면 안 된다. 원본 rich native·pins·확인·실제 출력 bytes/digests는 그대로여야 한다.
+- auth1: 본문43.8초/전체49.1초, expected1·unexpected/skipped/flaky0, cleanup7 모두 true, supervisor 종료 확인.
+- 모든6 raw output·request·snapshot·specimen digest와 context/run/confirmation/evaluator/requester를 독립 검사했다. 실제 백업2의 digest와 원본 실행2의 연결도 같았다.
+- BEFORE source1/Apps compiledJS45/package output4가 AFTER와 같았다. AFTER의 tracked Git/worktree3637 blob 모두 정확히 같았다. 전체 tracked source의 pre-run map이나 전체 package dependency closure를 기록했다고 주장하지 않는다.
+- selected15 artifact 모두 hash가 같았다. `431-current-shared-verification-v1/INTEGRATED-RESULT.json` SHA256 `d1dbf503c43aa2c9b686d9a77417e36ded90e6c968f3a1bfb7deb626e27702b4`; manifest SHA256 `bdf0516cb0a5be47173262e523c8845653e99abc59a0f0b8357b01dc968757ed`.
+- 초기 잘못 지정한 jsdom에서 Node 파일 fixture URL 준비 실패4를 보존했다. source 수정 없이 올바른 Node 환경에서4개가 통과했다. 두 번째 lostACK 출력의 완전한 검사 누락을 찾아 기존 `assertOutput`과 passed/ratio21 두 줄을 추가했다. 기존430 후보/fullgate38918을 보존하고 최종4a source/fullgate99336을 수락했다. fixture·조건·timeout·예산을 낮추지 않았다.
+- 사용자 화면과 DOM 검사는 실제 실행이다. downloaded backup native bytes의 두 origin 간 전달은 controlled 설정이다. 물리 OS IME·회사 조건의 진실·model·독립 인간 승인·전체 Goal/alpha/출시·push/PR/deploy는 수락하지 않았다.
 
-추가 소스 점검에서 두 번째 lost-ACK 실행의 retry/list/UI 검사는 있었지만, 기존 완전한 output 검사와 수치21 대조는 첫 번째 출력에만 적용된 것을 확인했다. 후속 후보 `4a737c633507b2eaf64fd1758d22ad0faea867db` / tree `bb6eb0da0069717c8678bcf454d32bde04d593b8`는 같은 auth spec에 두 줄을 추가했다. 두 번째 receipt도 `passed`와 기존 `assertOutput`의 해시·context·confirmation·execution·requester·snapshot·specimen·evaluator·browser 및 ratio21 검사를 통과해야 복원 단계로 넘어간다. 이전430 후보와 검사를 보존한다. 후속 전체 Node22.22.0/pnpm8.15.0 preflight99336은 EXIT0으로 끝났다. 예산은 그대로이며 source는 검사 전후 같고 worktree가 깨끗함을 독립 확인했다. 같은 product/domain/client/panel source의 기존17 통과는 영향 대조로 재사용하며 새 auth 실제 실행으로 바꾸지 않는다. 최종 단일 파일 hash와 gate 로그는 `431-current-acceptance-reconciliation-v1/successor-bindings.json`에 묶고 Integration에 전달했다. Integration의 실제 실행은 아직 시작하지 않아 실행 중 소스를 바꾸지 않았다.
-
-현재 #431 실제 실행·복원 검사는 아직 실행 전이다. 등록 evaluator와 store를 다시 구현할 근거는 확인하지 못했다. 공유 executor/API/전용PG/browser/compile·develop은 Integration이 맡는다.
+다음 기존 이슈로 #497 읽기·임시 표시의 원래5 수락 대조를 시작한다.
 
 ### 단계 5 — 완성된 Note 업무 흐름의 다음 검증
 
@@ -154,6 +159,14 @@
 3. 준비된 Note 전체 흐름에서 무엇이 아직 검증되지 않았는지 실제 source와 실행으로 좁힌다. 사람이 확인한 조건의 지원 범위, 적용 결과의 정확한 native identity/version, 신뢰된 저장과 다시 열기를 확인한다.
 4. 기존 이슈가 해당 검증을 소유하면 그 이슈를 진행한다. 소유한 이슈가 없으면 최소 빠진 결과 하나를 위한 child issue를 만든다. 존재하지 않는 회사 조건을 만들어 passed로 처리하지 않는다.
 5. 흐름 실패를 재현하고 고친 뒤 같은 조건으로 실행한다. 원본·제안·수락·적용·저장·검증의 차이와 실패 원인·복구 행동이 사용자에게 드러나야 한다.
+
+#### 현재 #497 수락 대조
+
+- Editor·Workspace가 ready source `87f356401b58580a2ac382a9eeccaf49390fa2e9` / tree `a8b9f1a7322aaa3cfccab48d7460bc8efb3836ed`를 확인했다. controlled97와 full preflight0은 source 준비 증거다. 현재 공유develop4a의 ancestor는 아니며 통합·실제 실행을 완료로 표시하지 않는다.
+- 기존 `native2-authenticated-read.spec.ts`와 `native2-note-host.integration.spec.ts`는 OIDC/token/API를 route fulfill한다. 실제 mounted model/history/input 검사는 useful controlled UI 증거지만 genuine OIDC/API/PG를 대신하지 않는다.
+- Verification은 원래5 수락표와 증거 대조를 맡는다. Editor native/UI, Workspace transport/current authority, Integration serial source/config/compiled/sharedruntime 소유권을 유지한다. 필요한 새 genuine test 한 파일의 충돌 여부와 실제 corpus/policy/control seam을 Integration과 확인한 후 작성한다.
+- 검사 결과물은 지원 A1/A2/B의 whole raw/native/materialized model·ordered pins/full schema definition, 원본 SID/range/history/focus/scroll·마지막 root/nested 입력·고정 요청/나중 draft를 포함한다. terminal expiry/logout/replacement/ABA/late result는 source 보존과 명시적 refusal을 보여야 한다. read-stage는 저장·채택·모델 실행을 시작하면 안 된다.
+- 현재 source 후보·controlled 증거와 미실행 genuine 범위를 원래 이슈에 유지한다. #503/#504/#506/#507의 mutation/adoption/recovery나 #508 proposal을 #497 완료로 묶지 않는다.
 
 #### Note 선행 관계 — 2026-10-09 현재 조회
 
