@@ -215,6 +215,12 @@ Wrapper factory 공개 이름은 새 `apps/office-api/src/native2-agent-proposal
 
 **위치의 권한과 일관성:** wrapper는 전달받은 index로 samecapture를 실행해 전체 witness/raw/target와 일관성을 검사한다. 동일 paragraphJSON이 반복되고 index·path·hash를 모두 일관되게 바꾼 경우, 모델13필드만으로 원래 selector를 판정할 수 없다. canonical Workspace가 저장된 원래 selector를 현재 locked source에 바인딩하고 결과 envelope를 고정한다. wrapper의 incoherent-sidecar 거부를 arbitrary coherent selector 변조 방지나 현재 권한 증거로 확대하지 않는다.
 
+### Root의 실제 연결 준비 범위
+
+[Root source lease](https://github.com/barocss/barocss-editor/issues/508#issuecomment-6081702805)가 등록됐다. 별도 `codex/508-policy-bootstrap`, base74ddee637f/tree970deb228b에서 기존 Schema Server policy parser를 공통 `apps/office-service/src/document-schema-policy.ts`와 해당 test로 추출한다. service package의 좁은 Node export, 기존 Schema Server config/server test, API config와 새 project-note-schema-policy test는 Root 단독 범위다. operator 설정은 `OFFICE_API_NOTE_DOCUMENT_POLICY_FILE`; 별도 `readProjectNoteSchemaPolicy(env)`이며 absent→[]와 기존 ServerConfig shape를 유지한다.
+
+Node facade는 기존 `packages/office-note-file/src/index.ts`, root `types.d.ts`, 새 `test/native2-paragraph-review.node.test.mjs`다. 필요한 build/export 변경은 실제 결손이 확인될 때만 Root가 한다. Editor pure helper가 준비된 상태지만 facade build/import/graph 검사와 Workspace service named re-export는 아직 인수되지 않았다. 같은 configured ProjectStore/Execution thirdarg 및 trusted legacy/native2 wrapper의 API main 연결은 Root가 coherent immutable 후보를 받아 진행한다. 이 lease는 모델/API/PG/browser 시작이나 whole508 통과를 뜻하지 않는다.
+
 ### 다음 wrapper 검사 계획 — 실제 공통 bytes가 준비되면 실행
 
 현재 local develop은 `74ddee637f4213636f4f36fee6cb71674cc021a8`, tree `970deb228bedaf820919b783482edc01cd45c948`다. Git diff로 e0 이후 변경이 #428 검사 두 파일뿐임을 확인했다. #508 소스가 통합됐다는 뜻은 아니다. Agent 후보 dc7a37be와 고정 e0 base는 유지한다. Editor4/Workspace10 파일 준비는 진행 중이다. 최종 helper·Node facade·service re-export가 준비되면 Agent의 새 wrapper/test/API README를 연결한다.
