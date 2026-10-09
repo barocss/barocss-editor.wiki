@@ -103,7 +103,26 @@ Node22.22/pnpm8.15 final unchanged-budget preflight50895 exit0. serial develop �
 
 Workspace가 기존 canonical 실행 경로를 확인했고 Agent가 accepted58ba404f 소스로 대조했다. `apps/office-api/src/project-routes.ts`의 인증된 GET/POST `/v1/tenants/:tenantId/projects/:projectId/works/:workId/execution`와 accept/ack/reject를 재사용한다. `main.ts`가 ProjectExecutionStore와 기존 local-agent를 연결한다. `apps/office-service/src/project-execution.ts`는 현재 actor/authorityEpoch, 원본·project context, 고정 pin/revision/hash, durable phase와 stale 재검사를 맡는다. 지금의 binding은 `note.paragraph.replace/v1` / `barocss-note@1`이다.
 
-Workspace는 canonical route/service/storage 책임을 유지한다. #507 safe checkpoint 뒤 정확한 후속 파일 amendment를 기록한다. Agent는 독립 모델 adapter, Editor는 지원 native2 paragraph/witness와 원문·전체 schema 보존 admission을 맡는다. native2 review-only input/result에 명시적 version을 정하고, 기존 native-v1 accept/ack가 새 native2 적용 권한으로 사용되지 않도록 경계를 확정한다. 별도 store나 JSON approval/caller actor grant를 만들지 않는다. 준비안: native2 원문에 전체 schemaBundle이 이미 들어 있으므로, 정확한 raw와 독립된 bundle/witness admission이 충분하면 기존13-field 모델 payload를 그대로 재사용하고 확인된 schema provenance·review-only version을 canonical 결과 envelope에 둔다. 이 재사용안은 아직 타입·생산 계약 합의 전이며 새로운 지원 성공이 아니다. 이것은 합의할 인터페이스이며 구현된 타입/성공으로 표시하지 않는다.
+Workspace는 canonical route/service/storage 책임을 유지한다. #507 safe checkpoint 뒤 정확한 후속 파일 amendment를 기록한다. Agent는 독립 모델 adapter, Editor는 지원 native2 paragraph/witness와 원문·전체 schema 보존 admission을 맡는다. native2 review-only input/result에 명시적 version을 정하고, 기존 native-v1 accept/ack가 새 native2 적용 권한으로 사용되지 않도록 경계를 확정한다. 별도 store나 JSON approval/caller actor grant를 만들지 않는다. 준비안: native2 원문에 전체 schemaBundle이 이미 들어 있으므로, 정확한 raw와 독립된 bundle/witness admission이 충분하면 기존13-field 모델 payload를 그대로 재사용하고 확인된 schema provenance·review-only version을 canonical 결과 envelope에 둔다. Workspace가 #507 불변 후보 인계 후 이 재사용 방향에 직접 동의했다. 정확한 versioned binding·타입·admission·파일 amendment는 아직 확정 전이며 구현된 지원 성공이 아니다.
+
+### #507 안전 기준점과 #508 계약 준비
+
+Workspace의 #507 후보는 `8afadb02a075e0ee1f08c83464b09f1e82af3b83`, tree `868b9aa3a654cdfd934ea79c43a7a778ac78baf5`, parent `135eaa53e59e246ba83d73d639e9858ea67db4b0`다. product Git에서 이 값과 Office6개 변경 파일을 확인했다. Workspace RESULT SHA-256은 `d75538a93dd65682c6c912501bc21d5349398498037b4d46de64a0464695e849`다. Workspace는 관련265 검사와 실제 Node22.22/pnpm8.15 preflight0을 기록했다. 이 후보가 고정돼 canonical 후속 범위를 합의할 수 있다. #507 자체의 실제 통합 인수는 아직 pending이며 develop의 accepted base를 이 후보로 바꾸지 않는다.
+
+아래는 agreed 방향에 맞춘 **계약 준비안**이다. Editor의 실제 문단 witness와 Workspace의 canonical 타입을 받은 뒤 정확한 이름과 파일을 고정한다.
+
+| 경계 | 전달할 값 / 검사 | 담당 / 현재 상태 |
+|---|---|---|
+| trusted source admission | 현재 tenant/workspace/document/page, native format2, revision/raw SHA-256, 전체 원문, 모든 ordered pin과 완전한 등록 정의/capability, 정확한 문단 selector/quote/witness | Editor native admission + Workspace current authenticated store; 지원 문단 계약 pending |
+| local model input | 기존 `attemptId, tenantId, workspaceId, projectId, workId, actorId, request, documentId, revision, snapshotHash, snapshotText, target, inputs` 13필드. target은 `nodeId,text,from,to`; inputs는 기존 exact reference 구조. raw에 있는 bundle을 제거·별도 요약·latest 치환하지 않는다 | Agent adapter; actor/attempt/scope는 canonical trusted source가 정하며 caller authority로 만들지 않는다 |
+| model output | 기존 `replacement, reason, assumptions`와 기존 model/runtime/digest/input/response/proposal provenance | 기존 local-agent 재사용; 모델이 target·pin·scope·승인을 정하지 않는다 |
+| canonical review envelope | 명시적 review-only binding version, 고정 source/target witness, 전체 schema pin/bundle identity와 모델 provenance를 서버가 결합 | Workspace canonical existing store/transaction + Agent adapter; exact wire type/hash authority pending |
+| currentness | source read 전후, 모델 dispatch 직전, generation 완료 후, durable result 공개 전에 actor/authorityEpoch·source revision/hash/pins·attempt retirement 확인 | Workspace existing authority/durable phases 재사용. ABA·cancel·later attempt는 이전 결과를 usable하게 만들지 않는다 |
+| apply boundary | 기존 native-v1 accept/ack/expectedExecutionSnapshot 경로가 review-only binding을 write/apply grant로 처리하지 못하게 명시적으로 거부 | Workspace. #504 schema-adoption 성공이나 구조 검사 영수증을 편집 권한으로 사용하지 않는다 |
+
+accepted58ba404f의 실제 local-agent 기준: root snapshot 최대262144 bytes, 전체 input JSON 최대262144 bytes, 완성 prompt 최대24576 bytes, context32768 tokens/output4096 tokens. request 최대8000자, target text 최대16000자, reference 최대20개다. 현재 native-v1 target capture는 단일 text run 최대8000자이며 native2 지원 범위를 대신 정하지 않는다. 전체 bundle이 예산에 들어가지 않으면 `not_dispatched/context_limit`로 모델 metadata/generation 전에 거부한다. 예산을 늘리거나 필드/원문을 잘라 통과시키지 않는다.
+
+검사 순서: (1) 독립 전체 A/B·bundle·target fixtures와 owner 계약 고정, (2) malformed/partial/cyclic/conflicting/unsupported/stale/foreign/viewer/revoked/oversize 거부 및 transport0 oracle, (3) fixed-output controlled adapter 성공과 exact raw/hash/provenance·B불변, (4) held read/model·authority ABA·cancel·later attempt와 unknown-result/retirement, (5) 후보 affected native/auth/currentness·예산 불변 preflight, (6) Integration 단독 actual OIDC/API/privatePG/installed-model 생성·SQL 무효과·compiled binding·cleanup·receipt. 모델 예외의 `unknown_result`를 성공이나 자동 재시도로 바꾸지 않는다.
 
 ### 실행한 선행 조건 검사
 
@@ -113,7 +132,7 @@ Node22.22에서 accepted58ba404f의 실제 compiled native/agent 모듈로 세 a
 
 ### 의존성 대기 중 관리
 
-#502는 최종 original4 기준을 충족해 CLOSED다. #508에서 이 선행은 해결됐다. 새로운 native2 paragraph capture와 canonical execution seam·정확한 file owner는 아직 합의 전이다. Editor/Workspace에 직접 요청했으며 답변과 현재 source로 계약을 구체화한다. 이 조건을 구현 시작 전에 해결한다.
+#502는 최종 original4 기준을 충족해 CLOSED다. #508에서 이 선행은 해결됐다. native2 paragraph capture와 canonical execution의 exact version/type·파일 owner는 아직 합의 전이다. #507 후보 고정과 기존13-field 모델 payload 재사용 방향의 Workspace 합의는 완료됐다. Editor/Workspace에 직접 요청했으며 답변과 현재 source로 계약을 구체화한다. 이 조건을 구현 시작 전에 해결한다.
 
 매 새 증거·실패·인터페이스 변경 때 위 단계와 dependency 표를 갱신한다. 필요한 독립 결과가 빠졌으면 후속 이슈를 사전에 생성하고 목적·범위·검사·선행 조건·담당을 적는다. blocking이 그대로이면 명목 이슈나 같은 상태의 반복 문서는 만들지 않는다. blocked 이슈를 실행 가능 상태로 바꾸려면 기록된 실제 시작 조건이 충족돼야 한다.
 

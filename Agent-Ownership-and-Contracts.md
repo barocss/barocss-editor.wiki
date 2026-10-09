@@ -80,3 +80,10 @@ The latest #502 source-only successor is `38b26940210a56f412f7e465a0e3691c925901
 ## 2026-10-09 — #502 bounded 인수와 #508 선행 준비
 
 #502는 원래4 기준을 독립 대조해 CLOSED다. local develop58ba404f/tree5967a537, actual controlled HTTP/JWT/privatePG40 + compiled SDK19, full26-table 거부 무효과8개, 실제CAS/lostACK/fixedretry/B불변, Node22.22/pnpm8.15 finalgate0과 통합 영향 검사를 확인했다. Integration RESULT SHA279dba1b, Agent acceptance SHAe6ffb33e; 전체 경로/hash/제한은 Agent-Delivery-Roadmap에 기록했다. #508의 #502 선행은 해결됐다. native2 paragraph/canonical execution 타입·진입·owner는 Editor/Workspace와 직접 조정 중이며 제품 소스 lease/runtime는 아직 없다. #495/Goal13/출시는 이 결과로 완료되지 않는다.
+
+
+## 2026-10-09 — #508 producer/canonical 역할 합의 준비
+
+Workspace는 #507 후보8afadb02/tree868b9aa3/parent135eaa53를 고정해 직접 인계했다. Agent는 product Git의 commit/tree/6Office paths와 RESULT SHA d75538a9를 대조했다. #507 실제 통합은 pending이다. #508에서 기존13-field LocalAgentInput을 유지하고 전체 native2 raw의 schemaBundle을 그대로 모델 입력에 보존하는 방향에 Workspace가 동의했다. 서버가 source/pin/bundle witness와 명시적 review-only version을 canonical 결과에 결합한다. exact 타입·binding·native2 paragraph admission·writer files는 아직 pending이다.
+
+Workspace는 기존 canonical ProjectExecutionStore/source authorityEpoch/durable attempt와 해당 transaction의 정확한 amendment를 맡는다. Editor는 native2 paragraph capture/lossless native·schema witness를 맡는다. Agent는 합의된 값으로 기존 LocalAgent를 부르는 좁은 adapter와 strict tests를 맡는다. 별도 store/canonical child Issue는 만들지 않는다. 기존 native-v1 expected write/accept/ack를 native2 적용 권한으로 사용하지 않는다. #508 내에서 exact owner 범위를 기록한 뒤 각자 구현하며 공유 모델/API/privatePG/JWKS/browser는 계속 Integration 단독 직렬 책임이다. 자세한 필드·예산·검사 순서는 Agent-Delivery-Roadmap의 #508 계약 준비 표에 있다.
