@@ -58,6 +58,23 @@
 
 실제 유형·파일 version·지원 위치는 각 제품 착수 전에 확정한다. 기존에 지원하던 local 데이터를 서버가 받지 못하면 원본을 보존하고 제한을 표시한다. generic attachment UI, audio/video, 공유와 전체 복구의 추가 공백은 각 원래 parent·기존 이슈와 대조한 다음 별도 필요한 범위로 준비한다.
 
+## 네 제품의 새 서버 문서 복사 순서
+
+기존 #416/#509/#510/#511에 같은 필수 순서를 기록했다. #412 후보 `1e6f4b9229cf8c871e52fbf8dff0a1bb2a83fb51`는 현재 권한과 기존 문서를 확인한 뒤 업로드한다. 존재하지 않는 대상에 먼저 자산을 올리는 순서로 계획하지 않는다. 기존 create/copy/import/host 경로를 사용한다.
+
+| 순서 | 반드시 확인할 결과 | 실패·응답 유실 시 유지할 상태 |
+| --- | --- | --- |
+| 1. 대상 문서 생성 | full source native revision/raw와 original bytes, 현재 source-read/destination-create-write 권한, 고정 생성 시도, 정확한 destination document 생성 receipt | 같은 기존 문서 프로토콜로 생성 receipt/identity를 복구한다. 확인되지 않은 ID에 업로드하거나 재시도 때문에 다른 대상 문서를 생성하지 않는다. 원본과 copy draft를 유지한다. |
+| 2. 대상 자산 준비 | #412의 fixed destination attempt, 대상 문서에 연결된 각 asset ready receipt와 independent byte-count/SHA256 | pending/failed object·metadata·시도를 보존한다. source asset ID/URL을 대상 권한으로 사용하지 않는다. 같은 identity/key/bytes로 재확인한다. |
+| 3. native 참조 연결 | 지원 native mapping에 맞게 ready destination asset identity를 연결한 참조·full native 보존 결과 | 원본과 draft, 완료·미완료 연결을 구분하여 유지한다. temp URL/credential을 durable 원문으로 저장하지 않는다. |
+| 4. snapshot 확인 | 현재 권한에 따른 product snapshot receipt와 canonical readback | 저장 응답 유실은 같은 고정 snapshot 시도를 복구한다. 앞 단계 성공만으로 whole saved/copied를 표시하지 않는다. |
+
+문서 생성·객체 저장·native 연결·snapshot은 하나의 원자 transaction이 아니다. 실제 실패, reload, response loss와 OS process restart를 각 경계에서 검사한다. source 원본, copy draft, 고정 create/asset/snapshot 요청과 부분 목적지 증거를 보존한다. 다른 입력/문서/권한으로 receipt를 재사용하지 않는다. duplicate ready assets나 우발적 publication을 만들지 않는다. 새 generic copy UI/store/protocol을 추가하지 않는다.
+
+각 제품의 실제 복사 인수는 distinct source/destination document와 대상 자산 연결, 현재 source-read/destination-create-write, 다른 currently authorized destination reader, 독립 self-contained native export/reopen을 확인한다. Site는 static export와 carried/page/dataset/nested content도 확인한다. 동일 문서 안의 이동은 새 서버 문서 복사 검사와 구분한다. 기존 native·byte limits와 모든 원래 완료 기준을 유지한다.
+
+이 문서·이슈 계약 준비는 Execute Storage가 맡는다. 실제 product source 변경은 Editor/Workspace와 정확한 파일 범위를 합의하고 accepted #412/#416 입력이 준비된 뒤 진행한다. [#416의 범위 확인](https://github.com/barocss/barocss-editor/issues/416#issuecomment-6082153506)에 따라 과거 single-Execute/unassigned 문장은 책임 경로에 한해 대체한다. 공유 설정/develop/API/privatePG/browser/private-object runtime은 계속 Integration이 단독 관리한다.
+
 ## 단계별 결과물과 검사
 
 각 단계는 아래 결과물을 실제로 남긴다. 원래 이슈의 모든 완료 기준도 함께 확인한다. 현재 열린 이슈의 구체 파일과 실행 환경은 착수 시점의 코드에서 확정하고 이 페이지와 이슈에 기록한다.
@@ -96,6 +113,8 @@
 확인할 실패 흐름: 업로드 실패, snapshot 충돌, 응답 유실, ready 바이트 유실, API 재시작에서 초안·원본·고정 시도를 보존한다. 참조만 저장되거나 이미지가 비었다는 이유로 저장 완료를 표시하지 않는다. viewer 변경·다른 문서 자산·권한 회수·계정 교체 후 늦은 응답을 검사한다. 서버가 지원하지 않는 local 형식은 원본을 보존하고 제한을 표시한다. 필요한 바이트를 얻지 못하면 export를 불완전으로 처리한다.
 
 다음 단계로 넘길 자료: 실제 product snapshot과 이미지 참조·바이트가 함께 유지되는 작은 Site fixture, 독립 내보내기 결과, 현재 권한과 미완료 상태 처리 계약. #414가 이 fixture를 복구 검사에 사용한다.
+
+새 서버 Site 복사: full source native revision/raw와 이미지 original bytes를 고정하고 source-read/destination-create-write를 확인한다. 위 생성 receipt→대상 자산 ready→native 연결→snapshot 확인 순서로 완료한다. distinct destination의 자산 연결과 원본 보존을 DB/object/native 기준으로 비교한다. 다른 권한 있는 reader가 원본 browser cache 없이 destination을 재열며, native/static export를 서비스 없이 독립 재열기한다. 부분 실패·source/destination 권한 회수·응답 유실에서 원본/copy draft/고정 시도를 유지하고 false saved/copied를 금지한다. carried/page/dataset/nested content·export 이름 충돌 기준은 그대로 유지한다.
 
 ### 3. #414 — DB와 비공개 객체를 함께 복구
 
@@ -218,3 +237,5 @@
 2026-10-09 #509 보강: 새 server Word 문서 복사의 대상 자산 연결·현재 권한, 원본/복사 초안 보존, 독립 export/reopen을 기존 이슈 범위와 완료 기준에 추가했다. 의존성 대기와 실제 Word 파일 소유 범위 합의 조건은 유지한다.
 
 2026-10-09 후속 준비: 최신 301개 이슈와 fixed local develop을 대조하여 #510 Slides와 #511 Note 비공개 raster 소비자를 사전 등록했다. native/복사/출력·실패 검사와 Note native2 입력 조건을 추가했다. #412 working directory가 없는 사실을 기록하고 보존된 branch/commit을 재확인했다. source/runtime 착수나 새 인수 통과를 주장하지 않는다.
+
+2026-10-09 복사 순서 보강: 기존 네 consumer 이슈의 범위와 완료 기준에 destination document 생성 receipt→asset ready→native reference binding→snapshot confirmation을 명시했다. #416의 새 서버 문서 복사와 current source/destination 권한·full source 보존·다른 reader·native/static 독립 출력 기준을 추가했다. 새 이슈 없이 계약·metadata만 보강했으며 source checkout 복구나 runtime 변경을 수행하지 않았다.
