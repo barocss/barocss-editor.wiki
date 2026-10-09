@@ -23,7 +23,8 @@ Project에서는 저장된 원본의 의견과 수정 요청을 정확한 원본
 | --- | --- | --- | --- |
 | 1 | #497 읽기 수명 종료 시 별도 native2 화면 닫기 | Workspace 후보 `4f153865`와 정확한 소스 검사 완료, Editor/Integration 인계. 이전 후보 `660829ad`와 통합 `383ac5ac` 보존 | Editor 고정 소비03592/의존성 결합87f356과 joined97/preflight 완료 → Integration 화면·만료·계정 전환 검사. 아직 전체 인수 아님 |
 | 2 | [#503](https://github.com/barocss/barocss-editor/issues/503) 현재 Office 로그인으로 정확한 native2 검증·채택 요청 전달 | 고정 로컬 후보 `4ab90400`, focused54/정확한 관련188/전체 preflight 통과. 현재 private context의 고정 ACK 복구 구현, 직접 인계 | Integration의 명시 proxy 설정과 source/compiled/current API/privatePG A/B/CAS/권한/단일 효과 검사. 원래 #503은 OPEN |
-| 2b | [#506](https://github.com/barocss/barocss-editor/issues/506) 새 현재 로그인에서 원래 native2 update 영수증 회수 | #503에서 browser reload 후 private brand 복구는 거부. Editor #504 재시작 기준의 별도 전달 결손을 중복 확인 후 등록 | 원래 raw/key/CAS/pin/action으로 GET만 회수. writer brand/쓰기/새 head 대체 없음. 실제 reload/current DB 검사는 Integration |
+| 2b | [#506](https://github.com/barocss/barocss-editor/issues/506) 새 현재 로그인에서 원래 native2 update 영수증 회수 | 고정135eaa53/관련249/실제전체preflight0. 원래9fields SHA 재계산과 historical GET-only 데이터/terminal 수명 구현·직접 인계 | Integration의 원래AC5/6 compiled/currentJWT/privatePG/browser reload/한 durable 효과/나중 draft 불변 검사. 이슈OPEN |
+| 2c | [#507](https://github.com/barocss/barocss-editor/issues/507) 현재 Note host에 private mutation/recovery callbacks 연결 | read-only main seam만 존재하는 별도 결손을 현재 source/owner/이슈 검색으로 확인·등록. exactbase506135eaa53, Office4files | 독립 host scope/lifetime baseline·구현 준비. Editor와 callback 이름/타입 직접 합의 후 실제 Note assembly. runtime/config는 Integration |
 | 3 | #495 사용자 A만 스키마 v2를 채택하고 B는 v1 유지 | #498 읽기, #500 등록, #501 검증의 제한된 통합 결과 있음. #502 MCP 채택 후보는 Agent 소유 | 위 전달 계층과 Editor의 정확한 native 소비 경계를 연결. 같은 원본 revision 경쟁, B 전체 불변, 재열기·재시작 증거 필요 |
 | 4 | #495 일반 발견·편집·사본·백업의 native2 보존 | 전체 완료 아님. 지원되는 기존 codec/store와 보호된 편집 대상 재사용 | 정확한 현재 소스에서 손실/거부를 재현한 작업만 다음 이슈로 선택. catalog/UI를 근거 없이 활성화하지 않음 |
 | 5 | #290 저장된 Word 의견을 현재 Project 원본 pin에 연결 | Workspace `773cc2aa`의 네 파일 후보와 검사 완료, Integration 인계됨 | Editor producer와 실제 UI/API/DB 조립, 과거 의견·새 pin·잃은 ACK·권한 회수 검사 |
@@ -90,7 +91,7 @@ Workspace commit `4f153865942ed3150193212f000ab0e5d2d1ccdc`, tree `01b7e247472b3
 
 잃은 응답의 회수/명시 재시도는 **원래 private context가 살아 있는 동안** 지원한다. browser reload나 로그인 종료 뒤 JSON만으로 옛 brand를 복원하지 않는다. 이 상태를 “재시작 복구 완료”라고 표시하지 않는다. 실제 proxy switch/shared source·compiled/current JWT/privatePG와 A pin 실제 v1→v2/B 전체 불변/경합 한 효과/현재 권한 거부/commit 후 잃은 ACK 회수는 Integration의 원래 #503 AC5/6이다.
 
-## 다음 실행 — #506 새 로그인 후 영수증 회수
+## 고정 전달 — #506 새 로그인 후 영수증 회수
 
 **사용자 결과:** 브라우저 재시작 뒤 다시 로그인해, 보관한 원래 operation과 이미 commit된 결과가 맞는지 확인한다. 나중 초안은 그대로 남는다. 과거 영수증은 현재 쓰기 권한이나 native 적용 권한이 아니다.
 
@@ -103,3 +104,25 @@ Workspace commit `4f153865942ed3150193212f000ab0e5d2d1ccdc`, tree `01b7e247472b3
 **오류와 이후 재시도:** 영수증이 없거나 현재 권한이 없으면 명시 오류 또는 unresolved 상태다. 자동 저장 완료 표시나 새 operation은 없다. 이후 사람이 명시적으로 retry할 경우 #503/#504의 fresh read/prepare가 재계산한 모든 원래 source/key/action/raw/request field와 정확히 같아야 한다. 하나라도 바뀌면 거부한다. 이 후속 consumer 검사와 실제 reload/native 적용은 아직 검증하지 않았다.
 
 **원래 인수 검사:** copied/reloaded brand 거부 baseline과 기존 loader 부재를 정직하게 보존한다. 새 현재 로그인, malformed/foreign/oversize/extra token·role·grant 입력, wrong receipt, logout/expiry/same-token login 교체/host retirement/late body를 검사한다. 독립 oracle는 원래 operation·나중 draft·영수증·DB 한 효과와 PUT/POST/native 효과0을 확인한다. 최종 Node22.22/pnpm8.15 전체 preflight와 source/test budget을 유지한다. Integration의 independent compiled/current signed-JWT/privatePG/browser reload 증거가 원래 child 조건을 충족할 때만 #506을 닫는다. genuine provider/product UI와 전체 #504/#495/Goal/release는 별도다.
+
+## #506 고정 결과와 실제 남은 인수
+
+고정 commit `135eaa53e59e246ba83d73d639e9858ea67db4b0`, tree `24cef411caa244c7f34bb896c1850c9be098adc2`, parent503 `4ab90400`이다. clean `codex/506-native2-receipt-recovery`에서 정확한 다섯 Office 파일만 변경했다. 실제 author/committer는 easylogic이다. 최종 관련10파일249 검사를 통과했고 Node22.22.0/pnpm8.15.0 전체 preflight exit0을 기록했다. lint2669/기존533errors·7381warnings/새진단0, source45/known3, 모든 test budget 불변/Office·Note0/0이다.
+
+RESULT `/Users/user/.codex/visualizations/2026/10/09/506-receipt-recovery-v1/RESULT.json`, SHA256 `6e58cb2d81a70e4b196bb5d08a59d9e6ca50d63bff69984e7a76a3e67c0a7ec6`. [Issue의 source 인계 기록](https://github.com/barocss/barocss-editor/issues/506#issuecomment-6080211553)에 후보·검사·제한이 있다. 최초 focused106/관련248은 final page-id 확인 전의 결과다. 첫 Office type2/0 실패는 codec의 선택 pageId를 명시적으로 검사하는 기존 isNotePageId predicate로 수정했다. cast/허용치/기대값 완화는 없다. pre-edit copied-brand baseline1PASS/45SKIP, module 부재의 static 관측, 실패한 no-edit patch invocation도 보존했다. 실제 브라우저 재시작/DB 검사라고 부르지 않는다.
+
+`createAuthenticatedNative2ReceiptRecovery()` → `recover(original9)`가 지원하는 원래9fields는 tenantId/workspaceId/documentId/expectedRevision/expectedSnapshotHash/expectedPriorPinDigest/snapshotText/schemaAction/idempotencyKey다. 새 로그인 수명을 직접 포착하고 raw/request SHA를 재계산한다. extra requestHash/token/role/approval/fetch/origin은 거부한다. 결과는 `kind: historical_acknowledgment`, 고정original, checkedreceipt와 terminal isCurrent/retire/subscribeRetirement다. writerbrand/selectedPinsChanged/native grant는 없다. #503의 original private WeakMap 검사와 기본proxy는 유지한다. historical 결과를 현재 write/native permission으로 쓰지 않는다.
+
+Integration과 Editor에 불변후보를 직접 인계했다. 원래 #506 AC5/6의 compiled/current signed-JWT/privatePG/browser reload/commit후 ACK손실/현재identity·revocation·foreign denial/한효과/laterdraft불변은 아직 미실행이다. #506/#503/#504/#497/원래495eight는 OPEN이며 전체 인수와 릴리즈를 주장하지 않는다.
+
+## 다음 실행 — #507 Office와 Note의 private host 연결
+
+**완성 모습:** 현재 Office Note host가 사용자의 명시 행동 뒤에만 기존 mutation과 receipt-only recovery factories를 제공한다. 계정·host·scope·producer 수명이 종료되면 기존 context/result도 종료된다. 원본·중첩 입력·selection·history는 Editor의 기존 경계로 보호한다.
+
+**구체적인 결손과 중복 확인:** exact135eaa53 main에는 createNative2ReadLease만 있고 mutation/recovery host seam이 없다. 최신 이슈·PR·native2 host/mutation lease 검색에서 #497(read), #503(private mutation), #506(historical lookup), #504(native consumer)가 별도 책임을 가진다. 이 Office assembly를 이미 소유한 이슈는 없어서 #507을 만들었다. #468/#479/보류Research는 활성화하지 않는다. Planner에는 생성·scope·owner만 알렸다.
+
+**정확한 기준과 파일:** base135eaa53/tree24cef411. Workspace만 new `apps/office/src/native2-authenticated-host.ts`/test, `apps/office/src/main.tsx`, OfficeREADME 네 경로를 쓴다. 이전main497 후보는 고정돼 있다. auth/producer/Note/service/root/config/lock은 쓰지 않는다. Editor504의 소비자와 Integration의 직렬423/449·shared resources는 유지한다.
+
+**인터페이스와 준비 상태:** 기존 trusted NativeEntryBinding의 isAuthorized/subscribeAuthority와 captured tenant/workspace를 사용한다. proposed asynczeroarg createNative2MutationLease/createNative2ReceiptRecoveryLease의 정확한 callback명과 구조type는 Editor에 직접 확인 중이다. 독립 scope/terminal lifetime 준비는 진행 가능하며, 최종 Note wiring은 직접 합의한 typed seam을 따른다. 이 dependency를 Planner승인이나 parentclosure wait로 바꾸지 않는다. caller token/role/approval/grant와 row metadata를 권한으로 쓰지 않는다. mutation open/복원record scope는 capturedtenant/workspace와 같아야 한다. 원래 raw/key/CAS/pin/action은 그대로다.
+
+**검사와 완료 기준:** 실제 source의 absent seam을 edit전에 보존한다. missing future import는 staticgap이다. current/retired/missing/foreign/nonNote hosts, held import/headers/body와 host/account/expiry/newoperation/result retirement, synchronous late subscription/cleanup, 원래attempt와laterdraft·native효과0를 독립 검사한다. 원래 readcallback/native 동작을 유지한다. 실제 whole joined typed consumer/compiled/browser/currentJWT/privatePG는 Integration만 실행한다. Node22.22/pnpm8.15 unchanged 전체preflight와 localSHA/tree/직접인계 후에도 원래 통합 조건 전에는 #507을 닫지 않는다.
