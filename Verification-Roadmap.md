@@ -24,7 +24,8 @@
 | 완료 | [#423 native requirement–decision pair](https://github.com/barocss/barocss-editor/issues/423) | clean develop d33f06c5/tree33b1의 원래 7개 기준을 수락하고 CLOSED 재조회했다. 실제 auth1/local3, focused107, runtime 진단1, 필수 preflight0와 정확한 소스·compiled·증거 해시를 확인했다. 최초 실패와 한 파일 기대값 수정은 별도 이력으로 보존했다. |
 | 완료 | [#428 정확한 criterion 확인](https://github.com/barocss/barocss-editor/issues/428) | clean develop74ddee/tree970deb에서 원래6을 수락하고 CLOSED 재조회했다. 실제 auth1과 UI 백업·새 ID 복원·확인 기록 무상속, 현재 PG7·최종 preflight0·통합19+PG7을 확인했다. 원래 실패와 증거 범위를 유지했다. |
 | 완료 | [#431 실제 등록 검증 실행](https://github.com/barocss/barocss-editor/issues/431) | clean develop4a737c63/treebb6eb0에서 원래6을 수락하고 CLOSED로 재조회했다. 현재 실제 auth1/backend11/등록PG7와 모든 출력6의 독립 수치·해시, 실제 새 ID 복원 후 확인·실행·private UI 무상속, 최종 preflight0을 확인했다. |
-| 현재 | [#497 Note 읽기·임시 표시](https://github.com/barocss/barocss-editor/issues/497) | actual v5 c7d91d9f/tree879c2832의 genuine OIDC/API/Schema/privatePG 전체 1개가 PASS했다. 전체 A1/B/A2·원본·실제 root/nested 입력·fixed request/later draft·observed 권한/만료/logout 증거를 독립 대조 중이다. 최종 process cleanup·unchanged wholepreflight·source/compiled·순차 develop 통합이 남아 OPEN이다. 공유develop은4a이며 실제 전체 결과를 출시 통과로 표시하지 않는다. |
+| 완료 | [#497 Note 읽기·임시 표시](https://github.com/barocss/barocss-editor/issues/497) | clean developc7d91d9f/tree879c2832의 원래5를 독립 수락하고 CLOSED로 재조회했다. genuine source20825/compiled52113 각full1, complete A1/B/A2·원본·root/nested 입력·fixed/later·observed currentness, finalwhole48063/184+60/postFF50와 source27/selected12/nested15+18/assets138/current cleanup을 묶었다. native unsupported/resource-late은 exact controlled 검사로 구분하며 parent495/Goal/출시는 미완료다. |
+| 현재 | [#503 현재 Office 로그인 기반 native2 검증·변경 전송](https://github.com/barocss/barocss-editor/issues/503) | #497 완료 뒤 기존 원래6 수락 대조를 바로 시작한다. Workspace4ab90400의 five와507 late-body successor를 독립 확인한다. 현재source 준비는 실제 변경·복구/CAS/권한/compiled 통과가 아니다. Integration이 exact bounded opt-in/config와 sole HTTP/PG/runtime를 맡는다. #504 제품 UI와 #506/#507 fresh-login/host 범위는 따로 유지한다. |
 | 이후 | [#493 Note 업무 흐름](https://github.com/barocss/barocss-editor/issues/493), [#290 연결 업무](https://github.com/barocss/barocss-editor/issues/290) | 현재 구현 상태를 확인하고 실제 업무 결과 검증을 맡은 기존 이슈를 우선한다. 빠진 최소 범위에만 새 이슈를 만든다. |
 
 다음 후보는 실행 시작 때 다시 확인한다. 다른 담당자가 이미 처리한 결과와 새 사용자 지시를 반영한다. 보류된 Yorkie와 #434, 별도 출시 인수 기준은 현재 후보로 추가하지 않는다.
@@ -251,3 +252,32 @@
 - [저장소 로드맵](https://github.com/barocss/barocss-editor/blob/main/docs/ROADMAP.md)
 
 현재 이슈의 실제 상태와 증거는 이슈의 Current work record에 기록한다. 이 페이지는 작업 순서·선행 관계·다음 이슈 생성 판단을 관리한다. 완료된 이슈도 링크와 결과를 남긴다.
+
+### 단계 6 — #497 완료 후 기존 #503 검증·변경 전송
+
+#### #497 최종 수락
+
+- clean local develop `c7d91d9f1a4a6999be55b4d8057193fdc26e2083` / tree `879c2832c3a3e997920585c3dba75923d82094f6`에서 원래5를 수락했다. current source27의 Git와 shared working bytes, owner finalselected12 및 nested15/18, emitted assets138를 모두 독립 대조했다. 기존 read proxy policy도 정확한 TS에서 다시 emit하여 byte-equal을 확인했다. 첫 esbuild reader의 unresolved Vite symlink MODULE_NOT_FOUND는 실제 path lookup으로 해결한 verifier 준비 오류이며 제품 RED가 아니다.
+- actual source20825/full1과 emitted Office52113/full1은 서로 다른 fresh genuine OIDC/API/Schema/privatePG 실행이다. 두 실행의 entire A1/A2/B/raw/native/model/context/head/orderedpins/fulldefinitions/wholesource/fixedlater를 별도 재대조했다. compiled fullB screenshot에서 mounted source/positive selected T/별도 stage/취소선을 확인했다. source-bound native/DOM/historyrefs/focus/scroll/current input/late/currentness/noeffects assertions와 별도 attachments의 한계는 위 기록대로 유지한다.
+- final mandatory48063 EXIT0는 Node22.22/pnpm8.15, lint2685/old533/warnings7381/new0/source45known3와 모든 test budgets unchanged이다. fresh joined184/native60, current Officebuild87213 EXIT0, serialFF4a/offlineinstall0/postintegration50을 확인했다. source+compiled 최종 교체 API/Schema 각각 code0/null/notforced/privateDBstop, 현재 PIDs signal0=ESRCH, compiledhost code0/closed/PIDabsent와 모든138 자산의 불변을 독립 확인했다. 인간 primary42를 보존했다.
+- final `FINAL-ORIGINAL-FIVE-ACCEPTANCE.json` SHA926ce788cd589dc23ceb2f79f50f359486b947f2bf5a8df7d70bdf0e902966b8를 고정했다. 동시에 Planner 독립 audit이 원래5를 수락하고 이슈를 닫았다. Verification은 CLOSED와 원래 요구사항 suffix의 byte equality를 재조회했다. duplicate reopen/reclose나 새 승인 gate는 없다. 자신의 currentRecord에 이 독립 결과를 썼으며 Planner에게 반복 알림을 보내지 않았다.
+- 첫51088/61238/58042/88994와 compiled config 실패를 보존한다. local deadline clock/키보드·public button timing/protected A1→A2/unchanged actualACKdelay는 intervention이다. unseenABA, genuine nested-held mutation, unsupported variants의 genuine run, physical OS IME, ordinary native2 editing/adoption/copy, #495eight/#493whole/Goal/alpha/다른제품/출시는 수락하지 않았다. native resource-late·unsupported named refusal은 exact controlled native evidence와 actual run을 구분해 원래5에 묶었다.
+
+#### #503 사용자 동작과 결과물
+
+1. 현재 Office 로그인·정확한 tenant/workspace/document로 원문과 immutable 전체 bundle을 읽는다. 원문 byte/hash/revision/page/ordered pins/full definition texts를 독립 고정한다. 단계별 관찰 값으로 기대값을 만들지 않는다.
+2. 고정한 A의 명시적 후보와 schemaAction/key를 준비한다. source validation과 candidate validation의 exact source correlation/raw digest/action/checks를 확인한다. structurally_valid는 저장 확인이 아니다.
+3. 별도 explicit 변경 요청에서만 선택 pin v1→v2의 실제 effect를 확인한다. B 전체 native/raw/ID/pin/bundle·registry의 비교 기준을 고정해 B의 불변을 확인한다. latest definition을 암묵적으로 선택하지 않는다.
+4. 같은 원문 revision에서 경쟁 요청을 보내 한 winner와 명시적 conflict를 확인한다. 동일 key/body의 lost ACK→retry/receipt GET이 하나의 durable effect만 갖는지 확인한다. 같은 key의 다른 bytes, 잘못된 scope/key/document/raw/legacy receipt는 거부한다. fixed attempt와 later draft를 섞지 않는다.
+5. viewer/revoked/foreign/current role·expired/retired host/source에서 named refusal과 no-effects를 확인한다. before dispatch/no wrong endpoint와 entered request may commit/no rollback promise를 구분한다. 사용자 권한은 body/SDK data에서 나오지 않는다.
+6. default strict GET-only policy를 유지하고 exact opt-in mutation prefix에서 허용된 POST/PUT/receipt GET만 점검한다. source와 independently compiled client/policy, 실제 same privatePG/HTTP/서명된 current actor와 exact final wholepreflight/serial integration을 각각 묶는다. 이 child의 controlled signed-JWT protocol evidence를 genuine human adoption UI로 바꾸지 않는다.
+
+| 필요한 결과물 | 완료 기준과 검사 |
+| --- | --- |
+| 원래6 acceptance map·source/compiled binding | Workspace ownfive와 measured507 late-body successor를 한 번씩 대조한다. current shared source/config를 Integration과 직접 조정한다. 기존 결과의 과거/현재/미검증을 분리한다. |
+| 고정 complete A/B/candidate/body/key/receipt oracle | 모든 raw/ID/attribute/mark/resource/reference/pin/full definitionText를 비교한다. A selected-pin delta와 B whole unchanged가 실제 HTTP/PG로 확인돼야 한다. |
+| 실제 CAS/currentness/ACK-loss/receipt/noeffects 표 | originalRED를 보존하고 first failure→수정→same exact source 결과를 연결한다. response loss와 durable commit, fresh-login historical receipt와 current write rights를 분리한다. |
+| exact controlled protocol/source+compiled/current gate | source/tests/types와 Node22.22/pnpm8.15 mandatory fullpreflight, Root sole runtime/config 및 serial clean develop을 확인한 뒤 원래6만 닫는다. |
+
+선행 관계: accepted #497 lifetime/read와 기존 #501/#502 service 계약을 재사용한다. #503 five source candidate4ab90400과 #507 measured late-body cleanup은 prepared local source이며 아직 실제 child 수락이 아니다. #506 fresh-login receipt와 #507 real host/Editor #504 preview·confirm·reopen는 별도 원래 기준을 유지한다. Verification은 독립 map/oracle와 합의한 sole driver만 맡고 Workspace module·Editor UI·shared API/PG/browser/config를 중복 수정하거나 실행하지 않는다. 새 이슈가 필요하지 않아 Planner에게 알림을 보내지 않는다.
+
