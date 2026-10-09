@@ -156,3 +156,39 @@ Editor의 정확한 native2 paragraph/witness 계약은 아직 필요하다. 실
 ### #502의 현재 제한된 인수 재사용
 
 최신 remote502는 CLOSED다. 원래4기준은 localdevelop58ba404f68eb80664541efb92afe43d69410bb08/tree5967a5375ce6035a87c4c09a03fdd772e6a6e670에서 Agent가 독립 대조했다. 같은controlledsignedJWT/privatePG server40와 compiledSDK19, A1→A2/fullB불변, 실제SQL경합한효과/commit물리응답손실고정retry와8개26tabledeny audits 및 unchangedpreflight0을 기록했다. Workspace는 최신Issue와 localINTEGRATED-RESULT/AgentRESULT의 SHA256279dba1bbea5265187e98b4ccba38c37b790da81b1bc75f11c6317ae25d1b9cf/e6ffb33e5cabafcd8a7cc8e75c1d32e47e61309399c10375e2f99556485d3084를 확인해 그 소유자의 제한된 인수를 재사용한다. 여기서47artifact 재감사·새PGreplay를 했다고 주장하지 않는다. genuinehuman/model/NoteUI/full495/release는 별도 미완료다.
+
+## #508 Workspace 서버 계약 초안 — 구현 시작 전 직접 합의
+
+상태는 **PLANNED / 실제 계약 의존**이다. 아래 이름·필드는 Workspace의 구체적인 제안이다. Editor admission과 Agent/Integration의 정확한 type 합의가 끝난 구현 계약으로 표시하지 않는다. 기준 source는 accepted `58ba404f68eb80664541efb92afe43d69410bb08` / tree `5967a5375ce6035a87c4c09a03fdd772e6a6e670`이다. 정확한 여섯 원본 hash를 로컬 `508-workspace-contract-v1/SOURCE-MAP.json`에 고정했다. 공유 HEAD42e9a88a와 다른 owner의 현재 작업은 유지했다. PR 없음과508OPEN을 재확인했다.
+
+### 실제 선행 경계
+
+1. `ProjectStore.validateProjectAction`의 Note selector는 version1이다. 댓글과 요청은 `verifyProjectTarget` → 기존 `captureExecutionTarget`을 사용한다. 실행기만 native2로 늘려도 기존 실제 댓글→요청 entry는 열리지 않는다. 이 동일한 Project 경계에도 정확한 versioned target 검사가 필요하다.
+2. `ProjectStore.document`는 현재 RLS/tenant/workspace/source SHARE lock을 사용하지만 native2 head/page/registered bundle/read-policy admission은 하지 않는다. `DocumentStore.open/validateNative2`는 이를 기존 `currentSchemaActor`와 `admitDocumentSchemaBundle`로 검사한다. canonical 실행도 같은 현재 source/client 트랜잭션에서 이 admission을 해야 한다. locked Project 트랜잭션 안에서 별도 DocumentStore 트랜잭션이나 HTTP 요청을 열어 다시 권한을 검사하지 않는다. Project historical pin을 현재 권한으로 쓰지 않는다.
+3. `ProjectExecutionStore.execute`는 모든 성공 proposal에 `expectedExecutionSnapshot`을 만든다. `authorizeAcceptance`와 `acknowledge`는 accepted/applied로 진행한다. native2 review-only 결과는 이 native-v1 write 계획 경로에 들어가지 않는다. GET 복구도 기존 actor/epoch/source 검사를 다시 해야 한다. 예전 result가 현재 grant가 되지 않는다.
+
+### 합의할 정확한 계약 제안
+
+| 경계 | 제안 | 확인할 조건 |
+|---|---|---|
+| Project target | 기존 `note-paragraph`에 명시 version2 selector 분기. pageId/paragraphIndex와 Editor가 독립 선언한 full paragraph witness를 원래 raw에 검증 | 기존version1의 타입·검사·결과를 그대로 유지. 여러 runs/marks/page refs 지원 범위는 Editor 답변에 맞춰 확정. 아직 허용 목록을 만들지 않음 |
+| Canonical binding | `product: note`, `operation: note.paragraph.review/native2-v1`, `format: barocss-note`, `fileVersion: 2`, envelopeVersion1 | native file version과 선택 schema definition version을 분리. 문자열 이름은 직접 합의 후 고정 |
+| Source witness | 서버가 확보한 documentId/revision/raw snapshotHash/pageId, ordered selected pins, complete bundleHash, paragraphWitnessHash | caller digest·actor·role·approved를 신뢰하지 않음. raw/bundle hash domain과 witness schema는 Editor/Agent와 정확히 고정 |
+| Agent input | 기존13field `LocalExecutionInput` 그대로. snapshotText에 원래 fullnative2 bundle, target에 admitted complete paragraph text/from/to, inputs에 원래 reference rawpins | 24576-byte prompt/context32768/output4096 불변. raw/정의/run/field를 줄이거나 잘라 예산을 맞추지 않음 |
+| Result | 같은 durable ProjectExecution attempt의 `proposal` + 기존 provenance + 서버가 결합한 review-only binding/witness | expectedSnapshotText/hash·accepted/applied·write receipt를 만들지 않음. 인수/ack는 named refusal, reject는 현재 owner/epoch로 기존 경로 재사용 |
+| Currentness | reserve/dispatch/completion/GET에 current actor+epoch+source/project context+registered bundle admission 확인 | heldread/model·role ABA·source/pin 변화·새 request·unknown 복구에서 stale 결과를 현재 적용 가능한 결과로 표시하지 않음 |
+
+### 제안 파일 소유권 — 아직 write lease 아님
+
+Workspace의 successor amendment 후보는 `apps/office-service/src/project-store.ts`, `project-execution.ts`, `project-execution-native.ts`, 그 기존 service tests, 기존 Office service README다. 정확한 native2 admission이 별도 pure helper가 필요하면 named new helper/test를 추가 합의한다. 현재 `document-store.ts`는 읽기 전용이다. 등록 policy injection과 API bootstrap/공통 package export·config·lock은 Integration이 소유한다. 기존 `project-routes.ts` authenticated entry는 우선 재사용하며 route 변경 필요는 계약 합의에서 별도로 기록한다. Agent는 새 `apps/office-api/src/native2-agent-proposal.ts`/test만 기본 소유한다. Editor는 native2 paragraph/witness pure contract와 Note consumer를 소유한다. 서로 구현을 복제하지 않는다.
+
+### 검사 순서와 재개 조건
+
+1. Editor의 exact capture/witness type·지원 shapes·lossless oracle를 받는다. Agent와 binding 이름·witness hash domain·결과 envelope를 합의한다. Integration과 registered policy/current same-client injection을 합의한다.
+2. base/tree와 최종 exact files를508 Issue 안에 기록한다. 현재 제안을 active lease로 바꾸기 전에 중복/owners/최신 source를 다시 확인한다.
+3. independently declared complete A/B bundle·multi-run/page refs/지원 및 거부 fixtures를 source에 결합한다. static admission 부재와 실제 실행 RED를 구분한다.
+4. 원래 v1 comment/request/proposal/accept/ack 회귀를 유지하면서 native2 pre-dispatch malformed/foreign/viewer/revoked/partial/conflicting/cyclic/oversize refusal을 검사한다. controlled adapter 호출0과 document/registry/receipt 효과0을 각각 확인한다.
+5. held response/current epoch/source 변경·GET 복구·unknown·later request·native2 accept/ack 거부를 검사한다. 실제 prompt 원문과 기존13field hash/provenance를 독립 비교한다.
+6. actual Node22.22.0/pnpm8.15.0 전체 unchanged-budget preflight와 불변 local commit/check evidence를 Integration에 직접 인계한다. Integration이 current OIDC/API/privatePG/설치된 모델/source·compiled/browser를 직렬 검사한다. 실제508원래AC를 모두 충족한 뒤에만 닫는다.
+
+이 초안은 실행 가능한 소스나 새 runtime 성공 증거가 아니다. 세 실제 계약이 준비되면 같은508 안에서 구현한다. Planner 기술 ACK·#495 종료를 시작 조건으로 넣지 않는다. #504 현재 원자 작업과 #420 Apply hold 등 기존 제약을 보존한다.
