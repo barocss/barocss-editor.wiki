@@ -362,3 +362,21 @@ FINAL-RESULT512-native2-review-ui-v1 SHA cfa7f54fe9e20533478034ba7ffedf80f3ed912
 Root요청에따라exactc408dfe8의actualpubliccontrol을읽기전용으로매핑했다. Officemain85는Note workspaceNavigation:true,Note366refreshMetadata는capturedclient.list만호출/identity후setHeads/noopen/noreset이지만1112onlybutton은hostedmode에서숨긴다. DocumentMenu의문서작업패널을열어도그조건은바뀌지않는다. Officeperspective/filter는localprojection이고,AuthFrame89retry/57catalogevent는independentOfficemetadata+Projectcatalog만갱신한다. Noteclient-ownedrefresh로연결되는callback/event는없다.
 
 이currentcontrol로Officeprojection검사와Notecapturedlist/source-retention검사를서로바꾸어주장하지않는다. Root에게정확action/flow/limit를전달했다. 최소Notehostedactions의기존metadata-onlyhandler노출/binding와dirty/pending조건은Editorowner내의기존495/497 source필요이며새Issue/config/test/helper/WSPsource수정없이반환했다. Rootsingleauthspec/sharedruntime는그대로다. scopedSOURCE-MAPPING.json을497-ui-refresh-reachability-v1에고정했으며actualruntime/genuinepass가아니다. 새로운Workspacewrite가실제로필요하면exactfiles/interface/선행을기록한뒤진행한다.
+
+
+### #504 다음 소비자 준비: 기존 Office 계약 재사용 — 2026-10-10
+
+#503/#506/#507의 불변 `8afadb02a075e0ee1f08c83464b09f1e82af3b83`와 Editor advisory `6816331c9fe7aed745b4d5244cd9c699a9d9efab`를 대조했다. 현재 필요한 Office producer method는 모두 존재한다. 새 transport/helper 또는 중복 Issue를 만들 이유는 확인되지 않았다. 이 판단은 고정 소스 검사이며 실제 로그인·API·PG·브라우저 통과가 아니다.
+
+| 단계 | 실제 계약과 다음 완료 조건 | 소유자 |
+|---|---|---|
+| 현재 호스트 연결 | Note-only zero-argument async `createNative2MutationLease`, `createNative2ReceiptRecoveryLease`, `createNative2ReadLease`가 기존 main에서 전달된다. trusted binding과 private producer의 terminal lifetime을 구독하고 await 전후를 재검사한다. | Workspace #507 전달 완료; Root 결합 |
+| 명시적 검증 | mutation factory `open(scope)` → 동일 원본 `source` 대조 → `prepare({snapshotText,schemaAction:'adopt',idempotencyKey})` → `validateSource()`와 `validate(attempt)`. 구조 검증은 저장 성공이 아니다. | Editor #504 advisory source 전달 완료 |
+| 사람의 확인과 고정 요청 | 원래 private context의 동일 attempt로만 `update(attempt)`를 호출한다. 원래 raw/CAS/pin/action/key와 이후 초안을 journal에서 분리한다. 복사한 JSON은 writer attempt가 아니다. UI 확인·native 효과·later draft 검사는 원래 #504 범위다. | Editor #504 다음 소비자 |
+| 응답 유실과 재로그인 | 현재 context의 `recover(attempt)` 또는 fresh recovery factory의 `recover(original9)`를 사용한다. 후자는 원래 receipt GET과 historical acknowledgment만 제공한다. latest head나 새 writer grant로 바꾸지 않는다. | Office #503/#506 source 전달 완료; Editor journal/UI 후속 |
+| 현재 결과 재열기 | 새로운 `createNative2ReadLease()` 호출에서 새 factory를 만든다. 기존 factory를 다시 열면 그 factory의 이전 결과가 퇴역한다. A2 확인용 새 factory는 A1 stage를 자동 교체하지 않는다. stage close/onRetire 때 consumer controller를 dispose해야 한다. | Editor #504 consumer; Root 실제 검증 |
+| 통합 인수 | 정확한 후보를 한 번 결합하고 현재 authority, 실제 A/B/CAS/lost ACK/restart/원본 DOM·선택·이력·입력·초안 무효과를 검사한다. 기존 #497 hosted-refresh atomic 수정은 먼저 안전하게 고정한다. | Integration 직렬 runtime; Verification |
+
+직접 Editor에게 메서드·타입·private attempt/historical data 경계를 전달했다. 독립적인 #504 소비자 준비를 #497 또는 부모 #495 전체 종료까지 미룰 필요는 없다. 현재 남은 결손은 Editor의 명시 confirm/recovery/current reread/UI이며 Office method 부재가 아니다. 실제 필요한 Office source 변경이 발견되면 정확한 base/files/typed interface를 다시 기록한다. 공유 설정·package·lock·served graph·runtime을 이 감사에서 바꾸지 않았다.
+
+고정 감사: `workspace-host-followup-v1/HOST-CONTRACT.json` SHA256 `0ded325465a8c4e183966266b6ac01061114b726c5f22bc027aa3a21bbeb21fc`. 원래 6개 Office 소스 hash, 후보/tree와 수행·미수행 경계를 보존했다. #503/#506/#507/#504/#512와 #495/#497은 원래 통합 기준이 남아 OPEN이며 #498은 기존 bounded CLOSED다.
