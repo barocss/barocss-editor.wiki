@@ -202,6 +202,8 @@
 | 4 own stage cleanup/no mutations/no false saved | actual exact state/audit/request/current source retention과 stage close checks; setup save/advance 및 real ACK release는 별도 | process/DB cleanup receipt 및 최종 통합 회귀 |
 | 5 final exact source/compiled/types/preflight/integration | actual final source tree는 ownd19와 byteequal, fresh filelint/Office types/collector 및 joined184 기록 | mandatory final wholepreflight, compiled/backend binding, serial clean develop 및 readback |
 
+- **최종 실행 종료와 native source 검사 대조:** actual20825 v5의 RUNTIME-RESULTdea6b338은 reportd50e7005와 같다. current API57182는 actual metadata failure 뒤 교체한 afterPid와 같으며 이전API52894를 최종 종료 증거로 쓰지 않았다. current Schema52913/API57182는 각각 code0/signalnull/notforced이고 두 현재 PID에 직접 signal0 조회를 하여 ESRCH를 독립 확인했다. owner privateDBstop receipt와 cleanup checker를 묶었다. native opener/reader4파일은 accepted4a→currentc7d에서 byte-unchanged이며 전체 changed27 source hash와 own d19 whole tree equality를 별도로 고정했다. final-native-opener-reader.log는 기존 두 파일60PASS이고 native-session의 named unsupported_native_editor/mark/node-field 원문 유지·효과 전 거부 및 reader의 strict head/bundle/grant/status/retirement를 포함한다. exact owner exit/receipt와 최종 source/compiled 수락은 따로 묶는다. 첫 compiled build는 SCHEMA_SERVER_PROXY_TARGET loopbackHTTP 검증에서 실패한 config 준비 실패였다. Root가 올바른 config로 만든 후속 log에는5.84초 build가 있다. 두 로그의 SHA를 보존하고 실제 compiled browser 통과로 바꾸지 않는다. mandatory final whole gate의 owner receipt, compiled consumer 및 serial clean develop은 계속 남아 있다. 현재 이슈는 OPEN이고 다른 source/runtime/owner Wiki page를 바꾸지 않는다.
+
 - 현재 source 후보·controlled 증거와 미실행 genuine 범위를 원래 이슈에 유지한다. #503/#504/#506/#507의 mutation/adoption/recovery나 #508 proposal을 #497 완료로 묶지 않는다.
 
 #### Note 선행 관계 — 2026-10-09 현재 조회
