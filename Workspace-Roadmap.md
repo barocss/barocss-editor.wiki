@@ -29,6 +29,7 @@ Project에서는 저장된 원본의 의견과 수정 요청을 정확한 원본
 | 2c | [#507](https://github.com/barocss/barocss-editor/issues/507) 현재 Note host에 private mutation/recovery callbacks 연결 | read-only main seam만 존재하는 별도 결손을 현재 source/owner/이슈 검색으로 확인·등록. exactbase506135eaa53, 초기4+late-body결함2=Office6files. Editor exactReturnType seam 합의. 고정8afadb02/source63·관련265·Office0/0·실제전체preflight0, 직접 인계 | 원래AC5/6 joinedconsumer/runtime/currentJWT/privatePG는 Integration. 이슈OPEN, 아직 전체 인수 아님 |
 | 2d | [#508](https://github.com/barocss/barocss-editor/issues/508) 현재 exactnative2 bundle의 문단검토제안 | Workspace2aa source271/fullgate0 인계. Root3468의7checks/4responses 뒤 fdd58의 실제 source/pin 거부3checks/추론0 및 응답 유실·API 재생성2checks/실제 모델1call 기록됨; c7 develop와 별도 | malformed/registry·held-read/account·coherentProjectUI와 원래6AC 남음. API 재생성은 PG 재시작/모델 process death가 아님; OPEN |
 | 2e | [#513](https://github.com/barocss/barocss-editor/issues/513) 현재 Office 권한으로 exact native2 사본 생성·원래 create 영수증 복구 | 고정copybeb2와host9b43b55f2/treedelta6c3722a2 직접인계. Hostscope/privateattempt/historicalDATA/독립A1수명; focus49/관련237/Officebuild0/새hostentrybundle·syntax0/전체95063exit0 | Root ONE-prefix/config/exactjoined/currentOIDC/SchemaServer/privatePG/browser/원래7AC. main/Noteprops/UI 소비자는 별도 exact계약; OPEN |
+| 2f | [#377](https://github.com/barocss/barocss-editor/issues/377) 표시한 구성원 식별 revision의 재확인 | 기존Issue 재사용. c7 baseline5files12PASS/build0; 준비8227f862 TWO의 실제SQL회귀driver·감사계약문서 고정. exact15범위/0017등록분리 직접합의 | Root 다음별도PGslot에서 실제oldsource stale RED가 먼저 필요. productionguard/호출자수정/전체gate/원래4인수/378UI·release는미완료 |
 | 3 | #495 사용자 A만 스키마 v2를 채택하고 B는 v1 유지 | #498 읽기, #500 등록, #501 검증의 제한된 통합 결과 있음. #502의 제한된 MCP 채택은 Agent/Integration의 원래4기준에 따라58ba404f에서 인수·닫힘 | 위 전달 계층과 Editor의 정확한 native 소비 경계를 연결. 같은 원본 revision 경쟁, B 전체 불변, 재열기·재시작 증거 필요 |
 | 4 | #495 일반 발견·편집·사본·백업의 native2 보존 | 전체 완료 아님. 지원되는 기존 codec/store와 보호된 편집 대상 재사용 | 정확한 현재 소스에서 손실/거부를 재현한 작업만 다음 이슈로 선택. catalog/UI를 근거 없이 활성화하지 않음 |
 | 5 | #290 저장된 Word 의견을 현재 Project 원본 pin에 연결 | Workspace `773cc2aa`의 네 파일 후보와 검사 완료, Integration 인계됨 | Editor producer와 실제 UI/API/DB 조립, 과거 의견·새 pin·잃은 ACK·권한 회수 검사 |
@@ -490,3 +491,27 @@ Root가 실제registeredwholeA1/A2/B/currentwriter/hold/audit/control contract�
 
 
 #504 후속 source 결합: [Root 기록](https://github.com/barocss/barocss-editor/issues/504#issuecomment-6087313600)에 clean `e4e26b21c8bfbbf78107519e8bad64175f3f2497`/tree `bc10c8dd59fba55bc64e5b31ac91f34da9a645fb`/parentcdd가 명시됐다. a502operation2 다음007panel2를각각한번 적용했고4ownerhash·전체26graphhash가 일치한다. 실제관련224+별도정확한preview/proxy13=237, 필수Node22.22/pnpm8.15gate0/허용치불변, OIDC설정Officebuild0/140files를 보고했다. 최초존재하지않는2filter는통과수에포함하지않았다. RESULT `16ea9a96aeedf53547c03931c681eb267028ab551ae286ac5967990e9451cb14`, selected11manifest `2f7123cb1a1aaf728f1a8010b9943672baed107f4c66101425624141863d9c82`. Workspace는이Issue기록을읽었으며전체증거를독립재검증하지않았다. 이는SOURCE/CONTROLLED/BUILD이고원래genuine기준·accepteddevelop은남았다. Root는실제writerfixture/audit/hold를준비중이며Verification의soleauthspec소유는유지된다. Workspace의새producer변경요청은없다.
+
+
+## 기존 #377의 독립 소스 준비 — 2026-10-10
+
+**사용자 결과:** 회사 관리자가 확인한 명부 정보가 바뀌면 역할 변경·회수를 거부하고, 새 정보를 확인해 다시 승인하게 한다. label/code는 사람의 선택을 돕는 정보이며 권한은 매 요청의 실제membership으로 판단한다. owner/admin 승격·강등·삭제, 초대·운영자grant·고객본문 권한은 포함하지 않는다. #378 관리 화면은 별도이며 활성화하지 않는다.
+
+**기존 Issue 재사용:** Planner가 기존377의 독립 준비를 제안했다. 새 Issue는 만들지 않았다. #408 directory와#376 operator는CLOSED이고 acceptedc7 source에 있다. 현재 store는legacyFIVEargs SQL, PATCH는role만, DELETE는body없이호출한다. #408 원래handoff가요구한 displayedrevision검사가없다. 현재Git/Issues/열린PR없음/원래기준과caller를확인했다. 이 static결손을 실제SQL회귀실행으로 표시하지않는다.
+
+**정확한 기준·소유:** accepted `c7d91d9f1a4a6999be55b4d8057193fdc26e2083`/tree `879c2832c3a3e997920585c3dba75923d82094f6`, 별도managed `codex/377-directory-reconfirmation`. [source 전 정확한15-path 기록](https://github.com/barocss/barocss-editor/issues/377#issuecomment-6087608363)에 production3/test10/docs2를명시했다. Integration은기존caller파일과현재Rootfixture/Verification/Note/Agent/Storage범위에overlap없음을직접확인했다. 새migration `0017_company_member_confirmation`/export `companyMemberConfirmationMigration`은Workspace가작성하고Root만나중`migrations.ts`에등록한다.0006/0010은source와SQLchecksum을유지한다. 현재503/508의별도syntheticownerUPDATEcontrol은그대로며새guard를우회하는productAPI증거로쓰지않는다.
+
+| 단계 | 산출물과 실제 완료 조건 | 현재 상태 |
+| --- | --- | --- |
+| 기준 대조 | 원래377의4기준, Oct1staleguard,408handoff/376한계,현재callers와source/checksum 고정 | 완료:SOURCE-MAP18/compiledmigrationplan/원래Issue3 보존 |
+| 원래 검사 | 실제Node22.22/pnpm8.15 frozenofflineignore-scriptsinstall/download0,existingServicebuild,existingdirectory/identity/migration/API/operatorunits | 완료:build0/5files12PASS. 전체gate나PG/OIDC는실행하지않음 |
+| 수정 전 실제 반증 | 명부revision1관찰→approvedrename2commit→원래revision1로actualcompiledoldstore호출. 원래membership/no-effect 기대와실제SQLbefore-after전체원장을보존 | driver준비·syntax0. 아직미실행;Root별도serialPGslot |
+| 소스 수정 | requiredrevision/현재actor-target-directorylocks/명시409재확인/legacyappEXECUTE차단/기존role-audit재사용,기존caller명시수정 | 미착수. 실제old-sourceRED가먼저이며허용치나기대값을낮추지않음 |
+| 최종 관련 검사 | 두lock순서/privilegeclosure/현재403·401·revoked·foreign·operator/rolelimits/auditfailure/모든priorrow와단일conflictappend/타입·전체불변gate | 미실행. Root등록·compiled/currentOIDC/PG/browser는별도소유 |
+| 인수 | 원래3774기준을정확한통합commit으로대조;restart·two-user/two-tenant·audit/no-secret 증거 | OPEN. #378UI/322전체release는별도미완료 |
+
+**감사 계약:** #408 manual의옛“unchanged audit/membership”문장은미래377race전체audit변경금지로모호했다. Planner는원래377의거부감사를유지하도록명확히정했다. stale/unidentifiedrefusal은membership/directory/provisioningevents/platformstreams와모든priorcompanyauditrow를바꾸지않는다. 기존 `company_member_admin_events`에정확히ONEconflictappend만필수다. verifiedactor/target/action/currentpreviousrole/requestedrole/requestID/DBtime을독립기대하고token/label/privateprovenance/customerbody는없다. 전체table원장을비교하며감사실패는transactionrollback이다. 별도auditstore나waiver가아니다.
+
+**현재 불변 준비 결과:** clean `8227f862c6e056181bb0416c1e52cc29eea6d4ab`/tree `a83726e30beecaf841328b2a1a6de83bc40cc92c`/parentc7, easylogicboth. 바뀐것은NEW `company-member-confirmation.postgres.integration.mjs`와기존directorymanual의audit문장TWO뿐이다. driver는원래displayedrevision을유지하고실제기존store/protectedSQL/owner-onlyprovisioning을사용한다. Root명시실행만가능하며완성된actualSQL결과와모든table을저장한뒤staleconflict기대를검사하고privatePG를정상정리한다. prepareddriver는RED실행결과가아니다. 기존companyPGtest의migration목록이0014까지만있는setupdrift도구분했다.
+
+Artifacts `377-directory-reconfirmation-preparation-v1`: `RACE-PREPARATION-RESULT.json` SHA `7a0936b79c7a9f8b237b877441967680983ea5f49bac7b47e23f3157161e7603`; source/check13index `ef1e20bf2e94add34f428de9581bc93cae933365c926155ebca08cc5289624ee`. Issue게시metadata는불변index밖이다. 원래Issue본문/criteria suffix는byte보존/readback확인했다. Root에직접인계했다. 다음은Root실제반증receipt뒤같은15파일범위production/caller수정이며PlannerACK/parentclosure를기다리지않는다. shared503slot과원래513/512고정후보는침범하지않는다.
