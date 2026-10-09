@@ -151,7 +151,7 @@ Integration에 exact parent→child 여섯 파일을 직접 전달했다. 기존
 
 ## 다음 현재 우선순위: 기존 #495/#497 mixed Note 목록
 
-Planner와 Verification이 actual genuine 원본을 준비하다 v1 source S와 native2 A1/A2/B가 섞인 목록을 service/Office/Note가 거절하는 선행 결손을 확인했다. Workspace는 기존495/497에서 DocumentStore.list와 Office metadata/catalog/refusal의 정확한 아홉 파일을 소유한다. Editor는 새 이슈를 만들지 않고 다음 안전한 단계에서 `server-documents.ts`/test와 `server-workspace.tsx`/navigation.test 네 Note 파일을 기록한다. 현재는 계약·정확한 base와 Workspace frozen source/dependency 수신 단계이며 Note code는 아직 쓰지 않았다.
+Planner와 Verification이 actual genuine 원본을 준비하다 v1 source S와 native2 A1/A2/B가 섞인 목록을 service/Office/Note가 거절하는 선행 결손을 확인했다. Workspace는 기존495/497에서 DocumentStore.list와 Office metadata/catalog/refusal의 정확한 아홉 파일을 소유한다. Editor는 새 이슈를 만들지 않고 다음 안전한 단계에서 `server-documents.ts`/test와 `server-workspace.tsx`/navigation.test 네 Note 파일을 기록한다. Workspace08d1의 frozen10/Root0cf를 수신한 뒤 Note4 후보70715029와 권한 종료 successor35a97255를 구현·검사해 Root/Verification에 전달했다. Actual integrated/genuine 인수는 남았다.
 
 목록 metadata만 별도 version1|2 타입으로 수용한다. v2 rows는 그대로 보이며 ordinary-open이 비활성이다. 기존 ServerNoteHead/open/receipt/save literal1은 유지한다. Metadata·creator·version이 private reader/writer grant가 되지 않으며 actual isNotePageId를 재사용한다. Unknown versions/foreign scope/malformed/duplicate/pagination/cancel은 현재 엄격한 원문 보존 경계를 따른다. v2를 v1로 recast하거나 원본 raw/pins/body를 정규화하지 않는다. Actual source S/fullA1/A2/B와 complete B strike는 Root/Verification의 genuine source/compiled/current API/privatePG stage/model/render 수용이 필요하다. 기존504ed217/50863db/505c324와 모든 앞선 후보·증거는 보존한다.
 
@@ -162,4 +162,21 @@ Planner와 Verification이 actual genuine 원본을 준비하다 v1 source S와 
 
 같은 commit으로 새 managed `/Users/user/.codex/worktrees/497-note-metadata-recovered/barocss-editor`를 만들고 `codex/497-note-metadata-recovered`에 연결했다. 실제 네 파일 hash4/4가 원래 BASELINE과 같고 checkout은 clean이다. 전체 tracked tree도 exact e8다. 이전 attachment·branch·history·증거는 유지한다. Shared checkout이나 정책 설정은 바꾸지 않았다. `497-note-mixed-metadata-v1/DISAPPEARANCE.json`, `RECOVERY.json`, [복구 기록](https://github.com/barocss/barocss-editor/issues/497#issuecomment-6083662732)에 남겼다.
 
-이는 원본 소스 복구 확인이다. 과거65를 새 실행 PASS로 표기하지 않는다. 다음 source 위치는 recovered branch다. Workspace recovered10의 최종 소스/gate와 Root0cf dependency 수신 뒤 exact joined base·Note 네 파일을 기록해 구현한다. 그 전에는 새 Note metadata producer·genuine UI/API/PG·원래497 인수를 주장하지 않는다.
+이는 원본 소스 복구 확인이다. 과거65를 새 실행 PASS로 표기하지 않는다. 다음 source 위치는 recovered branch다. Workspace recovered10의 최종 소스/gate와 Root0cf dependency 수신 뒤 exact joined base·Note 네 파일을 기록해 구현한다. 이 복구 기록은 당시의 baseline 단계다. 이후 아래707/35 소스 후보를 구현했으며 genuine UI/API/PG·원래497 인수는 여전히 별도다.
+
+
+## #495/#497 mixed Note metadata 최종 소스
+
+Recovered branch `codex/497-note-metadata-recovered`에서 Root0cf exact dependency2를21020d63으로 한 번, Workspace08d1의 accepted4a→ownedTEN patch7b9a를 한 번 적용했다. Parent850f0510/tree3c7a1bfc는 terminal49787을 포함한다. Workspace 아홉 파일은 원본 SHA가 같으며 auth-client만 clean automatic3way로 원래4f terminal subscribe/expiry/session lifetime을 보존한다. Office 파일을 수동 수정하거나 snapshot/wholepatch를 중복 반영하지 않았다.
+
+Editor 네 파일 후보 `70715029d1a4df9ca300418315f3af9f29ea0e46`/treed0d5430f는 server-documents.ts/test, server-workspace.tsx/navigation.test만 변경했다. 목록 전용 ServerNoteMetadataHead는 literal1|2 metadata만 전달한다. Native2는 세 mode 모두 그대로 보이지만 일반 열기는 비활성이다. normal ServerNoteHead/open/receipt/save literal1, private current reader/registered admission은 별개다. creator 누락은 legacyUnknown이고 owner를 추론하지 않는다. unknown/malformed/foreign/duplicate/cursor는 목록 전체를 거절한다. raw/pin/body/권한을 정규화하거나 metadata에서 만들지 않는다.
+
+기존 목록 새로고침은 initialDocumentId를 다시 열어 source session을 교체했다. 실제 controlled179PASS/1FAIL을 확인하고 metadata-only client.list 경로로 고쳤다. Source/input/history/draft generation을 다시 열거나 초기화하지 않는다. 초기 NavigationItem mock의 disabled 누락은 실제 shared component 재사용으로 고쳤다. render-owned host wrapper 대신 captured scalar documentID와 현재 mounted session·session/close/open/save ledger를 비교했다. 원래65, exact joined180과 실제 fullpreflight41691 exit0, 모든 budget 동일. RESULT SHA0e48daf2e4e2b119fd11732574e673f1b3f144723804a468668973d5d4a27c28을 보존한다.
+
+### 권한 종료 보완
+
+Planner/Root audit 뒤707에서401/403/503 refresh가 writer를 남기는 세 negative가 실패했다(기존33PASS/신규3FAIL). 최종 successor `35a9725526b55714b67e53ad3b981ea57c2d3f8f`/treee9d73cec, parent707은 원래 네 파일 중 workspace와navigation test 두 파일만 바꾼다. Captured client의 denied/unknown authority block은 editor.setEditable(false)와 기존 access/protection guard를 사용해 작성·저장을 중단한다. Role/session 생성 의미를 분리해 원본·session·input·draft·history generation을 unmount/reopen/clear하지 않는다. Denial 전에 존재한 아직 미전달 입력도 retained local recovery bytes로 유지한다. Metadata 조회 성공은 block을 풀거나 writer 권한을 복원하지 않는다. Fresh current owner/source의 권한 재확인은 별개다.
+
+최종 joined7suite183 PASS, exact Node22.22/pnpm8.15 fullpreflight44923 exit0: lint2681/기존533 errors·7381 warnings/0 new, source45·3 known, Note/Office0/0·전체 budgets 유지. 앞선32558 gate 뒤 trailing whitespace를 확인해 정리하고 exact final 전체 gate를 반복했다. Old707/180/원래 첫 실패와 다음 DENIAL 결과는 각각 보존했다. `497-note-mixed-metadata-v1/DENIAL-RESULT.json` SHA4da5689bbcad0190eb179a6e3435792c7b37f27b8b8de07420e8564a4b443ffd.
+
+Root/Verification에707→35 exact2 delta를 한 번 추가하는 직접 인계를 했다. Controlled fixture는 actual whole native/resources/history/latest root+nestedinput/physical selection/current OIDC/API/privatePG의 증거가 아니다. Root unique runtime와 Verification의 newnative2-read-stage-auth.spec.ts로 full S/A1/A2/B strike·registered/current actor·source+compiled stage/model/render·expiry/heldlate/noeffects 원래 다섯 조건을 확인한다. #495eight/Goal/release와 기존505c324/504ed217/50863db 상태는 보존한다. Original497/495는 아직 OPEN이다.
