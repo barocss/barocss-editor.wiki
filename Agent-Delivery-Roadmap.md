@@ -347,6 +347,14 @@ Root가 확인한 실제 IdP 계정은 Alpha와 Beta 두 개다. 새 계약은 A
 
 현재 protected input은 `SUCCESSOR-ROOT-INPUTS.md`다. viewer:{issuer,subject,role:viewer}와 별도 foreignTenantId를 포함한다. Frozen SUCCESSOR-RESULT SHA-256 `aaabbf76a9812d5e660a6100f81f51e6b5c2507abb4c97c348fa39eda0d5d989`, corrected full5be→ONE-file patch SHA-256 `f37892ab6d724e9240d9ae9ac139ccfbbe06c4271c3d85720df6880d09467810`. Root에는 수정 full patch 하나만 인계했다. 원래full+수정full을 중복 적용하지 않는다. Root의 새 `native2-agent-proposal.fixture.mjs`는 Integration 단독 준비 범위이며 Agent는 수정하지 않는다. Runtime DB/API/OIDC/model/browser 시작0·inference0, original6 OPEN이다. 앞 edd 설명의 세 token/actor 입력 가정은 이 두 계정 단계 계약으로 대체한다.
 
+### Root의 실제 계정·DB 준비 receipt 확인 — 모델 검사는 미실행
+
+Integration은 accepted4a+exact5be feature28+수정 Agent bf7b ONE driver+Root ONE fixture의30개 source를 준비했다. later431 authspec은 그대로 보존했다고 보고했다. Root 새 파일 native2-agent-proposal.fixture.mjs의 두 source review 항목(실패 child의 PG cleanup, 독립 기대 native JSON의 null-prototype 처리)을 수정했고, actual compiled build/whole A/B codec/syntax/lint/negative protected-input guard를 실행했다고 보고했다. 최종 Root preflight와 immutable commit은 진행 중이므로 이 문단이 최종 source gate를 대신하지 않는다.
+
+Agent는 root-fixture-setup-only.log SHA-256 `e5c21946d187012c702ff3b4224bf7b9f3cc039fa042d757a34085feb9ce42b8`의 SETUP_ONLY_PASSED_NO_API_MODEL_ORIGINAL_ACCEPTANCE, databaseStopped=true, clusterRemoved=true를 확인했다. 별도 protected acquisition의 공개 RUNTIME-RESULT SHA-256 `666b004a0e3a87f7d1d59c8e00c5c9e74a9313e2721433fc837409bdd3ced1f9`도 passed/databaseStopped=true다. 토큰이나 credential 파일은 읽거나 문서에 복사하지 않았다. Root는 기존 두 실제 OAuth browser login/API me의 서로 다른 identity, 정확 pretty fullA/B·4개 registered versions·private app RLS/editor·Beta target+foreignviewer/setup-only retained owner를 실제 준비했다고 보고했다. 첫 외부 TS collector 실패와 모든 원래 근거는 보존한다.
+
+이는 **실제 fixture 준비/종료 증거**다. API driver·model/inference는0이며 #508 positive/provenance/현재 권한/무효과의 실제 인수 증거가 아니다. 준비 확인 후 DB가 종료·제거됐으므로 그 manifest를 살아 있는 fixture로 재사용하지 않는다. 다음 실행은 Root가 exact30 source를 gate/commit으로 고정하고, 기존 두 계정의 fresh real tokens를 다시 얻고, 새 live privatePG fixture를 만든 뒤 단독 직렬로 수행한다. 짧은 JWT 수명 때문에 IdP 정책을 바꾸거나 토큰을 가짜로 늘리지 않는다. 원래6 기준과 remaining negative/held-read/source-pin/account/unknown/recovery/통합은 계속 OPEN이다. #497 UI 실패를 이 독립 Node 준비의 자동 선행으로 두지 않는다.
+
 ## 후속 사용자 결과 — 기존 #512 검토 전용 Project 화면
 
 Workspace가 중복 확인 후 [#512](https://github.com/barocss/barocss-editor/issues/512)를 사전 등록했다. 기존 #508은 exact native2 문단 제안 생산 경로이고, #512는 그 canonical 결과를 Project 작업 패널에서 읽는 별도 소비 경로다. Agent가 같은 UI 이슈를 만들거나 Workspace 파일을 수정하지 않는다. #512 등록 시 UI product edit는 아직 시작하지 않았다. #508 원래6 인수와 #512 원래6 인수는 서로 대체하지 않는다. #512 완료를 #508의 추가 완료 조건으로 만들지 않는다.
