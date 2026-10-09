@@ -8,7 +8,7 @@
 
 ## 사용자가 승인한 진행 방식
 
-2026-10-09 사용자는 이슈가 끝나면 항상 다음 이슈를 찾고, 필요한 이슈가 없으면 로드맵에 따라 직접 만들고, 이 Wiki의 로드맵을 직접 관리하면서 진행하라고 지시했다. Planner에는 새로 만든 이슈를 간단히 알린다. 단계마다 구체적인 결과물과 완료 기준을 기록한다.
+2026-10-09 사용자는 이슈가 끝나면 항상 다음 이슈를 찾고, 필요한 이슈가 없으면 로드맵에 따라 직접 만들고, 이 Wiki의 로드맵을 직접 관리하면서 진행하라고 지시했다. Planner에는 새로 만든 이슈를 간단히 알린다. 단계마다 구체적인 결과물과 완료 기준을 기록한다. 추가 직접 지시: 의존성이 준비되지 않아도 이 로드맵을 계속 구체화하고, 실제로 필요한 후속 이슈를 중복 확인 후 사전에 생성한다. 사전 등록과 구현 준비 완료는 구분한다.
 
 Execute Agent는 자신의 범위에서 다음 작업을 선택·생성·구현·검증한다. 일반적인 다음 이슈 배정이나 기술 ACK를 기다리지 않는다. 기존 이슈가 같은 결과물을 담당하면 그 이슈를 재사용한다. 전체 제품 방향·다른 담당의 파일·공유 자원 순서·출시의 충돌은 Planner와 조정한다. Integration은 local develop, 공통 설정·package·lock·정책, API/privatePG/JWKS/browser를 계속 단독으로 직렬 관리한다.
 
@@ -61,37 +61,41 @@ Agent는 같은 인증된 Schema Server를 통해 원본과 정의를 읽고, �
 
 Agent는 runner·도구·문서의 소스 결함을 수정한다. Integration은 fixture, 메모리 토큰, 실제 서버, SQL 감사, barrier, 응답 유실과 철회를 준비·실행한다. 2026-10-09: #449 최종 로컬 통합 인계 뒤 Integration이 #502 직렬 검증 준비를 시작했다. 통합 준비 기준은 local develop `a76f571d0a9dcce4dc576a813b0a9047eee94b79`다. `502-mcp-shared-verification` 작업 공간에 가져온 원래 다섯 파일은 Agent 후보 `38b2694`와 바이트 전체가 일치한다. 원래 Agent 작업 폴더는 없어졌지만 후보 branch/commit과 RESULT SHA-256은 보존됐다. 실제 SDK/JWT/privatePG 검사는 아직 실행 결과가 없으며 #502는 OPEN이다. 실제 검증이 끝나면 Agent는 이 페이지와 #502 현재 기록을 갱신하고 즉시 다음 작업을 찾는다.
 
-## 2단계 — 기존 Note 업무에서 빠진 Agent 연결 선택
+## 2단계 — #508 정확한 native2 bundle을 사용하는 문단 제안
 
-### 선택 근거
+[#508](https://github.com/barocss/barocss-editor/issues/508)은 사전 등록된 Agent 구현 이슈다. 현재 **PLANNED / 의존성 대기**이며, 등록만으로 제품 코드·모델 호출·공유 검사를 시작하지 않는다. 기준 관찰 소스는 local develop `d33f06c5bded496f87f0544d2076d1143c4d0c8e`다. 실제 작업 시작 시 최신 accepted base/tree를 다시 고정한다.
 
-[#493](https://github.com/barocss/barocss-editor/issues/493)의 첫 Note 흐름과 #495의 정확한 스키마 계약을 기준으로 한다. #494의 이미 통과한 문단 생성·수락·저장·재열기는 다시 구현하지 않는다. 현재 Agent 소스 후보의 `apps/office-api/src/local-agent.ts`는 문단 교체 제안과 모델 출처를 다루고, MCP 도구는 `apps/schema-server/src/mcp-main.ts`에 있다. 이 정적 분리는 연결이 빠졌을 가능성을 보여 주며, 새 작업의 런타임 실패 증거는 아니다.
+### 확인한 결손과 재사용
 
-#502 완료 후 최신 통합 소스에서 실제 호출 경로를 확인한다. #493/#273/#290/#495 또는 다른 현재 이슈가 필요한 결과물을 이미 담당하면 그 범위를 재사용한다. 맡은 작업과 중복이 없고 Agent 연결이 실제로 빠졌으면 다음 bounded 자식 이슈를 직접 만든다.
+`apps/office-api/src/local-agent.ts`는 원본 snapshot/문단 target/참고 입력을 엄격하게 검사하지만, 검증된 native2 전체 bundle을 별도로 묶는 계약은 없다. `apps/office-service/src/project-execution-native.ts`의 현재 Note target은 native version 1만 허용한다. 정적 소스 관찰이며 이번에 실행한 런타임 실패는 아니다. #494의 이미 검증된 모델과 문단 제안/검토/저장 기반은 보존한다.
 
-### 다음 자식 이슈의 구체적인 결과물 후보
+#497은 readonly 제품 읽기, #503은 변경 전달, #506은 새 로그인 뒤 과거 영수증 조회, #507은 Office host 연결, #504는 사용자의 명시적 스키마 채택이다. #508은 기존 Agent에 exact bundle을 전달해 **검토용 문단 제안만 생성하는 생산 경로**를 맡는다. 새 schema 등록/채택, 일반 native2 편집, UI 수락/저장 또는 새 task store를 포함하지 않는다. #493/#290/#273의 원래 전체 기준도 유지한다.
 
-첫 지원 Note 업무에 필요한 정확한 문서·bundle 정보를 기존 Agent 실행에 전달하고, 허용된 선언형 후보를 기존 서버의 구조 검사로 확인한 뒤 검토 가능한 제안과 출처를 반환하는 연결이다. 업무가 스키마 채택을 요구할 때에는 명시적 수락과 현재 권한·revision·고정 키를 기존 서버 채택 호출에 연결한다. 업무 선택에 필요 없는 도구 호출이나 새 provider/model 다운로드를 추가하지 않는다.
+### 단계별 결과물과 시작 조건
 
-### 이슈에 기록할 필수 항목
+| 단계 | 구체적 결과물 | 선행 조건 / 담당 | 완료 증거 |
+|---|---|---|---|
+| 2A 사전 준비 | 전체 A1/B1 원문·핀·transitive 정의·문단 위치·요청·독립 예상 결과, 명시적 refusal matrix | Agent; 문서/정의는 untrusted data | 원문과 기대값의 immutable 파일/hash, 정적 baseline; 실행하지 않은 검사는 pending |
+| 2B 실제 입력/결과 계약 확정 | 정확한 인증된 실행 진입점, native2 paragraph capture, bundle provenance envelope, current authority/retirement 순서 | #502 accepted receipt; Editor/Workspace/Integration과 직접 seam·파일 합의 | 실제 base/tree·writer·파일 목록·입출력 타입·blocking 사유 기록 |
+| 2C bounded 구현 | 같은 Schema Server 전체 bundle 확인 → 기존 local-model adapter → 정확한 source-bound review proposal | 2B 충족; Agent의 exact 독점 파일 | affected adapter/native/auth/currentness 검사와 첫 실패·수정·고정 후보 |
+| 2D 실제 통합 | 진짜 현재 OIDC/API/privatePG와 기존 설치 모델에서 review proposal 생성, A/B/registry/receipt 무변경 | Integration의 sole serial 슬롯 | 모델/runtime/digest와 input/response/proposal 출처, SQL before/after, cleanup, 통합 commit/receipt |
 
-- 첫 지원 업무 하나와 입력·원본·예상 출력의 전체 예시.
-- 재사용하는 #494 결과, 현재 native2 원문과 exact bundle, 지원 capability·definition dialect.
-- Agent 소유 파일, Editor/Workspace와 맞춘 입력·결과 인터페이스, exact base commit/tree.
-- 요청과 제안의 고정 원본 identity/revision/hash/pin, 현재 권한, 폐기·취소·stale·응답 유실 상태.
-- 결과가 제안인지, 명시적 수락인지, 서버 영수증인지 판정하는 조건과 사용자가 볼 상태.
-- 독립된 예상 결과와 첫 실패를 포함한 검사 계획. 실제 모델과 고정 응답 fixture를 따로 표시.
+제안 Agent 파일은 새 `apps/office-api/src/native2-agent-proposal.ts`와 해당 test, 필요한 경우 명확히 구분된 입력을 위한 `local-agent.ts`/기존 test/README다. 현재는 writer lease가 아니다. ProjectStore/native codec/Note UI/Office host route/공통 config/package/lock은 각 owner와 exact amendment를 정하기 전까지 읽기 전용이다.
 
-### 다음 자식의 완료 기준 후보
+### 독립된 완료 기준
 
-1. 동일하게 승인된 서버에서 exact 문서·전체 bundle을 읽고 모델에 전달한 입력 출처를 보존한다. 문서 텍스트의 지시로 권한·도구·서버 주소를 바꾸지 않는다.
-2. 출력은 지원한 선언형/native 계약을 만족하거나 명시적으로 거부한다. 구조 검사는 서버의 결과를 사용하며 업무 의미를 통과했다고 주장하지 않는다.
-3. 제안만 생성한 경우 원본 문서와 핀이 바뀌지 않는다. decline·취소·stale·문서/계정 교체 후 늦은 응답은 현재 원본에 적용되지 않는다.
-4. 수락된 효과가 포함되는 bounded 범위이면 기존 적용·영수증 계약으로만 처리한다. full expected 원문·핀·정의·ID·참조를 비교하고 고정 재시도·later draft를 구분한다.
-5. 실제 설치된 로컬 모델을 쓰는 검사에서는 확인된 모델/runtime/digest와 실제 생성 출처를 기록한다. shared 실제 계정/API/PG/browser는 Integration이 직렬 실행한다.
-6. 영향 검사와 preflight가 통과하고 원래 이슈의 통합 증거가 남는다. 화면·native 작업은 해당 owner와 합의한 파일에서만 구현한다.
+1. 같은 인증된 서버에서 현재 document/page/revision/raw hash와 모든 ordered schema pin·전체 정의·capability를 확인한다. latest/head로 대체하거나 bundle 일부를 완전하다고 표시하지 않는다.
+2. 실제 reader/capture로 지원한 문단 target을 고정한다. caller text/SID로 재구성하거나 native-v1 거부 조건을 완화하지 않는다. 지원하지 않은 모양·필드·mark·renderer와 손실이 있는 입력은 원문을 보존하고 거부한다.
+3. exact 원문·정의·핀·요청·참고 출처를 기존 설치 모델에 lossless 전달한다. 기존 context/output 예산을 유지한다. 전체 bundle이 들어가지 않으면 모델 실행 전에 거부한다. 새 provider/download/generator는 없다.
+4. 모델 출력은 proposal이며 적용·저장·구조/업무 검증 통과가 아니다. 제안 원본·bundle hash·model/runtime/digest/input/response/proposal hash를 유지한다.
+5. source/pin 변경, account/role retirement/ABA, held read/model, cancel과 늦은 응답이 현재 결과를 바꾸지 않는다. 기존 canonical 실행/폐기 기록을 재사용하고 별도 store/journal을 만들지 않는다.
+6. fixed-output 검사와 실제 모델 검사를 구분한다. actual current OIDC/API/privatePG/model 검사에서 A/B 원문·registry·receipt 전체 무변경을 확인한다. Node22.22/pnpm8.15 예산 불변 preflight와 Integration 영수증까지 충족해야 #508을 닫는다.
 
-위 후보는 현재 수행한 검사가 아니다. 새 이슈를 만들 때 최신 소스와 지원 업무로 정확한 완료 기준을 확정하고, 부모의 원래 기준을 줄이지 않는다.
+### 의존성 대기 중 관리
+
+#502의 독립 SDK 19회/서버 40개 실제 통제 검사는 Integration이 통과를 보고했다. 최종 preflight/후보/직렬 develop/영향 검사/영수증은 아직 전달 전이다. 이 보고를 #502 완료로 바꾸지 않는다. 새 native2 paragraph capture와 canonical execution seam도 아직 합의 전이다. 먼저 이 조건을 해결한다.
+
+매 새 증거·실패·인터페이스 변경 때 위 단계와 dependency 표를 갱신한다. 필요한 독립 결과가 빠졌으면 후속 이슈를 사전에 생성하고 목적·범위·검사·선행 조건·담당을 적는다. blocking이 그대로이면 명목 이슈나 같은 상태의 반복 문서는 만들지 않는다. blocked 이슈를 실행 가능 상태로 바꾸려면 기록된 실제 시작 조건이 충족돼야 한다.
 
 ## 3단계 — #495 전체 제품·운영 증거와 연결
 
@@ -113,7 +117,7 @@ Agent는 runner·도구·문서의 소스 결함을 수정한다. Integration은
 5. 새 이슈 번호·목적·선행 관계·Wiki 링크만 Planner에 간단히 알리고 작업을 계속한다. 일반적인 배정/기술 승인 회신은 시작 조건으로 두지 않는다.
 6. immutable easylogic 후보와 실제 검사 증거를 Integration에 직접 넘긴다. 공유 실행은 정해진 순서에 따른다.
 
-이 페이지는 Execute Agent가 단독 관리한다. 전체 지도나 다른 owner의 원본 기록은 해당 담당이 관리한다. 다음 이슈가 없으면 로드맵의 실제 빠진 결과물을 찾아 구체화한다. 필요한 업무 자체가 없거나 선행 조건이 막혀 있으면 그 이유와 재개 조건을 기록하고 무관한 이슈를 만들지 않는다.
+이 페이지는 Execute Agent가 단독 관리한다. 전체 지도나 다른 owner의 원본 기록은 해당 담당이 관리한다. 다음 이슈가 없으면 로드맵의 실제 빠진 결과물을 찾아 구체화한다. 선행 조건이 막혀 있어도 필요한 다음 결과물을 구체화해 사전 이슈로 기록한다. blocking 이유·재개 조건을 함께 적고, 무관한 이슈는 만들지 않는다.
 
 ## 유지해야 할 제약
 
