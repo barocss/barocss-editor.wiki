@@ -137,6 +137,10 @@
 5. **정확한 소스 수락:** 필요한 기존 focused 검사와 unchanged Node/pnpm preflight, Integration의 순차 actual OIDC/API/PG/등록browser 검사를 수행한다. source/specimen/output/screenshots/terminal/cleanup을 기록하고 원래6을 대조한다.
 6. **다음 이슈:** #431 완료 즉시 기존 #493/#290과 현재 Note/schema 선행 조건을 확인한다. 필요한 검증을 이미 소유한 이슈를 진행한다. 소유 이슈가 없는 최소 빠진 결과만 새 이슈로 등록하고 Planner에게 번호·목적·링크만 알린다.
 
+현재 후보430ce42e/tree24f236b는 accepted74ddee를 기준으로 기존 auth spec 한 파일만 바꿨다. #428의 실제로 검증한 helper 본문이 그대로 같음을 독립 대조했다. 기존 domain/client/panel13과 current client4가 통과했다. 초기 잘못 지정한 jsdom의 파일 URL 준비 실패4는 남겼고, 소스 변경 없이 Node 환경에서4개가 통과했다. 고정된 전체 Node22.22.0/pnpm8.15.0 preflight38918 EXIT0/budget 유지까지 확인해 Integration에 전달했다.
+
+추가된 실제 경로는 확인된 requirementv2와 실제 통과한 immutable 출력2개가 있는 원본에서 시작한다. UI 가져오기·실제 백업·새 ID 복원·로컬 화면·두 번째 실제 백업과 unchanged native bytes의 controlled 전달 후 명시적 서버 사본을 저장·재연다. 새 confirmation/run 목록은 비고 화면은 미확인/미실행이며 실행 버튼은 비활성이어야 한다. 원본 runID를 새 문서로 조회하면404이고 원본 출력은 노출되면 안 된다. 원본 rich native·pins·확인·실제 출력 bytes/digests는 그대로여야 한다.
+
 현재 #431 실제 실행·복원 검사는 아직 실행 전이다. 등록 evaluator와 store를 다시 구현할 근거는 확인하지 못했다. 공유 executor/API/전용PG/browser/compile·develop은 Integration이 맡는다.
 
 ### 단계 5 — 완성된 Note 업무 흐름의 다음 검증
