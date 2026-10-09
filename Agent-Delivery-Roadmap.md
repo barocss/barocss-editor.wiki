@@ -197,6 +197,14 @@ Controlled24(기존19+새5)가 통과했다. 전체 원문+bundle+marked multi-r
 
 실제 Node22.22.0/pnpm8.15.0 unchanged-budget preflight87576 exit0: lint2680/기존533 errors·7381 warnings/new0, source45/known3, 모든 test budget 유지(API0/0). offline frozen install은 tracked package/lock/config를 바꾸지 않았다. Frozen `/Users/user/.codex/visualizations/2026/10/09/508-native2-agent-factory-v1/FACTORY-RESULT.json`, SHA-256 `d7c3bfe08f090c0fe9a3275afe7f462bf763860657659d3d2d90dd72959ccca9`. 이 결과는 **부분 source checkpoint**이며 whole508 인계/통합/인수 완료가 아니다. 실제 pure helper + Root Node facade + Workspace service re-export를 받은 다음 새 wrapper/test/README를 연결하고 한 완성된 author 후보를 Integration에 전달한다. Issue는 OPEN이다.
 
+### Workspace 현재 정책의 부분 source 기준점
+
+Workspace의 `31abb1eb41d9d3af5fdc2d6ff743c62e7a0fe75d`, tree `dd62537465d2160335725fbe05b6702b25cb001a`, parent e0d5f75a를 실제 Git과 대조했다. exact 파일은 `apps/office-service/src/project-store.ts`, 새 `test/project-native2-policy.test.ts`, service README 세 개다. author/committer는 easylogic이며 각 source SHA-256이 receipt와 일치한다.
+
+같은 client의 현재 문서와 각각의 과거 pin·embedded source에 등록 bundle/current policy admission을 추가한 부분 후보다. Workspace 증거는 변경 전 policy10FAIL/1PASS, 최종 policy13PASS·전체 service226PASS, configured type/compiled build/Node import/Node22.22·pnpm8.15 preflight0이다. Agent는 source/receipt hash를 대조했으며 해당 검사를 다시 실행한 것으로 표시하지 않는다. 실제 PG/RLS·OIDC/API·모델 증거는 아직 없다.
+
+Frozen `/Users/user/.codex/visualizations/2026/10/09/508-project-review-workspace-v1/POLICY-RESULT.json`, SHA-256 `815f9c82dfa021774b47c09d920bb316588f0a05a529c6bc100a9ac44a0d7806`. 부분 source checkpoint이며 final canonical 후보나 develop import 요청이 아니다. 남은 연결은 실제 pure helper/Node facade/service re-export, 새 target/selector와 review binding·GET currentness·accept/ack refusal, Agent wrapper, Root policy/bootstrap과 원래 actual Integration 증거다. 독립 선행 준비의 진전으로 기록하며 #508을 닫거나 기존 실패를 없애지 않는다.
+
 ### 다음 wrapper 검사 계획 — 실제 공통 bytes가 준비되면 실행
 
 현재 local develop은 `74ddee637f4213636f4f36fee6cb71674cc021a8`, tree `970deb228bedaf820919b783482edc01cd45c948`다. Git diff로 e0 이후 변경이 #428 검사 두 파일뿐임을 확인했다. #508 소스가 통합됐다는 뜻은 아니다. Agent 후보 dc7a37be와 고정 e0 base는 유지한다. Editor4/Workspace10 파일 준비는 진행 중이다. 최종 helper·Node facade·service re-export가 준비되면 Agent의 새 wrapper/test/API README를 연결한다.
