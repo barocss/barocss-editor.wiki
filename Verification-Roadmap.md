@@ -18,7 +18,7 @@
 
 | 순서 | 이슈 | 상태와 필요한 결과 |
 | --- | --- | --- |
-| 현재 | [#449 실제 Word 결과 검증](https://github.com/barocss/barocss-editor/issues/449) | 실제 보존 v16 passed, 실제 변경 v9 failed 영수증, controlled copy/restore 17/17을 확인했다. v16 preflight와 후속 harness의 최종 gate는 통과했다. 로컬 순차 통합·영향받은 회귀·원래 7개 기준 대조가 남았다. |
+| 현재 | [#449 실제 Word 결과 검증](https://github.com/barocss/barocss-editor/issues/449) | 실제 보존 v16 passed, 실제 변경 v9 failed 영수증, controlled copy/restore 17/17을 확인했다. v16 preflight와 후속 harness의 최종 gate는 통과했다. 최종 검토에서 기존 button client가 mixed button/native receipt 목록을 읽지 못하는 AC-6 회귀를 찾았다. Editor의 3개 client/decoder 파일 수정, 그 failing test·수정 후 검사, 순차 통합·원래 7개 기준 대조가 남았다. |
 | 다음 후보 1 | [#423 native requirement–decision pair](https://github.com/barocss/barocss-editor/issues/423) | 기존 구현과 실제 작성 Word 권한 증거를 재사용한다. 최종 통합 소스와 원래 7개 기준을 대조한다. 이슈를 새로 만들거나 이미 있는 기능을 다시 구현하지 않는다. |
 | 다음 후보 2 | [#428 정확한 criterion 확인](https://github.com/barocss/barocss-editor/issues/428) | #423 완료 기준을 먼저 확인한다. trusted original에서 복원·파생 문서로 옮겨갈 때의 확인 상속과 full native 보존에 대한 원래 남은 기준을 해결한다. |
 | 다음 후보 3 | [#431 실제 등록 검증 실행](https://github.com/barocss/barocss-editor/issues/431) | #423/#428의 선행 기준을 확인한다. 기존 실제 버튼 검증 증거를 재사용하고, 복원된 새 ID가 이전 확인·실행·UI 결과를 상속하지 않는지 남은 기준을 해결한다. |
@@ -32,7 +32,9 @@
 - 실제 변경 v9: 적용된 보호 문단 변경은 failed 영수증을 만들었다. 같은 실행의 보존 사례 실패는 원래 기록에 남긴다.
 - controlled API/전용 PostgreSQL/JWKS: 복사·복원 포함 17개 검사가 통과했다. 원본과 같은 bytes/hash/revision/business metadata의 복사 문서도 원본 결과를 상속하지 않았다. revision 4로 복원한 내용은 revision 2 영수증을 최신 증거로 바꾸지 않았다.
 - gate: Node 22.22.0/pnpm 8.15.0. v16 preflight exit 0과 source32 일치 확인. 후속 copy/restore gate exit 0과 current source32 일치는 독립 qualification에서 확인했다.
-- 남음: 최종 로컬 통합 HEAD, 필요한 회귀 실행 기록, 원래 7개 기준의 최종 대조. #449는 아직 OPEN이다.
+- 최신 회귀: shared verification list의 button/native 혼합 영수증을 기존 button-only decoder가 거부한다. Editor가 정확한 3개 client/strict decoder 파일의 failing test와 수정을 맡았다. 새 failing test·수정 후 결과는 아직 pending이다.
+- 별도 기존 button executor 회귀: session39823 exit0, 7 checks/3 actual Chromium invocations. compiled registered executor/private PostgreSQL 증거이며 genuine OIDC/UI는 아니다. 첫 migration catalog assertion 실패를 보존하고 exact catalog 1줄을 수정했다. 추가된 service harness를 포함한 source33 및 이후 client 수정에는 새 gate가 필요하다.
+- 남음: 수정 후 검사, 최종 로컬 통합 HEAD, 필요한 회귀 실행 기록, 원래 7개 기준의 최종 대조. #449는 아직 OPEN이다.
 
 실제 브라우저·모델 증거와 controlled API/DB 증거의 범위를 구분한다. Chrome 155 close 실패와 physical OS IME 미실행은 별도 한계로 유지한다. 개별 조건 통과를 전체 제품·출시 완료로 바꾸지 않는다.
 
@@ -50,7 +52,7 @@
 | 복사·복원·계정 전환 경계 | 복사 문서가 원본 결과를 상속하지 않는다. 복원 후 과거 receipt를 최신 판정으로 바꾸지 않는다. 늦은 응답이 새 계정에 적용되지 않는다. | controlled copy/restore 17개와 실제 v16 late-account 검사. 각 증거의 범위를 그대로 표시한다. |
 | 최종 통합 결과 | 이슈의 원래 7개 기준이 정확한 통합 소스에서 충족된다. | candidate/통합 HEAD 및 tree, 해시, 필수 preflight, 영향받은 회귀, terminal 결과, cleanup, 남은 한계. |
 
-현재 실제 v16/v9와 controlled 17 결과를 확보했다. 최종 통합 결과를 확인한 뒤 #449를 끝낸다. 브라우저 SDK 145의 통과를 Chrome 155 호환성 통과로 바꾸지 않는다.
+현재 실제 v16/v9와 controlled 17 결과를 확보했다. 이후 발견한 mixed-receipt client 회귀는 기존 #449 AC-6/7에서 수정·검증한다. 새 이슈를 만들지 않는다. 최종 통합 결과를 확인한 뒤 #449를 끝낸다. 브라우저 SDK 145의 통과를 Chrome 155 호환성 통과로 바꾸지 않는다.
 
 ### 단계 2 — #423 업무 원본의 항목·버전·관계 보존
 
