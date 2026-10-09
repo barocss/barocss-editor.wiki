@@ -189,6 +189,12 @@ canonical method는 `generateNative2Review(input, witness: Native2ParagraphRevie
 
 기존 registrySha256은 정확한 UTF8 입력65536-byte guard를 가진다. Editor는 같은 함수를 그대로 쓰고 raw/paragraph/domain bundle 입력이 넘으면 `native2_paragraph_review_too_large`로 거부한다. 전체 바이트는 보존하며 common quote/target/prompt 제한도 각각 적용한다. 이 제한으로 모든65536-byte 원문이 모델 입력에 들어간다는 보장은 없다. Factory의 native2 instruction 출처는 기존 provenance field의 `adapterVersion: 4-native2-review-v1`로 구분하고 기존 v1은4를 유지한다.
 
+### Canonical review binding의 정확한 합의
+
+Workspace와 Agent가 다음 server binding에 합의했다: `product: note`, `operation: note.paragraph.review/native2-v1`, `envelopeVersion: 1`, `format: barocss-note`, `fileVersion: 2`, `target: original distinct selector2 ProjectTarget`, `source: {documentId,revision,snapshotHash}`, `priorPinDigest: existing ordered-selected CAS-domain digest`, `witness: complete Native2ParagraphReviewWitness`.
+
+Workspace는 fixed raw와 저장된 원래 selector로 이를 재계산하고 현재 actor/source/policy를 검사한 뒤 persisted result에 결합한다. Agent wrapper는 같은 capture와 input/witness의 전체 일관성을 검사한다. 모델13필드와 기존 provenance는 그대로이며 native write 예상값이나 JSON 권한 brand는 추가하지 않는다. accept/ack는 검토 binding을 거부한다. 이 합의는 source 구현·통합 성공 증거가 아니다. Root의 actual facade immutable gate와 Workspace named service export 후 Agent wrapper를 연결한다.
+
 ### Agent의 첫 bounded source checkpoint
 
 두 파일 `apps/office-api/src/local-agent.ts`와 `test/local-agent.test.ts`의 로컬 commit은 `dc7a37be3b6094747fd6fd956c982f4280d6c546`, tree `bac785d863e2c31448b60f2babbb2869ff4b66f2`, parent e0d5f75a다. managed `codex/508-native2-agent-review`는 clean이며 author/committer는 easylogic <cyberuls@gmail.com>이다. 원본 source·prompt expression·baseline19를 보존한 뒤 새 trusted native2 review factory를 추가했다. 같은 engine의 metadata/transport/parser/provenance/예산을 재사용하고 기존 default prompt/adapterVersion4를 유지한다. native2 factory는 paragraphJSON을 구조적 검토 자료로 설명하며 `4-native2-review-v1`로 provenance를 구분한다.
