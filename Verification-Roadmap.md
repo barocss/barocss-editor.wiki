@@ -133,13 +133,15 @@
 1. **원래6과 현재 source:** #449/#423/#428 완료를 확인했다. 기존 #431 구현과3378-source/136-artifact/실제6-output의 과거 증거를 현재 통합 소스74ddee에 대조한다. 과거 실행을 현재 실행으로 바꾸지 않는다.
 2. **현재 UI helper:** 기존 `criterion-verification-auth.spec.ts`만 소유한다. #428에서 실제로 통과한 초기 가져오기 컨트롤·문서 메뉴·business panel·marks 생략 계약을 재사용한다. 독립 full native/history/상태/context/output/권한 기준과 기존 fixture를 유지한다.
 3. **실제 검사 결과:** 실제 등록 evaluator/browser의 지원 색을 읽고 기준을 독립 계산한다. 원래 passed/failed/unsupported/error/history와 저장·재시작·응답 손실·중복·권한 기준을 모두 검사한다.
-4. **실제 새 ID 복원:** 확인·실행 기록이 있는 정확한 v1 원본에서 #428의 실제 UI import/backup/newIDrestore 경로를 수행한다. 새 문서의 confirmation/execution/private output 목록과 화면은 상속된 확인/통과를 표시하면 안 된다. native/pins/ID/remap·원본 immutable receipt/output은 그대로여야 한다.
+4. **실제 새 ID 복원:** 확인된 requirement v2와 실제 실행 기록이 있는 정확한 원본에서 #428의 실제 UI import/backup/newIDrestore 경로를 수행한다. 새 문서의 confirmation/execution/private output 목록과 화면은 상속된 확인/통과를 표시하면 안 된다. native/pins/ID/remap·원본 immutable receipt/output은 그대로여야 한다.
 5. **정확한 소스 수락:** 필요한 기존 focused 검사와 unchanged Node/pnpm preflight, Integration의 순차 actual OIDC/API/PG/등록browser 검사를 수행한다. source/specimen/output/screenshots/terminal/cleanup을 기록하고 원래6을 대조한다.
 6. **다음 이슈:** #431 완료 즉시 기존 #493/#290과 현재 Note/schema 선행 조건을 확인한다. 필요한 검증을 이미 소유한 이슈를 진행한다. 소유 이슈가 없는 최소 빠진 결과만 새 이슈로 등록하고 Planner에게 번호·목적·링크만 알린다.
 
 현재 후보430ce42e/tree24f236b는 accepted74ddee를 기준으로 기존 auth spec 한 파일만 바꿨다. #428의 실제로 검증한 helper 본문이 그대로 같음을 독립 대조했다. 기존 domain/client/panel13과 current client4가 통과했다. 초기 잘못 지정한 jsdom의 파일 URL 준비 실패4는 남겼고, 소스 변경 없이 Node 환경에서4개가 통과했다. 고정된 전체 Node22.22.0/pnpm8.15.0 preflight38918 EXIT0/budget 유지까지 확인해 Integration에 전달했다.
 
 추가된 실제 경로는 확인된 requirementv2와 실제 통과한 immutable 출력2개가 있는 원본에서 시작한다. UI 가져오기·실제 백업·새 ID 복원·로컬 화면·두 번째 실제 백업과 unchanged native bytes의 controlled 전달 후 명시적 서버 사본을 저장·재연다. 새 confirmation/run 목록은 비고 화면은 미확인/미실행이며 실행 버튼은 비활성이어야 한다. 원본 runID를 새 문서로 조회하면404이고 원본 출력은 노출되면 안 된다. 원본 rich native·pins·확인·실제 출력 bytes/digests는 그대로여야 한다.
+
+추가 소스 점검에서 두 번째 lost-ACK 실행의 retry/list/UI 검사는 있었지만, 기존 완전한 output 검사와 수치21 대조는 첫 번째 출력에만 적용된 것을 확인했다. 후속 후보 `4a737c633507b2eaf64fd1758d22ad0faea867db` / tree `bb6eb0da0069717c8678bcf454d32bde04d593b8`는 같은 auth spec에 두 줄을 추가했다. 두 번째 receipt도 `passed`와 기존 `assertOutput`의 해시·context·confirmation·execution·requester·snapshot·specimen·evaluator·browser 및 ratio21 검사를 통과해야 복원 단계로 넘어간다. 이전430 후보와 검사를 보존한다. 후속 전체 Node22.22.0/pnpm8.15.0 preflight99336은 EXIT0으로 끝났다. 예산은 그대로이며 source는 검사 전후 같고 worktree가 깨끗함을 독립 확인했다. 같은 product/domain/client/panel source의 기존17 통과는 영향 대조로 재사용하며 새 auth 실제 실행으로 바꾸지 않는다. 최종 단일 파일 hash와 gate 로그는 `431-current-acceptance-reconciliation-v1/successor-bindings.json`에 묶고 Integration에 전달했다. Integration의 실제 실행은 아직 시작하지 않아 실행 중 소스를 바꾸지 않았다.
 
 현재 #431 실제 실행·복원 검사는 아직 실행 전이다. 등록 evaluator와 store를 다시 구현할 근거는 확인하지 못했다. 공유 executor/API/전용PG/browser/compile·develop은 Integration이 맡는다.
 
@@ -152,6 +154,18 @@
 3. 준비된 Note 전체 흐름에서 무엇이 아직 검증되지 않았는지 실제 source와 실행으로 좁힌다. 사람이 확인한 조건의 지원 범위, 적용 결과의 정확한 native identity/version, 신뢰된 저장과 다시 열기를 확인한다.
 4. 기존 이슈가 해당 검증을 소유하면 그 이슈를 진행한다. 소유한 이슈가 없으면 최소 빠진 결과 하나를 위한 child issue를 만든다. 존재하지 않는 회사 조건을 만들어 passed로 처리하지 않는다.
 5. 흐름 실패를 재현하고 고친 뒤 같은 조건으로 실행한다. 원본·제안·수락·적용·저장·검증의 차이와 실패 원인·복구 행동이 사용자에게 드러나야 한다.
+
+#### Note 선행 관계 — 2026-10-09 현재 조회
+
+아래 표는 다음 수락 계획이다. #431을 마치기 전에 다음 구현 파일을 소유하거나 실제 공유 실행을 시작하지 않는다. 아래 이슈는 모두 OPEN이며 구현 담당자가 있다. 현재 부분 후보와 단위 검사가 전체 사용자 흐름의 수락을 뜻하지 않는다.
+
+| 기존 이슈·담당 | 사용자 동작과 결과물 | 원래 범위에서 확인할 검사·남은 상태 |
+| --- | --- | --- |
+| #495 Workspace / #497 Editor | 현재 Office 계정으로 정확한 Note native2 source를 읽는다. 원본 identity/pin/마지막 입력을 유지한다. | 기존 read bridge와 현재 host의 연결·계정/선택/root 전환·읽기 종료 후 늦은 결과를 검사한다. 실제 current OIDC/API/전용 PG 수락은 남아 있다. |
+| #503 Workspace / #504 Editor | 정확한 schema bundle을 검증하고 before/after를 확인한 뒤 명시적으로 채택한다. | transport의 fixed attempt/current authority와 native preview/journal/Undo·Redo를 연결한다. source 구현 후보와 UI·저장 수락을 구분한다. |
+| #506 Workspace / #507 Workspace | 현재 Office host에서 원래 요청의 receipt를 회복한다. 새 로그인은 새 권한으로 조회한다. | JSON 사본을 새 writer 권한으로 쓰면 안 된다. 동일 effect의 receipt와 나중 입력 보존, stale/revoked 거부를 실제 joined source에서 검사한다. |
+| #508 Agent, Editor·Workspace·Integration의 분리된 파일 | 정확한 native2 schema bundle로 문단 제안을 생성하고 검토한다. | 원본 A·B·pin·현재 actor와 canonical source를 묶는다. review-only 제안은 원본 변경·채택·서버 저장을 뜻하지 않는다. 현재 producer/facade의 부분 검사와 실제 모델/API/PG 수락은 구분한다. |
+| #493 / #290 전체 결과 | request → proposal → review/decline → explicit apply → confirmed save → reopen을 완료한다. | 준비된 동일 통합 source에서 원본·권한·회복·완전한 native 결과를 확인한다. 빠진 검증의 기존 소유 이슈부터 선택하고, 실제로 소유되지 않은 결과만 새 이슈로 만든다. |
 
 ## 완료 시 남겨야 할 결과물
 
