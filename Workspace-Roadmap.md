@@ -22,6 +22,7 @@ Project에서는 저장된 원본의 의견과 수정 요청을 정확한 원본
 | 순서 | 결과물·이슈 | Workspace 현재 상태 | 남은 조건·다음 행동 |
 | --- | --- | --- | --- |
 | 0 | #495/#497 혼합 native1/native2 metadata 발견 | 고정08d1c0b7/treeb17c4d2c, own10변경 인계. 원래9해시snapshot복구/Root0cf2의존성한번보존. freshService221/Office·Note143/실제build0/필수preflight0 | EditorNote metadata4소비자와Root실제S+A1/A2/fullB/currentOIDC/PG/read-stage/browser원래AC. 이슈OPEN, 일반native2open/edit/save닫힘 |
+| 0b | [#512](https://github.com/barocss/barocss-editor/issues/512) Project의native2 검토전용결과표시 | 493후속dedupe후등록/Workspaceowner. sourcebase08/treeb17, producercontract5be/tree7fb;exact13paths/readonlyDATA/Nodecaptureceiling1/ko-en계약기록 | 별도격리branch에서baseline→controlledRED→record/client/control구현→affected/build/fullgate/불변인계. sharedruntimeRoot전용,원래integratedcriteria전OPEN |
 | 1 | #497 읽기 수명 종료 시 별도 native2 화면 닫기 | Workspace 후보 `4f153865`와 정확한 소스 검사 완료, Editor/Integration 인계. 이전 후보 `660829ad`와 통합 `383ac5ac` 보존 | Editor 고정 소비03592/의존성 결합87f356과 joined97/preflight 완료 → Integration 화면·만료·계정 전환 검사. 아직 전체 인수 아님 |
 | 2 | [#503](https://github.com/barocss/barocss-editor/issues/503) 현재 Office 로그인으로 정확한 native2 검증·채택 요청 전달 | 고정 로컬 후보 `4ab90400`, focused54/정확한 관련188/전체 preflight 통과. 현재 private context의 고정 ACK 복구 구현, 직접 인계 | Integration의 명시 proxy 설정과 source/compiled/current API/privatePG A/B/CAS/권한/단일 효과 검사. 원래 #503은 OPEN |
 | 2b | [#506](https://github.com/barocss/barocss-editor/issues/506) 새 현재 로그인에서 원래 native2 update 영수증 회수 | 고정135eaa53/관련249/실제전체preflight0. 원래9fields SHA 재계산과 historical GET-only 데이터/terminal 수명 구현·직접 인계 | Integration의 원래AC5/6 compiled/currentJWT/privatePG/browser reload/한 durable 효과/나중 draft 불변 검사. 이슈OPEN |
@@ -333,3 +334,14 @@ archive restoretool은현재attachment에archive기록이없어서거부했다. 
 이후에도현재samePG/OIDC/registeredS+A1/A2/fullB/raw/definitions/read-stage/expiry/heldABA/DOM/history/focus/no-effects와원래495eight·497전체인수는OPEN이다. 기존Schema등록/adopt/write/ordinaryedit/Save/Release를이metadata결과로주장하지않는다.
 
 다음Workspace후보는이미기록한493의Office Project native2 **검토전용표시**결손이다. 현재508은이UI를명시적으로제외했고공유Project reader/Client는새selector/binding을거부하며워크패널은proposal에기존Apply/save버튼을표시한다. 기존273은broaderconditional생성계약/waiting이고479는paused현재record가있어이후속으로활성화하지않는다. 동일native2review UIchild중복검색은현재508producer만반환했다. 정확한shareddataDTO/opaquefullwitness와readonlycontrols/capturedcurrentsession을직접합의하고새필요한child만등록한다. Native2reader/editor/Apply/save,modelproducer/policy,공유config/package/lock/runtime는포함하지않는다.
+
+
+### 다음 #512 등록과 검토전용 DATA 경계
+
+[#512](https://github.com/barocss/barocss-editor/issues/512) `[Workspace][Note] Review canonical native2 proposals in Project without Apply or Save`를부족한493 UI결손으로등록했다. 기존508은producer만맡고UI를명시제외한다. 중복검색은508만반환했고273waiting/479paused를이작업으로바꾸지않는다. Planner에는새Issue/목적/owner만알렸고 dispatch/parentclosure/technicalACK를시작조건으로넣지않았다.
+
+exactconsumerbase는고정metadata08d1/treeb17이며currentcanonicalprotocolreference는isolatedRoot5be/tree7fb다. 둘다actualgenuineacceptance가아니다. Source/code/store/model/policy재구현없이고정된serverrecord/result를기존Project에서읽고검토/명시거절한다. 전체witness는escapedopaqueJSON DATA로보존하며NativeContext/Grant나localSchemaadmission으로바꾸지않는다. Native2coordinate는Projectcoordinationtarget에만추가하고 ProductFeedbackHost.capture/nativeeditabletarget의v1 ceiling은그대로다.
+
+exact13paths: Officeproject-client.ts/test/README;Sharedconnected-execution.ts,connected-work.ts/test,document-save/product-feedback.ts,기존ko.json/en.json;Workspaceconnected-work-control.tsx,기존project-task-panel.tsx(readonlyoriginpropagation만),newnative2-review-control.test.tsx,README. Root/Editor는현재이readonlydata/display경로의writer가없음을확인했고TaskPanel/locale는추가명시했다. 기타실제필요파일은exactamendment전에는쓰지않는다.
+
+단계: 1)actualsource/type/wirebaseline과독립완전A/B envelopefixture를보존한다. 2)sharedcoordination/nativecaptureceiling1과currentrepoDTO정확그림을검사한다. 3)opaquefullwitness/source/target/pin consistency를보존하는client와readonlycontrol의실제RED를만든다. 4)no ordinaryhost인native2record를읽되v1nativeownership은유지하고모든accept/apply/save/ack/resume/nativepreview를가리며호출하지않는다. Mount/refresh는model실행없다. 5)currentauth/late/403·409/laterwork·revision과unknown고정시도를검사한다. 6)actualaffected/build/Node22.22-pnpm8.15unchangedgate와불변delta를Root에넘긴다. 7)RootactualjoinedcurrentOIDC/API/privatePG/browser/noeffects원래AC전에는닫지않는다. modelproducer508/genuine와전체493Apply/save/reopen/495eight/Goal/alpha는별도다.

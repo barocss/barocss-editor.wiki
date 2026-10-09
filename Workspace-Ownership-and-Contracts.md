@@ -104,3 +104,8 @@ Originalmetadataworktree absent whileattachmentactive/branch4a; exact9originalSH
 ## Frozen metadata TEN delivery — 2026-10-10
 
 Candidate08d1c0b7/treeb17c4d2c,parent085. The ten-owned-path accepted4a→final patch includes originalsnapshot9 ANDfinalnormal-open/popstatecorrection; Root0cf2 isseparate/once. FINAL-RESULTfa015c/patch7b9a2d/manifestec4dd5 bindcommitted12 hashes,fresh221/143/overlap20/build0/unchangedfullgate34264exit0. StandaloneOfficetscneighborambientfailure remainsqualified,notPASS/fullgraph. No activeowner sourcecheck remains; allsource/backups/refs/failures protected. Note4Editor/genuineRoot/Verificationcriteria OPEN. Next scoped493 readonlyProjectreviewconsumer ispreparationpendingexactDTO/files, no Native/Apply/save/sourceproducer takeover.
+
+
+## Registered #512 exact readonly Project consumer
+
+Base08d1/treeb17; canonicalprotocolreferenceRoot5be/tree7fb. Scope13paths recordedinIssue512. Native2reviewtarget iscoordinationDATA ONLY; ProductFeedbackHost.capture/ordinaryeditabletargetskeepv1 ceiling. Opaquefullwitness preservedescaped,notNativeContext/Grant/admission orduplicatecodec. ExistingcurrentcanonicalGET/reject/unknown,typedwire/sourcechecks andreadonlycontrols; no accept/apply/save/ack/resume/nativepreview/native/model/policy/sourcewrites. Root/Editorexactno-writer/dataagreement preserved;TaskPanelreadonlypropagation andko/enlocale additions named. Newmanaged512worktree preparation, no sourceedit yet atregistration. Originalintegratedcriteria remainOPEN.
