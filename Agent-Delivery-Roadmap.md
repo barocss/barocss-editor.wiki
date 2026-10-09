@@ -162,6 +162,8 @@ standard SHA-256은 기존 registrySha256을 재사용한다. raw는 exact origi
 
 Workspace의 연결안은 기존 `@barocss/office-service/project-execution` entry에서 Root의 Node-ready capture와 witness type을 named re-export하는 것이다. Agent가 이를 소비하면 API의 기존 office-service dependency와 package public namespace를 그대로 유지할 수 있다. 실제 현재 package export/source·compiled build 경로가 존재함을 Agent가 대조했다. Workspace의 `project-execution.ts` amendment에 re-export를 포함하고, Integration의 Node-ready helper/export/types가 고정된 뒤 사용한다. 같은 pure helper를 쓰지만 registered-policy grant는 canonical exact current client에만 속한다.
 
+Integration이 확인한 Node facade 담당 경로는 `packages/office-note-file/src/index.ts`와 **`packages/office-note-file/types.d.ts`**다. src/types.d.ts는 없다. 필요한 Vite/export/build wiring도 Integration 범위다. 같은 capture/witness를 기존 service public entry로 재공개하므로 현재 API의 새 direct Note dependency나 package/lock 변경은 필요하지 않다. final helper symbol/type가 확정되면 Node22에서 실제 build/import/capture를 검사하고 editor/model/session/DOM runtime import가 없음을 확인한다. 실제 선언 또는 정확히 대조한 facade 타입을 쓰며 any/unknown으로 새 witness 모양을 숨기지 않는다. 기존 codec/full-seed export와 legacy consumers는 보존한다. 이 책임 합의는 Editor 공통 pure paths·final amendment가 준비되기 전 active source lease나 runtime 권한이 아니다.
+
 8개 actual source blob의 static 모듈 계약 기록: `/Users/user/.codex/visualizations/2026/10/09/508-module-boundary-v1/SOURCE-BOUNDARY.json`, SHA-256 `d83f08b98d9a961a39ea6e7bafdd53ebffa85e8da00d881d3114497bf7052e80`, basee0d5f75a. 이 기록은 build/import 실패를 실행한 RED가 아니다. 정확한 shared pure helper/export/type/consumer paths와 base/tree를 #508에 final로 게시한 뒤 생산 코드를 시작한다. 현재 #504 UI/journal 원자 작업과 Root #428 serial resource는 보존한다. Planner의 추가 기술 ACK나 별도 child가 시작 조건이 아니다.
 
 ### 실행한 선행 조건 검사
