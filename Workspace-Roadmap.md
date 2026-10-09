@@ -29,7 +29,7 @@ Project에서는 저장된 원본의 의견과 수정 요청을 정확한 원본
 | 2c | [#507](https://github.com/barocss/barocss-editor/issues/507) 현재 Note host에 private mutation/recovery callbacks 연결 | read-only main seam만 존재하는 별도 결손을 현재 source/owner/이슈 검색으로 확인·등록. exactbase506135eaa53, 초기4+late-body결함2=Office6files. Editor exactReturnType seam 합의. 고정8afadb02/source63·관련265·Office0/0·실제전체preflight0, 직접 인계 | 원래AC5/6 joinedconsumer/runtime/currentJWT/privatePG는 Integration. 이슈OPEN, 아직 전체 인수 아님 |
 | 2d | [#508](https://github.com/barocss/barocss-editor/issues/508) 현재 exactnative2 bundle의 문단검토제안 | Workspace2aa source271/fullgate0 인계. Root3468의7checks/4responses 뒤 fdd58의 실제 source/pin 거부3checks/추론0 및 응답 유실·API 재생성2checks/실제 모델1call 기록됨; c7 develop와 별도 | malformed/registry·held-read/account·coherentProjectUI와 원래6AC 남음. API 재생성은 PG 재시작/모델 process death가 아님; OPEN |
 | 2e | [#513](https://github.com/barocss/barocss-editor/issues/513) 현재 Office 권한으로 exact native2 사본 생성·원래 create 영수증 복구 | 고정copybeb2와host9b43b55f2/treedelta6c3722a2 직접인계. Hostscope/privateattempt/historicalDATA/독립A1수명; focus49/관련237/Officebuild0/새hostentrybundle·syntax0/전체95063exit0 | Root ONE-prefix/config/exactjoined/currentOIDC/SchemaServer/privatePG/browser/원래7AC. main/Noteprops/UI 소비자는 별도 exact계약; OPEN |
-| 2f | [#377](https://github.com/barocss/barocss-editor/issues/377) 표시한 구성원 식별 revision의 재확인 | 기존Issue 재사용. c7 baseline5files12PASS/build0; 준비8227f862 TWO의 실제SQL회귀driver·감사계약문서 고정. exact15범위/0017등록분리 직접합의 | Root 다음별도PGslot에서 실제oldsource stale RED가 먼저 필요. productionguard/호출자수정/전체gate/원래4인수/378UI·release는미완료 |
+| 2f | [#377](https://github.com/barocss/barocss-editor/issues/377) 표시한 구성원 식별 revision의 재확인 | 실제 oldSQLRED22570 확인 후 로컬1d8bdefd/tree8f79ed2f에 합의16파일 구현·관련16PASS·빌드0·최종76836preflight0. ONEdelta와 불변36파일 근거를 직접 인계 | Root만0017등록·guarded실제PG/잠금/감사/권한/OIDC/browser 실행. 원래4인수와378회사변경UI·release OPEN |
 | 3 | #495 사용자 A만 스키마 v2를 채택하고 B는 v1 유지 | #498 읽기, #500 등록, #501 검증의 제한된 통합 결과 있음. #502의 제한된 MCP 채택은 Agent/Integration의 원래4기준에 따라58ba404f에서 인수·닫힘 | 위 전달 계층과 Editor의 정확한 native 소비 경계를 연결. 같은 원본 revision 경쟁, B 전체 불변, 재열기·재시작 증거 필요 |
 | 4 | #495 일반 발견·편집·사본·백업의 native2 보존 | 전체 완료 아님. 지원되는 기존 codec/store와 보호된 편집 대상 재사용 | 정확한 현재 소스에서 손실/거부를 재현한 작업만 다음 이슈로 선택. catalog/UI를 근거 없이 활성화하지 않음 |
 | 5 | #290 저장된 Word 의견을 현재 Project 원본 pin에 연결 | Workspace `773cc2aa`의 네 파일 후보와 검사 완료, Integration 인계됨 | Editor producer와 실제 UI/API/DB 조립, 과거 의견·새 pin·잃은 ACK·권한 회수 검사 |
@@ -515,3 +515,43 @@ Root가 실제registeredwholeA1/A2/B/currentwriter/hold/audit/control contract�
 **현재 불변 준비 결과:** clean `8227f862c6e056181bb0416c1e52cc29eea6d4ab`/tree `a83726e30beecaf841328b2a1a6de83bc40cc92c`/parentc7, easylogicboth. 바뀐것은NEW `company-member-confirmation.postgres.integration.mjs`와기존directorymanual의audit문장TWO뿐이다. driver는원래displayedrevision을유지하고실제기존store/protectedSQL/owner-onlyprovisioning을사용한다. Root명시실행만가능하며완성된actualSQL결과와모든table을저장한뒤staleconflict기대를검사하고privatePG를정상정리한다. prepareddriver는RED실행결과가아니다. 기존companyPGtest의migration목록이0014까지만있는setupdrift도구분했다.
 
 Artifacts `377-directory-reconfirmation-preparation-v1`: `RACE-PREPARATION-RESULT.json` SHA `7a0936b79c7a9f8b237b877441967680983ea5f49bac7b47e23f3157161e7603`; source/check13index `ef1e20bf2e94add34f428de9581bc93cae933365c926155ebca08cc5289624ee`. Issue게시metadata는불변index밖이다. 원래Issue본문/criteria suffix는byte보존/readback확인했다. Root에직접인계했다. 다음은Root실제반증receipt뒤같은15파일범위production/caller수정이며PlannerACK/parentclosure를기다리지않는다. shared503slot과원래513/512고정후보는침범하지않는다.
+
+
+## #377 소스 구현과 검사 인계 — 2026-10-10
+
+**사용자에게 필요한 결과:** 표시한 구성원 명부 revision과 DB의 현재 revision이 다르면 역할 변경·회수를 거부한다. 새 목록에서 사람과 이전/새 역할을 다시 확인해야 한다. 조회한 최신 값을 서버가 자동 입력하지 않는다.
+
+**실제 수정 전 반증:** Integration이 정확한 준비8227/acceptedc7에서 실제 compiled store와 privatePG를 실행했다(session22570 EXIT1). 목록 revision1을 확인한 뒤 승인된 이름 변경2가 먼저 commit됐다. 구버전 store는 원래1 요청으로 viewer를editor로 바꿨고 error는null이었다. 전체25table 중 membership과 기존companyaudit만바뀌었다. Result SHA `44ec85a2014480cd17c0b3e5fc44e5f6eb4d71f4a5fcce6e130aa9c45cbb00c8`, selected12 manifest `d28e9f2b26e56dd8e29af174e0531d30984a561bc91c0915a14a73b148e1c13d`. Workspace는12해시·전체table을읽어확인했고DB를재실행하지않았다. Root의정상종료/PID없음/임시cluster제거근거를보존한다.
+
+**정확한 소유 변경:** [수정 전16-path 기록](https://github.com/barocss/barocss-editor/issues/377#issuecomment-6088932760). 기존15에 `apps/office-api/test/postgres.integration.mjs` 하나의기존호출자검사만직접합의해추가했다. 세production/열한test/두docs다. 0006/0010과Root의migrations.ts는byte불변이다. 새0017등록·공유config/runtime/develop은Integration만소유한다.
+
+**완료한 로컬 후보:** `1d8bdefd304b77640c97bcb46e11b8ce01ac5c64`, tree `8f79ed2f925e1ec56c6b58c9c9f764f9164b3495`, parent8227, clean/easylogic-cyberulsboth. Root는 c7→1d8b의16delta를한번만소비한다. 0017 SECURITYDEFINER는 currentactorSHARE→targetUPDATE→directorySHARE로같은transactioncommit까지보호하고기존owner-onlyrole/auditlogic을호출한다. app/PUBLIC의legacyFIVEargEXECUTE는제거한다. PATCH/DELETE/store의필수양의정수revision1..2147483647과명시호출자를구현했다. 신원·현재role의권한판정은표시label/code와별개다.
+
+| 단계 | 실제 기록 | 남은 조건 |
+| --- | --- | --- |
+| 수정 전 단위 | store2FAIL/1PASS, API2FAIL/2PASS. 처음storeconfig경로오류는별도setup실패 | 실제SQLRED와혼합하지않음. storemock의미사용optionalparam타입보완뒤assertion은유지; 전체동일testbyte주장은안함 |
+| 로컬 관련 검사 | Service4files10PASS + API2files6PASS; Service/APIbuild0; 실제compiledService잘못된입력18/noDBconnection0; mjs syntax/diff0 | 가짜PG·실제OIDC로확대안함 |
+| 전체 gate | 실제Node22.22.0/pnpm8.15.0, final76836 EXIT0; 최종16sourceSHA불변,허용치/sharedconfig불변 | known부채예산유지; source/checkgate는runtime인수가아님 |
+| 실제 guardedSQL | source driver 준비: stale/unidentified/ONEaudit/legacyPUBLICclosure/두실제blocker순서/auditfailure/PGrestart | Root가0017등록뒤 `WONFFICE_377_GUARDED=1`과fresh evidence dir로실행. 아직실행하지않음 |
+| 기존 소비자 | company/project/Note/API PG와두OIDCfixture,두기존browser호출자를명시revision으로수정 | Root승인synthetic roster를먼저준비하고실제표시revision을고정.실제PG/OIDC/browser미실행 |
+| 원래 인수 | 원래3774기준은OPEN; 기존operator/owner/admin/foreign/currenttoken/audit제약보존 | 정확한통합commit, QA/Security·실제two-user/two-tenant·restart 필요 |
+
+Artifacts `377-directory-reconfirmation-implementation-v1`: RESULT `e67720995a8dd527ddeec2c8ea08bc1f8fa35988437cc31f08d4329504ae24c5`; immutable36 SOURCE-CHECK-INDEX `274d9a55ea85303698ed28457177f2c38ffe7ffb873a3605e4053ecb49165a04`; c7→candidate patch `5918924a9eadca939a1cc91896878bfa793d5c3ff5cfa428f649f90d9d79b239`. 게시metadata는불변index밖이다. 최초localcommit6b1a의email만저장소identity로수정했고tree는같다. 이전object는 refs/codex-checkpoints/377/identity-before-correction에보존했다. 원래Issue본문/criteria suffix는byte보존·게시readback확인했다. 원격productpush/PR/배포/관리자UI활성화는없다.
+
+## 다음 기존 #378 — 운영 상태 조회 준비
+
+새Issue를만들지않았다. 현재378은Workspace를예정owner로기록했다. c7의AuthApp operator-opened는업무자리표시만있고, 기존376에는authenticated `/operator/tenants`와`/operator/status`가있다. 구성원변경부분은검증된377에의존한다. 별도운영자읽기는현재376계약을재사용해독립준비할수있다.
+
+**준비한 다음 결과:** operator-only도회사목록0개와관계없이어떤tenant가owner_provisioned/owner_missing인지보고, live와ready를분리해확인시각/재조회상태를본다. ready503은준비완료가아니다. 실패·미준비·권한없음을서로구분한다. grant는매API요청에서확인하며계정/로그아웃/수명종료/후진입시이전정보를먼저비운다. 고객문서읽기,grant변경,배포·장애조치기능은없다.
+
+**현재 상태:** 원래5기준과실제routes/UI를대조한준비다. product파일수정/새worktree/실제runtime은아직없다. 다음정확한proposed7범위를Root에직접조율했다: NEWoperator-status-client.ts/test.ts, NEWoperator-status-panel.tsx/test.tsx, 기존auth-client.ts의private읽기capture sibling, auth-app.tsx의operator-opened소비, OfficeREADME. acceptedc7/tree879c가제안base다. 확정전동시filewriter를만들지않는다.
+
+| 원래378 기준 | 준비할 산출물 | 필요한 실제 근거 |
+| --- | --- | --- |
+| 1 영역권한/복수권한 | 현재server grant로operator읽기만연결; 기존회사진입권한과분리 | owner/admin/editor/viewer/operator-only/no-grant/multiple 실제계정과직접URL403 |
+| 2 사람대상변경 | 이번운영읽기범위에서활성화하지않음 | 검증된377뒤displayedrevision·사람/이전새role확인·재조회·same-token회수;별도회사UI |
+| 3 운영자읽기 | 실제tenantstatus/healthready/확인시각/명시재확인 | operator-only회사0개,owner_missing,ready503,고객문서403 |
+| 4 수명/실패/초점 | 현재로그인opaque읽기·terminal/late-refusal,상태clear와blockedheadingfocus | 401/403/5xx/network/logout/account/BackForward/tab-return에서정보잔상없음 |
+| 5 gate/인수 | Node22/pnpm8.15 same-source·관련unit/build/sourceboundchecks | Root실제두계정이상browser/API/PG,QA/Securityexactcommit;전체378와release별도 |
+
+이준비는377 source전달을wholeclosure로바꾸지않는다. 470은현재waiting acceptance-reconciliation,479 remainder는paused기록이므로불필요하게활성화하지않았다. 운영조회준비가현재파일/인터페이스에충돌하면독립새file seam을직접조율한다. Plannerdispatch/495closure대기는하지않는다.
