@@ -154,3 +154,12 @@ Integration에 exact parent→child 여섯 파일을 직접 전달했다. 기존
 Planner와 Verification이 actual genuine 원본을 준비하다 v1 source S와 native2 A1/A2/B가 섞인 목록을 service/Office/Note가 거절하는 선행 결손을 확인했다. Workspace는 기존495/497에서 DocumentStore.list와 Office metadata/catalog/refusal의 정확한 아홉 파일을 소유한다. Editor는 새 이슈를 만들지 않고 다음 안전한 단계에서 `server-documents.ts`/test와 `server-workspace.tsx`/navigation.test 네 Note 파일을 기록한다. 현재는 계약·정확한 base와 Workspace frozen source/dependency 수신 단계이며 Note code는 아직 쓰지 않았다.
 
 목록 metadata만 별도 version1|2 타입으로 수용한다. v2 rows는 그대로 보이며 ordinary-open이 비활성이다. 기존 ServerNoteHead/open/receipt/save literal1은 유지한다. Metadata·creator·version이 private reader/writer grant가 되지 않으며 actual isNotePageId를 재사용한다. Unknown versions/foreign scope/malformed/duplicate/pagination/cancel은 현재 엄격한 원문 보존 경계를 따른다. v2를 v1로 recast하거나 원본 raw/pins/body를 정규화하지 않는다. Actual source S/fullA1/A2/B와 complete B strike는 Root/Verification의 genuine source/compiled/current API/privatePG stage/model/render 수용이 필요하다. 기존504ed217/50863db/505c324와 모든 앞선 후보·증거는 보존한다.
+
+
+### #497 Note baseline 작업 공간 복구 — 2026-10-10 KST
+
+15:06 UTC 실행에서 이전 managed `497-note-mixed-metadata/barocss-editor` 폴더와 Git worktree 등록이 없어진 것을 확인했다. chat attachment는 남아 있었다. 원인은 확인되지 않았으므로 주체나 startup 원인을 단정하지 않는다. 새 Note producer를 쓰기 전이었고, exact e8a64d4b/tree7ad80431·원래 branch·65 검사 로그·baseline 네 파일 Git blob SHA·505/504/508 후보와 결과는 모두 보존됐다.
+
+같은 commit으로 새 managed `/Users/user/.codex/worktrees/497-note-metadata-recovered/barocss-editor`를 만들고 `codex/497-note-metadata-recovered`에 연결했다. 실제 네 파일 hash4/4가 원래 BASELINE과 같고 checkout은 clean이다. 전체 tracked tree도 exact e8다. 이전 attachment·branch·history·증거는 유지한다. Shared checkout이나 정책 설정은 바꾸지 않았다. `497-note-mixed-metadata-v1/DISAPPEARANCE.json`, `RECOVERY.json`, [복구 기록](https://github.com/barocss/barocss-editor/issues/497#issuecomment-6083662732)에 남겼다.
+
+이는 원본 소스 복구 확인이다. 과거65를 새 실행 PASS로 표기하지 않는다. 다음 source 위치는 recovered branch다. Workspace recovered10의 최종 소스/gate와 Root0cf dependency 수신 뒤 exact joined base·Note 네 파일을 기록해 구현한다. 그 전에는 새 Note metadata producer·genuine UI/API/PG·원래497 인수를 주장하지 않는다.
