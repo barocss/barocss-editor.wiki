@@ -16,7 +16,7 @@ Editor 결과물은 실제 원본의 전체 native와 렌더링된 모델, 마�
 |---|---|---|---|---|
 | 1 | [#497](https://github.com/barocss/barocss-editor/issues/497) 읽기 전용 Note 단계의 권한 종료 | 표시된 단계가 캡처 읽기 권한 종료 즉시 닫히는 네 파일 후보와 보존 검사 | accepted local develop 927be205; Workspace의 terminal subscribeRetirement 계약 | Editor03592/Workspace4f153/joined87f356 불변 소스와97 검사/preflight0 전달 완료. 기존383ac5ac 호스트 통합. 실제 OIDC/API/PG 인수는 남음 |
 | 2 | [#449](https://github.com/barocss/barocss-editor/issues/449) 기존 버튼 검증 목록의 mixed receipt 오류 | legacy·native 결과가 함께 있어도 기존 버튼 검증을 재열 수 있는 엄격한 클라이언트 | 정확한 source-only 기준 aae0d0e; 합의한 Word 세 파일 | 후보141394ad의 다섯 suite29 검사와 실제 full preflight0 통과. Integration에 전달됨. 실제 혼합 목록·재열기 인수는 남음 |
-| 3 | [#504](https://github.com/barocss/barocss-editor/issues/504) 한 native2 스키마 채택의 미리보기·확인 | 원본 전체 native를 보존한 단일 pin 후보, advisory validation, 명시적 확인, 정확한 receipt recovery와 A2 재열기 | #497 종료 후보 수용, [#503](https://github.com/barocss/barocss-editor/issues/503) 실제 고정 요청·현재 권한·복구 계약. #502 실제 선택 pin 검증 재사용 | 중복 확인 후 Editor가 직접 등록. 기존83 baseline 뒤 순수 native preview core5464770c 구현. 다섯 파일88 검사/full preflight0 통과. 동일 key의 original-operation journal ed21757e도 구현.215 검사/exact preflight0 통과. UI/507 연결과 실제 채택은 남음 |
+| 3 | [#504](https://github.com/barocss/barocss-editor/issues/504) 한 native2 스키마 채택의 미리보기·확인 | 원본 전체 native를 보존한 단일 pin 후보, advisory validation, 명시적 확인, 정확한 receipt recovery와 A2 재열기 | 독립 소스는 고정503/506/507 계약과 정확한 baseline을 사용한다. 실제 host/native 인수는497 현재 source·auth 증거와 Integration 검증이 필요하다. [#503](https://github.com/barocss/barocss-editor/issues/503) 실제 고정 요청·현재 권한·복구 계약. #502 실제 선택 pin 검증 재사용 | 중복 확인 후 Editor가 직접 등록. 기존83 baseline 뒤 순수 native preview core5464770c 구현. 다섯 파일88 검사/full preflight0 통과. 동일 key의 original-operation journal ed21757e도 구현.215 검사/exact preflight0 통과. UI/507 연결과 실제 채택은 남음 |
 | 4 | [#446](https://github.com/barocss/barocss-editor/issues/446) 한 Note 블록의 의견·수정 요청 | 실제 블록 선택, 저장·재열기·위치 찾기, 역사적 버전 및 별도 revision request | durable block locator, codec/history/copy 계약과 현재 feedback 저장 인터페이스 | 조건부 후속. transient SID·동일 문장으로 재연결하지 않음 |
 | 5 | [#312](https://github.com/barocss/barocss-editor/issues/312) Note 호스트 문서 | 실제 지원 명령·저장 위치·복구·권한 종료·native 제한을 실행 예와 함께 설명 | 수용된 제품 흐름과 정확한 source/build/consumer 결과 | 실제 지원 범위를 확인한 뒤 기존 이슈를 재사용 |
 
@@ -209,3 +209,35 @@ Caller `Native2ReadonlyStage` 인터페이스에는 isCurrent/dispose만 있고 
 기존34PASS/새3FAIL을 보존했다. 최종 joined184 검사와 actual Node22.22/pnpm8.15 fullpreflight64472 exit0을 확인했다. 모든 budget은 같다. RESULT `/Users/user/.codex/visualizations/2026/10/10/497-hosted-metadata-refresh-v1/RESULT.json` SHA256 `5fccaa85b3026945a75cea937c15b51e321ea8d5639701d951dc247bc024775d`. Root와 Verification에35→166 두 파일 delta를 직접 전달했다. 실제 캠페인 재검사는 Root가 진행한다. 원래497 다섯 조건,495 여덟 조건,504/Goal/release는 완료가 아니다.
 
 다음 독립504 소스는681 기준의 operation/controller 경계다. 현재497 호스트 두 파일에는 쓰지 않는다. Workspace는 기존503/506/507의 실제 callable seams와 새 read factory의 독립 수명을 재확인했다. 고정 요청을 durable journal에 기록한 뒤 명시적 확인으로만 PUT을 실행한다. Receipt와 fresh A2 reread, unknown/later draft/recovery는 별도 상태로 기록한다. 구체적 파일·기준·원래 baseline을 먼저 고정한다.
+
+
+## #504 명시적 확인과 고정 요청 소비자 — 2026-10-10
+
+후보 `122a74a2d1af54380730a6079437411fb795619c`, tree `9d2113c391ef93b130165ceb0e31daefac3d4798`, parent6816331c는 로컬 branch `codex/504-adoption-operation`에 고정했다. 작업 경로는 `/Users/user/.codex/worktrees/504-adoption-validation-controller/barocss-editor`다. 기존681 branch와 모든 과거 후보·실패를 보존한다. 새 operation.ts/test와 기존 adopt-pending.ts/test 네 파일만 바꿨다. 사전 범위는504 댓글6085679542, 실제 race 수정의 추가 범위는6085909284다. Root의 실행 소스와 공유 자원에는 쓰지 않았다.
+
+사람의 별도 확인 동작은 새 실제503 factory/context를 얻고 현재 원래 head/raw/file과 private attempt를 검증한다. 같은 key의 original9, dataset path, generation, request/candidate hash를 기존 journal에 기록하고 readback을 확인한 뒤 같은 private attempt로 PUT한다. JSON이나 advisory 결과에서 권한을 복원하지 않는다. 수신 뒤 새 독립 read factory로 정확한 receipt head/raw와 전체 readonly A2 모델을 확인한다. 원래 A1 stage와 편집 중인 S·history·input은 유지한다. `receipt-current-read`는 현재 읽기 증거이며 일반 native2 편집 권한이나 저장된 native 채택 상태가 아니다.
+
+응답 유실은 고정 unknown 요청과 나중 불완전 candidate를 따로 남긴다. 새506 GET은 그 original9의 historical acknowledgment만 기록한다. 현재 saved/adopted 권한을 주거나 PUT을 다시 보내지 않는다. 명시적인 no-receipt exact retry는 아직 구현하지 않았다.
+
+### 실제 결함과 수정
+
+- Strict journal base는 document와 snapshotText만 받는다. 전체 staged read의 file까지 전달한 실제 소비자 결함을 정확한 DTO로 고쳤다. 실제 Office private host도 identity 전체 scope를 거절했다. mutation/read에 tenant/workspace/document 세 필드만 전달한다.
+- 늦은 validation 중 후속 candidate를 저장하면 이전 confirm이 그 candidate를 덮고 PUT했다. 기존10PASS/새3FAIL 기록 중 하나로 재현했다. 현재 confirm은 권한 await 전에 durable generation을 캡처한다. 새 candidate가 있으면 거절한다. 같은 next generation과 journal CAS는 그 뒤 race도 거절한다.
+- Source가 계속 current인 채 operation만 닫아도 journal hashing 뒤 candidate/fixed bytes가 추가됐다. 실제 crypto barrier 두 negative로 재현했다. Office journal의 writeCandidate/fix에 선택적인 origin callback을 추가해 기존 writeOffice의 await 전후 검사와 CAS를 사용한다. 취소된 operation은 storage bytes와 PUT을 바꾸지 않는다. 기존 기본값·v1·key·version·original9·strict decoder는 유지한다.
+
+처음 수정 중 잘못 넓게 치환한 v1 origin 참조가 원래13 검사를 실패시켰다. 그 줄을 정확한 과거 v1로 복구했다. 첫 fixture 실패, 실제 scope 거절, 잘못 고정한 빈 history index, 모든 race 실패와 이전129/preflight를 보존했다. 과거129와 gate는 최종 수정의 PASS로 쓰지 않는다.
+
+원래 네 suite56 baseline 뒤 최종 일곱 suite134 검사를 통과했다. 새 operation13과 journal33, 실제 Office private host/reader/WeakMap attempt·journal·native 모델·작동한 history 참조를 통제된 HTTP에서 검사했다. 실제 OIDC/API/privatePG 인수는 아니다. 정확한 Node22.22/pnpm8.15 fullpreflight87044는 exit0이며 lint2693/기존533 errors·7381 warnings/새 진단0, source45·known3, Note/Office0/0이고 모든 budget은 같다. 네 소스 byte hash가 gate 동안 같았다.
+
+RESULT `/Users/user/.codex/visualizations/2026/10/10/504-adoption-operation-v1/RESULT.json`, SHA256 `427f9b78f4c969aaf16be7a12ade504071f4d7caf53284c866381298d0f94b14`. Root/Workspace에681→122 네 파일 delta를 직접 전달했다. 전체 branch를 덮거나 동일 의존을 두 번 적용하지 않는다. 상태는 SOURCE+CONTROLLED다. 원래504 여섯 조건과495 여덟 조건, whole Goal/release는 남았다.
+
+### 다음504 산출물·소유권·검증
+
+| 순서 | 결과물 | 정확한 소유권과 의존 | 완료 증거 |
+| --- | --- | --- | --- |
+| 1 | 실제 Note 미리보기·검사·확인 panel과 독립 상태 표시 | Editor. 계획된 새 native2-schema-adoption-panel.tsx/test.tsx. 실제 claim은 기준·원래 baseline을 기록한 뒤 확정. 기존 operation/controller와 full native renderer 재사용 | 사용자 행동으로만 preview/validation/confirm. 후속 textarea draft 보존. 잘못된 경로·추가 native 변경·stale source 거절. 원본과 별도 readonly A2 모델 표시 |
+| 2 | private host 연결과 즉시 종료 hook | Editor의 기존 server-workspace.tsx와 native2-stage test. Workspace의 실제507 callback. 현재497 두 파일의 선행 후보와 Root 소스 상태를 확인하며 원래 shared writer와 동시 수정하지 않음 | 기존 staged-read close/onRetire가 operation/controller.dispose를 함께 호출. 원본 source/session/history/input/selection은 유지. Idle 종료 검사를 명시적으로 실행 |
+| 3 | no-receipt exact retry | Editor의 operation/test. 기존503/506 및 same-key journal 재사용 | 실제 GET의 명시적인 receipt 없음 뒤, 새 private authority와 원래9/request/candidate hash가 모두 같을 때만 별도 사람 동작으로 retry. newer head는 거절. 응답 유실·reload·후속 draft·고정 key/body 보존 |
+| 4 | 원래 전체 수용 | Integration은 정확한 source 조립·config·compiled/browser/OIDC/API/SchemaServer/privatePG를 단독 소유. Verification은 합의한 acceptance 소스를 소유 | 실제 A1→A2 확인·재열기와 full B 보존, 마지막 root/nested 입력·history·focus/selection, 현재 actor/권한/expiry/held late/no effect/restart. 원래504/495 criteria를 모두 확인한 뒤만 종료 |
+
+단순 OPEN이나 구조 검사 성공은 이 흐름의 권한이 아니다. 독립 준비는 shared genuine 검사를 기다리는 동안 계속한다. 파일·interface·정확한 base가 준비돼야 실제 host source를 쓴다. 출시와 일반 native2 쓰기는 별도 수용이다.
