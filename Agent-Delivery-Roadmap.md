@@ -177,7 +177,7 @@ Integration이 확인한 Node facade 담당 경로는 `packages/office-note-file
 | 담당 | 고정 source 준비 파일 | 실행 조건 / 보존 |
 |---|---|---|
 | Editor | 새 `packages/office-note/src/native2-context.ts`, 새 `src/native2-paragraph-review.ts`, 새 `test/native2-paragraph-review.test.ts`, 기존 `src/native-session.ts` | 기존 context/error/private WeakSet와 같은 supported vocabulary guard를 pure module로 이동. 기존 native-session public names를 re-export하고 같은 brand/guard를 호출; model/session 동작은 그대로. #504 UI/journal 및 core5464770 불변 후보 보존 |
-| Agent | 기존 `apps/office-api/src/local-agent.ts`, `test/local-agent.test.ts`; 이후 새 `src/native2-agent-proposal.ts`, `test/native2-agent-proposal.test.ts`, 관련 API README | trusted review prompt factory/unit은 dc7a37be로 고정됐다. 기존13-field/v1 prompt/transport/parser/provenance/예산 유지. wrapper는 actual same pure capture의 Node bridge·Workspace re-export bytes를 받아 연결. 다른 파일은 read-only |
+| Agent | 기존 `apps/office-api/src/local-agent.ts`, `test/local-agent.test.ts`; 이후 새 `src/native2-agent-proposal.ts`, `test/native2-agent-proposal.test.ts`; API README는 최종 직접 합의로 Integration 담당 | trusted review prompt factory/unit은 dc7a37be로 고정됐다. 기존13-field/v1 prompt/transport/parser/provenance/예산 유지. wrapper는 actual same pure capture의 Node bridge·Workspace re-export bytes를 받아 연결. 다른 파일은 read-only |
 | Workspace | 기존 project-store/project-execution/project-execution-native와 named 기존 tests/service README | 같은 source transaction의 등록·현재/과거 pin admission,13-field reviewmethod dispatch, explicit noApply/accept/ack refusal,413 mapping, 기존 execution publicentry helper/type re-export. 담당자가 exact test/file 목록을 #508 current comment에 기록 |
 | Integration | 기존 `packages/office-note-file/src/index.ts`, `types.d.ts`, 필요한 기존 build wiring; scoped policy/config/main | actual Node22 pure bridge와 exact declarations·legacyexports 확인, 한 configured ProjectStore와 distinct trusted methods 연결. 공유 runtime는 기존428 serial 검증 순서 유지 |
 
@@ -249,6 +249,22 @@ Agent는 기존 b95e8824 위에 세 파일의 parent→child bytes만 한 번 �
 
 Workspace는 실제 공개 service entry의 capture/error/witness named re-export와 canonical source 검사를 진행 중이다. 고정된 완성 후보를 받은 뒤 Agent wrapper/test/API README를 연결한다. 아직 wrapper 검사, actual model/API/PG/browser, whole508 인수는 미실행이다. 공유 develop은 `4a737c633507b2eaf64fd1758d22ad0faea867db`, tree `bb6eb0da0069717c8678bcf454d32bde04d593b8`이며 #431 검사만 추가했다. #508 소스는 공유 통합되지 않았다.
 
+### Agent 완성 source 후보 — Integration에 직접 인계
+
+Workspace의 불변 `2aa485b6f811ad7af9969e78bd2d1c65a8db84c5`/tree `6cb7de29cc5059edbc27bc0c02cc53b9115a34c2`와 REVIEW-RESULT SHA-256 `50868b21a27764fab01855b0a561a995892994be6316639cbf9a745a46f03b28`을 확인했다. Root13+typed3 이후 Workspace 소유6파일의 합쳐진 patch만 한 번 반영해 Agent dependency `ce196231a68e6e0ad70393d7450070a08e217683`으로 보존했다. partial31과 combinedpatch를 이중 반영하지 않았다. 실제 service 공개 capture/error/witness re-export가 준비됐으며 자체 service build0이다.
+
+Agent의 완성 source 후보는 `d9574fb6f986c3fce2767e8e77a6c633cff97914`, tree `3fcb42c9c8a946127187d1ec583d16ea6523b6f3`, parent ce196231, clean/easylogic author+committer다. Agent 소유 변경은 **네 파일**이다: 기존 API src/local-agent.ts, test/local-agent.test.ts, 새 src/native2-agent-proposal.ts, test/native2-agent-proposal.test.ts. API README 파일 책임은 직접 합의로 Integration에 넘겼고, 정확한 문서 조각을 근거 디렉터리에 전달했다. 한 파일의 복수 작성자를 만들지 않는다.
+
+`createNative2AgentProposal(env,transport?)`는 opt-in disabled일 때 null이고 `generateNative2Review(input,witness)`만 공개한다. 실제 service capture를 재사용해 전체 witness/JSON own fields·values/array order와 exact raw/hash/paragraphJSON/target를 대조한다. plain/null-prototype·key order 차이만 허용한다. 누락·추가 undefined/symbol/non-enumerable/accessor 필드, bundle·segments 순서 변경과 불일치 index는 inference 전에 거부한다. named native helper 오류는 not_dispatched reason으로 보존하며 guard 복사·v1fallback은 없다. 같은 bounded engine/13DTO/기존 legacy prompt와 예산을 유지한다. 현재 권한·원래 stored selector는 canonical 서버 책임이다.
+
+자체 controlled API는 **15 files/114 PASS**, 이 중 새 wrapper25와 기존 factory24가 있다. 완전한 A(index1)/B(index0), 독립 raw/domain hash, null-prototype 복원, 전체 필드 개별 변조, 반복 동일 문단 index, whole bundle/unsupported/empty/oversize refusal, duplicate root pin의 lossless prompt/provenance, held response의 고정 context, invalid output/no retry를 검사했다. 같은 문단이 여러 위치에 있으면 coherent alternate index는 wrapper에서 data-consistent일 수 있다. canonical 저장 selector의 현재 권한 증거로 확대하지 않는다. 실제 own API build0/compiled wrapper+service 공개 Node import0도 확인했다.
+
+실제 Node22.22/pnpm8.15 full preflight90309 **EXIT0**: lint2691/기존533 errors·7381 warnings/new0, source45/known3, test budgets 그대로(API/Service0/0). 첫 47/48 실패는 문단을 resources 뒤에 붙인 invalid_native_tree 검사 자료였으며 전체 문단을 resources 앞 index2에 넣어 수정했다. 첫 test typing의 의도된 extra undefined 자료 오류, 첫 미빌드 API dist/main startup 실패와 root-CWD 공개 package probe 실패를 원래 로그에 보존했다. production guard·예산·공유 설정을 우회하지 않았다.
+
+Frozen `508-native2-agent-wrapper-v1/WRAPPER-RESULT.json` SHA-256 **`446265c3e359a65707990b08a197e5a0e7b93d4b76b866501427bb6fb35cf83b`**, `AGENT-OWNED-4.patch` SHA-256 **`2bd614877635d24909c814e213c444da1ebbe16ba0dadc15f43562494c5164f3`**를 직접 Integration에 전달했다. Root13+typed3+Workspace6 이후 Agent4 base→candidate patch 한 번만 사용한다. factory dc7+combinedpatch나 whole branch를 이중 반영하지 않는다. 원래 모든 실패·후보·근거는 보존한다.
+
+**다음 결과물:** Integration이 같은 configured ProjectStore/policy/Execution thirdarg와 trusted legacy/native2 methods를 실제 main에 연결하고 하나의 합쳐진 후보에서 필수 검사를 수행한다. 이후 현재 OIDC/API/privatePG/설치 모델·provenance, A/B/registry/receipt 무효과, source·actor·policy ABA/cancel/later attempt/durable recovery를 원래 #508 여섯 기준에 맞춰 증명해야 한다. 이 원래 기준과 actual receipt가 충족되기 전에는 #508을 닫지 않는다. controlled114/source gate는 실제 모델·저장·사용자 UI·whole493/495/Goal/출시의 증거가 아니다.
+
 ### 다음 wrapper 검사 계획 — 실제 공통 bytes가 준비되면 실행
 
 이전 계획 작성 시 local develop은 `74ddee637f4213636f4f36fee6cb71674cc021a8`, tree `970deb228bedaf820919b783482edc01cd45c948`다. Git diff로 e0 이후 변경이 #428 검사 두 파일뿐임을 확인했다. #508 소스가 통합됐다는 뜻은 아니다. Agent 후보 dc7a37be와 고정 e0 base는 유지한다. Editor4/Workspace10 파일 준비는 진행 중이다. 최종 helper·Node facade·service re-export가 준비되면 Agent의 새 wrapper/test/API README를 연결한다.
@@ -262,7 +278,7 @@ Workspace는 실제 공개 service entry의 capture/error/witness named re-expor
 | native2 factory의 opt-in과 실패 | trusted factory만 연결; 기존 parser/transport 재사용 | disabled/unavailable은 v1 fallback0; malformed output과 transport loss는 기존 named outcome/no retry |
 | controlled 완전 입력·출력과 held response | 모델13필드/원문/pins/inputHash/proposalHash/adapterVersion 보존 | controlled transport임을 명시. current actor/epoch/source/ABA/cancel/later attempt/durable result는 Workspace/Integration actual 별도 증거 |
 
-위 표는 **미실행 검사 계획**이다. 실제 common helper type와 named error가 나오면 그대로 사용하고 shape를 숨기는 any/unknown 타입이나 가짜 export를 만들지 않는다. 성공 factory unit을 등록 정책·A/B 저장 불변·실제 모델 인수로 확대하지 않는다. 기존 #508이 이 결과를 소유하므로 새 명목 이슈는 필요하지 않다. 완성된 Agent 한 후보와 affected checks/최종 preflight를 직접 Integration에 넘긴다.
+위 표는 최초 **미실행 검사 계획**이다. 현재 wrapper source 항목은 위의25 controlled 검사로 실행됐다. 표의 canonical/current authority/API/PG/model/저장 항목은 Integration의 실제 증거가 필요하다. 실제 common helper type와 named error가 나오면 그대로 사용하고 shape를 숨기는 any/unknown 타입이나 가짜 export를 만들지 않는다. 성공 factory unit을 등록 정책·A/B 저장 불변·실제 모델 인수로 확대하지 않는다. 기존 #508이 이 결과를 소유하므로 새 명목 이슈는 필요하지 않다. 완성된 Agent 한 후보와 affected checks/최종 preflight를 직접 Integration에 넘긴다.
 
 ### 실행한 선행 조건 검사
 
