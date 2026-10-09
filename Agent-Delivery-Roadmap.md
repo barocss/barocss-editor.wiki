@@ -152,6 +152,18 @@ Integration은 기존 `DocumentSchemaScopePolicy[]`의 tenant/workspace/readRole
 
 Integration은 기존 SchemaServer policy parser의 duplicate-aware/bounded/private-file/strict6field 의미를 좁은 shared lease로 재사용한다. operator env/file reader와 exact bootstrap files는 아직 final 고정 전이다. default 정책 없음의 native2 Project403과 SchemaServer absent document route404를 같은 결과로 바꾸지 않는다. shared runtime은 Integration이 별도 #428 순서대로 관리하며 이 계획 때문에 시작·중단하지 않는다.
 
+### 문단 witness 타입과 공통 Node 모듈 연결
+
+Editor·Workspace·Agent의 data 방향은 `captureNative2ParagraphReview(snapshotText: string, paragraphIndex: number)`다. frozen witness 필드는 version1, kind `note-native2-paragraph-review`, pageId, paragraphIndex, nativePath `[index]`, snapshotText/snapshotHash, 전체 schemaBundle/bundleHash, complete paragraph/paragraphJSON/witnessHash, ordered segments다. segments는 `{index, kind: inline-text | page-reference, native: complete child}`이며 text/marks/attributes/metadata/reference 값과 순서를 그대로 보존한다. 전체 source의 같은 supported-vocabulary guard를 통과한 top-level paragraph이며 최소 한 nonempty inline-text가 있어야 한다. all-reference/empty/다른 child shape는 named refusal이다. 해시 입력은 fixed raw로 다시 얻고 JSONB 객체에서 재구성하지 않는다. 데이터 witness는 writer/identity/current authority가 아니다.
+
+standard SHA-256은 기존 registrySha256을 재사용한다. raw는 exact original string, witness는 `JSON.stringify(['wonffice.note.paragraph.review.witness.v1', pageId, [index], paragraphJSON])`, bundle은 `JSON.stringify(['wonffice.note.paragraph.review.bundle.v1', fullOriginalBundle])` 방향이다. native2 file version2와 witness/envelope version1, schema definition version을 각각 구분한다. quote8000 codepoints/model target16000 code units/prompt24576 bytes의 각 기존 경계를 따로 검사하며 한 경계의 통과를 전체 입력 허용으로 해석하지 않는다.
+
+**남은 실제 연결 조건:** Editor 최초 proposed `apps/note/src/native2-paragraph-review.ts`는 공통 server import 경로로 바로 사용할 수 없다. 실제 native-session.ts는 top-level model/schema-root/session을 import한다. Node service는 기존 compiled `@barocss/office-note-file`을 쓰며 index/type 계약은 codec/full-seed만 공개한다. API는 office-service에 의존하며 office-note-file 직접 dependency가 없다. app-relative import나 Node에서 UI session 모듈을 직접 불러오지 않는다. Editor는 같은 intrinsic context/vocabulary/witness의 정확한 shared pure source/test 경로를 정하고, Integration은 기존 office-note-file의 exact export/types/build bridge와 필요한 API dependency/service-public entry를 연결한다. 서비스와 Agent는 하나의 pure capture를 재사용한다. duplicate native guard나 새 package/permission store는 만들지 않는다.
+
+Workspace의 연결안은 기존 `@barocss/office-service/project-execution` entry에서 Root의 Node-ready capture와 witness type을 named re-export하는 것이다. Agent가 이를 소비하면 API의 기존 office-service dependency와 package public namespace를 그대로 유지할 수 있다. 실제 현재 package export/source·compiled build 경로가 존재함을 Agent가 대조했다. Workspace의 `project-execution.ts` amendment에 re-export를 포함하고, Integration의 Node-ready helper/export/types가 고정된 뒤 사용한다. 같은 pure helper를 쓰지만 registered-policy grant는 canonical exact current client에만 속한다.
+
+8개 actual source blob의 static 모듈 계약 기록: `/Users/user/.codex/visualizations/2026/10/09/508-module-boundary-v1/SOURCE-BOUNDARY.json`, SHA-256 `d83f08b98d9a961a39ea6e7bafdd53ebffa85e8da00d881d3114497bf7052e80`, basee0d5f75a. 이 기록은 build/import 실패를 실행한 RED가 아니다. 정확한 shared pure helper/export/type/consumer paths와 base/tree를 #508에 final로 게시한 뒤 생산 코드를 시작한다. 현재 #504 UI/journal 원자 작업과 Root #428 serial resource는 보존한다. Planner의 추가 기술 ACK나 별도 child가 시작 조건이 아니다.
+
 ### 실행한 선행 조건 검사
 
 Node22.22에서 accepted58ba404f의 실제 compiled native/agent 모듈로 세 assertion이 통과했다. 기존 native capture가 #502의 전체 native2 raw를 unsupported_target으로 거부했다. 기존 모델의 exact DTO에 별도 schemaBundle을 추가하면 not_dispatched/invalid_input으로 거부하고 transport 호출은0회였다. 원문 raw/hash는 그대로다. 두 module hash는 실행 전후 같고 accepted emission과 일치한다.
