@@ -109,3 +109,10 @@ Candidate08d1c0b7/treeb17c4d2c,parent085. The ten-owned-path accepted4a→final 
 ## Registered #512 exact readonly Project consumer
 
 Base08d1/treeb17; canonicalprotocolreferenceRoot5be/tree7fb. Scope13paths recordedinIssue512. Native2reviewtarget iscoordinationDATA ONLY; ProductFeedbackHost.capture/ordinaryeditabletargetskeepv1 ceiling. Opaquefullwitness preservedescaped,notNativeContext/Grant/admission orduplicatecodec. ExistingcurrentcanonicalGET/reject/unknown,typedwire/sourcechecks andreadonlycontrols; no accept/apply/save/ack/resume/nativepreview/native/model/policy/sourcewrites. Root/Editorexactno-writer/dataagreement preserved;TaskPanelreadonlypropagation andko/enlocale additions named. Newmanaged512worktree preparation, no sourceedit yet atregistration. Originalintegratedcriteria remainOPEN.
+
+
+## Frozen512 own14 and current read-only mapping
+
+Source579b75bc/treed66a3b92,parentmetadata08 checked243/build0/finalgateway93205exit0. Own14patchcf7cce19/resultcfa7f54f/manifest9d1959c3, byteexact; noactiveUIwrite/check, integratedcriteriaOPEN. Newcoordination targetneverwidens nativecapture1, allobservednative2actions/preview/generateclosed. Source63/metadata/lifetimes preserved, no globalroot/config/runtimelease.
+
+Next495/497 hostedrefresh mappingatc408: Officelocalperspective/filter andindependentcatalogretry doNOTcallNotecapturedrefreshMetadata;Noteexistinglist-onlyhandler'sbuttonhiddenworkspaceNavigationtrue. Read-onlyfinding/ownerneedreturnedRoot;minimalNoteUIbindingbelongsEditor, noWSP/source/test/config/runtimeedit. FutureactualWSPscope requiresnamedfile/interface/readyneed, no duplicateIssue orpausedworkactivation.
