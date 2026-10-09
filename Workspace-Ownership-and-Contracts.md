@@ -99,3 +99,8 @@ Base4a737c63/treebb6eb0da, codex/497-mixed-native2-discovery. Workspace9 exactpa
 ## Source recovery checkpoint — exact9 bytes, no new implementation
 
 Originalmetadataworktree absent whileattachmentactive/branch4a; exact9originalSHA hashes recoveredfromCodexsnapshot d227bd2e/ref79b1ed. Snapshotlabelstartup-cleanup observed, underlyingcauseunknown. Newmanaged497-mixed-discovery-recovered/branchcodex/497-mixed-native2-discovery-recovered retainsoriginal9 andRoot0cfdependency2 onceas08509987. Originalbranch/logs/attachment andindependentrecovered-source preserved. Workspace9fileleaseunchanged, Note4Editor/Rootconfig-runtime remainseparate. Fresh221+141/build0 provecontrolledrecoveredsource only; fullgate38164pending. Finalhandoffmustbindexactcheckedbytes andsingleown9delta excludingRoot2; snapshotnotautomaticcompletion.
+
+
+## Frozen metadata TEN delivery — 2026-10-10
+
+Candidate08d1c0b7/treeb17c4d2c,parent085. The ten-owned-path accepted4a→final patch includes originalsnapshot9 ANDfinalnormal-open/popstatecorrection; Root0cf2 isseparate/once. FINAL-RESULTfa015c/patch7b9a2d/manifestec4dd5 bindcommitted12 hashes,fresh221/143/overlap20/build0/unchangedfullgate34264exit0. StandaloneOfficetscneighborambientfailure remainsqualified,notPASS/fullgraph. No activeowner sourcecheck remains; allsource/backups/refs/failures protected. Note4Editor/genuineRoot/Verificationcriteria OPEN. Next scoped493 readonlyProjectreviewconsumer ispreparationpendingexactDTO/files, no Native/Apply/save/sourceproducer takeover.

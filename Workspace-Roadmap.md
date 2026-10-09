@@ -21,7 +21,7 @@ Project에서는 저장된 원본의 의견과 수정 요청을 정확한 원본
 
 | 순서 | 결과물·이슈 | Workspace 현재 상태 | 남은 조건·다음 행동 |
 | --- | --- | --- | --- |
-| 0 | #495/#497 혼합 native1/native2 metadata 발견 | 원래9source를보존snapshot d227bd2e에서9/9해시로복구. recoverybranch08509987에Root0cf2의존성한번결합. 새Service221/Office·Note141/실제build0 통과 | 전체Node22/pnpm8.15gate진행. 고정9pathdelta뒤EditorNote소비자/Root실제mixedcorpus인수. 일반native2open/edit/save권한없음 |
+| 0 | #495/#497 혼합 native1/native2 metadata 발견 | 고정08d1c0b7/treeb17c4d2c, own10변경 인계. 원래9해시snapshot복구/Root0cf2의존성한번보존. freshService221/Office·Note143/실제build0/필수preflight0 | EditorNote metadata4소비자와Root실제S+A1/A2/fullB/currentOIDC/PG/read-stage/browser원래AC. 이슈OPEN, 일반native2open/edit/save닫힘 |
 | 1 | #497 읽기 수명 종료 시 별도 native2 화면 닫기 | Workspace 후보 `4f153865`와 정확한 소스 검사 완료, Editor/Integration 인계. 이전 후보 `660829ad`와 통합 `383ac5ac` 보존 | Editor 고정 소비03592/의존성 결합87f356과 joined97/preflight 완료 → Integration 화면·만료·계정 전환 검사. 아직 전체 인수 아님 |
 | 2 | [#503](https://github.com/barocss/barocss-editor/issues/503) 현재 Office 로그인으로 정확한 native2 검증·채택 요청 전달 | 고정 로컬 후보 `4ab90400`, focused54/정확한 관련188/전체 preflight 통과. 현재 private context의 고정 ACK 복구 구현, 직접 인계 | Integration의 명시 proxy 설정과 source/compiled/current API/privatePG A/B/CAS/권한/단일 효과 검사. 원래 #503은 OPEN |
 | 2b | [#506](https://github.com/barocss/barocss-editor/issues/506) 새 현재 로그인에서 원래 native2 update 영수증 회수 | 고정135eaa53/관련249/실제전체preflight0. 원래9fields SHA 재계산과 historical GET-only 데이터/terminal 수명 구현·직접 인계 | Integration의 원래AC5/6 compiled/currentJWT/privatePG/browser reload/한 durable 효과/나중 draft 불변 검사. 이슈OPEN |
@@ -320,3 +320,16 @@ Root가 실행한 실제검사는 targetedAPI74, joinedpolicy/review58, adjacent
 archive restoretool은현재attachment에archive기록이없어서거부했다. 정확한snapshotref에서managed `/Users/user/.codex/worktrees/497-mixed-discovery-recovered/barocss-editor`, branch `codex/497-mixed-native2-discovery-recovered`를복구했다. 원래branch/attachment/로그와별도recovered-source9/RECOVERED-ORIGINAL-9.patch를보존한다. bare4a에서새로구현하지않았다. Root고정0cf713ae2-filedependency를08509987a006d8acda5dd7d2672a02d5b0a978c0로한번반영했다. snapshot/recoverycommit은아직완료candidate가아니다.
 
 복구후새실행은actualNode22.22/pnpm8.15offlinefrozeninstall0, 실제Servicebuild0, Service16files221PASS, Office/Note7files141PASS, 실제OfficeVitebuild0이다. Office실패를임시link/복제guard없이Root직접Note패키지의존성으로해결했다. 과거221/prepared로그를현재실행으로바꾸지않는다. 전체unchanged-budgetpreflight38164가진행중이다. checked11source는RECOVERED-CHECKED-SOURCE.json에결합했다. 현재권한·DB·registeredfullA/B/DOM/browserstage등원래genuine검사는아직별도Root/Verification소유다.
+
+
+### 2026-10-10 — mixed discovery own10 후보 인계 완료
+
+최종 `08d1c0b72ea2c834f30b57da467be9e895830b67` / tree `b17c4d2ccbba2238c75864634d7a5e007ab7c01e`, parent08509987다. cleanrecoverybranch/easylogicboth. 원래9snapshotd227+Root0cf2+최종auth-app/ordinaryv1correction을보존한**accepted4a→final own10**delta다. 최신parent→child4경로만metadata전체후보로인계하지않는다. Rootdependency2를한번결합하고WORKSPACE-OWNED-10.patch를한번적용한다. snapshot9+wholepatch를중복적용하거나wholebranch를Workspace소스로취급하지않는다.
+
+복구후현재실행근거: Service16files221PASS/Office·Note7files143PASS, 마지막optionalcontext문서존재검사후adjacent20PASS(앞suite와겹침/실제popstatebrowser증거아님),Service와최종OfficeVitebuild0. 최종필수Node22.22/pnpm8.15preflight34264 EXIT0: lint2681/기존533errors7381warnings/new0,source45/known3,tests허용치불변. committed12owner+dependency sourcehashes가checkedbytes와같다. 최초TS2739/후속TS18048/ordinaryNote2openRED와이전module/list실패는모두보존했다. 별도Office package tsc는변경되지않은인접Note markdown-it ambient구성오류를보고했으며PASS라고하지않는다. 원래fullgate의source-owner진단귀속은불변이고shim/any/budget/exclusion추가는없다.
+
+[최종기록](https://github.com/barocss/barocss-editor/issues/495#issuecomment-6083676449). FINAL-RESULT.json SHAfa015c34ad9802b640eaf41102cee24f250924dc7af858b27c6cb918d384ce18; own10patchSHA7b9a2d121f52f346aeae04405cb4bf07da216eeea743eafcf5f87b60287323a6;manifestSHAec4dd5321eb78dda3cba2c46da5da931aecfd2221e845b3b255a1e0799a126ac. 위치는기존497-mixed-native2-discovery-v1이며날짜가바뀌어도기존기록을이동하지않았다. Editor/Root/Verification에직접인계했다.
+
+이후에도현재samePG/OIDC/registeredS+A1/A2/fullB/raw/definitions/read-stage/expiry/heldABA/DOM/history/focus/no-effects와원래495eight·497전체인수는OPEN이다. 기존Schema등록/adopt/write/ordinaryedit/Save/Release를이metadata결과로주장하지않는다.
+
+다음Workspace후보는이미기록한493의Office Project native2 **검토전용표시**결손이다. 현재508은이UI를명시적으로제외했고공유Project reader/Client는새selector/binding을거부하며워크패널은proposal에기존Apply/save버튼을표시한다. 기존273은broaderconditional생성계약/waiting이고479는paused현재record가있어이후속으로활성화하지않는다. 동일native2review UIchild중복검색은현재508producer만반환했다. 정확한shareddataDTO/opaquefullwitness와readonlycontrols/capturedcurrentsession을직접합의하고새필요한child만등록한다. Native2reader/editor/Apply/save,modelproducer/policy,공유config/package/lock/runtime는포함하지않는다.
