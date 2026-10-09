@@ -1,5 +1,11 @@
 # Execute Verification: #449 Word result preservation
 
+## Final local acceptance — 2026-10-09
+
+[#449](https://github.com/barocss/barocss-editor/issues/449)의 원래7 기준을 Execute Verification이 직접 대조하고 CLOSED로 재조회했다. 정확한 local develop `a76f571d0a9dcce4dc576a813b0a9047eee94b79`, tree `ed05647990cd6485d53b25a22eb3153ff6f2426d`다. source35와22 artifact hashes 모두 일치, old genuine/current compiled77 일치, extracted native decoder 본문 동일을 독립 확인했다. Final preflight53988 및 integrated Word19/API3/producer66/semantic42/core35, compiled17, button7/3 real Chromium이 통과했다.
+
+기존 genuine preservedv16과 changed case inside aggregatev9는 각 이전 source의 증거다. final-tree genuine/mixed-list UI replay로 다시 표시하지 않는다. 원래 실패와 Chrome155/physicalIME 한계는 남긴다. #428/#431 actual restored-new-ID trusted confirmation/legacy execution UI 및 전체 Goal/alpha/출시는 미완료다. 다음 기존 이슈는 #423의 현재-source 수락 대조다. 아래 이전 진행 기록은 이력이다.
+
 ## Current execution — 2026-10-09
 
 [검증 실행 로드맵](Verification-Roadmap)은 Execute가 직접 관리한다. 현재 상태는 [#449 Current work record](https://github.com/barocss/barocss-editor/issues/449)에 있다.

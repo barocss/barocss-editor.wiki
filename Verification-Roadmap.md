@@ -18,15 +18,21 @@
 
 | 순서 | 이슈 | 상태와 필요한 결과 |
 | --- | --- | --- |
-| 현재 | [#449 실제 Word 결과 검증](https://github.com/barocss/barocss-editor/issues/449) | 실제 보존 v16 passed, 실제 변경 v9 failed 영수증, controlled copy/restore 17/17을 확인했다. v16 preflight와 후속 harness의 최종 gate는 통과했다. 최종 검토에서 기존 button client가 mixed button/native receipt 목록을 읽지 못하는 AC-6 회귀를 찾았다. Editor의 3개 client/decoder 파일 수정, 그 failing test·수정 후 검사, 순차 통합·원래 7개 기준 대조가 남았다. |
-| 다음 후보 1 | [#423 native requirement–decision pair](https://github.com/barocss/barocss-editor/issues/423) | 기존 구현과 실제 작성 Word 권한 증거를 재사용한다. 최종 통합 소스와 원래 7개 기준을 대조한다. 이슈를 새로 만들거나 이미 있는 기능을 다시 구현하지 않는다. |
-| 다음 후보 2 | [#428 정확한 criterion 확인](https://github.com/barocss/barocss-editor/issues/428) | #423 완료 기준을 먼저 확인한다. trusted original에서 복원·파생 문서로 옮겨갈 때의 확인 상속과 full native 보존에 대한 원래 남은 기준을 해결한다. |
-| 다음 후보 3 | [#431 실제 등록 검증 실행](https://github.com/barocss/barocss-editor/issues/431) | #423/#428의 선행 기준을 확인한다. 기존 실제 버튼 검증 증거를 재사용하고, 복원된 새 ID가 이전 확인·실행·UI 결과를 상속하지 않는지 남은 기준을 해결한다. |
-| 이후 | [#493 Note 업무 흐름](https://github.com/barocss/barocss-editor/issues/493), [#290 연결 업무](https://github.com/barocss/barocss-editor/issues/290) | 현재 Editor/Workspace/Agent 구현의 준비 상태를 확인한다. 실제 업무 결과 검증에 필요한 기존 이슈를 찾는다. 빠진 최소 검증 범위만 새 이슈로 만든다. |
+| 완료 | [#449 실제 Word 결과 검증](https://github.com/barocss/barocss-editor/issues/449) | local develop a76f571d/tree ed056479의 원래 7개 기준을 Execute Verification이 대조하고 CLOSED로 재조회했다. 실제 v16/v9 증거, controlled17, mixed client 수정, button7/3 Chromium과 최종35-path gate/통합 회귀를 수락했다. final-tree genuine/mixed UI 재실행으로 표시하지 않는다. |
+| 현재 | [#423 native requirement–decision pair](https://github.com/barocss/barocss-editor/issues/423) | 기존 구현의 현재-source 수락 대조를 시작했다. 과거 auth source1309 중 현재1195 같음/114 변경을 확인했다. 기존 auth1와 local copy/restore/refusal/legacy3, 구체적으로 영향받은 native/domain 검사를 준비했다. 실제 현재 실행은 Integration이 담당한다. |
+| 다음 | [#428 정확한 criterion 확인](https://github.com/barocss/barocss-editor/issues/428) | #423 원래 기준을 완료한 뒤 실제 trusted-original→local restored/new-ID derived 문서의 confirmation/UI 무상속 및 preview/native 회귀를 확인한다. |
+| 다음 | [#431 실제 등록 검증 실행](https://github.com/barocss/barocss-editor/issues/431) | #423/#428 기준 완료 뒤 기존 실제 버튼 검증 증거와 actual restored-new-ID confirmation/execution/UI 무상속 기준을 대조한다. |
+| 이후 | [#493 Note 업무 흐름](https://github.com/barocss/barocss-editor/issues/493), [#290 연결 업무](https://github.com/barocss/barocss-editor/issues/290) | 현재 구현 상태를 확인하고 실제 업무 결과 검증을 맡은 기존 이슈를 우선한다. 빠진 최소 범위에만 새 이슈를 만든다. |
 
 다음 후보는 실행 시작 때 다시 확인한다. 다른 담당자가 이미 처리한 결과와 새 사용자 지시를 반영한다. 보류된 Yorkie와 #434, 별도 출시 인수 기준은 현재 후보로 추가하지 않는다.
 
-## #449 증거와 남은 작업
+## #449 완료 증거와 남은 제품 한계
+
+최종 #449 수락 — 2026-10-09: clean local develop a76f571d/tree ed056479. 원래7 기준 PASS, Issue CLOSED. Integration source35와 selected22 artifacts는 Git/worktree/frozen manifest 모두 일치했고 compiled77도 기존 실제 실행과 같았다. native decoder 본문은 추출 전후 같다. 최종 preflight53988 Node22.22.0/pnpm8.15.0 exit0/기존 budget 유지. integrated Word19/API3/producer66/semantic42/core35, compiled17 및 registered button7/3 actual Chromium이 통과했다. 처음 통합 batch의 environment19+stale build3 실패는 source 변경 없이 보정하고 원래 로그를 남겼다.
+
+이 수락은 원래 #449 범위다. 전체 Goal/alpha/출시와 실제 derived confirmation/legacy execution UI인 #428/#431은 남는다. 기존 v16/v9를 final-tree browser replay로 바꾸지 않는다.
+
+### 보존한 수락 전 이력
 
 - 실제 브라우저: 보존 v16의 전체 사례가 통과했다. `x+24` 수식 초안 중 검사 거부, 계정 전환 뒤 늦은 응답 처리, 동일 DB 재시작, native/history/reference 보존과 cleanup을 확인했다.
 - 실제 변경 v9: 적용된 보호 문단 변경은 failed 영수증을 만들었다. 같은 실행의 보존 사례 실패는 원래 기록에 남긴다.
@@ -52,7 +58,7 @@
 | 복사·복원·계정 전환 경계 | 복사 문서가 원본 결과를 상속하지 않는다. 복원 후 과거 receipt를 최신 판정으로 바꾸지 않는다. 늦은 응답이 새 계정에 적용되지 않는다. | controlled copy/restore 17개와 실제 v16 late-account 검사. 각 증거의 범위를 그대로 표시한다. |
 | 최종 통합 결과 | 이슈의 원래 7개 기준이 정확한 통합 소스에서 충족된다. | candidate/통합 HEAD 및 tree, 해시, 필수 preflight, 영향받은 회귀, terminal 결과, cleanup, 남은 한계. |
 
-현재 실제 v16/v9와 controlled 17 결과를 확보했다. 이후 발견한 mixed-receipt client 회귀는 기존 #449 AC-6/7에서 수정·검증한다. 새 이슈를 만들지 않는다. 최종 통합 결과를 확인한 뒤 #449를 끝낸다. 브라우저 SDK 145의 통과를 Chrome 155 호환성 통과로 바꾸지 않는다.
+최종 mixed-receipt client 회귀와 영향 검사를 완료하고 #449 원래7 기준을 수락했다. 실제 prior v16/v9와 최종 compiled differential/strict decoder/통합 회귀를 조합한 범위다. #423을 다음 기존 이슈로 진행한다. 브라우저 SDK 145의 통과를 Chrome 155 호환성 통과로 바꾸지 않는다.
 
 ### 단계 2 — #423 업무 원본의 항목·버전·관계 보존
 
