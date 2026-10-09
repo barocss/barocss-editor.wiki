@@ -126,3 +126,10 @@ Fixed #507 `8afadb02` already supplies Note-only async zero-argument mutation/re
 ## Next native2 copy intake: no active source claim
 
 Existing495 server/store/codec already implement explicit create-native2/new-page-copy and immutable create receipt. Current Office503/506 and bounded proxy only expose update/receipt-update. Potential NEW copy transport/test is disjoint from Editor's claimed504 TWO operation (Editor confirmed no copy/create ownership). Exact sole-prefix shared policy/config seam remains Integration-owned and must be agreed directly before the named code lease. No duplicate parent/server/codec, generic asset ownership assumption, ordinary native2 activation or sharedruntime use. COPY-INTAKE.json `82f728477b9a8abb350dbef9b66895eed8b877d937a200c588d12dc89501cc60` binds fixed8af six sources; this is intake, not an Issue/candidate/runtime success.
+
+
+## Frozen #513 private copy TWO — 2026-10-10
+
+Candidatebebff553/treea524d563,parent5078af, clean/easylogic both. ONLY NEW Office native2-authenticated-copy.ts/test. Existing create/store/codec reused; current private read + fixed context-owned copy POST/GET and original6 historical create acknowledgment DATA. Three independent expected self-ID deltas/full raw/bundle/newhead; no writer/native grant from JSON. Client source admission and server destination preserve are separate, not atomic source+destACL; entered POST may commit after retirement and must stay uncertain until original receipt recovery. SourceDocumentId is retained DATA, not attested by existing create domain/publicSDK.
+
+Existing116/new27/final230 controlled PASS; full actualNode22/pnpm8.15gate98824exit0 and source build/bundle qualified. Own2 patch4d8815fb/result23840e54/manifest7416f669 hash checked and handed directly Root/Verification. Root alone later existing ONE-prefix create/create-receipt policy/config/compiled/current auth/PG/browser and whole seven acceptance. No predecessor/wholebranch import or sharedsource/resource change. #513 OPEN; Editor504 FOUR current measured-race lease and497/508 servedruntime preserved.
