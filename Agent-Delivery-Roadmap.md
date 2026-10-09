@@ -241,9 +241,17 @@ Workspace의 `review-resolution.log` 5439–5470행에서 facade `types.d.ts`의
 
 Root가 소유한 dependency/type wiring 수정과 실제 consumer resolution 검사가 필요하다. Agent는 any·복사한 RegistryBundle 타입·임시 link/stub로 우회하지 않는다. 기존 partial fa058887과 dependency b95e8824/Node4/factory24 증거는 그대로 보존한다. Workspace는 null-prototype 복구2개 실패와 타입 실패를 고친 뒤 실제 서비스 공개 경로/후보를 고정한다. 이 실패를 새 이슈로 분리해 #508 완료 기준을 우회하지 않는다.
 
+### Node 타입 의존성 수정본 수신과 자체 실행
+
+Root의 불변 수정본 `ba52e732097f94e29e4440ae89927acd4303a274`, tree `45b4eb6dd4817c495b51b4a4c01cf0405116817c`, parent fa058887을 수신했다. 정확한 세 파일은 office-note-file/package.json의 직접 @barocss/schema workspace dependency, pnpm-lock.yaml의 importer link, 기존 Node 검사다. Root receipt SHA-256은 `213dfa06a674e32600a63a2d0a40761de20d46890877a04680dcf2dc41007b09`다. 앞의 unresolved trace와 fa058887/Node4 증거는 보존한다.
+
+Agent는 기존 b95e8824 위에 세 파일의 parent→child bytes만 한 번 반영했다. 로컬 dependency commit은 `a20d6a466f4b28cbf9f3c8bdba11460aa1752ca0`, tree `8ffacccc4bdd663aa6300dfea6b4ce0106fead45`다. 자체 Node22.22/pnpm8.15 offline frozen install0, office-service build0, 실제 Node5PASS를 확인했다. 이 consumer 검사는 strict NodeNext **WITH skipLibCheck**다. selected/definitions callback 타입을 해석하고 잘못된 schemaId number는 TS2322로 거부한다. 전체 선언 본문·배포 의존성 그래프 검증으로 확대하지 않는다. 자체 frozen `508-native2-agent-wrapper-v1/TYPED-DEPENDENCY-IMPORT.json` SHA-256 `27cd9b77453c4dd049d1031eeefa08916cb3209b5a029fd18d9e9a675f47b930`에 소스와 로그를 묶었다.
+
+Workspace는 실제 공개 service entry의 capture/error/witness named re-export와 canonical source 검사를 진행 중이다. 고정된 완성 후보를 받은 뒤 Agent wrapper/test/API README를 연결한다. 아직 wrapper 검사, actual model/API/PG/browser, whole508 인수는 미실행이다. 공유 develop은 `4a737c633507b2eaf64fd1758d22ad0faea867db`, tree `bb6eb0da0069717c8678bcf454d32bde04d593b8`이며 #431 검사만 추가했다. #508 소스는 공유 통합되지 않았다.
+
 ### 다음 wrapper 검사 계획 — 실제 공통 bytes가 준비되면 실행
 
-현재 local develop은 `74ddee637f4213636f4f36fee6cb71674cc021a8`, tree `970deb228bedaf820919b783482edc01cd45c948`다. Git diff로 e0 이후 변경이 #428 검사 두 파일뿐임을 확인했다. #508 소스가 통합됐다는 뜻은 아니다. Agent 후보 dc7a37be와 고정 e0 base는 유지한다. Editor4/Workspace10 파일 준비는 진행 중이다. 최종 helper·Node facade·service re-export가 준비되면 Agent의 새 wrapper/test/API README를 연결한다.
+이전 계획 작성 시 local develop은 `74ddee637f4213636f4f36fee6cb71674cc021a8`, tree `970deb228bedaf820919b783482edc01cd45c948`다. Git diff로 e0 이후 변경이 #428 검사 두 파일뿐임을 확인했다. #508 소스가 통합됐다는 뜻은 아니다. Agent 후보 dc7a37be와 고정 e0 base는 유지한다. Editor4/Workspace10 파일 준비는 진행 중이다. 최종 helper·Node facade·service re-export가 준비되면 Agent의 새 wrapper/test/API README를 연결한다.
 
 | 독립 검사 자료 | wrapper에서 확인할 값 | 기대 결과 / 증거 경계 |
 |---|---|---|

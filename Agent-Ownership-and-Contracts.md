@@ -1,5 +1,7 @@
 # Agent ownership and implementation contracts
 
+현재 Node 타입 의존성 결손은 Root ba52e732의 정확3파일로 수정됐다. Agent dependency a20d6a46에서 offline frozen install0/service build0/Node5PASS를 직접 확인했다. strict NodeNext WITH skipLibCheck의 consumer inference/negative precision 증거이며 전체 declaration graph 증거가 아니다. Workspace의 고정된 공개 service export/canonical 후보를 기다린다. wrapper와 전체 실제 통합 인수는 남아 있다. 이전 실패·부분 후보는 보존한다.
+
 ## 현재 담당 상태 — 2026-10-09
 
 #508은 scoped source 준비 중이다. Agent의 local-agent.ts/test 두 파일은 dc7a37be로 고정됐으며 controlled24/전체 preflight0은 부분 source 증거다. Editor4/Workspace10 파일 lease는 #508 최신 source amendment를 따른다. Agent의 새 native2-agent-proposal.ts/test/API README 연결은 실제 공통 capture → Root Node facade → 기존 service public re-export 준비 뒤 시작한다. generateNative2Review(input,witness)는 별도 data sidecar이며 모델13필드와 현재 권한 계약은 유지한다. 아래 이전 PLANNED/no-active 문장은 당시 이력이다. 원래 완료 기준과 후보·첫 실패는 보존한다. 자세한 미실행 wrapper 검사 표는 [Agent-Delivery-Roadmap](Agent-Delivery-Roadmap)에 있다.
