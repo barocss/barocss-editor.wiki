@@ -265,6 +265,16 @@ Frozen `508-native2-agent-wrapper-v1/WRAPPER-RESULT.json` SHA-256 **`446265c3e35
 
 **다음 결과물:** Integration이 같은 configured ProjectStore/policy/Execution thirdarg와 trusted legacy/native2 methods를 실제 main에 연결하고 하나의 합쳐진 후보에서 필수 검사를 수행한다. 이후 현재 OIDC/API/privatePG/설치 모델·provenance, A/B/registry/receipt 무효과, source·actor·policy ABA/cancel/later attempt/durable recovery를 원래 #508 여섯 기준에 맞춰 증명해야 한다. 이 원래 기준과 actual receipt가 충족되기 전에는 #508을 닫지 않는다. controlled114/source gate는 실제 모델·저장·사용자 UI·whole493/495/Goal/출시의 증거가 아니다.
 
+### Integration의 합친 source checkpoint 확인
+
+Integration 고정 후보 `5be32ec7b701861aadc193843060e4e8dd9d4399`, tree `7fb0e5d58c295cc2c0851b3300ea07703d9a922d`, parent ba52e732를 수신했다. JOINED-SOURCE-RESULT SHA-256은 `99a00cad44ec98570a2165ddc9da3811e1055b13aafdc1fb48c5df55ff12ebe0`다. Agent는 실제 Git commit/tree/parent와 정확13파일 해시를 대조했고, Agent4/Workspace6 bytes가 원래 두 author receipt와 같음을 확인했다. 새 Agent 수정이나 의존성 중복 반영은 없다. 독립 source intake `508-native2-agent-wrapper-v1/JOINED-INTAKE.json` SHA-256 `60f30c2bfb23296df2032540c99bef579fa0d8db835d6f33ca1ebf0cd987f8f9`로 보존했다.
+
+실제 main 소스는 listen/pool 전에 명시한 policy를 읽고, 하나의 policy-aware ProjectStore를 routes와 ProjectExecutionStore의 기존 thirdarg에 전달한다. legacy opt-in Agent가 있을 때만 trusted native2 method를 합친다. Root README가 인계한 문서 조각을 포함한다. Root receipt에 묶인 실행 결과는 targeted API74, policy/review58, 별도 adjacent execution63 및 Node22.22/pnpm8.15 preflight18744 exit0이다. 검사 수를 합쳐 전체 제품 인수로 표시하지 않는다. 기존 lint533/7381·known3·test budgets 그대로다. 잘못된 operator policy를 무시하고 listen하던 첫 startup RED는 보존됐다.
+
+이 후보는 **격리된 source checkpoint**다. 공유 develop4a와 아직 합쳐지지 않았다. 실제 provider metadata 확인도 설치 model/digest/runtime 읽기이며 generation·OIDC/API/PG·A/B 무효과·browser 증거가 아니다. 다음 순서는 현재4a의 #431 auth-spec 변화와 정확히 reconcile, 하나의 후보에서 original508 actual canonical/model/current-authority/no-effects/recovery 검사, 검증된 receipt와 원래6기준 대조다. #495/#497의 mixed catalog/corpus 선행은 해당 기존 owner가 준비 중이다. #508 검사 공백을 새 명목 이슈로 우회하지 않는다.
+
+이번 intake 시 Agent의 기존 격리 checkout 디렉터리는 없어 접근할 수 없었다. 원인은 확인되지 않았다. 브랜치 `codex/508-native2-agent-review`의 HEAD d9574fb6, Git source와 frozen patch/receipt/logs는 실제로 보존돼 있다. 공유 checkout42e9a88a는 clean이다. 재구현·blind restart·reset·evidence 삭제는 하지 않았다. 현재 source intake는 공통 Git 객체의 read-only 확인으로 수행했다. 새 source 수정이 실제로 필요할 때 보존된 후보와 attachment 상태를 기준으로 workspace를 복구한다.
+
 ### 다음 wrapper 검사 계획 — 실제 공통 bytes가 준비되면 실행
 
 이전 계획 작성 시 local develop은 `74ddee637f4213636f4f36fee6cb71674cc021a8`, tree `970deb228bedaf820919b783482edc01cd45c948`다. Git diff로 e0 이후 변경이 #428 검사 두 파일뿐임을 확인했다. #508 소스가 통합됐다는 뜻은 아니다. Agent 후보 dc7a37be와 고정 e0 base는 유지한다. Editor4/Workspace10 파일 준비는 진행 중이다. 최종 helper·Node facade·service re-export가 준비되면 Agent의 새 wrapper/test/API README를 연결한다.
