@@ -365,6 +365,12 @@ Root의 #508 fixture source `a77ac9e65dd9e3cfd7bad9ad9df7431f841b490b`/tree `e7a
 
 다음 순서는 (1) Root의 결합 소스 gate/frozen receipt, (2) 기존 두 계정의 fresh actual OAuth/API identity capture, (3) 새 live privatePG/full A/B/4 versions/current policy, (4) Root 단독 4회 실제 모델 subset, (5) 원래6의 remaining malformed/held-read/source-pin/account/unknown/recovery 검사와 exact develop Integration receipt다. 이미 종료한 fixture나 만료 토큰을 재사용하지 않는다. Agent는 기존 ONE driver 의미 오류가 실제로 드러날 때만 그 파일을 수정한다. Root helper/config/package/lock/runtime 소유는 유지한다. 공개 ROOT-GRAPH-INTAKE-v1.json에 source/receipt/hash와 pending 범위를 고정했다. #512/#513은 기존 별도 owner 이슈이며 새 모델 선행이나 중복 Agent 이슈로 만들지 않는다.
 
+### 결합 소스 gate 통과·실제 모델 subset 진행
+
+위 3468의 “preflight 진행 중”은 앞선 checkpoint 이력이다. CURRENT-3468-SOURCE-GATE.json SHA-256 `5ac896fe35b15d497e627601fd2e42c4fc00ff6b526993ec29dc03507f3f4282`는 정확 commit3468/tree1f8의 **preflight98606 exit0**, targeted83 exit0을 기록한다. Agent는 producer4+기존 ONE driver+Root fixture 총6개 Git source SHA와 gate manifest를 대조했다. current-reconcile-preflight.log SHA-256 `4816eccb762d6c4070963714ce5dc85f19ecaa4d677c90592c566e8515308cc9`도 receipt와 일치한다. Node22.22/pnpm8.15·검사 예산은 그대로다. 별도 CURRENT-GATE-INTAKE-v1.json SHA-256 `fc8f806f6d4ccbd2061de900c4ad624440793363a25e2b39f2c3d85109fa466a`에 대조 범위를 보존한다.
+
+Root는 새 실제 두 OAuth/API identity capture·종료 확인 후 **session16167로 기존4회 subset을 실행 중**이라고 보고했다. full A/B·현재 viewer·따로 관찰한 foreign phase는 통과했고 실제 generation이 시작됐다. Agent는 아직 frozen final runtime/cleanup receipt를 받지 않았으므로 runtime PASS나 원래6 인수를 표시하지 않는다. 실행 중 bf7 ONE driver bytes는 그대로이며 source hash e006을 다시 확인했다. 토큰/credential은 읽지 않고 모델/PG/API/browser를 추가 시작하지 않았다. 후속 검사 successor base·제어·추가 호출은 이 실행의 frozen safe checkpoint 뒤에만 합의한다. shared develop c7과 현재 #508 OPEN은 유지한다.
+
 ## 원래 #508 인수를 위한 후속 실제 검사 준비
 
 현재4회 모델 subset에 사용하는 bf7 ONE driver와 Root3468 결합 후보를 보존한다. 후속 source는 **현재 실행의 안전 checkpoint 뒤 Root가 고정한 receipt commit**에서 시작하며, base·private control·예산은 Integration과 직접 합의 중이다. Agent 소유는 기존 `apps/office-api/test/native2-agent-proposal.integration.mjs` 한 파일이다. Root fixture/helper/config/serving/runtime는 수정하지 않는다. 새 이슈 없이 기존 #508 원래6의 남은 검사를 준비한다.
