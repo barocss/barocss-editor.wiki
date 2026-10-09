@@ -97,3 +97,16 @@ Source `5464770cda3d874f7dab398f4cfe29b1d7e9cf04`/tree `ba7a3a2e7e35701bdaa709d7
 Baseline83 이후 새5를 포함한88 검사와 Node22.22/pnpm8.15 full preflight0(2667 files/기존533 errors·7381 warnings/0 new, source45·3 known, Note tests0/0)을 확인했다. 최초 검사 실패는 safe JSON의 의도된 null prototype과 plain expected object의 차이였다. parser는 유지하고 null prototype, complete JSON 값, raw bytes를 각각 검사했다. 결과 `/Users/user/.codex/visualizations/2026/10/09/504-native2-adoption-preview-v1/CORE_RESULT.json`. 이것은 data/model core이며 registered grant·structurally_valid·saved·실제 채택을 뜻하지 않는다.
 
 다음에는 기존 native2 adoption pending store의 버전 호환을 확인해 original9-field fixed operation과 나중 candidate를 분리한다. 추가 exact journal/UI file claim 뒤 실제507 callback을 연결한다. #506 historical acknowledgment는 write/native grant가 아니며, fresh explicit retry는 모든 원래 scope/action/key/raw/revision/hash/prior pin/request hash가 일치해야 한다. Source/native/input/history/selection/late response와 actual OIDC/API/PG 검사가 모두 끝나기 전에는 #504를 닫지 않는다.
+
+
+## #508 공통 native2 문단 witness checkpoint
+
+#504 core의 안전한 commit 뒤, 같은 Goal의 막힌 공통 입구를 정확한 네 파일 범위에서 준비했다. Editor candidate `63db1fb285471e706000c22388f21f6f1fa567c7`/tree `836dd28c3b7642e2eeec9079da0c77b413a752d3`, parent accepted `e0d5f75a2d3f5f43d0984a5cdbb45217132930aa`. 새 shared `native2-context.ts`, `native2-paragraph-review.ts`, 기존 `native-session.ts`, **test/native2-paragraph-review.test.ts**만 바뀌었다. 앞선 src test 경로 표현은 역사적 초안이며 실제 test는 package test 폴더다.
+
+원래 intrinsic context 생성, error, private context identity, 전체 지원 vocabulary guard를 model 없는 공통 모듈로 옮겼다. constructor/guard 본문은 원문과 동일하다. 기존 native session API는 같은 이름으로 re-export한다. `captureNative2ParagraphReview(raw, index)`는 전체 source raw/hash, page/index/path, ordered full bundle/definition texts/hash, 완전 native paragraph/JSON/hash와 모든 inline-text/pageReference segment를 frozen data로 반환한다. multi-runs·marks·marks 생략·attrs·metadata·ref 값·순서를 보존한다. model/session/Apply/current actor/writer grant는 만들지 않는다.
+
+기존 pure SHA의 입력당65,536 UTF8 byte 제한은 유지한다. 큰 원문·domain tuple은 native2_paragraph_review_too_large로 거절하고 자르지 않는다. 실제 quote/target/model13-field24576-byte 예산은 소비자 경계에서 별도 확인한다. 같은 quote가 반복돼도 위치 찾기는 고정 raw/index에서 재계산하며 JSONB key order를 근거로 쓰지 않는다.
+
+변경 전3파일67 baseline PASS, final4파일80 PASS(새13), 실제 Node22.22/pnpm8.15 full preflight0: lint2683/기존533 errors·7381 warnings/0 new, source45·3 known, office-note0/0. 최초 테스트는 B index1의 resources를 paragraph로 잘못 선언해79PASS/1FAIL이었다. 실제 독립 B paragraph0의 전체 strike/multi-run/refs를 그대로 사용해 수정했고 초기 로그를 보존했다. 결과 `/Users/user/.codex/visualizations/2026/10/09/508-native2-paragraph-witness-v1/RESULT.json`.
+
+Integration은 기존 office-note-file Node facade index/package-root types/build/export/실제 import graph를 소유한다. Workspace는 같은 canonical service public re-export/current actor/source/registered admission, Agent는 같은 helper에 바인딩한 새 trusted review-only prompt/wrapper를 소유한다. actual Node bridge·model/current API/privatePG/browser·전체 #508 인수는 아직 남았다. #504 journal/UI와 frozen5464770은 보존했으며, 다음 Editor 주 작업은 #504의 원래9-field fixed operation과 나중 candidate를 기존 journal에 분리하고 actual507 callbacks로 연결하는 것이다.
