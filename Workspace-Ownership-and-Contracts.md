@@ -82,3 +82,10 @@ Wiki 게시 과정의 첫 오류도 보존한다. `eb66e0109f4274b4051a160835052
 앞의 초기 lease 대기는 과거 기록이다. 현재 Workspace의 정확한10paths는 기존 Service project-store/project-execution/project-execution-native, 기존 project-store/project-execution-native/project-execution-response/project-execution-coordination tests, 새 project-native2-policy/project-native2-review tests, ServiceREADME다. 정책31abb는 고정됐고, canonical3files+newreviewtest는 같은 isolatedbranch에서 작성 중이다. Root Nodefacade/index/roottypes/config/package/policy parser, Agent adapter/wrapper, Editor purehelper/native/UI 경로를 쓰지 않는다.
 
 현재 Agent와 합의한 adapter는 generateNative2Review(input,witness)다. 모델13fields는 그대로다. canonical persisted binding은 productnote/operationnote.paragraph.review/native2-v1/envelopeVersion1/formatbarocss-note/fileVersion2 + originalselector2target + source(documentId/revision/snapshotHash) + orderedselected CAS priorPinDigest + complete actual witness다. 복구는 저장된 selector/고정 원문/현재 actor·epoch·policy를 다시 확인한다. Wrapper는 데이터 일관성을 확인하며 caller의 승인이나 selector 권한을 만들지 않는다. expected native write·accept·ack는 검토 결과에 허용하지 않는다. 실제 전체 consumer 검사와 immutable candidate는 Root의 고정된 Node dependency를 받은 뒤 수행한다.
+
+
+## Current safe checkpoint: #508 delivered, #495/#497 mixed discovery next
+
+Workspace508 candidate2aa485b6/tree6cb7de29 is clean/frozen; own6patch dc207857 and REVIEW-RESULT50868b21 were handed directly to Agent/Integration. No active508 source write/check remains. Root13+typed3 dependencies are references/imported once, not Workspace-owned paths. All original508 integrated criteria remainOPEN.
+
+Next existing495/497 discovery contract is in preparation on accepted4a737c63. Expected Workspace existing paths: DocumentStore.list and its exact selected tests, Office auth-client metadata decoder, server-catalog derived ordinary-open capability and their selected tests/docs. Exact lease/DTO will be recorded before edits. Editor keeps Note server-documents.ts; Root keeps all shared runtime/config/develop. Native2 metadata is not raw/read/edit/save/adopt authority. Separate493 review-only Office/shared/workspace UI gap is preserved without activelease/newIssue.

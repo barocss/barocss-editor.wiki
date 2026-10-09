@@ -268,3 +268,22 @@ Root 불변 bridge/policy 후보fa058887/treeb623ed65/RESULT13451d9d의 정확�
 실제 configured type 검사는TS7006 한 건으로 실패했다. traceResolution5439-5470에서 office-note-file/types.d.ts의 @barocss/schema/registry-contract가 해당 패키지의 dependency/link 부재로 해석되지 않았고 skipLibCheck가 RegistryBundle을any로 숨긴 것을 확인했다. textualAST 일치나 Noderuntime통과는 resolvedtype검증이 아니다. Root/Agent에 전달했으며 Root가 자신의 package/lock/declaration 소비자 검사로 수정한다. Workspace는 callbackanycast·복제type·임시link·budget완화를 하지 않는다. Root fa058와 원래 실패는 그대로 보존한다.
 
 현재 canonical3files/newreviewtest/README는 uncommitted WIP이며 정책31abb는 불변이다. 타입 수정의 고정 dependency를 받은 뒤 실제 source/testtypes, compiledservice/publicentryNodeimport, 같은소스 전체 Node22.22/pnpm8.15 unchangedpreflight를 완료하고 coherent Workspace 후보 하나를 인계한다. 일시 prepared manifest는508-project-review-workspace-v1/REVIEW-PREPARATION.json이며 이후 실제 최종바이트/검사로 갱신한다. #508 원래 통합 기준은 OPEN이다. 기존 Office Projectclient의 native-v1 binding 검증은 여전히 새 native2review binding을 거부하므로 일반 UI 표시·검토/적용 흐름은 별도 후속 제품 경계다. 이 서버 결과를 현재 전체 Note 업무 흐름의 완성으로 표시하지 않는다.
+
+
+### #508 서버 검토 후보 인계 완료 — 원래 통합 기준은 OPEN
+
+불변 후보 `2aa485b6f811ad7af9969e78bd2d1c65a8db84c5` / tree `6cb7de29cc5059edbc27bc0c02cc53b9115a34c2`, parent `761f5b4f65bcf42a2ec23a93b0719f6ef92712fa`다. 격리 branch는 clean이고 easylogic author/committer다. own6paths는 canonical3files, newpolicy/review tests, ServiceREADME다. 원래 policy31은 보존했다. Rootfa05813을dc6cb로, 실제 typed successorba523을761로 한 번만 반영했다. Editor63db4는 Root13 안에 있으며 다시 import하지 않는다.
+
+실제 configured Service source/testtypes는0/0, 전체 Service build0, 공개 compiled Node entry의 완전 A(index1)/B(index0) raw/hash/bundle/paragraph/freeze 검사는0이다. 수정된 actualNodefacade5PASS는 strictNodeNext consumer inference WITHskipLibCheck이며 모든 declaration body의 증명이 아니다. controlledService18files271PASS/newreview37PASS를 동일한 최종own6 sourcehash로 고정했다. 전체 actualNode22.22/pnpm8.15 preflight3299 EXIT0: lint2689/기존533errors7381warnings/new0,source45/known3,tests budgets불변/Service0/0. 앞선 실제TS7006/unresolvedRegistryBundle trace와nullprototype 비교실패2/8건은 보존했다. any/link/budget완화는 없다.
+
+[고정 인계 댓글](https://github.com/barocss/barocss-editor/issues/508#issuecomment-6082681969). REVIEW-RESULT `/Users/user/.codex/visualizations/2026/10/09/508-project-review-workspace-v1/REVIEW-RESULT.json` SHA256 `50868b21a27764fab01855b0a561a995892994be6316639cbf9a745a46f03b28`; own6delta `WORKSPACE-OWNED-6.patch` SHA256 `dc207857c1274b62ca1f94cb9e77fde7ef5a598ae712a7583302ecea5e144d11`. Root dependencies 후 이한delta를 한 번 적용한다. wholebranch나policy31+combineddelta를 중복 적용하지 않는다. 실제 public capture/error/witness와 optionalgenerateNative2Review(input,witness)를 Agent/Integration에 직접 넘겼다.
+
+이 후보는 source 구현·controlled검사 완료이고 통합·전체인수 완료가 아니다. Agent wrapper, Root같은configuredProjectStore/trustedmethods, actualcurrentOIDC/API/privatePG/설치model/provenance/noeffects/currentness와 원래508AC가 남아 있다. #508은OPEN이다. 기존Office/shared reader의 native2review target/binding refusal 및 workspaceUI의 기존Apply/save표시는 별도493 제품결손으로 보존한다. Editor가 제안된Office/shared/workspace exactpath에 activewriter없음을 확인했으나 아직 이UI범위의 새lease/Issue를 시작하지 않았다.
+
+### 다음 Workspace 작업 — 기존 #495/#497 mixed discovery 선행 결손
+
+Planner가 실제accepted `4a737c633507b2eaf64fd1758d22ad0faea867db`의 필요한 선행 결손을 [기존495에 기록](https://github.com/barocss/barocss-editor/issues/495#issuecomment-6082591819)했다. DocumentStore.list는 native2 한 행으로 전체 mixed listing을 거부한다. Office catalogdecoder와 Note listdecoder는 v1만 인정하고 Office row의 nativeOpenSupported는 snapshot mode만 보므로 metadata와 일반open권한을 구분하지 못한다. 이는 실제source관찰이며 새runtimeRED가 아니다.
+
+현재508 atomicgate를 끝내고 불변인계를 완료했으므로 다음작업은 별도중복Issue없이 기존495/497의 version-aware metadata/discovery/refusal다. Workspace는 기존 DocumentStore.list + Office authdecoder/servercatalog의 최소 exactpath를 맡고, Editor는 Note server-documents 소비자를 유지한다. Root는 공유 config/package/lock/develop/API/privatePG/browser/실제corpus와 verification contract를 직렬 소유한다. exactbase/tree/files/DTO/허용 version/pageId/derived ordinary-open capability/현재authority/baseline을 새격리branch에서 고정한 뒤 구현한다.
+
+목표는 같은workspace의 독립 v1source S와 native2A1/A2/fullB metadata를 숨기거나v1로정규화하지 않고 전달하는 것이다. metadata는 일반native2open/edit/save/metadata-write나registeredraw read권한을 주지 않는다. unaware/default/v1writer는 닫혀 있고 explicitexperimentalreadonly staging만 기존currentprivateReader/fullraw/pins/admission/lifetime를 사용한다. 현재403/foreign/retireddata가 남지 않도록 기존정책과session을 유지한다. 성공Bstage/model/DOM/focus/scroll/expiry/heldlate와 no-effects는 별도Root/Verification의 실제인수이며 아직 주장하지 않는다. #493 UIgap은 이선행결손 뒤 다시선택하고 중복확인한다.
