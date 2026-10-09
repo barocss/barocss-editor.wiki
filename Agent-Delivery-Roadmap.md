@@ -365,6 +365,19 @@ Root의 #508 fixture source `a77ac9e65dd9e3cfd7bad9ad9df7431f841b490b`/tree `e7a
 
 다음 순서는 (1) Root의 결합 소스 gate/frozen receipt, (2) 기존 두 계정의 fresh actual OAuth/API identity capture, (3) 새 live privatePG/full A/B/4 versions/current policy, (4) Root 단독 4회 실제 모델 subset, (5) 원래6의 remaining malformed/held-read/source-pin/account/unknown/recovery 검사와 exact develop Integration receipt다. 이미 종료한 fixture나 만료 토큰을 재사용하지 않는다. Agent는 기존 ONE driver 의미 오류가 실제로 드러날 때만 그 파일을 수정한다. Root helper/config/package/lock/runtime 소유는 유지한다. 공개 ROOT-GRAPH-INTAKE-v1.json에 source/receipt/hash와 pending 범위를 고정했다. #512/#513은 기존 별도 owner 이슈이며 새 모델 선행이나 중복 Agent 이슈로 만들지 않는다.
 
+## 원래 #508 인수를 위한 후속 실제 검사 준비
+
+현재4회 모델 subset에 사용하는 bf7 ONE driver와 Root3468 결합 후보를 보존한다. 후속 source는 **현재 실행의 안전 checkpoint 뒤 Root가 고정한 receipt commit**에서 시작하며, base·private control·예산은 Integration과 직접 합의 중이다. Agent 소유는 기존 `apps/office-api/test/native2-agent-proposal.integration.mjs` 한 파일이다. Root fixture/helper/config/serving/runtime는 수정하지 않는다. 새 이슈 없이 기존 #508 원래6의 남은 검사를 준비한다.
+
+| 후속 결과 | 정확한 준비·제어 | 실제 확인·시작 조건 |
+|---|---|---|
+| 실행 전 stale source 거부 | 원래 A로 새 canonical work를 만든 뒤 private owner가 해당 snapshot revision만 CAS +1. deliberate setup을 기록하고 그 뒤 전체 table baseline을 잡는다. 정확한 원래 값 복구도 별도 기록 | named409 source_conflict·inference0·모든 table 무효과. private SQL 제어/restore와 successor base를 Root가 합의해야 시작 |
+| 저장 pin 불일치 거부 | 별도 work의 정확한 selected project_pins 한 행을 full before-row로 고정하고 private setup hash mismatch 후 baseline. guarded restore | source_conflict·inference0·registry/document/receipt 무효과. corrupt control이며 정상 등록/admission 증거로 표시하지 않음 |
+| 실제 응답 유실과 unknown 복구 | Root가 합의한 **추가 ONE 실제 모델 호출**에서 응답 원문/hash를 기록한 뒤 transport delivery를 throw. fake provider/output 없음 | unknown/execution_outcome_unknown을 실제 PG에 보존. 같은 API/ExecutionStore를 재구성해 current GET+같은 POST가 추가inference0·applicable proposal0·다른 table 무효과인지 확인. transport-loss intervention이며 모델 프로세스 장애를 증명하지 않음 |
+| malformed/unsupported/conflicting/missing/partial/cyclic/oversize | 원래 A/B와 별개인 exact full negative corpus, real registry/admission의 named refusal과 setup manifest가 필요 | 필요한 최소 Root seam은 private negative corpus/setup manifest다. shared registry를 위조하거나 reject된 fixture를 supported 등록이라고 표시하지 않는다. 실제 canonical 경로/0inference를 따로 검사 |
+
+처음 제안한 “실제 schema SELECT 결과를 hold한 동안 source/authority UPDATE 완료 후 release”는 source를 더 읽고 **철회했다**. ProjectStore.document는 `FOR SHARE OF d,s`를, current membership은 FOR SHARE를 보유한다. 따라서 같은 held transaction의 writer 완료를 기다리면 잠금 대기에 걸린다. 이를 실제 retire/제품실패 증거로 만들지 않는다. held schema read·account replacement·실제 model process loss는 별도의 viable control 설계가 남아 있다. `REMAINING-CAMPAIGN-PLAN-v1.json`에 이 첫 계획과 정정 이유, 원래 기준과 pending 조건을 보존했다. 합의 전 코드/모델/PG/API/browser 시작은0이다.
+
 ## 후속 사용자 결과 — 기존 #512 검토 전용 Project 화면
 
 Workspace가 중복 확인 후 [#512](https://github.com/barocss/barocss-editor/issues/512)를 사전 등록했다. 기존 #508은 exact native2 문단 제안 생산 경로이고, #512는 그 canonical 결과를 Project 작업 패널에서 읽는 별도 소비 경로다. Agent가 같은 UI 이슈를 만들거나 Workspace 파일을 수정하지 않는다. #512 등록 시 UI product edit는 아직 시작하지 않았다. #508 원래6 인수와 #512 원래6 인수는 서로 대체하지 않는다. #512 완료를 #508의 추가 완료 조건으로 만들지 않는다.
