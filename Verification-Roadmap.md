@@ -164,7 +164,7 @@
 
 - Editor·Workspace가 ready source `87f356401b58580a2ac382a9eeccaf49390fa2e9` / tree `a8b9f1a7322aaa3cfccab48d7460bc8efb3836ed`를 확인했다. controlled97와 full preflight0은 source 준비 증거다. 현재 공유develop4a의 ancestor는 아니며 통합·실제 실행을 완료로 표시하지 않는다.
 - 기존 `native2-authenticated-read.spec.ts`와 `native2-note-host.integration.spec.ts`는 OIDC/token/API를 route fulfill한다. 실제 mounted model/history/input 검사는 useful controlled UI 증거지만 genuine OIDC/API/PG를 대신하지 않는다.
-- Verification은 원래5 수락표와 증거 대조를 맡는다. Editor native/UI, Workspace transport/current authority, Integration serial source/config/compiled/sharedruntime 소유권을 유지한다. 필요한 새 genuine test 한 파일의 충돌 여부와 실제 corpus/policy/control seam을 Integration과 확인한 후 작성한다.
+- Verification은 원래5 수락표와 증거 대조를 맡는다. Editor native/UI, Workspace transport/current authority, Integration serial source/config/compiled/sharedruntime 소유권을 유지한다. Integration이 새 `apps/office/tests/native2-read-stage-auth.spec.ts` 한 파일의 Verification 소유권과 충돌 없음을 확인했다. 실제 corpus/policy/control seam은 아직 준비 중이다. 필요한 canonical source/target IDs·full schema bundle·현재 권한·원본 row/bytes/noeffects·terminal/실제 응답 지연 관찰을 기존 공유 실행기 담당자에게 전달했다. 존재하지 않는 backend/control method를 가정하거나 route 응답을 꾸며 genuine 검사로 만들지 않는다.
 - 검사 결과물은 지원 A1/A2/B의 whole raw/native/materialized model·ordered pins/full schema definition, 원본 SID/range/history/focus/scroll·마지막 root/nested 입력·고정 요청/나중 draft를 포함한다. terminal expiry/logout/replacement/ABA/late result는 source 보존과 명시적 refusal을 보여야 한다. read-stage는 저장·채택·모델 실행을 시작하면 안 된다.
 - 현재 source 후보·controlled 증거와 미실행 genuine 범위를 원래 이슈에 유지한다. #503/#504/#506/#507의 mutation/adoption/recovery나 #508 proposal을 #497 완료로 묶지 않는다.
 
