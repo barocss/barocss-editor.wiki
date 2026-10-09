@@ -89,3 +89,8 @@ Wiki 게시 과정의 첫 오류도 보존한다. `eb66e0109f4274b4051a160835052
 Workspace508 candidate2aa485b6/tree6cb7de29 is clean/frozen; own6patch dc207857 and REVIEW-RESULT50868b21 were handed directly to Agent/Integration. No active508 source write/check remains. Root13+typed3 dependencies are references/imported once, not Workspace-owned paths. All original508 integrated criteria remainOPEN.
 
 Next existing495/497 discovery contract is in preparation on accepted4a737c63. Expected Workspace existing paths: DocumentStore.list and its exact selected tests, Office auth-client metadata decoder, server-catalog derived ordinary-open capability and their selected tests/docs. Exact lease/DTO will be recorded before edits. Editor keeps Note server-documents.ts; Root keeps all shared runtime/config/develop. Native2 metadata is not raw/read/edit/save/adopt authority. Separate493 review-only Office/shared/workspace UI gap is preserved without activelease/newIssue.
+
+
+## Active exact mixed-discovery lease — #495/#497
+
+Base4a737c63/treebb6eb0da, codex/497-mixed-native2-discovery. Workspace9 exactpaths: service document-store.ts(list only), newdocument-discovery.test.ts, existingdocument-native2-policy.test.ts(list expectation only),serviceREADME;Officeauth-client/catalogtest/server-catalog/test/README. Metadatahead14fields unchanged, creatorabsencelegacyUnknown, Note2actualisNotePageId/v1UUID, rowsvisible+ordinaryopenfalse; no raw/schema/receipt selection or write grants. Root requestedexactOfficepackage/lock2dependency successor; no Workspace package/lock writer. EditorNote list/UI4 separatepaths; no Note source takeover. Current9source WIP preserves first failures and awaits realOfficeaffected/fullgate, not immutable/integrated acceptance.
