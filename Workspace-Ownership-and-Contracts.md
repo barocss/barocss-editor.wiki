@@ -75,3 +75,10 @@ Wiki 게시 과정의 첫 오류도 보존한다. `eb66e0109f4274b4051a160835052
 ## 다음 기존 #508 계약 준비
 
 #507 source 고정 뒤 Agent의 기존 #508을 재사용한다. canonical route/service의 새 exact file lease는 아직 없다. Agent와 기존13field model DTO 유지 및 full native2 raw/bundle 보존에 합의했다. version/admission/pin/bundle witness는 canonical review-only envelope에서 검증한다. Editor의 실제 native2 paragraph/witness 계약이 남아 있다. 여러 runs/page references를 잘라 단순v1 target으로 바꾸지 않는다. Workspace는 계약이 정해진 뒤 정확한 base·files·current actor/epoch/source·durable unknown/retirement 검사를 기록하고 구현한다. Agent의 compiled baseline은 별도 증거이며 actual installed model/currentAPI/privatePG/browser는 Integration 소유다. 상세 준비 조건과 인수 범위는 Workspace-Roadmap에 있다.
+
+
+## #508 현재 canonical 파일 소유권과 검토 결과 계약
+
+앞의 초기 lease 대기는 과거 기록이다. 현재 Workspace의 정확한10paths는 기존 Service project-store/project-execution/project-execution-native, 기존 project-store/project-execution-native/project-execution-response/project-execution-coordination tests, 새 project-native2-policy/project-native2-review tests, ServiceREADME다. 정책31abb는 고정됐고, canonical3files+newreviewtest는 같은 isolatedbranch에서 작성 중이다. Root Nodefacade/index/roottypes/config/package/policy parser, Agent adapter/wrapper, Editor purehelper/native/UI 경로를 쓰지 않는다.
+
+현재 Agent와 합의한 adapter는 generateNative2Review(input,witness)다. 모델13fields는 그대로다. canonical persisted binding은 productnote/operationnote.paragraph.review/native2-v1/envelopeVersion1/formatbarocss-note/fileVersion2 + originalselector2target + source(documentId/revision/snapshotHash) + orderedselected CAS priorPinDigest + complete actual witness다. 복구는 저장된 selector/고정 원문/현재 actor·epoch·policy를 다시 확인한다. Wrapper는 데이터 일관성을 확인하며 caller의 승인이나 selector 권한을 만들지 않는다. expected native write·accept·ack는 검토 결과에 허용하지 않는다. 실제 전체 consumer 검사와 immutable candidate는 Root의 고정된 Node dependency를 받은 뒤 수행한다.

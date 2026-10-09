@@ -244,3 +244,18 @@ Workspace는 기존 canonical3files와 네 기존 tests(project-store/project-ex
 고정 POLICY-RESULT `/Users/user/.codex/visualizations/2026/10/09/508-project-review-workspace-v1/POLICY-RESULT.json`, SHA256 `815f9c82dfa021774b47c09d920bb316588f0a05a529c6bc100a9ac44a0d7806`이다. [부분 체크포인트 기록](https://github.com/barocss/barocss-editor/issues/508#issuecomment-6081598108)은 sourcecheckpoint이고 final508 handoff/import요청이 아니다. 실제OIDC/API/privatePG/설치모델/browser는 아직 실행하지 않았다.
 
 다음은 같은브랜치에서 actualEditorpurehelper/RootNodefacade/publictypedreexport를 받고 native2 target/selector·서버boundreviewenvelope·GET currentness·accept/ack refusal·Agentwrapper/trustedfactory를 결합하는 것이다. adapter는 `generateNative2Review(input,witness)` 두 번째 data sidecar에 합의했다. 모델13field/inputHash/provenance shape는 그대로다. UUID/동일quote만으로 반복문단의 path를 찾지 않는다. EditorregistrySha256의 실제65536-byte guard를 그대로 사용해 namednative2_paragraph_review_too_large로 거부하며consumerquote/model/context budgets는 각각별도로 지킨다. 원래508통합AC와495/Goal/privacy/account/operator/backup/install/release는 남아 있다.
+
+
+### #508 서버 검토 경로 — 작성 중, 아직 전체 검사 전
+
+Integration이 실제 Editor63db 소스를 사용한 Node 공개 모듈의 A/B·hash·freeze·거부 검사 4개 통과를 전달했다. 선언 타입의 기존 오류는 별도로 보존했고, Root 전체 preflight와 불변 후보 인계는 아직 남아 있다. Workspace는 Root 작업 공간이나 모듈 파일을 복사·수정하지 않는다. 실제 고정된 모듈을 받은 뒤 자신의 소스와 함께 빌드·검사한다.
+
+자신의 `codex/508-native2-project-review`에서 정책 체크포인트31abb를 보존하고 기존 승인10경로 안의 canonical3files와 새 `test/project-native2-review.test.ts`를 작성 중이다. 새 distincttarget/selector2와 fullparagraphJSON, 실제 sharedcapture 호출, 기존 service public entry의 namedcapture/error/witness re-export를 준비했다. 기존13 model input은 그대로이며 optional `generateNative2Review(input,witness)`만 새 검토 대상에 사용한다. missingmethod는 namedrefusal이고 legacygenerate로 넘기지 않는다.
+
+Agent와 실제 서버 결과 binding에 합의했다: productnote/operationnote.paragraph.review/native2-v1/envelopeVersion1/formatbarocss-note/fileVersion2, originalselector2target, source(documentId/revision/snapshotHash), 기존 orderedselected CAS priorPinDigest, complete 실제 Native2ParagraphReviewWitness. 이것은 현재 권한을 주는 JSON brand가 아니다. 원래 raw/저장된 selector로 재계산하고 현재 source/actor/epoch/policy와 대조한다. 동일문단을 quote search로 추측하지 않는다.
+
+작성한 경로는 GET/retry의 현재 증거 재검사, 고정 입력 복사·freeze, held response 뒤 현재 권한/원문/요청/policy 실패 시 결과 반환 거부와 one-use claim의 blocked 기록, native2 accept/ack 및 예상 nativewrite 필드의 명시 거부를 포함한다. copiedbinding/forgedlegacy/forgedaccepted가 native2 쓰기 권한을 만들지 못하도록 준비했다. 이 부분은 **아직 전체 실행 검사·고정 commit·통합 완료가 아니다**.
+
+원본 source에서 변경 전 입력shape5개 검사 중 실제2FAIL/3PASS를 기록했다. 최초 상대경로 파일 작성 실패와 no-tests 실행은 setup 오류이며 featureRED와 분리한다. 완전 독립 A/B literal을 data-only로 복사한 controlled canonical/SQL/provider 검사를 준비했다. 실제 purehelper를 복제하거나 fake native success를 넣지 않았다. 완전 대상·bundle·marked/plain runs·pageReference·B불변·13fields·거부·heldauthority/source/laterrequest/policy/pause·unknown복구·accept/ack 차단을 실제 고정 Node 모듈과 함께 실행한다. 이 테스트의 SQL/provider doubles는 실제 PG/OIDC/model 증거가 아니다.
+
+다음 순서: Root immutable facade/delta/check receipt를 받는다 → 격리된 자체 branch에 정확한 dependency를 한 번만 결합한다 → actual Node22.22/pnpm8.15의 전체 service units/configured types/compiled public import/unchanged-budget fullpreflight를 실행한다 → checkedsource와 localcommit의 hash가 같은 한 coherent Workspace 후보를 직접 Integration/Agent에 인계한다. 부분31abb와 전체branch를 중복 import하지 않는다. Agent wrapper와 Root bootstrap/actual serial model/API/privatePG/browser 및 원래508AC는 이후에도 별도 인수 대상이다.
