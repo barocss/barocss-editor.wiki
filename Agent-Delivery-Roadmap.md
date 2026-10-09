@@ -73,6 +73,10 @@ Node22.22/pnpm8.15 final unchanged-budget preflight50895 exit0. serial develop �
 
 [#508](https://github.com/barocss/barocss-editor/issues/508)은 사전 등록된 Agent 구현 이슈다. 현재 **trusted factory source checkpoint 완료 / 공통 helper·consumer·실제 통합 미완료**다. 사전 등록 당시 PLANNED/blocked 기록은 이력으로 남긴다. 합의한 scoped 소스 준비만 진행하며 등록이나 unit 통과로 모델 호출·공유 검사를 시작하지 않는다. 기준 관찰 소스는 local develop `d33f06c5bded496f87f0544d2076d1143c4d0c8e`다. 실제 작업 시작 시 최신 accepted base/tree를 다시 고정한다.
 
+### 등록·계약 협의 당시의 기록
+
+아래 초기 관찰과 준비안의 pending/no-active 문장은 당시 이력이다. 현재 상태와 파일 lease는 뒤의 **공통 source 준비 범위 고정**, **Agent의 첫 bounded source checkpoint**, **다음 wrapper 검사 계획**을 따른다. 원래 완료 기준은 그대로 유지한다.
+
 ### 확인한 결손과 재사용
 
 `apps/office-api/src/local-agent.ts`는 원본 snapshot/문단 target/참고 입력을 엄격하게 검사하지만, 검증된 native2 전체 bundle을 별도로 묶는 계약은 없다. `apps/office-service/src/project-execution-native.ts`의 현재 Note target은 native version 1만 허용한다. 정적 소스 관찰이며 이번에 실행한 런타임 실패는 아니다. #494의 이미 검증된 모델과 문단 제안/검토/저장 기반은 보존한다.
@@ -168,12 +172,12 @@ Integration이 확인한 Node facade 담당 경로는 `packages/office-note-file
 
 ### 공통 source 준비 범위 고정 — 2026-10-09
 
-현재 accepted base는 `e0d5f75a2d3f5f43d0984a5cdbb45217132930aa`, tree `9981e67ab4694ebe261367ae7b2b087e4475af4d`다. #508은 **scoped source preparation 진행 / 실제 helper bridge·canonical·모델 통합 미완료**다. 위 PLANNED 기록은 등록·협의 시점의 이력이다. 원래 완료 기준과 실제 runtime 시작 조건은 그대로다. function/type `captureNative2ParagraphReview` / `Native2ParagraphReviewWitness`, complete ordered segment witness와 앞의 raw/domain tuple 방향으로 공통 pure 경로를 정했다.
+이 #508 source 준비의 고정 base는 `e0d5f75a2d3f5f43d0984a5cdbb45217132930aa`, tree `9981e67ab4694ebe261367ae7b2b087e4475af4d`다. #508은 **scoped source preparation 진행 / 실제 helper bridge·canonical·모델 통합 미완료**다. 위 PLANNED 기록은 등록·협의 시점의 이력이다. 원래 완료 기준과 실제 runtime 시작 조건은 그대로다. function/type `captureNative2ParagraphReview` / `Native2ParagraphReviewWitness`, complete ordered segment witness와 앞의 raw/domain tuple 방향으로 공통 pure 경로를 정했다.
 
 | 담당 | 고정 source 준비 파일 | 실행 조건 / 보존 |
 |---|---|---|
 | Editor | 새 `packages/office-note/src/native2-context.ts`, 새 `src/native2-paragraph-review.ts`, 새 `test/native2-paragraph-review.test.ts`, 기존 `src/native-session.ts` | 기존 context/error/private WeakSet와 같은 supported vocabulary guard를 pure module로 이동. 기존 native-session public names를 re-export하고 같은 brand/guard를 호출; model/session 동작은 그대로. #504 UI/journal 및 core5464770 불변 후보 보존 |
-| Agent | 기존 `apps/office-api/src/local-agent.ts`, `test/local-agent.test.ts`; 이후 새 `src/native2-agent-proposal.ts`, `test/native2-agent-proposal.test.ts`, 관련 API README | 지금 독립된 trusted review prompt factory/unit 준비. 기존13-field/v1 prompt/transport/parser/provenance/예산 유지. wrapper는 actual same pure capture의 Node bridge·Workspace re-export bytes를 받아 연결. 다른 파일은 read-only |
+| Agent | 기존 `apps/office-api/src/local-agent.ts`, `test/local-agent.test.ts`; 이후 새 `src/native2-agent-proposal.ts`, `test/native2-agent-proposal.test.ts`, 관련 API README | trusted review prompt factory/unit은 dc7a37be로 고정됐다. 기존13-field/v1 prompt/transport/parser/provenance/예산 유지. wrapper는 actual same pure capture의 Node bridge·Workspace re-export bytes를 받아 연결. 다른 파일은 read-only |
 | Workspace | 기존 project-store/project-execution/project-execution-native와 named 기존 tests/service README | 같은 source transaction의 등록·현재/과거 pin admission,13-field reviewmethod dispatch, explicit noApply/accept/ack refusal,413 mapping, 기존 execution publicentry helper/type re-export. 담당자가 exact test/file 목록을 #508 current comment에 기록 |
 | Integration | 기존 `packages/office-note-file/src/index.ts`, `types.d.ts`, 필요한 기존 build wiring; scoped policy/config/main | actual Node22 pure bridge와 exact declarations·legacyexports 확인, 한 configured ProjectStore와 distinct trusted methods 연결. 공유 runtime는 기존428 serial 검증 순서 유지 |
 
@@ -192,6 +196,21 @@ canonical method는 `generateNative2Review(input, witness: Native2ParagraphRevie
 Controlled24(기존19+새5)가 통과했다. 전체 원문+bundle+marked multi-run/pageReference paragraph와 root pin encoding은 그대로 복원되고13field/inputHash/proposal/provenance가 유지된다. caller mode/approval extra field와 raw hash 변조는 transport0, full prompt 초과는 context_limit/transport0, applied extra output은 invalid_output, 전송 상실은 unknown/no retry다. 실제 local model inference나 native/current-policy admission은 실행하지 않았다. A/B/registry/receipt persistent no-effect는 이 factory unit으로 인수하지 않는다.
 
 실제 Node22.22.0/pnpm8.15.0 unchanged-budget preflight87576 exit0: lint2680/기존533 errors·7381 warnings/new0, source45/known3, 모든 test budget 유지(API0/0). offline frozen install은 tracked package/lock/config를 바꾸지 않았다. Frozen `/Users/user/.codex/visualizations/2026/10/09/508-native2-agent-factory-v1/FACTORY-RESULT.json`, SHA-256 `d7c3bfe08f090c0fe9a3275afe7f462bf763860657659d3d2d90dd72959ccca9`. 이 결과는 **부분 source checkpoint**이며 whole508 인계/통합/인수 완료가 아니다. 실제 pure helper + Root Node facade + Workspace service re-export를 받은 다음 새 wrapper/test/README를 연결하고 한 완성된 author 후보를 Integration에 전달한다. Issue는 OPEN이다.
+
+### 다음 wrapper 검사 계획 — 실제 공통 bytes가 준비되면 실행
+
+현재 local develop은 `74ddee637f4213636f4f36fee6cb71674cc021a8`, tree `970deb228bedaf820919b783482edc01cd45c948`다. Git diff로 e0 이후 변경이 #428 검사 두 파일뿐임을 확인했다. #508 소스가 통합됐다는 뜻은 아니다. Agent 후보 dc7a37be와 고정 e0 base는 유지한다. Editor4/Workspace10 파일 준비는 진행 중이다. 최종 helper·Node facade·service re-export가 준비되면 Agent의 새 wrapper/test/API README를 연결한다.
+
+| 독립 검사 자료 | wrapper에서 확인할 값 | 기대 결과 / 증거 경계 |
+|---|---|---|
+| 같은 paragraphJSON이 서로 다른 두 위치에 있는 전체 원문 | 전달받은 정확한 paragraphIndex로 같은 pure capture 실행; nativePath·witnessHash 대조 | quote 검색0; 잘못된 index/hash/sidecar는 inference 전 named refusal. 기대 hash는 fixture 원문·domain tuple에서 독립 계산 |
+| 완전한 marked multi-run/pageReference 문단 | raw/page/full bundle/pin order/모든 segments·paragraphJSON·세 hash·target.text/from/to | 모든 witness 필드와 전체 객체 값 대조. 객체 key order가 바뀐 JSONB 복구는 의미가 같으면 허용하되 array order·raw string·paragraphJSON은 그대로 비교 |
+| witness 한 필드씩 변경, extra/missing 필드, 다른 raw/page/bundle/target | 같은 raw에서 새로 얻은 witness와 전체 구조 대조 | 해시만 같다는 이유로 승인하지 않음; 모델 metadata/generation 호출0 |
+| missing/partial/cyclic/conflicting bundle, unsupported/empty/all-reference paragraph, 큰 입력 | 실제 pure helper의 named refusal 및 기존 input/prompt 제한 | guard 복제·stub 성공 없음. original full raw 보존; inference0. current registered policy는 Workspace 별도 검사 |
+| native2 factory의 opt-in과 실패 | trusted factory만 연결; 기존 parser/transport 재사용 | disabled/unavailable은 v1 fallback0; malformed output과 transport loss는 기존 named outcome/no retry |
+| controlled 완전 입력·출력과 held response | 모델13필드/원문/pins/inputHash/proposalHash/adapterVersion 보존 | controlled transport임을 명시. current actor/epoch/source/ABA/cancel/later attempt/durable result는 Workspace/Integration actual 별도 증거 |
+
+위 표는 **미실행 검사 계획**이다. 실제 common helper type와 named error가 나오면 그대로 사용하고 shape를 숨기는 any/unknown 타입이나 가짜 export를 만들지 않는다. 성공 factory unit을 등록 정책·A/B 저장 불변·실제 모델 인수로 확대하지 않는다. 기존 #508이 이 결과를 소유하므로 새 명목 이슈는 필요하지 않다. 완성된 Agent 한 후보와 affected checks/최종 preflight를 직접 Integration에 넘긴다.
 
 ### 실행한 선행 조건 검사
 

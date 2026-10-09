@@ -1,5 +1,9 @@
 # Agent ownership and implementation contracts
 
+## 현재 담당 상태 — 2026-10-09
+
+#508은 scoped source 준비 중이다. Agent의 local-agent.ts/test 두 파일은 dc7a37be로 고정됐으며 controlled24/전체 preflight0은 부분 source 증거다. Editor4/Workspace10 파일 lease는 #508 최신 source amendment를 따른다. Agent의 새 native2-agent-proposal.ts/test/API README 연결은 실제 공통 capture → Root Node facade → 기존 service public re-export 준비 뒤 시작한다. generateNative2Review(input,witness)는 별도 data sidecar이며 모델13필드와 현재 권한 계약은 유지한다. 아래 이전 PLANNED/no-active 문장은 당시 이력이다. 원래 완료 기준과 후보·첫 실패는 보존한다. 자세한 미실행 wrapper 검사 표는 [Agent-Delivery-Roadmap](Agent-Delivery-Roadmap)에 있다.
+
 [Execute Agent의 상세 로드맵](Agent-Delivery-Roadmap)은 이슈 완료 후 다음 작업 선택·생성·검증 순서와 결과물을 관리한다.
 
 Owner: Execute Agent `01a11afc-7406-74b3-af37-53762d18b2a7`. First real implementation: [#498 authenticated MCP document-bundle read](https://github.com/barocss/barocss-editor/issues/498), under [#495](https://github.com/barocss/barocss-editor/issues/495). Creation follows the human's2026-10-08 directive to create needed implementation Executes and proceed. [Operating model](Wonffice-Operating-Model), [delivery map](Product-Delivery-Map).
