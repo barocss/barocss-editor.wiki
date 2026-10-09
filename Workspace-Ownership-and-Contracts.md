@@ -94,3 +94,8 @@ Next existing495/497 discovery contract is in preparation on accepted4a737c63. E
 ## Active exact mixed-discovery lease — #495/#497
 
 Base4a737c63/treebb6eb0da, codex/497-mixed-native2-discovery. Workspace9 exactpaths: service document-store.ts(list only), newdocument-discovery.test.ts, existingdocument-native2-policy.test.ts(list expectation only),serviceREADME;Officeauth-client/catalogtest/server-catalog/test/README. Metadatahead14fields unchanged, creatorabsencelegacyUnknown, Note2actualisNotePageId/v1UUID, rowsvisible+ordinaryopenfalse; no raw/schema/receipt selection or write grants. Root requestedexactOfficepackage/lock2dependency successor; no Workspace package/lock writer. EditorNote list/UI4 separatepaths; no Note source takeover. Current9source WIP preserves first failures and awaits realOfficeaffected/fullgate, not immutable/integrated acceptance.
+
+
+## Source recovery checkpoint — exact9 bytes, no new implementation
+
+Originalmetadataworktree absent whileattachmentactive/branch4a; exact9originalSHA hashes recoveredfromCodexsnapshot d227bd2e/ref79b1ed. Snapshotlabelstartup-cleanup observed, underlyingcauseunknown. Newmanaged497-mixed-discovery-recovered/branchcodex/497-mixed-native2-discovery-recovered retainsoriginal9 andRoot0cfdependency2 onceas08509987. Originalbranch/logs/attachment andindependentrecovered-source preserved. Workspace9fileleaseunchanged, Note4Editor/Rootconfig-runtime remainseparate. Fresh221+141/build0 provecontrolledrecoveredsource only; fullgate38164pending. Finalhandoffmustbindexactcheckedbytes andsingleown9delta excludingRoot2; snapshotnotautomaticcompletion.

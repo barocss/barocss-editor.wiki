@@ -21,10 +21,12 @@ Project에서는 저장된 원본의 의견과 수정 요청을 정확한 원본
 
 | 순서 | 결과물·이슈 | Workspace 현재 상태 | 남은 조건·다음 행동 |
 | --- | --- | --- | --- |
+| 0 | #495/#497 혼합 native1/native2 metadata 발견 | 원래9source를보존snapshot d227bd2e에서9/9해시로복구. recoverybranch08509987에Root0cf2의존성한번결합. 새Service221/Office·Note141/실제build0 통과 | 전체Node22/pnpm8.15gate진행. 고정9pathdelta뒤EditorNote소비자/Root실제mixedcorpus인수. 일반native2open/edit/save권한없음 |
 | 1 | #497 읽기 수명 종료 시 별도 native2 화면 닫기 | Workspace 후보 `4f153865`와 정확한 소스 검사 완료, Editor/Integration 인계. 이전 후보 `660829ad`와 통합 `383ac5ac` 보존 | Editor 고정 소비03592/의존성 결합87f356과 joined97/preflight 완료 → Integration 화면·만료·계정 전환 검사. 아직 전체 인수 아님 |
 | 2 | [#503](https://github.com/barocss/barocss-editor/issues/503) 현재 Office 로그인으로 정확한 native2 검증·채택 요청 전달 | 고정 로컬 후보 `4ab90400`, focused54/정확한 관련188/전체 preflight 통과. 현재 private context의 고정 ACK 복구 구현, 직접 인계 | Integration의 명시 proxy 설정과 source/compiled/current API/privatePG A/B/CAS/권한/단일 효과 검사. 원래 #503은 OPEN |
 | 2b | [#506](https://github.com/barocss/barocss-editor/issues/506) 새 현재 로그인에서 원래 native2 update 영수증 회수 | 고정135eaa53/관련249/실제전체preflight0. 원래9fields SHA 재계산과 historical GET-only 데이터/terminal 수명 구현·직접 인계 | Integration의 원래AC5/6 compiled/currentJWT/privatePG/browser reload/한 durable 효과/나중 draft 불변 검사. 이슈OPEN |
 | 2c | [#507](https://github.com/barocss/barocss-editor/issues/507) 현재 Note host에 private mutation/recovery callbacks 연결 | read-only main seam만 존재하는 별도 결손을 현재 source/owner/이슈 검색으로 확인·등록. exactbase506135eaa53, 초기4+late-body결함2=Office6files. Editor exactReturnType seam 합의. 고정8afadb02/source63·관련265·Office0/0·실제전체preflight0, 직접 인계 | 원래AC5/6 joinedconsumer/runtime/currentJWT/privatePG는 Integration. 이슈OPEN, 아직 전체 인수 아님 |
+| 2d | [#508](https://github.com/barocss/barocss-editor/issues/508) 현재 exactnative2 bundle의 문단검토제안 | Workspace2aa485b6/source271/fullgate0 직접인계. isolatedjoined5be32ec7의Workspace6bytes일치확인 | actualcurrentOIDC/API/privatePG/설치model/provenance/noeffects/integration원래AC는OPEN. Office검토전용UI493결손별도 |
 | 3 | #495 사용자 A만 스키마 v2를 채택하고 B는 v1 유지 | #498 읽기, #500 등록, #501 검증의 제한된 통합 결과 있음. #502의 제한된 MCP 채택은 Agent/Integration의 원래4기준에 따라58ba404f에서 인수·닫힘 | 위 전달 계층과 Editor의 정확한 native 소비 경계를 연결. 같은 원본 revision 경쟁, B 전체 불변, 재열기·재시작 증거 필요 |
 | 4 | #495 일반 발견·편집·사본·백업의 native2 보존 | 전체 완료 아님. 지원되는 기존 codec/store와 보호된 편집 대상 재사용 | 정확한 현재 소스에서 손실/거부를 재현한 작업만 다음 이슈로 선택. catalog/UI를 근거 없이 활성화하지 않음 |
 | 5 | #290 저장된 Word 의견을 현재 Project 원본 pin에 연결 | Workspace `773cc2aa`의 네 파일 후보와 검사 완료, Integration 인계됨 | Editor producer와 실제 UI/API/DB 조립, 과거 의견·새 pin·잃은 ACK·권한 회수 검사 |
@@ -309,3 +311,12 @@ Integration의 고정된5be32ec7b701861aadc193843060e4e8dd9d4399/tree7fb0e5d58c2
 Root가 실행한 실제검사는 targetedAPI74, joinedpolicy/review58, adjacentexecution63과 compiledAPI/Servicebuild0, fullNode22/pnpm8.15preflight18744 EXIT0이다. 최초 invalidoperatorpolicy를무시하고listener가열린 startupRED는Root수정후server22/policy3에서통과했으며원래실패를보존했다. 이는 별도로실행된source/controlled검사 수이며 합쳐서wholeacceptance로세지않는다.
 
 이현재후보는acceptedshareddevelop4a에아직통합되지않았다. installedmodel/digest/runtime metadata는확인했으나inference는실행하지않았다. actualcurrentOIDC/API/privatePG/model/noeffects/epochABA/latecancel/source/pins인수와원래508closure는남아있다. Root는현재508checkpoint를안전하게마친뒤495/497의OfficeNote직접dependency2를별도준비한다. Workspace9metadataWIP와첫실패는그대로보존하고고정수정본뒤Office/fullgate를계속한다.
+
+
+### #495/#497 원래9source 복구와 현재 검사
+
+기록된497-mixed-native2-discovery checkout이실제로없고Gitworktree등록도없지만taskattachment는ACTIVE였으며branch는4a에남아있었다. 로그/PREPARATION9해시는보존돼있었다. refs/codex/snapshots58개를읽기전용대조해 `refs/codex/snapshots/79b1edc1830e7c0817d8b280cb562ca4fc9aa25b` / snapshot `d227bd2e7a889885952fe4b26fd3bd99ef0ee6ab`에서원래9파일의해시가9/9일치함을확인했다. base4a→snapshot변경은정확9paths다. snapshot메시지는`Codex worktree snapshot: startup-cleanup`이지만cleanup세부원인/주체는독립확인하지않았다.
+
+archive restoretool은현재attachment에archive기록이없어서거부했다. 정확한snapshotref에서managed `/Users/user/.codex/worktrees/497-mixed-discovery-recovered/barocss-editor`, branch `codex/497-mixed-native2-discovery-recovered`를복구했다. 원래branch/attachment/로그와별도recovered-source9/RECOVERED-ORIGINAL-9.patch를보존한다. bare4a에서새로구현하지않았다. Root고정0cf713ae2-filedependency를08509987a006d8acda5dd7d2672a02d5b0a978c0로한번반영했다. snapshot/recoverycommit은아직완료candidate가아니다.
+
+복구후새실행은actualNode22.22/pnpm8.15offlinefrozeninstall0, 실제Servicebuild0, Service16files221PASS, Office/Note7files141PASS, 실제OfficeVitebuild0이다. Office실패를임시link/복제guard없이Root직접Note패키지의존성으로해결했다. 과거221/prepared로그를현재실행으로바꾸지않는다. 전체unchanged-budgetpreflight38164가진행중이다. checked11source는RECOVERED-CHECKED-SOURCE.json에결합했다. 현재권한·DB·registeredfullA/B/DOM/browserstage등원래genuine검사는아직별도Root/Verification소유다.
