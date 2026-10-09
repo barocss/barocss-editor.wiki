@@ -180,3 +180,22 @@ Planner/Root audit 뒤707에서401/403/503 refresh가 writer를 남기는 세 ne
 최종 joined7suite183 PASS, exact Node22.22/pnpm8.15 fullpreflight44923 exit0: lint2681/기존533 errors·7381 warnings/0 new, source45·3 known, Note/Office0/0·전체 budgets 유지. 앞선32558 gate 뒤 trailing whitespace를 확인해 정리하고 exact final 전체 gate를 반복했다. Old707/180/원래 첫 실패와 다음 DENIAL 결과는 각각 보존했다. `497-note-mixed-metadata-v1/DENIAL-RESULT.json` SHA4da5689bbcad0190eb179a6e3435792c7b37f27b8b8de07420e8564a4b443ffd.
 
 Root/Verification에707→35 exact2 delta를 한 번 추가하는 직접 인계를 했다. Controlled fixture는 actual whole native/resources/history/latest root+nestedinput/physical selection/current OIDC/API/privatePG의 증거가 아니다. Root unique runtime와 Verification의 newnative2-read-stage-auth.spec.ts로 full S/A1/A2/B strike·registered/current actor·source+compiled stage/model/render·expiry/heldlate/noeffects 원래 다섯 조건을 확인한다. #495eight/Goal/release와 기존505c324/504ed217/50863db 상태는 보존한다. Original497/495는 아직 OPEN이다.
+
+
+## #504 독립 preview/advisory 조정 코드 — 2026-10-10
+
+준비 상태를 실제 인터페이스로 재확인했다. 503/506/507의 open/prepare/validateSource/validate/currentness/terminal/original9 receipt methods와 고정 source bytes가 있다. 필요한 transport method가 없다는 사유는 없다. Rootf564의 genuine 검사와 공유 source를 보호하면서 독립 source 준비를 계속한다.
+
+Isolated `codex/504-adoption-validation-controller`의 parent2657ed82/tree68b111e6는 own35+preserveded217/507을 조립한다. Office README의 append 충돌은 기존 두 section을 그대로 모두 남겼고 Office code를 수동 수정하지 않았다. 새 후보 `6816331c9fe7aed745b4d5244cd9c699a9d9efab`/treea54157c9은 exactly3 files: 새 native2-schema-adoption-controller.ts/test, 기존 experimental-native2-authenticated-stage.ts의 순수 fingerprint export/call rename만이다. 같은 body임을 byte 비교했고 원래 stage 로직은 바꾸지 않았다.
+
+`preview`는 complete A2 readonly model만 만든다. Transport는 호출하지 않는다. 별도의 `validate`만 실제 private factory type의 fresh open/정확한 원래 head·raw·file·private prepare/source+candidate 검증을 수행한다. 반환은 structurally_valid/advisory:true다. saved/adopted/writer가 아니다. token/fetch/role/JSON brand를 받지 않으며 update/confirm/save/recovery/journal mutation이나 host activation은 없다. source root/resource/epoch/raw/fullhistory와 권한/private lifetime/세대 변경은 늦은 결과를 거절한다. 자신이 만든 view/factory/context만 정리하고 caller source/stage는 닫지 않는다.
+
+원래3suite48 baseline, final6suite119 PASS(새controller8, actualproducer host/mutation source suites 포함). 실제 Node22.22/pnpm8.15 fullpreflight46777 exit0: lint2691/old533 errors·7381 warnings/0new, source45·3known, Note/Office0/0·모든 budget 동일. 첫 missing-module은 tests precollection 실패이며 5-case RED로 표시하지 않는다. 첫 runtime119 이후 fullgate는 widened fixture/nativeBundle/validation strings/any inference와 readonly assignment 때문에 Note6/0으로 실패했다. 완전한 intrinsic native parser 결과·실제 validation/attempt 타입·typed spy로 최소 수리했고 any/cast/budget 우회 없이 마지막119/fullgate를 통과했다. 원래 로그를 보존한다.
+
+RESULT `/Users/user/.codex/visualizations/2026/10/10/504-adoption-validation-controller-v1/RESULT.json` SHA95def9bd38886161b8d08a264ce80e1e30d159e08567fb503d46ba3296e4e83c. Root/Workspace에는 exactparent→child THREE delta를 직접 전달했다. Source+controlled이며 original504six/495eight/wholeGoal/release 완료가 아니다.
+
+### 다음 UI 수명 조건과 실제 확인 단계
+
+Caller `Native2ReadonlyStage` 인터페이스에는 isCurrent/dispose만 있고 terminal subscription은 없다. 첫 validate 전 stage를 닫으면 current-use 시점에서만 종료를 발견한다. **기존 UI staged-read close/onRetire handler가 coordinator.dispose를 함께 호출해야 idle 즉시 정리된다.** 현재 시험이 idle stage close notification을 증명한다고 쓰지 않고 caller stage를 controller가 dispose하지 않는다. 이 조건은 다음 기존504 UI wiring slice에서 같은 owner 파일과 lifetime으로 연결한다. 추가파일/이슈/루틴 승인 gate는 없다.
+
+뒤이은 source 순서는 1) 기존 source/stage 모델·input/history와 optional507 private callback을 실제 Note panel에 연결하고 close hook을 수리, 2) 분리된 인간 확인/원래 journal의 fixed operation을 고정, 3) current actor/source 재검사 후 exact update/receipt/current reread, 4) lostACK/unknown/original9 fresh recovery/no-receipt exact retry/laterdraft/restart/A2-only 성공과 fullB 보존, 5) Root serial source+compiled/genuineOIDC/API/privatePG와 original전체조건이다. Authority는 현재 private host/server에서 확인하며 metadata/structural validation을 writer grant로 만들지 않는다. 각 새 source slice는 exactbase/files/originalbaseline을 code 전에 기록하고, 실제 경계 문제를 곧바로 해결한다. 공유 genuine 검사만 남았다는 이유로 독립 준비를 멈추지 않는다.
