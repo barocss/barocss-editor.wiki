@@ -55,3 +55,10 @@ Local Workspace candidate `4f153865942ed3150193212f000ab0e5d2d1ccdc` / tree `01b
 Pre-edit four required subscriptions failed with six existing tests passing. The final exact candidate passed 13 focused tests and 149 tests across 10 affected auth/native/Note files. Full Node22.22.0/pnpm8.15.0 preflight passed with unchanged budgets, zero new lint diagnostics, 45 source projects with 3 known exceptions and Office/Note test types 0/0. Local RESULT SHA-256 `9103867437d6fee9142030e52abb7c47eb7cce11f4fef15d2b388051e36b2eb5` under `/Users/user/.codex/visualizations/2026/10/09/497-workspace-read-retirement-v1`. Original correction failures and Note command diagnostics remain recorded. Editor and Integration received this immutable producer directly. New consumer checks, shared actual UI/auth/privatePG/expiry/ABA and whole #497/#495 acceptance remain open.
 
 The next independent Workspace delivery is [#503](https://github.com/barocss/barocss-editor/issues/503), the current Office-login native2 validation/adoption/receipt transport. Its five named files exclude the #497 producer, Note models and shared configuration/runtime. See the [detailed roadmap](Workspace-Roadmap) for the full supported user outcome and integrated completion gates.
+
+
+## 2026-10-09 — #503 고정 전달과 #506 후속 복구
+
+Workspace #503 다섯 파일 후보 `4ab90400d815d7cf00ca5ab0c1726380fac9be30`/tree `f5b2cfea8ad3979e7f88cd65fe24ac6727a3db47`, parent4974f153: focused54/관련188/실제 전체 Node22.22-pnpm8.15 unchanged preflight 통과. RESULT SHA256 `6692fd9a738966eaef762fc9e9c33ae0185930d0ecdfb73c4fe722a201e086ee`. 정확한 현재 context의 검증·고정 update/receipt 전달만 구현·인계했다. 원래 #503 통합 조건은 OPEN이며 config/source·compiled/current API/privatePG는 Integration 소유다.
+
+후속 #506은 같은 정확한 source base에서 새 현재 로그인의 원래 record GET-only receipt 회수만 소유한다. 새 receipt-recovery source/test, 기존503 client/test 순수 verifier 재사용, OfficeREADME의 다섯 경로만 소유한다. JSON으로 writer brand를 복구하거나 옛 요청을 새 head로 대체하지 않는다. Editor #504는 UI/persistence/native/current host/명시 retry를 유지한다. #506은 등록·독립 소스 준비 상태이며 아직 구현·통합·전체 인수하지 않았다. 자세한 결과·실패·인수 조건은 [Workspace-Roadmap](Workspace-Roadmap)을 따른다.
