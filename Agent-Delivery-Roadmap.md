@@ -134,6 +134,24 @@ Workspace가 제안한 `note.paragraph.review/native2-v1`, envelopeVersion1, for
 
 Workspace proposed 범위는 기존 `project-store.ts`, `project-execution.ts`, `project-execution-native.ts`, 해당 tests/service README다. 새 helper가 필요하면 exact amendment를 기록한다. `document-store.ts`는 read-only다. Agent는 좁은 model adapter/test, Editor는 native2 paragraph admission/witness, Integration은 shared bootstrap/policy를 맡는다. 기존 #508이 이 결과를 이미 담당하므로 canonical child나 중복 Issue를 만들지 않는다. 상세 Workspace 표는 [Workspace-Roadmap](Workspace-Roadmap)에 있다.
 
+### Editor 소스 답변과 실제 모델 안내문 결손
+
+Editor가 실제 native2 source/read 계약을 확인했다. `ExperimentalNative2Read`는 exact head·snapshotText·전체 parsed file이며 모든 ordered selected pins와 정의를 보존한다. NativeNoteSession은 지원한 전체 문서를 읽기 전용으로 유지하며 여러 inline-text run, bold/italic/underline/strike와 pageReference를 지원한다. 이것은 readonly model 지원이다. 기존 `captureNoteParagraph`/NoteParagraphCapture는 editable native-v1, 단일 unmarked run<=8000, 전체 run selection을 요구하며 preview.apply가 있다. native2 review 계약으로 cast하거나 실행하지 않는다. Editor의 #504 Owner 정의/pin preview도 문단 제안 capability가 아니다.
+
+Workspace의 제안은 새 `note-native2-paragraph-review` target, selector.version2/pageId/paragraphIndex, quote=`JSON.stringify(exact selected native paragraph)`다. model input target.text에도 같은 paragraph JSON을 두고 from0/to JSON.length로 지정한다. 여러 runs·marks·page references를 평문으로 합치거나 제거하지 않는다. 전체 원문은 그대로 snapshotText에 있다. runtime SID/path/quote만으로 durable identity나 권한을 정하지 않는다. 새 pure helper/type/path와 whole source/witness 비교는 Editor의 final 답변이 필요하다. 단순 run으로 제한하는 별도 시작안은 대안으로만 논의했으며 현재 지원 확정·새 fixture·구현으로 표시하지 않는다.
+
+Agent가 accepted develop `e0d5f75a2d3f5f43d0984a5cdbb45217132930aa`/tree `9981e67ab4694ebe261367ae7b2b087e4475af4d`의 다섯 source blob을 보존했다. 이 develop 변화는 #428 Word 검사 두 파일뿐이며 #508 관찰 source는 기존과 같다. local-agent prompt는 실제로 `one complete selected text run`이라고 되어 있다. paragraphJSON을 보내는 것만으로 새로운 문단 검토 의미를 만족했다고 주장할 수 없다. immutable static record `/Users/user/.codex/visualizations/2026/10/09/508-paragraph-contract-v1/SOURCE-CONTRACT.json`, SHA-256 `a318c42174f0aa6ae1b7a774ad1b6564117aa31e9ca1d059a077dc0ab23994cf`에 원본 Git blob/hash와 pending 계약을 기록했다. 실행 RED나 모델/새 admission 성공 증거가 아니다.
+
+Workspace와 Agent는 다음 좁은 amendment 방향에 동의했다. Agent는 기존 bounded 생성 엔진/transport/parser/provenance/예산을 공유하는 trusted `createNative2ReviewAgent(env, transport?)` factory를 제공하고 static 안내문만 complete native paragraph JSON의 review-only textual proposal로 구분한다. 기존 createLocalAgent와 Word/Notev1 안내문은 바꾸지 않는다. canonical adapter의 optional `generateNative2Review(input)`는 서버가 admitted 새 target kind일 때만 호출하며 없으면 named unavailable/unsupported로 거부하고 v1 generate fallback은0이다. caller/raw/model이 mode를 선택하지 않는다. 기존13-field input과 output/provenance/24576-byte prompt 예산을 유지한다. proposed Agent 범위에 `local-agent.ts`/기존 test의 이 prompt 분기만 추가하고 새 `native2-agent-proposal.ts`/test의 strict 전체원문/문단/witness 검사를 묶는다. final Editor helper/type/hash와 exact base/files 고정 전에는 active lease가 아니다.
+
+### Integration 정책·복구 연결의 정확한 조건
+
+Integration은 기존 `DocumentSchemaScopePolicy[]`의 tenant/workspace/readRoles/preserveRoles/adoptRoles/capabilities를 재사용하는 bootstrap을 맡는다. configured ProjectStore **한 인스턴스**를 만들고 기존 ProjectExecutionStore의 세 번째 인자로 같은 인스턴스를 전달한다. 자동 API DocumentStore 변경이나 native2 write 활성화는 없다. Project options.noteSchemaPolicy가 없으면 empty policy로 native2 admission을 거부한다.
+
+같은 Project PoolClient/원본·membership·project lock에서 DB native format/fileVersion/pageId/rawSHA와 full envelope/bundle을 확인하고 currentSchemaActor(read) + admitDocumentSchemaBundle(read)를 실행한다. 기존 write-role/viewer 거부·authorityEpoch/ABA 검사는 유지한다. 최신 source 하나의 admission으로 과거 pin이 승인되지 않는다. 반환할 historical pin·embedded project source/result snapshots **각각의** 전체 bundle도 현재 정책/등록 closure로 admission하고 과거 raw bytes는 그대로 유지한다. SchemaRegistryError를 service 경계의 named ProjectError로 변환한다. schema oversize413의 정확한 ProjectError typing과 deferred blocked-outcome 처리는 Workspace가 합의할 범위이며 permission failure를503으로 숨기지 않는다.
+
+Integration은 기존 SchemaServer policy parser의 duplicate-aware/bounded/private-file/strict6field 의미를 좁은 shared lease로 재사용한다. operator env/file reader와 exact bootstrap files는 아직 final 고정 전이다. default 정책 없음의 native2 Project403과 SchemaServer absent document route404를 같은 결과로 바꾸지 않는다. shared runtime은 Integration이 별도 #428 순서대로 관리하며 이 계획 때문에 시작·중단하지 않는다.
+
 ### 실행한 선행 조건 검사
 
 Node22.22에서 accepted58ba404f의 실제 compiled native/agent 모듈로 세 assertion이 통과했다. 기존 native capture가 #502의 전체 native2 raw를 unsupported_target으로 거부했다. 기존 모델의 exact DTO에 별도 schemaBundle을 추가하면 not_dispatched/invalid_input으로 거부하고 transport 호출은0회였다. 원문 raw/hash는 그대로다. 두 module hash는 실행 전후 같고 accepted emission과 일치한다.
