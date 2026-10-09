@@ -400,6 +400,24 @@ Root의 exact3468/tree1f8 실제 session16167 exit0, **7검사 PASS/기존 설�
 
 Agent successor는 product build/emission/PG/API/OIDC/browser/model을 시작하지 않았다. Root는 정확한 새 source·compiled import/emission을 확인하고 mode별 새 보호 fixture·fresh actual tokens로 직렬 실행한다. unchanged fixture helper의 process.env 전달을 사용하므로 helper/config/package/lock 수정은 필요 없다. #508은 **OPEN**이며 invalid registered input/held schema locking/account replacement/real model loss/exact develop integrated receipt와 원래6이 남아 있다. first failures/모든 원래 후보/기준을 유지하며 새 이슈로 우회하지 않는다.
 
+## 후속 실제 검사 통과·등록 입력 DATA 계획
+
+Root가 같은 fdd58fa3/tree8caa 후보를 exact fast-forward intake하고 기존 author2764 same-tree gate를 재사용했다. 새 Root whole preflight를 실행했다고 표시하지 않는다. **predispatch32705 exit0: full A/B+source revision+selectedpin 3 PASS/model0**, **response-loss90693 exit0: full A/B+actual response loss 2 PASS/model1**이다. exact guarded restoration·전체 private before/after/recovery ledgers와 fresh API/ExecutionStore의 current GET+같은 POST/no-extra-inference/no-table-effect를 확인했다. 두 driver는 code0/null/PID absent, privatePG stopped·removed/socket absent이고 실제 emission76 before/after bytes가 같다. REMAINING-ACTUAL-RESULT-v1.json SHA-256 `03ebb4a1b64b6abce141616379c9967c3a378c1aa9a7f268792bbdfa83fd7cfc`, selected28 manifest `4286fa6d3b0808ba8f239931952771c77da76aea2e8ffb9164511b807be71169`다. Agent는28개 실제 파일 SHA와 결과/cleanup/emission flags를 대조해 REMAINING-ACTUAL-INTAKE-v1.json SHA-256 `3c3e9da475f7be2a7899db60b731d444027f3c9739912da4a932801e4379ae95`를 보존했다.
+
+이는 실제 현재 OIDC/API/privatePG 거부·unknown 관찰 증거다. deliberate private pin/source mismatch는 authored adoption/pin edit가 아니며 응답 유실은 completed model 뒤의 transport control이다. model process death/PG process restart/account replacement/held schema read/UI/원래6/develop Integration 인수는 계속 미완료다. generation effects allowance는 project_executions 전체 table이며 one-row-only proof로 표시하지 않는다.
+
+다음은 **read-only product-source preparation / Root seam agreement pending**이다. immutable `negative-corpus-plan-v1/MANIFEST.json` SHA-256 `8577ffa82148e2d83687733670a3707716606bd08c4c1e6719b2997ba1d5a33e`와 full DATA12개를 보존했다. 원래 A/B2개는 그대로이고 native negative6개는 missing bundle/partial definitions/duplicate ID-version/unsupported sibling/oversize full metadata/malformed final delimiter다. 나머지4개는 actual registration에 보낼 full definitionText다. 기존 unchanged source-bound Schema/Note-file public emission의 pure parser/capture만 실행했으며 새 product build/emission/DB/model/API/browser 시작은0이다. pure 결과는 actual HTTP/registered-store 인수가 아니다.
+
+| 정확한 다음 입력·경로 | 기대 named 결과·조건 | owner·시작 경계 |
+|---|---|---|
+| 기존 Aroot111@1에 valid datasetname만 바꾼 full definitionText, 새 request key | 실제 기존 dependency closure 이후409 immutable_version_conflict; no registry/receipt effect | Root의 실제 registry requester·private register policy·entry를 먼저 고정. setup owner를 새 OAuth 계정으로 표시하지 않음 |
+| newUUID999@1이 실제 absent888@1에 의존하는 full request | 422 dependency_missing; 원래 registry와 새 ID/version absence를 독립 확인 | private registration request/admission 검사, fabricated schema row 없음 |
+| self-reference cycle / >65536-byte full definition | pure dependency_cycle / definition_too_large 관찰. SchemaServer source상422 dependency_cycle /413 definition_too_large mapping | 실제 transport 기존 budget이 parser까지 도달하는지 Root 확인. cyclic 입력을 성공 등록됐다고 표시하지 않음 |
+| 원래 full A가 참조하는 Aroot111@1만 없는 fresh disposable registry, B·dependencies는 실제 등록 | signed canonical Project link-result admission의422 dependency_missing·attempt0/model0·alltable 무효과 | Root 최소 seam은 full candidate 원문/head/version+actual registered subset counts/digests를 명시하는 private negative setup manifest. 원래 좋은 A/B fixture와 분리 |
+| native6 negative | pure invalid_native_context 또는 review capture too_large 관찰. Canonical link/comment/request의 실제 named mapping은 아직 미실행 | private invalid-head fault injection은 accepted product snapshot이 아님. 원래 A/B 별도 유지, deliberate setup 뒤 baseline. exact fixture contract와 driver base/entry를 합의한 뒤에만 ONE source 구현 |
+
+Root에 이 DATA manifest와 최소 fixture/requester/control seam을 직접 전달했다. 드라이버·fixture 소스는 아직 바꾸지 않는다. 기존 #508 원래 기준 안의 필요한 검사이며 새 이슈로 우회하거나 duplicate consumer 이슈를 만들지 않는다. #512/#513·full495·운영·출시는 별도 기존 owner/기준을 유지한다.
+
 ## 후속 사용자 결과 — 기존 #512 검토 전용 Project 화면
 
 Workspace가 중복 확인 후 [#512](https://github.com/barocss/barocss-editor/issues/512)를 사전 등록했다. 기존 #508은 exact native2 문단 제안 생산 경로이고, #512는 그 canonical 결과를 Project 작업 패널에서 읽는 별도 소비 경로다. Agent가 같은 UI 이슈를 만들거나 Workspace 파일을 수정하지 않는다. #512 등록 시 UI product edit는 아직 시작하지 않았다. #508 원래6 인수와 #512 원래6 인수는 서로 대체하지 않는다. #512 완료를 #508의 추가 완료 조건으로 만들지 않는다.
