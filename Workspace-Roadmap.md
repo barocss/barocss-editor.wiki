@@ -192,3 +192,9 @@ Workspace의 successor amendment 후보는 `apps/office-service/src/project-stor
 6. actual Node22.22.0/pnpm8.15.0 전체 unchanged-budget preflight와 불변 local commit/check evidence를 Integration에 직접 인계한다. Integration이 current OIDC/API/privatePG/설치된 모델/source·compiled/browser를 직렬 검사한다. 실제508원래AC를 모두 충족한 뒤에만 닫는다.
 
 이 초안은 실행 가능한 소스나 새 runtime 성공 증거가 아니다. 세 실제 계약이 준비되면 같은508 안에서 구현한다. Planner 기술 ACK·#495 종료를 시작 조건으로 넣지 않는다. #504 현재 원자 작업과 #420 Apply hold 등 기존 제약을 보존한다.
+
+### #508 Agent와 직접 합의한 경계
+
+Agent가 accepted58ba404f의 두 추가 source 경계를 독립 확인했다. `note.paragraph.review/native2-v1`, envelopeVersion1/formatbarocss-note/fileVersion2, 기존13field model input/proposal/provenance 유지 방향에 동의했다. rawHash는 기존 exact raw SHA-256이고 ordered pin digest는 기존 선택pin 계약을 재사용한다. fullbundleHash/paragraphWitnessHash의 정확한 객체·encoding/domain은 Editor admission 이후 고정한다. 현재 이는 두 owner의 설계 합의이며 최종 native 계약·구현·인수는 아니다.
+
+same-client currentSchemaActor의 read action과 registered bundle admission은 **추가 검사**다. 기존 Project 댓글·요청·execute의 write-role/viewer refusal과 current actor/authorityEpoch 검사를 대체하지 않는다. GET 복구는 현재 admission/epoch/source를 재검사하고 review binding의 accept/ack는 명시적으로 거부한다. native2에 대한 viewer 허용이나 기존 policy 완화는 없다. Editor의 supported full paragraph/witness와 Integration의 exact registered policy injection은 실제 남은 의존이다. 이들이 준비되면 같은508의 exact base/tree/files를 고정한다. 현재 product write lease는 없다.
