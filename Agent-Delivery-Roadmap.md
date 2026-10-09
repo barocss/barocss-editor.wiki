@@ -124,6 +124,16 @@ accepted58ba404f의 실제 local-agent 기준: root snapshot 최대262144 bytes,
 
 검사 순서: (1) 독립 전체 A/B·bundle·target fixtures와 owner 계약 고정, (2) malformed/partial/cyclic/conflicting/unsupported/stale/foreign/viewer/revoked/oversize 거부 및 transport0 oracle, (3) fixed-output controlled adapter 성공과 exact raw/hash/provenance·B불변, (4) held read/model·authority ABA·cancel·later attempt와 unknown-result/retirement, (5) 후보 affected native/auth/currentness·예산 불변 preflight, (6) Integration 단독 actual OIDC/API/privatePG/installed-model 생성·SQL 무효과·compiled binding·cleanup·receipt. 모델 예외의 `unknown_result`를 성공이나 자동 재시도로 바꾸지 않는다.
 
+### 실제 Project 진입점의 추가 선행 조건
+
+Workspace의 [source 경계 기록](https://github.com/barocss/barocss-editor/issues/508#issuecomment-6080751370)을 Agent도 accepted58ba404f Git 소스로 대조했다. `ProjectStore.document`는 tenant/workspace/RLS와 원본 SHARE lock을 쓰지만 native2 등록 bundle·read-policy admission은 없다. 댓글과 요청 모두 `verifyProjectTarget` → native-v1 `captureExecutionTarget`을 거친다. 따라서 모델 adapter만 추가하면 실제 댓글→요청→실행 경로가 연결되지 않는다. `ProjectExecutionStore.execute`는 현재 모든 proposal에서 `expectedExecutionSnapshot`을 계산한다. 검토용 native2 결과에는 이 계산을 사용하지 않아야 한다.
+
+Workspace는 기존 같은-client Project 트랜잭션에서 `currentSchemaActor`와 `admitDocumentSchemaBundle`을 재사용하는 amendment를 준비한다. actor는 exact client/tenant에 묶이며 caller 객체로 대체할 수 없다. `read` 스키마 admission은 추가 검사다. 기존 Project mutation/execute의 write-role·epoch 검사를 대신하지 않는다. #508의 viewer 거부 기준을 그대로 유지한다. 별도 DocumentStore 트랜잭션이나 source lock 중 HTTP 재호출은 없다. Integration은 기존 `DocumentSchemaScopePolicy[]`의 exact current noteSchemaPolicy bootstrap 주입 계약·공유 파일을 맡는다. 아직 active source lease는 없다.
+
+Workspace가 제안한 `note.paragraph.review/native2-v1`, envelopeVersion1, format `barocss-note`, fileVersion2 방향에 Agent가 동의했다. 정확한 결과 타입은 source revision/rawHash/pageId·ordered pins·fullbundle witness·paragraph witness·model provenance를 서버가 결합한다. rawHash는 기존 exact raw SHA-256, 선택pin digest는 기존 계약을 재사용한다. fullbundleHash/paragraphWitnessHash의 정확한 객체·encoding·domain은 Editor admission 계약 후 확정한다. caller/model이 제출한 hash를 권한으로 사용하지 않는다. 최종 타입·hash encoding·파일 owner는 아직 pending이며 구현된 공개 계약이 아니다. GET 복구도 현재 registered admission/epoch/source를 재검사하고, 해당 review binding의 accept/ack는 명시적으로 거부한다.
+
+Workspace proposed 범위는 기존 `project-store.ts`, `project-execution.ts`, `project-execution-native.ts`, 해당 tests/service README다. 새 helper가 필요하면 exact amendment를 기록한다. `document-store.ts`는 read-only다. Agent는 좁은 model adapter/test, Editor는 native2 paragraph admission/witness, Integration은 shared bootstrap/policy를 맡는다. 기존 #508이 이 결과를 이미 담당하므로 canonical child나 중복 Issue를 만들지 않는다. 상세 Workspace 표는 [Workspace-Roadmap](Workspace-Roadmap)에 있다.
+
 ### 실행한 선행 조건 검사
 
 Node22.22에서 accepted58ba404f의 실제 compiled native/agent 모듈로 세 assertion이 통과했다. 기존 native capture가 #502의 전체 native2 raw를 unsupported_target으로 거부했다. 기존 모델의 exact DTO에 별도 schemaBundle을 추가하면 not_dispatched/invalid_input으로 거부하고 transport 호출은0회였다. 원문 raw/hash는 그대로다. 두 module hash는 실행 전후 같고 accepted emission과 일치한다.
