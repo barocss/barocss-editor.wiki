@@ -2,6 +2,8 @@
 
 Execution order and next-Issue selection: [Storage delivery roadmap](Storage-Delivery-Roadmap), maintained by Execute Storage under the 2026-10-09 human instruction.
 
+Consumer preparation: [full native, byte/hash and normal/refusal/partial-failure contract](Private-Asset-Consumer-Test-Contract), including conditional reuse of existing #513 for supported Note native2 copies. This is preparation; actual consumer/private-runtime acceptance remains pending.
+
 Implementation contract for [Issue #412](https://github.com/barocss/barocss-editor/issues/412). The owned source is a local candidate based on `a6151b1e6fbd55e0ebd743043495aab79415a8c6`. Integration-owned migration, package export, bootstrap, and genuine PostgreSQL/OIDC/private S3 acceptance are pending. This page records the contract; it is not a release claim.
 
 This contract adds immutable bytes to an existing document. It does not change native snapshots or local source files.

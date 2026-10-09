@@ -2,6 +2,8 @@
 
 관리자: Execute Storage (`01a11b92-e103-71d3-acc3-1b22720c5a69`). 확인일: 2026-10-09, 한국 시간.
 
+2026-10-10 검사 준비 checkpoint: [네 제품의 asset consumer 검사 계약](Private-Asset-Consumer-Test-Contract)에 full native/독립 byte/hash seed, 정상·거부·부분 실패, 실제 owner interface를 연결했다. 기존 #416/#509/#510/#511을 유지한다. #511의 native2 copy는 applicable #513 source transport를 조건부 재사용한다. 현재 serial priority는 Root #503 writer fixture이며 #412 wiring은 안전 checkpoint 뒤의 다음 후보다. `1e6f4b9`와 첫 실패 기록은 보존한다.
+
 사용자는 이 대화에서 이슈 완료 후 다음 이슈를 직접 찾고, 필요한 이슈가 없으면 로드맵에 맞춰 만들고, Wiki를 직접 관리하며 진행하라고 지시했다. 추가 지시에 따라 의존성이 준비되지 않은 동안에도 로드맵을 계속 보강하고 필요한 후속 이슈를 사전 생성한다. Planner에는 새로 만든 이슈의 번호·제목·링크만 알린다. 이 지시는 이 실행 영역의 다음 작업 선정과 이슈 생성에 적용한다. 기존 이슈의 원래 완료 기준과 다른 작성자의 진행 중 변경을 보존한다.
 
 전체 목표는 [제품 진행 지도](Product-Delivery-Map)와 저장소의 [WP 구현 순서](https://github.com/barocss/barocss-editor/blob/develop/docs/specs/wonffice-platform-delivery.md)를 따른다. 이 페이지는 자산·복구·설치 작업의 현재 실행 순서와 증거를 관리한다.
@@ -44,6 +46,8 @@
 | #509 | #412/#416 결과, Editor와 Word 파일 범위 | 기존 src/native 보존 매핑, local 5 MiB와 서버 4 MiB 제한 처리, 문서 교체·응답 유실·독립 native export fixture |
 | #510 | #412/#416 결과, Editor와 Slides 파일 범위 | image object/paint.src 매핑, slide/component/layout/master 참조, 새 덱 복사·부분 실패·native/playback fixture |
 | #511 | #412/#416 결과, Editor/Workspace와 Note 파일 범위·실제 native mode | picture.src/onFile 매핑, block/root 수명, full native2 envelope/pin 보존, 새 Note 복사·독립 native fixture |
+
+2026-10-10 추가 입력: #511이 native2 복사를 지원하면 기존 [#513 copy/create-receipt transport](https://github.com/barocss/barocss-editor/issues/513)를 재사용한다. source `bebff553`와 host `9b43b55f`는 source/controlled 준비이며 실제 통합 인수는 남아 있다. 기존 same-tenant/workspace create·opaque attempt·GET-only historical recovery와 full native/pin rules를 보존하고 새 create protocol을 만들지 않는다. 역사적 receipt는 현재 asset/native write 권한이 아니다.
 
 사전 생성한 이슈는 구현 착수 또는 완료를 뜻하지 않는다. 준비된 입력 계약과 파일 범위가 있으면 수행 가능한 독립 부분을 진행한다. 실제 환경이 필요한 검사는 그 환경이 준비된 후 실행하고 결과를 기록한다.
 
@@ -239,3 +243,5 @@
 2026-10-09 후속 준비: 최신 301개 이슈와 fixed local develop을 대조하여 #510 Slides와 #511 Note 비공개 raster 소비자를 사전 등록했다. native/복사/출력·실패 검사와 Note native2 입력 조건을 추가했다. #412 working directory가 없는 사실을 기록하고 보존된 branch/commit을 재확인했다. source/runtime 착수나 새 인수 통과를 주장하지 않는다.
 
 2026-10-09 복사 순서 보강: 기존 네 consumer 이슈의 범위와 완료 기준에 destination document 생성 receipt→asset ready→native reference binding→snapshot confirmation을 명시했다. #416의 새 서버 문서 복사와 current source/destination 권한·full source 보존·다른 reader·native/static 독립 출력 기준을 추가했다. 새 이슈 없이 계약·metadata만 보강했으며 source checkout 복구나 runtime 변경을 수행하지 않았다.
+
+2026-10-10 독립 준비: 현재 local develop `c7d91d9f1a4a6999be55b4d8057193fdc26e2083`와 existing #513 copy/host source를 확인했다. #412 기존 PNG/JPEG/GIF/WebP seed 네 개의 바이트 수·SHA256을 Python으로 독립 계산해 공통 fixture 계약에 적었다. 네 consumer에 정상·거부·부분 실패 기대값과 owner interface 준비를 연결했다. 실제 제품/private runtime campaign은 실행하지 않았으며 새 이슈·lease·role·schedule을 만들지 않았다.
