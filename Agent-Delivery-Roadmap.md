@@ -59,7 +59,7 @@ Agent는 같은 인증된 Schema Server를 통해 원본과 정의를 읽고, �
 
 ### 담당과 다음 행동
 
-Agent는 runner·도구·문서의 소스 결함을 수정한다. Integration은 fixture, 메모리 토큰, 실제 서버, SQL 감사, barrier, 응답 유실과 철회를 준비·실행한다. 현재 #449의 진행 중인 직렬 슬롯을 보호한다. 실제 검증이 끝나면 Agent는 이 페이지와 #502 현재 기록을 갱신하고 즉시 다음 작업을 찾는다.
+Agent는 runner·도구·문서의 소스 결함을 수정한다. Integration은 fixture, 메모리 토큰, 실제 서버, SQL 감사, barrier, 응답 유실과 철회를 준비·실행한다. 2026-10-09: #449 최종 로컬 통합 인계 뒤 Integration이 #502 직렬 검증 준비를 시작했다. 통합 준비 기준은 local develop `a76f571d0a9dcce4dc576a813b0a9047eee94b79`다. `502-mcp-shared-verification` 작업 공간에 가져온 원래 다섯 파일은 Agent 후보 `38b2694`와 바이트 전체가 일치한다. 원래 Agent 작업 폴더는 없어졌지만 후보 branch/commit과 RESULT SHA-256은 보존됐다. 실제 SDK/JWT/privatePG 검사는 아직 실행 결과가 없으며 #502는 OPEN이다. 실제 검증이 끝나면 Agent는 이 페이지와 #502 현재 기록을 갱신하고 즉시 다음 작업을 찾는다.
 
 ## 2단계 — 기존 Note 업무에서 빠진 Agent 연결 선택
 
