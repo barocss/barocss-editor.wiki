@@ -1,0 +1,147 @@
+# 자산·복구·설치 실행 로드맵
+
+관리자: Execute Storage (`01a11b92-e103-71d3-acc3-1b22720c5a69`). 확인일: 2026-10-09, 한국 시간.
+
+사용자는 이 대화에서 이슈 완료 후 다음 이슈를 직접 찾고, 필요한 이슈가 없으면 로드맵에 맞춰 만들고, Wiki를 직접 관리하며 진행하라고 지시했다. Planner에는 새로 만든 이슈의 번호·제목·링크만 알린다. 이 지시는 이 실행 영역의 다음 작업 선정과 이슈 생성에 적용한다. 기존 이슈의 원래 완료 기준과 다른 작성자의 진행 중 변경을 보존한다.
+
+전체 목표는 [제품 진행 지도](Product-Delivery-Map)와 저장소의 [WP 구현 순서](https://github.com/barocss/barocss-editor/blob/develop/docs/specs/wonffice-platform-delivery.md)를 따른다. 이 페이지는 자산·복구·설치 작업의 현재 실행 순서와 증거를 관리한다.
+
+## 다음 작업을 시작하는 규칙
+
+1. 작업을 재개할 때 최신 사용자 지시, 이슈·댓글, 열린 PR, 정확한 로컬 기준 commit과 파일 소유 범위를 확인한다.
+2. 현재 이슈의 원래 완료 기준을 모두 검증한다. 후보 구현, 단위 검사, 로컬 통합, 실제 인수 결과를 각각 기록한다. 검증이 남아 있으면 이슈를 유지한다.
+3. 완료 기준을 충족하면 이슈에 통합 commit과 실행 결과를 기록하고 닫는다. 같은 작업 턴에서 이 로드맵의 다음 실행 가능한 기존 이슈를 선택하고 시작한다. 다음 작업 선정 때문에 Planner의 일상 승인을 기다리지 않는다.
+4. 필요한 작업에 기존 이슈가 없으면 열린 이슈·닫힌 이슈와 로컬 코드를 확인한다. 확인한 구현 공백에 대해 목적, 범위, 선행 작업, 소유 파일, 완료 기준, 검증 방법을 갖춘 이슈를 만든다. 이 로드맵에 링크와 선정 이유를 추가한 뒤 진행한다.
+5. 새 이슈를 만들었을 때만 Planner (`01a0be9d-0a28-7741-8ce7-b500e1f41aaf`)에게 번호·제목·링크를 짧게 알린다. 정기 상태 보고나 기술 승인 요청을 추가하지 않는다.
+6. 편집기·Workspace 경계의 파일 범위와 API는 해당 작성자와 직접 맞춘다. 공유 package/lock/config/migration과 로컬 develop 통합, 공유 API/PG/OIDC/S3 실행 자원은 Integration과 직접 조정한다. 동시에 같은 파일을 쓰지 않는다.
+7. 선행 작업이 미완료면 해당 의존성을 기록한다. 수행할 수 있는 현재 소유 코드·검사를 진행하고, 로드맵에서 독립적으로 실행 가능한 범위가 있는지 확인한다. 의존성 대기를 없애기 위해 완료 기준을 줄이거나 중복 이슈를 만들지 않는다.
+
+## 현재 순서
+
+아래 상태는 2026-10-09 GitHub 조회 결과다. 새 이슈를 선택할 때 다시 확인한다.
+
+| 순서 | 기존 이슈 | 현재 상태와 시작 조건 | 완료 결과 |
+| --- | --- | --- | --- |
+| 1 | [#412 비공개 문서 자산](https://github.com/barocss/barocss-editor/issues/412) | 진행 중. 소유 코드의 로컬 후보 준비. Integration migration/export/config/route 연결과 실제 PG/OIDC/비공개 S3 검증 필요 | 실제 writer/viewer 권한, 업로드·읽기, 고정 키 재시도, 장애와 API 재시작 검증 |
+| 2 | [#416 Site 자산 사용](https://github.com/barocss/barocss-editor/issues/416) | 대기. 선행 #407은 닫힘. #412 통합 인수와 편집기 파일 범위가 준비되면 선정 | 실제 Site 이미지 삽입·저장·재열기, 두 계정 접근, 원본 바이트를 보존한 독립 로컬 내보내기 |
+| 3 | [#414 DB와 자산 복구](https://github.com/barocss/barocss-editor/issues/414) | 대기. #412와 #416의 실제 자산 fixture 및 독립 복구 목적지 필요 | 원본을 보존한 새 DB/객체 목적지 복원, 전체 해시·상태·권한 비교, 실패 시 불완전 상태 기록 |
+| 4 | [#419 지속 가능한 로컬 설치](https://github.com/barocss/barocss-editor/issues/419) | 대기. #412/#416/#414와 원래 제품·관리자 선행 기준 필요. #408은 닫힘. #377/#378은 열려 있음 | 같은 빌드 결과를 두 독립 목적지에 설치하고 일반 시작·종료·재시작 및 데이터 유지 검증 |
+| 5 | [#417 로컬 Site 게시](https://github.com/barocss/barocss-editor/issues/417) | 후속. #416/#414와 기존 설치 우선순위 이후. 외부 alpha 추가 필수 조건으로 취급하지 않음 | loopback 방문 origin의 불변 게시 결과, 원자 활성화와 이전 버전 복구 |
+
+현재 후속 범위에는 기존 이슈가 있다. 중복 이슈를 생성하지 않았다. Word/Slides/Note 자산, 공유·게시, 전체 복구의 추가 공백은 이 선행 결과와 당시 코드·기존 이슈를 확인한 후 필요한 다음 범위로 선정한다.
+
+## 단계별 결과물과 검사
+
+각 단계는 아래 결과물을 실제로 남긴다. 원래 이슈의 모든 완료 기준도 함께 확인한다. 현재 열린 이슈의 구체 파일과 실행 환경은 착수 시점의 코드에서 확정하고 이 페이지와 이슈에 기록한다.
+
+### 1. #412 — 실제 비공개 문서 자산 서비스
+
+사용자가 받을 결과: 권한 있는 작성자는 기존 문서에 이미지와 첨부를 올린다. 권한 있는 뷰어는 같은 문서의 준비된 자산을 읽는다. 같은 시도를 재전송하면 같은 자산 결과를 받는다.
+
+남길 결과물:
+
+- PostgreSQL 자산 메타데이터·문서 연결 migration과 tenant RLS. creator, attempt key, 바이트 수, SHA256, 객체 키, pending/failed/ready 상태를 보존한다.
+- 실제 비공개 S3 어댑터와 업로드·읽기 API. package export, configuration, bootstrap, route 연결까지 포함한 통합 commit.
+- [자산 계약 문서](Private-Document-Assets-Contract)와 `apps/office-service/DOCUMENT-ASSETS.md`. 이미지 4 MiB, 첨부 8 MiB, MIME·바이트 검사와 오류 상태를 명시한다.
+- 실행 가능한 검사와 실행 기록. 소유 코드의 단위 검사와 실제 DB/API/OIDC/S3 검사를 구분한다. 시작·재시작·종료 명령과 정확한 실행 버전을 남긴다.
+
+확인할 정상 흐름: 두 합성 tenant와 두 실제 인증 계정을 사용한다. 작성자가 이미지·첨부를 올리고, 원본·DB 메타데이터·회수한 객체의 크기와 SHA256을 독립 비교한다. 다른 뷰어 계정으로 읽는다. 같은 키·같은 바이트 재시도가 같은 asset ID와 문서 연결을 반환하는지 확인한다.
+
+확인할 실패 흐름: 잘못된 타입·크기·경로, 다른 바이트를 사용한 키 재사용, viewer 업로드, 다른 문서·tenant ID, 권한 회수·만료, operator만 가진 계정, 익명 객체 접근을 거부한다. 객체 쓰기 실패, 메타데이터 commit 실패, 응답 유실 후에도 pending/failed 증거를 유지한다. 같은 DB/객체 저장소를 사용하는 API OS 프로세스를 재시작하고 동일 시도를 복구한다. 객체가 없거나 해시가 다르면 ready 성공을 반환하지 않는다.
+
+다음 단계로 넘길 자료: 실제로 검증된 API·자산 상태·고정 시도 계약, 통합 commit, 작은 이미지 fixture의 독립 해시 비교. #416과 #414가 이를 재사용한다.
+
+### 2. #416 — Site에서 사용하는 이미지와 완전한 로컬 내보내기
+
+사용자가 받을 결과: 실제 Site 화면에서 이미지를 넣고 저장한 뒤 새로 열 수 있다. 다른 권한 있는 계정도 이미지를 본다. 명시적 native 다운로드와 정적 내보내기는 필요한 원본 이미지 바이트를 포함한다.
+
+남길 결과물:
+
+- native resource/reference와 서버 document/asset ID의 호환 매핑. native node/resource ID, 이름, 크기, 페이지, dataset, 중첩 본문과 원본 바이트의 보존 규칙.
+- 기존 편집기와 읽기 경로에 연결한 업로드·해석 동작. 사용자 의도, 업로드, 참조 연결, snapshot 저장의 순서와 각 단계의 미완료 상태.
+- 현재 계정·문서·runtime 수명에 연결한 비동기 응답 처리. 이전 문서의 늦은 응답을 새 문서에 적용하지 않으며, 소유 임시 렌더링 URL을 종료 시 해제한다.
+- 직접 열어 검사할 수 있는 native 파일과 정적 export artifact. API credential, 임시/private URL, 객체 저장소 credential을 출력에 넣지 않는다.
+- 실제 Site UI·두 계정·재열기 검사와 codec/resolver/export 회귀 검사, 재현 명령과 지원 제한.
+
+확인할 정상 흐름: 작성자가 실제 화면에서 페이지와 dataset에 합성 이미지를 넣는다. 저장·새로고침·중첩 글 수정 후 이미지와 native 참조가 유지되는지 비교한다. 별도 브라우저 profile의 뷰어가 원래 브라우저 cache 없이 연다. 내보낸 파일을 서버 연결 없이 독립적으로 열고 원본 이미지 해시를 비교한다. 단일 페이지의 자산 포함과 export 이름 충돌도 확인한다.
+
+확인할 실패 흐름: 업로드 실패, snapshot 충돌, 응답 유실, ready 바이트 유실, API 재시작에서 초안·원본·고정 시도를 보존한다. 참조만 저장되거나 이미지가 비었다는 이유로 저장 완료를 표시하지 않는다. viewer 변경·다른 문서 자산·권한 회수·계정 교체 후 늦은 응답을 검사한다. 서버가 지원하지 않는 local 형식은 원본을 보존하고 제한을 표시한다. 필요한 바이트를 얻지 못하면 export를 불완전으로 처리한다.
+
+다음 단계로 넘길 자료: 실제 product snapshot과 이미지 참조·바이트가 함께 유지되는 작은 Site fixture, 독립 내보내기 결과, 현재 권한과 미완료 상태 처리 계약. #414가 이 fixture를 복구 검사에 사용한다.
+
+### 3. #414 — DB와 비공개 객체를 함께 복구
+
+사용자가 받을 결과: 운영자가 문서 DB와 연결된 비공개 객체를 복구 묶음으로 보존하고, 새 목적지에 복원한 뒤 실제 API로 검증할 수 있다.
+
+남길 결과물:
+
+- 기존 owner/backup/app 역할을 재사용하는 private capture/restore 도구와 실행 문서.
+- 버전이 있는 manifest. code/schema/migration 식별, 복구 시점, 쓰기 중지 절차, 문서·자산 연결, 상태, 객체별 바이트 수·SHA256을 포함한다. secret은 별도 보호 설정으로 관리한다.
+- capture가 충분한지 확인하는 비교 단계와 새 DB/객체 namespace의 복원 단계. 검증이 끝난 목적지만 사용할 수 있도록 결과를 구분한다.
+- 실제 capture·restore 기록, 걸린 시간, 데이터 규모와 해시 비교, 정상·실패 fixture의 최종 목적지 상태.
+
+확인할 정상 흐름: 두 tenant, native snapshot, membership, ready 자산과 미해결 시도를 함께 캡처한다. 선언한 쓰기 중지 경계에서 DB와 객체를 비교한다. 빈 test-owned DB와 새 private namespace에 복원한다. snapshot·객체의 해시, migration 이력, 연결, 상태를 비교하고 실제 OIDC/API로 두 계정 읽기와 권한 거부를 확인한다.
+
+확인할 실패 흐름: ready 객체 유실·손상, manifest·hash·migration 불일치, 사용 중인 목적지, capture/restore 중단은 실패 또는 미검증 stage로 남긴다. 원본 DB·bucket·묶음은 보존한다. pending/failed를 ready로 바꾸지 않는다. 복원한 목적지에서도 viewer 업로드·권한 회수·다른 문서/tenant·operator 고객 문서 접근과 익명 객체 접근이 거부되어야 한다.
+
+다음 단계로 넘길 자료: 검증된 복구 도구·runbook·작은 복구 묶음의 검사 결과와 목적지 검증 계약. 이 결과는 DB+자산 복구 범위이며 전체 IdP/Yorkie/production 복구 완료로 확대하지 않는다.
+
+### 4. #419 — 일반 명령으로 운영하는 두 로컬 설치
+
+사용자가 받을 결과: 테스트 감독 프로그램 없이 일반 명령으로 Office UI/API를 시작·종료하고, 재시작 후 같은 저장 데이터를 열 수 있다.
+
+남길 결과물:
+
+- 정확한 source commit과 lockfile에 연결한 UI/API artifact manifest 및 private 설치 descriptor.
+- start/status/stop/restart runbook과 명시적 합성 계정·tenant·owner provisioning 절차. 일반 start에서 숨은 fixture를 만들거나 권한을 높이지 않는다.
+- 서로 다른 DB/object/IdP/config/port를 갖는 두 test-owned 목적지와 같은 빌드 artifact의 비교 기록.
+- 일반 Office UI 로그인, 네 제품 snapshot, Site private 이미지, 재시작·데이터 유지의 실제 결과와 실패 복구 기록.
+
+확인할 정상 흐름: 새 목적지에서 실제 로그인한다. 제한된 app DB 역할과 RLS를 확인한다. Note/Word/Slides/Site 각각 작은 문서를 저장·재열기하고 Site 이미지를 확인한다. 종료·시작 후 process ID가 바뀌어도 DB/object/IdP 식별과 원래 데이터가 유지되는지 확인한다. 같은 artifact로 두 번째 독립 목적지를 만들고 같은 검사를 실행한다.
+
+확인할 실패 흐름: 이미 사용하는 port·디렉터리·realm·volume, 일부 configuration, migration 실패는 기존 목적지를 보존하고 구체적 실패를 반환한다. 두 설치의 cookie/profile/자산/tenant 데이터가 섞이지 않는지 확인한다. 필요한 의존성이 없으면 실행하지 못한 상태로 기록한다. health/readiness 의미를 실제 준비 상태에 맞춘다.
+
+### 5. #417 — 합성 Site의 로컬 불변 게시와 복원
+
+사용자가 받을 결과: 사용자가 저장된 특정 Site revision을 명시적으로 선택해 로컬 방문 origin에 게시한다. 실패한 교체는 이전 버전을 유지하고, 명시적 rollback은 검증된 이전 버전을 복원한다.
+
+남길 결과물:
+
+- 별도의 publication 권한·확인과 현재 권한 재검사 계약. 저장·export 성공과 게시 활성화 성공을 구분한다.
+- release ID, 고정 attempt, prepared/failed/current 상태와 정확한 source revision·출력 manifest·파일 SHA256.
+- bounded relative 경로로 private staging한 완전한 파일 묶음과 원자 활성화·rollback 경로.
+- 별도 loopback 방문 origin의 실제 응답, HTML/CSP/iframe/script/form/resource 정책, source/private URL/credential 누출 검사.
+- 실제 화면 동작과 runbook. 정상 게시, 준비·활성화 실패, 응답 유실, process 재시작, 권한 회수, rollback 결과.
+
+확인할 정상 흐름: 다중 페이지·중첩 글·이미지가 있는 저장 revision을 준비한다. source revision과 생성 파일·실제 served bytes의 해시를 비교한다. 별도 익명 browser로 페이지와 이미지를 연다. 나중 초안 변경이 현재 방문 버전을 바꾸지 않는지 확인한다. 이전 release로 rollback하고 재시작 후에도 같은 release가 제공되는지 확인한다.
+
+확인할 실패 흐름: 미저장 초안, 자산 미해결, 부정 경로·target, 지원하지 않는 active content, viewer/operator만 가진 계정, stale revision/attempt, 준비 후 권한 회수를 거부한다. 부분 stage와 교체 실패가 이전 complete release를 유지해야 한다. 방문자가 private 문서·자산 API에 접근하지 못하며 출력과 요청에 인증 정보가 없어야 한다. 실제 고객 공개나 외부 hosting은 이 단계에 포함하지 않는다.
+
+## 결과 기록과 완료 처리
+
+각 이슈의 완료 기록에는 다음 항목을 남긴다.
+
+| 항목 | 필요한 기록 |
+| --- | --- |
+| 구현 식별 | base·candidate·integration commit, 소유 파일, 사용한 의존성·runtime 버전 |
+| 실제 결과물 | 실행 명령, source/tool/runbook 위치, 생성 artifact와 독립 검사 방법 |
+| 정상 결과 | 실제 사용한 UI/API/DB/object 경계, 합성 계정·tenant 수, 비교한 바이트 수·SHA256 |
+| 실패 결과 | 입력·권한·의존성·응답 유실·중단 조건, HTTP/상태와 최종 canonical 데이터, 보존한 미해결 증거 |
+| 필수 검사 | 명령·exit code, 실행한 검사 수, 미실행·실패와 원인, 원래 기준의 각 항목에 대응한 증거 |
+| 남은 범위 | 다른 이슈와 parent 기준, 지원 제한, 아직 검증하지 않은 제품·환경 |
+| 다음 작업 | 다음 기존/새 이슈 링크, 시작 조건, 정확한 작업 공간·base·파일 소유 범위 |
+
+원래 완료 기준을 증거와 대조한 뒤 이슈를 닫는다. Wiki 상태를 완료로 바꾸고 다음 이슈를 선정한다. 생성한 파일은 직접 열거나 readback하여 검증한다. 자격 증명과 customer 데이터는 공개 기록에 넣지 않는다. 코드가 구현됐다는 이유로 실제 인수나 출시를 완료로 표시하지 않는다.
+
+## #412 현재 증거
+
+- 로컬 후보: `1e6f4b9229cf8c871e52fbf8dff0a1bb2a83fb51`. 브랜치: `codex/412-private-document-assets`. 기준: `a6151b1e6fbd55e0ebd743043495aab79415a8c6`.
+- 작업 공간: `/Users/user/.codex/worktrees/412-private-assets-20261009/barocss-editor`. 마지막 확인 시 clean. 작업 공간 경로가 바뀌면 이 기록을 갱신한다.
+- Node 22.22.0/pnpm 8.15.0 서비스 빌드·타입 검사와 집중 서비스 테스트 5개 통과. 네 형식의 작은 이미지 fixture와 잘못된 바이트 거부를 포함한다.
+- 전체 `pnpm preflight`는 `office-api` 타입 검사에서 실패했다. `@barocss/office-service/document-asset-store` package export가 연결되지 않았다. 테스트 타입 검사 단계에는 도달하지 않았다.
+- 실제 PG/OIDC/S3, 두 계정, 응답 유실, 장애, 같은 저장소를 사용하는 OS 프로세스 재시작 인수는 아직 미검증이다. #412를 닫지 않는다.
+- [자산 API·상태 계약](Private-Document-Assets-Contract)을 재사용한다. Integration에 이 정확한 후보와 의존성 작업을 전달했다.
+
+## 갱신 기록
+
+2026-10-09: 사용자의 직접 지시에 따라 이 실행 로드맵과 다음 이슈 선정·생성 규칙을 기록했다. 기존 #412/#416/#414/#419/#417을 대조했다. 현재 이슈는 #412이며, 다음 우선 후보는 #416이다. [전체 alpha #322](https://github.com/barocss/barocss-editor/issues/322)의 별도 완료 기준은 계속 유지한다.
