@@ -384,6 +384,22 @@ Root는 새 실제 두 OAuth/API identity capture·종료 확인 후 **session16
 
 처음 제안한 “실제 schema SELECT 결과를 hold한 동안 source/authority UPDATE 완료 후 release”는 source를 더 읽고 **철회했다**. ProjectStore.document는 `FOR SHARE OF d,s`를, current membership은 FOR SHARE를 보유한다. 따라서 같은 held transaction의 writer 완료를 기다리면 잠금 대기에 걸린다. 이를 실제 retire/제품실패 증거로 만들지 않는다. held schema read·account replacement·실제 model process loss는 별도의 viable control 설계가 남아 있다. `REMAINING-CAMPAIGN-PLAN-v1.json`에 이 첫 계획과 정정 이유, 원래 기준과 pending 조건을 보존했다. 합의 전 코드/모델/PG/API/browser 시작은0이다.
 
+## 실제4회 subset 완료와 후속 ONE driver 고정
+
+Root의 exact3468/tree1f8 실제 session16167 exit0, **7검사 PASS/기존 설치 모델4회**를 확인했다. CURRENT-FOUR-CALL-RESULT-v1.json SHA-256 `6da8c8bff75b8983d8bb3617b834e4107233810256286084a86a93111e4745ef`, selected13 manifest `43ec1408e11193c9fb7b9a42d69b55675d82644ef54bcff741bfd08b797357d0`다. Agent는 selected13 실제 파일 SHA와 7개 PASS/4회/driver PID absent/PG stopped·removed/socket absent/source equality flags를 대조했다. FOUR-CALL-INTAKE-v1.json SHA-256 `5111b23ee1af670e935f3fab31cf0197f82689e56b495b5cfdfe01e0bcf44933`를 보존했다. 현재 OIDC/API/privatePG/full A/B/actual model/provenance/no-effects 및 completed-response hold의 pause/later-request/roleABA 범위다. 모든 full table ledger가 독립 보존된 이전 campaign이라고 표시하지 않는다. actual inference 뒤 hold는 timing intervention이고, UI/whole6/통합 인수는 아니다.
+
+이 frozen safe checkpoint 뒤 Root와 exact3468 base/ONE file/기록된 private controls/선택적1회 예산을 합의했다. Agent가 managed `codex/508-remaining-runtime-cases`에서 고정한 후보는 **`fdd58fa326994dee24d9fa843dc11b5cfc269ccc`/tree `8caa5646c4c572ce76ef6cf6e9481918c4c5d4c2`/parent3468**다. clean/easylogic author+committer이며 `apps/office-api/test/native2-agent-proposal.integration.mjs` ONE만110+/5-다. source SHA-256 `2dd2a2027ae62ac09cf34571d2bde5e13eb25413d5322193cec269e03384ccf9`, exact3468→ONE patch `8a299dd9ce852d097a78e1423f8f303e02fe23b14ef9cb8fbc881f23d75fc805`다. 전체 prior branch/feature를 재적용하지 않는다.
+
+| 선택 경로 | 구현·기준·effects | 현재 증거·남은 실제 검사 |
+|---|---|---|
+| 기본 unset/four-call | 기존7검사/4회 본문 byte-exact 유지 | differential 및 actual option guard6 cases 통과. 실제 positive4회는 exact3468의 위 receipt 재사용이며 후속 소스에서 새로 실행한 것으로 표시하지 않음 |
+| predispatch | private source revision CAS+1 / 별도 selected pin hash mismatch. setup 전에 전체 ledger와 full original row, setup 뒤 새 baseline, refusal 뒤 ledger, guarded exact restore 뒤 ledger. 제어에서만 명시적 field/row가 바뀌며 refusal/recovery는 허용 table0 | POST409 source_conflict·inference0. attempt가 reserve되지 않아 GET200/null을 기대하며 fake blocked row를 만들지 않음. Root 실제 SQL/runtime 미실행 |
+| response-loss | 별도 ONE actual installed inference. 완료된 실제 response bytes/hash 기록 뒤 transport throw. durable unknown/execution_outcome_unknown, API+ExecutionStore 새 인스턴스의 GET+같은POST가 sameunknown/추가inference0/applicableproposal0. before/after/recovery 전체 ledger 보존 | generation에서는 project_executions만 허용, recovery는 table0. Root 실제 모델/복구 미실행. transport loss이며 model process death/PG restart를 증명하지 않음 |
+
+실제 Node22.22/pnpm8.15 offline frozen ignore-scripts install0, syntax0/scopedlint0 및 **whole preflight2764 exit0**다. lint2698/기존533·7381/new0, source45known3, test budgets 그대로다. REMAINING-RESULT-v1.json SHA-256 `abae0f89d57dabef1b98456ddc73579639aa7aa6d4c443f7a580902e63733501`, REMAINING-MANIFEST-v1.json `8c03bc2493f73e944d9d1e3f8048b10efa48073586297ade25d8516d6f9517d7`에 source/patch/log/differential/current input contract를 묶었다. Root에 immutable ONE delta와 REMAINING-ROOT-INPUTS-v1.md를 직접 전달했다.
+
+Agent successor는 product build/emission/PG/API/OIDC/browser/model을 시작하지 않았다. Root는 정확한 새 source·compiled import/emission을 확인하고 mode별 새 보호 fixture·fresh actual tokens로 직렬 실행한다. unchanged fixture helper의 process.env 전달을 사용하므로 helper/config/package/lock 수정은 필요 없다. #508은 **OPEN**이며 invalid registered input/held schema locking/account replacement/real model loss/exact develop integrated receipt와 원래6이 남아 있다. first failures/모든 원래 후보/기준을 유지하며 새 이슈로 우회하지 않는다.
+
 ## 후속 사용자 결과 — 기존 #512 검토 전용 Project 화면
 
 Workspace가 중복 확인 후 [#512](https://github.com/barocss/barocss-editor/issues/512)를 사전 등록했다. 기존 #508은 exact native2 문단 제안 생산 경로이고, #512는 그 canonical 결과를 Project 작업 패널에서 읽는 별도 소비 경로다. Agent가 같은 UI 이슈를 만들거나 Workspace 파일을 수정하지 않는다. #512 등록 시 UI product edit는 아직 시작하지 않았다. #508 원래6 인수와 #512 원래6 인수는 서로 대체하지 않는다. #512 완료를 #508의 추가 완료 조건으로 만들지 않는다.
