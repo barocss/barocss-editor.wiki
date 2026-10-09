@@ -380,3 +380,14 @@ Root요청에따라exactc408dfe8의actualpubliccontrol을읽기전용으로매�
 직접 Editor에게 메서드·타입·private attempt/historical data 경계를 전달했다. 독립적인 #504 소비자 준비를 #497 또는 부모 #495 전체 종료까지 미룰 필요는 없다. 현재 남은 결손은 Editor의 명시 confirm/recovery/current reread/UI이며 Office method 부재가 아니다. 실제 필요한 Office source 변경이 발견되면 정확한 base/files/typed interface를 다시 기록한다. 공유 설정·package·lock·served graph·runtime을 이 감사에서 바꾸지 않았다.
 
 고정 감사: `workspace-host-followup-v1/HOST-CONTRACT.json` SHA256 `0ded325465a8c4e183966266b6ac01061114b726c5f22bc027aa3a21bbeb21fc`. 원래 6개 Office 소스 hash, 후보/tree와 수행·미수행 경계를 보존했다. #503/#506/#507/#504/#512와 #495/#497은 원래 통합 기준이 남아 OPEN이며 #498은 기존 bounded CLOSED다.
+
+
+### 다음 copy 인테이크: 기존 native2 생성 경로 재사용 — 2026-10-10
+
+고정507 `8afadb02`의 실제 소스를 읽었다. `DocumentStore.createNative2`는 current schema actor/preserve policy와 고정 create receipt를 사용한다. `apps/schema-server/src/native2-routes.ts`에 native2 create POST와 create receipt GET이 이미 있다. `copyNoteSnapshotFile`도 version2 bundle·savedAt과 새 page ID/원본 self-reference remap을 지원한다. 이를 새 서버·codec으로 다시 만들지 않는다.
+
+Office의 기존503 mutation/506 recovery는 UPDATE와 update receipt만 제공한다. 현재 명시 proxy policy도 create POST/create receipt를 거부한다. 따라서 독립 복사/새 native ID 보존을 위한 browser private copy transport가 구체적인 후속 결손이다. Editor는 현재504 TWO operation이 adopt UPDATE/historical receipt/fresh A2 read만 소유하며 copy/create source 또는 UI를 claim하지 않았다고 직접 확인했다. 전체 Issue 검색에서 fitting 전용 copy child는 아직 확인되지 않았다. #511은 private raster asset 범위이며 generic copy transport를 자동으로 맡는다고 해석하지 않는다.
+
+예상 최소 source는 새 `apps/office/src/native2-authenticated-copy.ts`와 `.test.ts`다. 원래495의 copy 내용·핀·정의·새 ID 보존 기준은 그대로 둔다. exact source+destination authority, 고정 raw/title/key/request/create receipt, interrupted ACK/same-key recovery, full native correlation/currentness/late refusal/no source·draft·native effects를 기록한 뒤 기존 create HTTP/store를 재사용한다. shared one-prefix policy/config의 정확한 결합 책임은 Root와 직접 맞춘다. 기존 서버/codec/core와504/512/497 파일·실행 자원은 가져오지 않는다.
+
+현재는 source 인테이크만 완료했다. 새 Issue/구현 claim/code edit/runtime는 없다. 필요한 shared interface와 현재 copy owner/dedup을 확인한 뒤 기존 fitting Issue를 쓰거나 필요한 좁은 child 하나를 등록하고 구현한다. 부모 종료나 Planner technical approval은 조건이 아니다. 고정 여섯 소스 hash와 미검증 경계: `workspace-copy-intake-v1/COPY-INTAKE.json` SHA256 `82f728477b9a8abb350dbef9b66895eed8b877d937a200c588d12dc89501cc60`. 실제 복사·PG·브라우저·원래 통합 인수 증거는 아직 없다.
