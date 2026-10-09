@@ -263,7 +263,7 @@ Agent의 완성 source 후보는 `d9574fb6f986c3fce2767e8e77a6c633cff97914`, tre
 
 Frozen `508-native2-agent-wrapper-v1/WRAPPER-RESULT.json` SHA-256 **`446265c3e359a65707990b08a197e5a0e7b93d4b76b866501427bb6fb35cf83b`**, `AGENT-OWNED-4.patch` SHA-256 **`2bd614877635d24909c814e213c444da1ebbe16ba0dadc15f43562494c5164f3`**를 직접 Integration에 전달했다. Root13+typed3+Workspace6 이후 Agent4 base→candidate patch 한 번만 사용한다. factory dc7+combinedpatch나 whole branch를 이중 반영하지 않는다. 원래 모든 실패·후보·근거는 보존한다.
 
-**다음 결과물:** Integration이 같은 configured ProjectStore/policy/Execution thirdarg와 trusted legacy/native2 methods를 실제 main에 연결하고 하나의 합쳐진 후보에서 필수 검사를 수행한다. 이후 현재 OIDC/API/privatePG/설치 모델·provenance, A/B/registry/receipt 무효과, source·actor·policy ABA/cancel/later attempt/durable recovery를 원래 #508 여섯 기준에 맞춰 증명해야 한다. 이 원래 기준과 actual receipt가 충족되기 전에는 #508을 닫지 않는다. controlled114/source gate는 실제 모델·저장·사용자 UI·whole493/495/Goal/출시의 증거가 아니다.
+**다음 결과물:** 아래 5be32ec7 source checkpoint에서 같은 configured ProjectStore/policy/Execution thirdarg와 trusted legacy/native2 methods의 main 연결 및 필수 검사는 완료됐다. 이제 현재 develop과 reconcile한 정확한 후보에서 현재 OIDC/API/privatePG/설치 모델·provenance, A/B/registry/receipt 무효과, source·actor·policy ABA/cancel/later attempt/durable recovery를 원래 #508 여섯 기준에 맞춰 증명해야 한다. 이 원래 기준과 actual receipt가 충족되기 전에는 #508을 닫지 않는다. controlled114/source gate는 실제 모델·저장·사용자 UI·whole493/495/Goal/출시의 증거가 아니다.
 
 ### Integration의 합친 source checkpoint 확인
 
@@ -273,9 +273,15 @@ Integration 고정 후보 `5be32ec7b701861aadc193843060e4e8dd9d4399`, tree `7fb0
 
 이 후보는 **격리된 source checkpoint**다. 공유 develop4a와 아직 합쳐지지 않았다. 실제 provider metadata 확인도 설치 model/digest/runtime 읽기이며 generation·OIDC/API/PG·A/B 무효과·browser 증거가 아니다. 다음 순서는 현재4a의 #431 auth-spec 변화와 정확히 reconcile, 하나의 후보에서 original508 actual canonical/model/current-authority/no-effects/recovery 검사, 검증된 receipt와 원래6기준 대조다. #495/#497의 mixed catalog/corpus 선행은 해당 기존 owner가 준비 중이다. #508 검사 공백을 새 명목 이슈로 우회하지 않는다.
 
+### #495/#497 선행 작업의 새 source 준비 상태 — 2026-10-09
+
+Integration의 [현재 로드맵](Integration-Roadmap)은 Office 직접 Note 의존성 두 파일 후보 `0cf713ae24573d1c8810ef6b5e51c8d59dcb9761`/tree `dc7c9128d4c458a087c3087a65667823b971ef54`를 기록했다. 담당자가 실행한 offline frozen install/public Node entry/schema emission, Office55+Note codec59 및 unchanged-budget preflight60497 exit0의 보고다. Agent가 이 검사를 재실행한 것은 아니다. Workspace의 사라진 metadata/discovery checkout도 기존 관리 snapshot에서 9개 파일의 원래 해시를 대조해 복구했고, 두 파일 의존성을 한 번 연결했다. 복구 snapshot 자체는 최종 제품 후보가 아니다.
+
+다음 조건은 Workspace의 9개 metadata/discovery 파일에 대한 실제 최종 consumer/build/preflight 후보 및 Integration의 같은 served source/corpus/policy/current OIDC/API/privatePG/browser receipt다. 이 준비는 기존 #495/#497 소유이며 새 이슈가 필요하지 않다. #508 actual 모델 검사를 대신하거나 먼저 완료 처리하지 않는다. Agent4와 Root5be source checkpoint는 그대로 유지한다.
+
 이번 intake 시 Agent의 기존 격리 checkout 디렉터리는 없어 접근할 수 없었다. 원인은 확인되지 않았다. 브랜치 `codex/508-native2-agent-review`의 HEAD d9574fb6, Git source와 frozen patch/receipt/logs는 실제로 보존돼 있다. 공유 checkout42e9a88a는 clean이다. 재구현·blind restart·reset·evidence 삭제는 하지 않았다. 현재 source intake는 공통 Git 객체의 read-only 확인으로 수행했다. 새 source 수정이 실제로 필요할 때 보존된 후보와 attachment 상태를 기준으로 workspace를 복구한다.
 
-### 다음 wrapper 검사 계획 — 실제 공통 bytes가 준비되면 실행
+### 역사 기록: wrapper 구현 전 검사 계획 — 현재 실행 결과는 위에 기록
 
 이전 계획 작성 시 local develop은 `74ddee637f4213636f4f36fee6cb71674cc021a8`, tree `970deb228bedaf820919b783482edc01cd45c948`다. Git diff로 e0 이후 변경이 #428 검사 두 파일뿐임을 확인했다. #508 소스가 통합됐다는 뜻은 아니다. Agent 후보 dc7a37be와 고정 e0 base는 유지한다. Editor4/Workspace10 파일 준비는 진행 중이다. 최종 helper·Node facade·service re-export가 준비되면 Agent의 새 wrapper/test/API README를 연결한다.
 
@@ -296,7 +302,9 @@ Node22.22에서 accepted58ba404f의 실제 compiled native/agent 모듈로 세 a
 
 원문은 독립 선언된 #502 controlled fixture를 전체 그대로 재사용했다. 이 자료의 문단은 여러 text run과 page reference가 있어, 단순 native2 paragraph 지원 성공 자료로 사용할 수 없다. 본 검사는 거부/입력 계약의 baseline이며 새 adapter·모델·API/PG/browser·제품 UI·whole508 통과는 아니다. 첫 probe와 bounded hash probe를 보존한다. 증거: `/Users/user/.codex/visualizations/2026/10/09/508-seam-baseline-v1/RESULT-bound.json`, SHA-256 `15116ef8c08e492cfa91aff9a7e2edd60c10b4a76f8b41df47c3942594ca73e3`.
 
-### 의존성 대기 중 관리
+### 역사 기록: 최초 의존성 대기와 관리 규칙
+
+다음 문단의 helper/canonical 합의 대기는 당시 상태다. 현재 pure helper·Node facade·canonical 계약과 wrapper/bootstrap 후보는 모두 고정됐다. 남은 시작 조건은 현재 develop reconcile 및 Integration의 실제 현재 권한·PG·모델 검사 환경과 증거다.
 
 #502는 최종 original4 기준을 충족해 CLOSED다. #508에서 이 선행은 해결됐다. native2 paragraph capture와 canonical execution의 exact version/type·파일 owner는 아직 합의 전이다. #507 후보 고정과 기존13-field 모델 payload 재사용 방향의 Workspace 합의는 완료됐다. Editor/Workspace에 직접 요청했으며 답변과 현재 source로 계약을 구체화한다. 이 조건을 구현 시작 전에 해결한다.
 
