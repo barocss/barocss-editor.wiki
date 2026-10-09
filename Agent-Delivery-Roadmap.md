@@ -235,6 +235,12 @@ Agent 공간에서 같은 office-service dependency build exit0, actual Node cap
 
 Workspace의 새 canonical 검사에서 safe parser null-prototype 객체와 JSON 복원 객체의 strict 비교로 복구2개가 실패했다. 첫 실패는 Workspace가 보존한다. Agent wrapper는 JSON own fields/값/array order를 비교하며 plain/null-prototype 차이는 동일한 JSON 값에 영향을 주지 않는다. raw/paragraphJSON/hash는 exact이며 단순 stringify normalization으로 extra undefined fields를 지우지 않는다. 실제 wrapper 검사에서 직접 capture witness와 JSON 복원 witness를 모두 검증할 예정이다. 이를 실행한 Agent RED나 통합 성공으로 표시하지 않는다.
 
+### 실제 NodeNext consumer의 타입 연결 실패
+
+Workspace의 `review-resolution.log` 5439–5470행에서 facade `types.d.ts`의 `@barocss/schema/registry-contract`가 실제 NodeNext로 resolve되지 않음을 직접 확인했다. office-note-file package에 해당 dependency/link가 없어 `skipLibCheck`가 이 결손을 숨기고 witness.schemaBundle 타입을 약화시킨다. Workspace의 selected.map에서 TS7006이 발생했다. facade declaration AST equality/Node capture4/build0은 이 consumer 타입 연결의 증거를 대신하지 않는다.
+
+Root가 소유한 dependency/type wiring 수정과 실제 consumer resolution 검사가 필요하다. Agent는 any·복사한 RegistryBundle 타입·임시 link/stub로 우회하지 않는다. 기존 partial fa058887과 dependency b95e8824/Node4/factory24 증거는 그대로 보존한다. Workspace는 null-prototype 복구2개 실패와 타입 실패를 고친 뒤 실제 서비스 공개 경로/후보를 고정한다. 이 실패를 새 이슈로 분리해 #508 완료 기준을 우회하지 않는다.
+
 ### 다음 wrapper 검사 계획 — 실제 공통 bytes가 준비되면 실행
 
 현재 local develop은 `74ddee637f4213636f4f36fee6cb71674cc021a8`, tree `970deb228bedaf820919b783482edc01cd45c948`다. Git diff로 e0 이후 변경이 #428 검사 두 파일뿐임을 확인했다. #508 소스가 통합됐다는 뜻은 아니다. Agent 후보 dc7a37be와 고정 e0 base는 유지한다. Editor4/Workspace10 파일 준비는 진행 중이다. 최종 helper·Node facade·service re-export가 준비되면 Agent의 새 wrapper/test/API README를 연결한다.
