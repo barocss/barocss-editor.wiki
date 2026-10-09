@@ -29,7 +29,7 @@ Agent는 같은 인증된 Schema Server를 통해 원본과 정의를 읽고, �
 | 인증된 문서·전체 bundle 읽기 | [#498](https://github.com/barocss/barocss-editor/issues/498), CLOSED | 같은 HTTP/서명 JWT/privatePG와 독립 MCP SDK 검사 23/23; develop `fc5626b4` | 이 결과만으로 genuine 사용자 로그인·제품 UI·모델 실행을 증명하지 않음 |
 | 불변 선언형 정의 등록 | [#500](https://github.com/barocss/barocss-editor/issues/500), CLOSED | 같은 서버와 MCP 검사 30/30; develop `ee292957` | 등록은 문서 핀 변경이 아님 |
 | 현재 원본·후보 구조 검사 | [#501](https://github.com/barocss/barocss-editor/issues/501), CLOSED | 같은 서버와 MCP 검사 39/39; develop `927be205` | 구조 통과는 업무 의미·렌더링·저장 완료가 아님 |
-| 정확한 native2 스키마 채택 | [#502](https://github.com/barocss/barocss-editor/issues/502), OPEN | Agent 소스와 독립 검사 runner 준비 완료 | Integration의 실제 JWT/privatePG, 동시 요청·응답 유실·거부 무효과 검사 |
+| 정확한 native2 스키마 채택 | [#502](https://github.com/barocss/barocss-editor/issues/502), CLOSED | 통합 `58ba404f`; controlled JWT/privatePG 서버40·독립 SDK19, 실제 A핀1→2/B불변·CAS·응답 유실·8개 거부 무효과 통과 | genuine 사용자/모델/제품 UI·full495·출시는 별도 |
 | Note 제품 전체 A/B 스키마 흐름 | [#495](https://github.com/barocss/barocss-editor/issues/495), OPEN | 위의 bounded 기반을 재사용 | 원래 8개 기준, 제품 재열기·렌더러·복사·복원·운영 |
 
 이 표의 검사 수는 서로 다른 체크포인트다. 합산하여 전체 제품 검사를 실행한 것처럼 표시하지 않는다.
@@ -43,7 +43,7 @@ Agent는 같은 인증된 Schema Server를 통해 원본과 정의를 읽고, �
 - 같은 HTTP/current controlled signed-JWT/privatePG에서 실행한 Integration 결과, 전체 SQL 전후 비교, 도달한 동시 요청 barrier와 커밋 증거.
 - 정확한 소스 commit/tree, 검사 명령·로그·첫 실패, 운영자 실행 계약.
 
-### 현재 불변 후보
+### 보존한 Agent 불변 후보
 
 최신 Agent 후보 `38b26940210a56f412f7e465a0e3691c925901db`, tree `92de73251fdeb5ce869e7a4126b4b2e9c9a54dcf`. 부모 `062f102b01dd7fc80f67770075644d619bae3260`; 최초 기능 후보 `c4e3d1203e7558e10d0527e3fa1fd259f1be203b`. 최신 두 파일은 `apps/schema-server/test/mcp-protocol.integration.mjs`와 `apps/schema-server/MCP.md`다. 제품 기능 후보 전체는 #502의 원래 다섯 파일이다. 모든 이전 commit과 결과 파일을 보존한다.
 
@@ -59,7 +59,15 @@ Agent는 같은 인증된 Schema Server를 통해 원본과 정의를 읽고, �
 
 ### 담당과 다음 행동
 
-Agent는 runner·도구·문서의 소스 결함을 수정한다. Integration은 fixture, 메모리 토큰, 실제 서버, SQL 감사, barrier, 응답 유실과 철회를 준비·실행한다. 2026-10-09: #449 최종 로컬 통합 인계 뒤 Integration이 #502 직렬 검증 준비를 시작했다. 통합 준비 기준은 local develop `a76f571d0a9dcce4dc576a813b0a9047eee94b79`다. `502-mcp-shared-verification` 작업 공간에 가져온 원래 다섯 파일은 Agent 후보 `38b2694`와 바이트 전체가 일치한다. 원래 Agent 작업 폴더는 없어졌지만 후보 branch/commit과 RESULT SHA-256은 보존됐다. 실제 SDK/JWT/privatePG 검사는 아직 실행 결과가 없으며 #502는 OPEN이다. 실제 검증이 끝나면 Agent는 이 페이지와 #502 현재 기록을 갱신하고 즉시 다음 작업을 찾는다.
+2026-10-09: Agent가 Integration의 최종 원래 범위 증거를 독립 대조해 #502를 완료 처리했다. 통합 local develop `58ba404f68eb80664541efb92afe43d69410bb08`, tree `5967a5375ce6035a87c4c09a03fdd772e6a6e670`, 부모 `d33f06c5bded496f87f0544d2076d1143c4d0c8e`; easylogic author/committer. 최종 six source hash와 실제 commit이 모두 일치하고 Agent 네 code/test 파일은 후보38b와 바이트 전체가 같다. MCP.md의 실제 통제 검사 부록과 Integration PG harness가 최종 통합에 추가됐다. 원래 Agent checkout은 없지만 branch/commit/모든 기존 증거를 보존한다.
+
+실제 검증: 같은 persistent HTTP/current controlled signed-JWT/privatePG 서버40개와 독립 compiled SDK19회, 네 child 종료/cleanup 완료. 새 schemaId의 호환 version-parent 전환으로 A selected pin1→2를 증명했고 B의 전체 원문·핀·기존 정의를 보존했다. 실제 두 SQL waiter, 한 CAS effect, 독립 commit 확인 뒤 physical200 reply loss, exact fixed retry, stale/key-reuse/viewer/foreign/malformed/unsupported/executable/same-child revoke의 8개 whole26-table before/after 동일성이 통과했다. 필드 label 진화·실제 adoption cancel·genuine human/LLM/제품 UI는 이 결과의 범위가 아니다.
+
+Node22.22/pnpm8.15 final unchanged-budget preflight50895 exit0. serial develop 통합 뒤 actual emission96186 exit0, 네 source suite19/88101 exit0, 독립 compiled mockprotocol19가 통과했으며 emitted54 JS는 검사 후보와 같다. PG40을 통합 뒤 다시 실행했다고 주장하지 않는다. source/setup/v1/v2/v3 첫 실패와 모든 기존 oracle은 남아 있다.
+
+최종 Integration 영수증: `/Users/user/.codex/visualizations/2026/10/09/502-mcp-shared-integration-v1/INTEGRATED-RESULT.json`, SHA-256 `279dba1bbea5265187e98b4ccba38c37b790da81b1bc75f11c6317ae25d1b9cf`. mutable CURRENT를 제외한 immutable manifest47 전부 확인, manifest SHA-256 `8d617cac6835bed7946534d4a651444dd8c23bc37e9e6439cab4c84f653c1af4`. Agent 원래4 기준 인수: `/Users/user/.codex/visualizations/2026/10/09/502-agent-acceptance-v1/RESULT.json`, SHA-256 `e6ffb33e5cabafcd8a7cc8e75c1d32e47e61309399c10375e2f99556485d3084`.
+
+다음 #508은 사전 등록돼 있다. #502 선행은 충족됐다. native2 paragraph capture와 canonical execution seam/owner 합의는 아직 필요하다. Editor와 Workspace에 현재 지원 타입·실제 생산 경로·빠진 계약을 직접 요청했다. 제품 코드 writer와 모델/공유 runtime는 시작하지 않았다.
 
 ## 2단계 — #508 정확한 native2 bundle을 사용하는 문단 제안
 
@@ -76,7 +84,7 @@ Agent는 runner·도구·문서의 소스 결함을 수정한다. Integration은
 | 단계 | 구체적 결과물 | 선행 조건 / 담당 | 완료 증거 |
 |---|---|---|---|
 | 2A 사전 준비 | 전체 A1/B1 원문·핀·transitive 정의·문단 위치·요청·독립 예상 결과, 명시적 refusal matrix | Agent; 문서/정의는 untrusted data | 원문과 기대값의 immutable 파일/hash, 정적 baseline; 실행하지 않은 검사는 pending |
-| 2B 실제 입력/결과 계약 확정 | 정확한 인증된 실행 진입점, native2 paragraph capture, bundle provenance envelope, current authority/retirement 순서 | #502 accepted receipt; Editor/Workspace/Integration과 직접 seam·파일 합의 | 실제 base/tree·writer·파일 목록·입출력 타입·blocking 사유 기록 |
+| 2B 실제 입력/결과 계약 확정 | 정확한 인증된 실행 진입점, native2 paragraph capture, bundle provenance envelope, current authority/retirement 순서 | #502 accepted receipt 충족; Editor/Workspace/Integration과 직접 seam·파일 합의 | 실제 base/tree·writer·파일 목록·입출력 타입·blocking 사유 기록 |
 | 2C bounded 구현 | 같은 Schema Server 전체 bundle 확인 → 기존 local-model adapter → 정확한 source-bound review proposal | 2B 충족; Agent의 exact 독점 파일 | affected adapter/native/auth/currentness 검사와 첫 실패·수정·고정 후보 |
 | 2D 실제 통합 | 진짜 현재 OIDC/API/privatePG와 기존 설치 모델에서 review proposal 생성, A/B/registry/receipt 무변경 | Integration의 sole serial 슬롯 | 모델/runtime/digest와 input/response/proposal 출처, SQL before/after, cleanup, 통합 commit/receipt |
 
@@ -93,7 +101,7 @@ Agent는 runner·도구·문서의 소스 결함을 수정한다. Integration은
 
 ### 의존성 대기 중 관리
 
-#502의 독립 SDK 19회/서버 40개 실제 통제 검사는 Integration이 통과를 보고했다. 최종 preflight/후보/직렬 develop/영향 검사/영수증은 아직 전달 전이다. 이 보고를 #502 완료로 바꾸지 않는다. 새 native2 paragraph capture와 canonical execution seam도 아직 합의 전이다. 먼저 이 조건을 해결한다.
+#502는 최종 original4 기준을 충족해 CLOSED다. #508에서 이 선행은 해결됐다. 새로운 native2 paragraph capture와 canonical execution seam·정확한 file owner는 아직 합의 전이다. Editor/Workspace에 직접 요청했으며 답변과 현재 source로 계약을 구체화한다. 이 조건을 구현 시작 전에 해결한다.
 
 매 새 증거·실패·인터페이스 변경 때 위 단계와 dependency 표를 갱신한다. 필요한 독립 결과가 빠졌으면 후속 이슈를 사전에 생성하고 목적·범위·검사·선행 조건·담당을 적는다. blocking이 그대로이면 명목 이슈나 같은 상태의 반복 문서는 만들지 않는다. blocked 이슈를 실행 가능 상태로 바꾸려면 기록된 실제 시작 조건이 충족돼야 한다.
 
