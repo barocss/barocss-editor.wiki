@@ -4,6 +4,8 @@
 
 2026-10-10 검사 준비 checkpoint: [네 제품의 asset consumer 검사 계약](Private-Asset-Consumer-Test-Contract)에 full native/독립 byte/hash seed, 정상·거부·부분 실패, 실제 owner interface를 연결했다. 기존 #416/#509/#510/#511을 유지한다. #511의 native2 copy는 applicable #513 source transport를 조건부 재사용한다. 현재 serial priority는 Root #503 writer fixture이며 #412 wiring은 안전 checkpoint 뒤의 다음 후보다. `1e6f4b9`와 첫 실패 기록은 보존한다.
 
+2026-10-10 의존성 번호 예약: Integration/Root가 #377 Workspace 준비의 `0017_company_member_confirmation` 다음 `0018`을 #412 private-assets additive migration/wiring에 예약했다. #412 후보에는 migration source나 별도 고정 ID가 없으므로 충돌하지 않는다. 최종 full ID/SQL/checksum/registration은 Root가 안전 checkpoint에서 확정한다. 현재 코드에 migration이 생겼거나 실행됐다는 뜻이 아니다. 기존 `0006`/`0010`과 현재 #503 우선순위를 유지한다.
+
 사용자는 이 대화에서 이슈 완료 후 다음 이슈를 직접 찾고, 필요한 이슈가 없으면 로드맵에 맞춰 만들고, Wiki를 직접 관리하며 진행하라고 지시했다. 추가 지시에 따라 의존성이 준비되지 않은 동안에도 로드맵을 계속 보강하고 필요한 후속 이슈를 사전 생성한다. Planner에는 새로 만든 이슈의 번호·제목·링크만 알린다. 이 지시는 이 실행 영역의 다음 작업 선정과 이슈 생성에 적용한다. 기존 이슈의 원래 완료 기준과 다른 작성자의 진행 중 변경을 보존한다.
 
 전체 목표는 [제품 진행 지도](Product-Delivery-Map)와 저장소의 [WP 구현 순서](https://github.com/barocss/barocss-editor/blob/develop/docs/specs/wonffice-platform-delivery.md)를 따른다. 이 페이지는 자산·복구·설치 작업의 현재 실행 순서와 증거를 관리한다.
@@ -245,3 +247,5 @@
 2026-10-09 복사 순서 보강: 기존 네 consumer 이슈의 범위와 완료 기준에 destination document 생성 receipt→asset ready→native reference binding→snapshot confirmation을 명시했다. #416의 새 서버 문서 복사와 current source/destination 권한·full source 보존·다른 reader·native/static 독립 출력 기준을 추가했다. 새 이슈 없이 계약·metadata만 보강했으며 source checkout 복구나 runtime 변경을 수행하지 않았다.
 
 2026-10-10 독립 준비: 현재 local develop `c7d91d9f1a4a6999be55b4d8057193fdc26e2083`와 existing #513 copy/host source를 확인했다. #412 기존 PNG/JPEG/GIF/WebP seed 네 개의 바이트 수·SHA256을 Python으로 독립 계산해 공통 fixture 계약에 적었다. 네 consumer에 정상·거부·부분 실패 기대값과 owner interface 준비를 연결했다. 실제 제품/private runtime campaign은 실행하지 않았으며 새 이슈·lease·role·schedule을 만들지 않았다.
+
+2026-10-10 번호 checkpoint: #412 immutable seven-file delta와 manual을 확인하여 다른 migration ID 요구가 없음을 확인했다. Root의 `0018` dependency reservation을 계약·이슈에 기록했다. Migration 등록·DB/S3 실행·source activation은 수행하지 않았다.
