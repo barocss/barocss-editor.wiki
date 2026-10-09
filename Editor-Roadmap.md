@@ -15,8 +15,8 @@ Editor 결과물은 실제 원본의 전체 native와 렌더링된 모델, 마�
 | 순서 | 작업 | 결과물 | 시작·진행 조건 | 현재 상태 |
 |---|---|---|---|---|
 | 1 | [#497](https://github.com/barocss/barocss-editor/issues/497) 읽기 전용 Note 단계의 권한 종료 | 표시된 단계가 캡처 읽기 권한 종료 즉시 닫히는 네 파일 후보와 보존 검사 | accepted local develop 927be205; Workspace의 terminal subscribeRetirement 계약 | 구현·통제된 검사 진행. 기존 Office/Note 호스트는 383ac5ac에 통합됨. 실제 OIDC/API/PG 인수는 남음 |
-| 2 | [#449](https://github.com/barocss/barocss-editor/issues/449) 기존 버튼 검증 목록의 mixed receipt 오류 | legacy·native 결과가 함께 있어도 기존 버튼 검증을 재열 수 있는 엄격한 클라이언트 | Integration의 정확한 불변 기준 커밋. 두 Word 파일 소유 범위 | 다음 기존 이슈. 새로운 native 결과를 legacy로 검사해 목록이 실패하는 소스 결함이 보고됨. Editor RED는 아직 실행 전 |
-| 3 | #495의 명시적 native2 편집 호스트 연결 | 이미 있는 보호된 target 편집 코어를 실제 Note 호스트와 현재 writer 권한에 연결하는 bounded child | #497 권한 종료 후보 수용, #502 실제 선택 pin 변경 인수, [#503](https://github.com/barocss/barocss-editor/issues/503)의 fresh writer 계약. 기존 이슈와 중복 확인 | 다음 이슈가 없을 때 등록할 후보. 새 이슈·구현·writer grant는 아직 없음 |
+| 2 | [#449](https://github.com/barocss/barocss-editor/issues/449) 기존 버튼 검증 목록의 mixed receipt 오류 | legacy·native 결과가 함께 있어도 기존 버튼 검증을 재열 수 있는 엄격한 클라이언트 | 정확한 source-only 기준 aae0d0e; 합의한 Word 세 파일 | 후보141394ad의 다섯 suite29 검사와 실제 full preflight0 통과. Integration에 전달됨. 실제 혼합 목록·재열기 인수는 남음 |
+| 3 | [#504](https://github.com/barocss/barocss-editor/issues/504) 한 native2 스키마 채택의 미리보기·확인 | 원본 전체 native를 보존한 단일 pin 후보, advisory validation, 명시적 확인, 정확한 receipt recovery와 A2 재열기 | #497 종료 후보 수용, [#503](https://github.com/barocss/barocss-editor/issues/503) 실제 고정 요청·현재 권한·복구 계약. #502 실제 선택 pin 검증 재사용 | 중복 확인 후 Editor가 직접 등록. 독립 native/model baseline 준비부터 진행. 쓰기·화면 활성화는 아직 없음 |
 | 4 | [#446](https://github.com/barocss/barocss-editor/issues/446) 한 Note 블록의 의견·수정 요청 | 실제 블록 선택, 저장·재열기·위치 찾기, 역사적 버전 및 별도 revision request | durable block locator, codec/history/copy 계약과 현재 feedback 저장 인터페이스 | 조건부 후속. transient SID·동일 문장으로 재연결하지 않음 |
 | 5 | [#312](https://github.com/barocss/barocss-editor/issues/312) Note 호스트 문서 | 실제 지원 명령·저장 위치·복구·권한 종료·native 제한을 실행 예와 함께 설명 | 수용된 제품 흐름과 정확한 source/build/consumer 결과 | 실제 지원 범위를 확인한 뒤 기존 이슈를 재사용 |
 
@@ -39,23 +39,25 @@ Workspace는 `auth-client.ts`, `native2-authenticated-reader.ts`, `main.tsx`, �
 5. unsubscribe, model close, factory retire는 자신의 자원만 한 번 정리한다. 원본은 계속 mounted 상태다.
 6. Node22.22/pnpm8.15의 변하지 않은 preflight와 영향받은 native·host 검사가 정확한 후보에서 통과한다. Integration은 동일한 Workspace/Editor 후보를 한 번 조립해 source/compiled desktop과 실제 OIDC/API/privatePG·만료·계정 변경 경로를 확인한다.
 
-첫 통제된 Note-host 실패는 기존 5 PASS/신규 2 FAIL이었다. 종료 알림을 보내도 표시 단계가 남았다. Editor 네 파일 후보 `03592b00d311c95eced49ebfd84180530e41b3b3`에서 영향받은 다섯 파일 84개 검사가 통과했다. Workspace 불변 후보 `4f153865942ed3150193212f000ab0e5d2d1ccdc`를 조립한 `87f356401b58580a2ac382a9eeccaf49390fa2e9`에서 여섯 파일 97개 검사가 통과했다. 전체 preflight가 진행 중이다. 실제 토큰 deadline/clearSession의 화면·API·PG 인수는 Integration이 별도로 실행한다. 결과 위치: `/Users/user/.codex/visualizations/2026/10/09/497-read-lease-retirement-v1`. 첫 RED와 검사 기대 오류를 수정한 중간 실패도 삭제하지 않는다. 이 기록은 원래 #497의 실제 인수를 완료하지 않는다.
+첫 통제된 Note-host 실패는 기존 5 PASS/신규 2 FAIL이었다. 종료 알림을 보내도 표시 단계가 남았다. Editor 네 파일 후보 `03592b00d311c95eced49ebfd84180530e41b3b3`에서 영향받은 다섯 파일 84개 검사가 통과했다. Workspace 불변 후보 `4f153865942ed3150193212f000ab0e5d2d1ccdc`를 조립한 `87f356401b58580a2ac382a9eeccaf49390fa2e9`에서 여섯 파일 97개 검사가 통과했다. Node22.22/pnpm8.15 full preflight가 exit0으로 완료됐다. lint2665/기존533 errors·7381 warnings/0 new, source45·3 known-broken, 테스트 budget은 모두 동일하다. 정확한 원본 결과와 source hash를 고정해 Integration에 전달했다. 실제 토큰 deadline/clearSession의 화면·API·PG 인수는 Integration이 별도로 실행한다. 결과 위치: `/Users/user/.codex/visualizations/2026/10/09/497-read-lease-retirement-v1`. 첫 RED와 검사 기대 오류를 수정한 중간 실패도 삭제하지 않는다. 이 기록은 원래 #497의 실제 인수를 완료하지 않는다.
 
 ## 2. #449 mixed receipt 오류
 
-공유 목록은 기존 button-verification과 native-work 검증 결과를 함께 저장한다. 기존 클라이언트가 모든 행을 legacy receipt로 검사하면 첫 native 결과 뒤 `invalid_receipt`가 발생한다. 다음 exact base는 Integration이 제공한다.
+공유 목록은 기존 button-verification과 native-work 검증 결과를 함께 저장한다. 기존 클라이언트가 모든 행을 legacy receipt로 검사하면 첫 native 결과 뒤 `invalid_receipt`가 발생한다. 정확한 source-only 기준은 `aae0d0e94c9be22e392c43374d7891bd9f977ac1`/tree `b3b2d6a2b7b42a89e488be5337f9a249096bad00`이며 Integration이 제공했다.
 
-Editor 최초 소유: `apps/word/src/criterion-verification-client.ts`, `criterion-verification-client.test.ts`. native full validator를 공유하려면 기존 `work-result-verification-client.ts`의 정확한 추가 소유 범위를 먼저 합의한다.
+합의한 Editor 소유: `apps/word/src/criterion-verification-client.ts`, 새 `criterion-verification-client.test.ts`, `work-result-verification-client.ts`. 기존 full decoder를 순수 `readWordWorkReceipt(value, {tenantId, documentId})`로 추출해 양쪽에서 재사용한다. decoder body는 기존 closure 들여쓰기를 제거한 뒤 byte 비교로 동일함을 확인했다. scope UUID 사전 조건만 명시했다.
 
 완료 기준은 valid legacy-only와 mixed known-native 목록 재열기, 기존 legacy 인증·ID·hash·context 유지, unknown discriminator와 malformed row 거절, current authority·historical receipt 불변이다. 단순 kind 필터로 malformed native 행을 버려 통과시키지 않는다. 첫 RED·수정 후보·검사 로그·정확한 파일 hash를 남긴다. Integration은 실제 버튼 UI·native check·재열기·API/privatePG 회귀를 실행한다. 원래 #449의 모든 조건이 충족되기 전에는 닫지 않는다.
 
-## 3. 다음 native2 편집 이슈의 등록 조건
+Source 후보 `141394ad9b3dfbda62841c6dfc03c68802218071`/tree `3f4e432810d70fcd00a0beff37c8a137144860c3`은 정확한 세 파일이다. 최초 mixed-list RED2FAIL/2PASS를 보존했고 final29 PASS(신규 legacy4/nativeclient5/panel2/기존 button service8/native evaluator10)와 Node22.22/pnpm8.15 exact-final preflight0, lint2678/기존533 errors·7381 warnings/0 new, source45·3 known-broken, Word test0/0를 확인했다. fresh worktree의 Word criterion/Note-file dist 누락은 제품 실패와 따로 기록하고 캐시 빌드로 해소했다. Integration은 실제 기존 버튼과 mixed native 목록·재열기·current authority를 검증한다. 원래 #449는 아직 열려 있다.
 
-새 parent는 만들지 않는다. 기존 #495의 아직 빠진 호스트 기능 중 Editor 책임만 bounded child로 등록한다. 기존 보호된 target editing·codec·저장 CAS·fixed request recovery를 다시 구현하지 않는다.
+## 3. #504 한 스키마 채택 소비자의 결과물
 
-[#503](https://github.com/barocss/barocss-editor/issues/503)은 Workspace가 등록한 mutation transport 선행이다. 캡처 Office 로그인·scope에 묶인 validation POST, snapshot PUT, update-receipt GET과 고정 raw/revision/hash/prior-pin/key를 제공할 예정이다. 현재 Note UI에는 연결되지 않았다. 정확한 불변 API와 실제 인수 결과를 받은 뒤 소비한다.
+새 parent를 만들지 않고 기존 #495의 빠진 인간 Note 채택 소비자를 bounded child #504로 등록했다. #497은 readonly staging, #503은 Office mutation transport, #502는 Agent/MCP이므로 중복 소비자가 아니다. 현재 보호된 editable-target core는 native source 세션과 확인된 adoption proof 뒤 원본 소유권 retirement를 요구한다. legacy source에서 바로 같은 core를 호출할 수 있다고 가정하지 않는다. #504는 먼저 readonly candidate preview와 정확한 채택·receipt·재열기만 연결한다. 일반 native2 편집과 old history handoff는 뒤의 별도 검증 단계다.
 
-새 이슈에는 실제 사용자 행동, 현재 accepted base/tree, 정확한 native·host 파일, Workspace writer grant 인터페이스, #502 실제 A의 선택 pin v1→v2/B 불변 결과, Integration runtime 범위, whole native/model 기대값을 적는다. readonly read provenance를 writer 권한으로 사용하지 않는다. dirty/pending/composition·stale authority·revocation·외부 source 변경·저장 응답 유실·후속 초안·재열기 조건을 명시한다. 선행 계약이 준비되지 않았다면 등록·독립 검사 준비와 실제 편집 활성화를 구분한다.
+[#503](https://github.com/barocss/barocss-editor/issues/503)은 Workspace가 등록한 mutation transport 선행이다. 캡처 Office 로그인·scope에 묶인 validation POST, snapshot PUT, update-receipt GET과 고정 raw/revision/hash/prior-pin/key를 제공할 예정이다. 현재 Note UI에는 연결되지 않았다. 제안된 실제 모양은 `createAuthenticatedNative2Mutation().open(scope)`의 captured source/currentness/terminal subscription과 `prepare`, `validateSource`, `validate`, `update`, `recover`다. 아직 고정·수용되지 않았다. WeakMap으로 branded된 live attempt의 서버 재시작 복구와 브라우저 reload 뒤 고정 요청 복구는 별개다. fresh head로 이전 요청을 다시 만들지 않는 supported requalification/정직한 refusal 계약을 Workspace에 직접 확인 중이다. 정확한 불변 API와 실제 인수 결과를 받은 뒤 UI write 소비자를 연결한다.
+
+이슈에는 실제 사용자 행동, 현재 accepted base/tree, 정확한 native·host 파일, Workspace writer grant 인터페이스, #502 실제 A의 선택 pin v1→v2/B 불변 결과, Integration runtime 범위, whole native/model 기대값을 적었다. Editor 후보 파일은 새 `native2-schema-adoption-preview.ts`/test, 새 `native2-schema-adoption-panel.tsx`/test, 안전한 앞선 checkpoint 뒤 `server-workspace.tsx`다. 실제 파일 claim과 branch/base는 code 전에 고정한다. readonly read provenance를 writer 권한으로 사용하지 않는다. dirty/pending/composition·stale authority·revocation·외부 source 변경·저장 응답 유실·후속 초안·재열기 조건을 명시한다. 선행 계약이 준비되지 않았다면 등록·독립 검사 준비와 실제 편집 활성화를 구분한다.
 
 ## 매 이슈에서 남길 증거
 
@@ -71,3 +73,14 @@ Editor 최초 소유: `apps/word/src/criterion-verification-client.ts`, `criteri
 #434 object Undo/Redo 보류, #420 Apply unavailable, Research와 Yorkie 정지, 모바일 QA 제외, physical OS IME 별도 기록을 유지한다. #495의 원래 여덟 조건, Goal13과 privacy/account/operator/backup/install/release는 부분 후보에서 완료되지 않는다. 일반 제품 코드는 로컬에 남기며 release는 별도 수용을 따른다.
 
 연결 문서: [Editor 계약](Editor-Ownership-and-Contracts), [제품 전달 지도](Product-Delivery-Map), [Wonffice 운영 모델](Wonffice-Operating-Model).
+
+
+### #504 단계별 산출물과 확인 방법
+
+1. **기존 기반 baseline:** 실제 기존 native A1/A2/B 모델·이력·중첩 자원을 독립 기대값으로 연다. 기존 codec/adopt/pending/protected-target 검사를 재사용하고 지원 범위·실패·source hash를 기록한다. 새 consumer 구현이나 write 인수로 표시하지 않는다.
+2. **readonly proposal:** explicit full native2 JSON을 데이터로 받아 전체 document body/ID/attributes/marks/resources/references/page를 비교한다. 하나의 선택 pin만 바뀌고 나머지 순서와 exact closure는 유지해야 한다. 미지원·두 pin 변경·body 변경은 명명된 refusal이며 양쪽 raw는 남긴다. 지원 candidate는 완전한 readonly model/view로 확인한다.
+3. **실제 transport 연결:** accepted #503 source/interface를 받아 fresh actor/source head/원본 hash·revision·prior pin을 캡처한다. caller JSON·role·token이 권한이 되지 않는다. 구조 통과는 advisory 문구로 표시하며 별도의 인간 확인 전에는 PUT을 보내지 않는다.
+4. **고정 채택·복구:** 확인한 key/body만 보낸다. lost ACK와 뒤에 편집한 candidate를 각각 보관하고 같은 요청을 recover/retry한다. JSON attempt 재생과 fresh newer head로 이전 요청 대체를 금지한다. 브라우저 재시작의 supported requalification 또는 정직한 보류 경로가 확인돼야 이 단계를 인수한다.
+5. **실제 결과:** A의 선택 pin v1→v2와 whole native/model·definition을 정확히 재열고 B raw/hash/revision/pins/model은 그대로임을 확인한다. source 원본의 마지막 입력·이력·논리 selection과 닫기 후 focus/scroll은 유지한다. Integration이 exact source/compiled UI와 genuine OIDC/current API/privatePG·viewer/expiry/ABA/restart를 확인한 뒤 child closure를 검토한다.
+
+Source/controlled/compiled/integrated/genuine/accepted/released를 같은 상태로 묶지 않는다. 기존 #497과 #449의 전체 조건이 열려 있으면 열려 있다고 기록하며, 그 결과를 기다리는 동안 의존이 준비된 독립 Editor 산출물을 진행한다.
