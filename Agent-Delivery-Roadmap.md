@@ -71,7 +71,7 @@ Node22.22/pnpm8.15 final unchanged-budget preflight50895 exit0. serial develop �
 
 ## 2단계 — #508 정확한 native2 bundle을 사용하는 문단 제안
 
-[#508](https://github.com/barocss/barocss-editor/issues/508)은 사전 등록된 Agent 구현 이슈다. 현재 **PLANNED / 의존성 대기**이며, 등록만으로 제품 코드·모델 호출·공유 검사를 시작하지 않는다. 기준 관찰 소스는 local develop `d33f06c5bded496f87f0544d2076d1143c4d0c8e`다. 실제 작업 시작 시 최신 accepted base/tree를 다시 고정한다.
+[#508](https://github.com/barocss/barocss-editor/issues/508)은 사전 등록된 Agent 구현 이슈다. 현재 **trusted factory source checkpoint 완료 / 공통 helper·consumer·실제 통합 미완료**다. 사전 등록 당시 PLANNED/blocked 기록은 이력으로 남긴다. 합의한 scoped 소스 준비만 진행하며 등록이나 unit 통과로 모델 호출·공유 검사를 시작하지 않는다. 기준 관찰 소스는 local develop `d33f06c5bded496f87f0544d2076d1143c4d0c8e`다. 실제 작업 시작 시 최신 accepted base/tree를 다시 고정한다.
 
 ### 확인한 결손과 재사용
 
@@ -178,6 +178,20 @@ Integration이 확인한 Node facade 담당 경로는 `packages/office-note-file
 | Integration | 기존 `packages/office-note-file/src/index.ts`, `types.d.ts`, 필요한 기존 build wiring; scoped policy/config/main | actual Node22 pure bridge와 exact declarations·legacyexports 확인, 한 configured ProjectStore와 distinct trusted methods 연결. 공유 runtime는 기존428 serial 검증 순서 유지 |
 
 native-session.ts는927→e0에서 바이트 변경이 없다. local-agent는 이전 accepted 모델/transport 변경이 있어 e0 원본을 그대로 기준으로 삼는다. 새 source는 managed `508-native2-agent-review` 공간에서 작업하며 human checkout42e9와 develop을 편집하지 않는다. 공유 package/lock/config/preflight budget은 바꾸지 않는다. Source factory 통과를 capture/authority/API/PG/actual model 인수로 표시하지 않는다. 각 author의 한 불변 후보와 실제 검사를 Integration에 직접 인계하며 원래 whole508 통합 조건이 충족돼야 닫는다.
+
+### 정확한 문단 위치를 전달하는 data sidecar
+
+canonical method는 `generateNative2Review(input, witness: Native2ParagraphReviewWitness)` 방향으로 합의했다. witness는 별도의 trusted data 인자이며 모델의13-field payload/inputHash/provenance 모양은 그대로다. target.nodeId는 원래 Project target UUID이므로 같은 paragraphJSON이 반복된 문서에서 quote 검색으로 index를 찾지 않는다. Workspace가 locked raw+exact selector에서 witness를 계산하고 Agent wrapper가 실제 같은 pure capture(raw,witness.paragraphIndex)로 전체 값·page·raw/pin/bundle/witness hash·target.text를 다시 대조한다. sidecar는 현재 등록 정책/actor/epoch 권한을 대신하지 않는다. 이전 generate(input)이나 native-v1 apply로 fallback하지 않는다.
+
+기존 registrySha256은 정확한 UTF8 입력65536-byte guard를 가진다. Editor는 같은 함수를 그대로 쓰고 raw/paragraph/domain bundle 입력이 넘으면 `native2_paragraph_review_too_large`로 거부한다. 전체 바이트는 보존하며 common quote/target/prompt 제한도 각각 적용한다. 이 제한으로 모든65536-byte 원문이 모델 입력에 들어간다는 보장은 없다. Factory의 native2 instruction 출처는 기존 provenance field의 `adapterVersion: 4-native2-review-v1`로 구분하고 기존 v1은4를 유지한다.
+
+### Agent의 첫 bounded source checkpoint
+
+두 파일 `apps/office-api/src/local-agent.ts`와 `test/local-agent.test.ts`의 로컬 commit은 `dc7a37be3b6094747fd6fd956c982f4280d6c546`, tree `bac785d863e2c31448b60f2babbb2869ff4b66f2`, parent e0d5f75a다. managed `codex/508-native2-agent-review`는 clean이며 author/committer는 easylogic <cyberuls@gmail.com>이다. 원본 source·prompt expression·baseline19를 보존한 뒤 새 trusted native2 review factory를 추가했다. 같은 engine의 metadata/transport/parser/provenance/예산을 재사용하고 기존 default prompt/adapterVersion4를 유지한다. native2 factory는 paragraphJSON을 구조적 검토 자료로 설명하며 `4-native2-review-v1`로 provenance를 구분한다.
+
+Controlled24(기존19+새5)가 통과했다. 전체 원문+bundle+marked multi-run/pageReference paragraph와 root pin encoding은 그대로 복원되고13field/inputHash/proposal/provenance가 유지된다. caller mode/approval extra field와 raw hash 변조는 transport0, full prompt 초과는 context_limit/transport0, applied extra output은 invalid_output, 전송 상실은 unknown/no retry다. 실제 local model inference나 native/current-policy admission은 실행하지 않았다. A/B/registry/receipt persistent no-effect는 이 factory unit으로 인수하지 않는다.
+
+실제 Node22.22.0/pnpm8.15.0 unchanged-budget preflight87576 exit0: lint2680/기존533 errors·7381 warnings/new0, source45/known3, 모든 test budget 유지(API0/0). offline frozen install은 tracked package/lock/config를 바꾸지 않았다. Frozen `/Users/user/.codex/visualizations/2026/10/09/508-native2-agent-factory-v1/FACTORY-RESULT.json`, SHA-256 `d7c3bfe08f090c0fe9a3275afe7f462bf763860657659d3d2d90dd72959ccca9`. 이 결과는 **부분 source checkpoint**이며 whole508 인계/통합/인수 완료가 아니다. 실제 pure helper + Root Node facade + Workspace service re-export를 받은 다음 새 wrapper/test/README를 연결하고 한 완성된 author 후보를 Integration에 전달한다. Issue는 OPEN이다.
 
 ### 실행한 선행 조건 검사
 
