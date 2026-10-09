@@ -259,3 +259,12 @@ Agent와 실제 서버 결과 binding에 합의했다: productnote/operationnote
 원본 source에서 변경 전 입력shape5개 검사 중 실제2FAIL/3PASS를 기록했다. 최초 상대경로 파일 작성 실패와 no-tests 실행은 setup 오류이며 featureRED와 분리한다. 완전 독립 A/B literal을 data-only로 복사한 controlled canonical/SQL/provider 검사를 준비했다. 실제 purehelper를 복제하거나 fake native success를 넣지 않았다. 완전 대상·bundle·marked/plain runs·pageReference·B불변·13fields·거부·heldauthority/source/laterrequest/policy/pause·unknown복구·accept/ack 차단을 실제 고정 Node 모듈과 함께 실행한다. 이 테스트의 SQL/provider doubles는 실제 PG/OIDC/model 증거가 아니다.
 
 다음 순서: Root immutable facade/delta/check receipt를 받는다 → 격리된 자체 branch에 정확한 dependency를 한 번만 결합한다 → actual Node22.22/pnpm8.15의 전체 service units/configured types/compiled public import/unchanged-budget fullpreflight를 실행한다 → checkedsource와 localcommit의 hash가 같은 한 coherent Workspace 후보를 직접 Integration/Agent에 인계한다. 부분31abb와 전체branch를 중복 import하지 않는다. Agent wrapper와 Root bootstrap/actual serial model/API/privatePG/browser 및 원래508AC는 이후에도 별도 인수 대상이다.
+
+
+### #508 현재 검사 결과와 새로 확인한 타입 의존성
+
+Root 불변 bridge/policy 후보fa058887/treeb623ed65/RESULT13451d9d의 정확한13paths를 자체 branch에 한 번 적용했다(자체 dependency commitdc6cb4d8). Editor63db4를 다시 import하지 않았다. 실제 자체 Node facade 재빌드0 뒤 canonical 전체 Service 검사18files/최종271PASS, newreview37PASS다. 최초266검사264PASS/2FAIL은 null-prototype bundle과 복원 JSON의 비교 오류였고, 첫 수정258PASS/8FAIL·중간266PASS도 보존했다. 현재 strict own-key/모든JSON값/arrayorder 비교는 plain/null-prototype 모두 허용하면서 extra undefined필드·segments순서·paragraphJSON문자열·storedselector 변경을 거부한다. 관측된 복사 불가 provider응답은 unknown 대신 namedinvalid_proposal이며 원문 효과가 없다. 이들은 controlled SQL/provider 결과이고 실제 PG/OIDC/model/browser 결과가 아니다.
+
+실제 configured type 검사는TS7006 한 건으로 실패했다. traceResolution5439-5470에서 office-note-file/types.d.ts의 @barocss/schema/registry-contract가 해당 패키지의 dependency/link 부재로 해석되지 않았고 skipLibCheck가 RegistryBundle을any로 숨긴 것을 확인했다. textualAST 일치나 Noderuntime통과는 resolvedtype검증이 아니다. Root/Agent에 전달했으며 Root가 자신의 package/lock/declaration 소비자 검사로 수정한다. Workspace는 callbackanycast·복제type·임시link·budget완화를 하지 않는다. Root fa058와 원래 실패는 그대로 보존한다.
+
+현재 canonical3files/newreviewtest/README는 uncommitted WIP이며 정책31abb는 불변이다. 타입 수정의 고정 dependency를 받은 뒤 실제 source/testtypes, compiledservice/publicentryNodeimport, 같은소스 전체 Node22.22/pnpm8.15 unchangedpreflight를 완료하고 coherent Workspace 후보 하나를 인계한다. 일시 prepared manifest는508-project-review-workspace-v1/REVIEW-PREPARATION.json이며 이후 실제 최종바이트/검사로 갱신한다. #508 원래 통합 기준은 OPEN이다. 기존 Office Projectclient의 native-v1 binding 검증은 여전히 새 native2review binding을 거부하므로 일반 UI 표시·검토/적용 흐름은 별도 후속 제품 경계다. 이 서버 결과를 현재 전체 Note 업무 흐름의 완성으로 표시하지 않는다.
