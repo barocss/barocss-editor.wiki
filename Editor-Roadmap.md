@@ -199,3 +199,13 @@ RESULT `/Users/user/.codex/visualizations/2026/10/10/504-adoption-validation-con
 Caller `Native2ReadonlyStage` 인터페이스에는 isCurrent/dispose만 있고 terminal subscription은 없다. 첫 validate 전 stage를 닫으면 current-use 시점에서만 종료를 발견한다. **기존 UI staged-read close/onRetire handler가 coordinator.dispose를 함께 호출해야 idle 즉시 정리된다.** 현재 시험이 idle stage close notification을 증명한다고 쓰지 않고 caller stage를 controller가 dispose하지 않는다. 이 조건은 다음 기존504 UI wiring slice에서 같은 owner 파일과 lifetime으로 연결한다. 추가파일/이슈/루틴 승인 gate는 없다.
 
 뒤이은 source 순서는 1) 기존 source/stage 모델·input/history와 optional507 private callback을 실제 Note panel에 연결하고 close hook을 수리, 2) 분리된 인간 확인/원래 journal의 fixed operation을 고정, 3) current actor/source 재검사 후 exact update/receipt/current reread, 4) lostACK/unknown/original9 fresh recovery/no-receipt exact retry/laterdraft/restart/A2-only 성공과 fullB 보존, 5) Root serial source+compiled/genuineOIDC/API/privatePG와 original전체조건이다. Authority는 현재 private host/server에서 확인하며 metadata/structural validation을 writer grant로 만들지 않는다. 각 새 source slice는 exactbase/files/originalbaseline을 code 전에 기록하고, 실제 경계 문제를 곧바로 해결한다. 공유 genuine 검사만 남았다는 이유로 독립 준비를 멈추지 않는다.
+
+## #497 Office 호스트의 실제 목록 새로고침 경로 — 2026-10-10
+
+실제 Root 캠페인61238은 전체 A1/B/A2 단계 뒤 Note 목록 새로고침 버튼이 없어 실패했다. Office는 workspaceNavigation:true로 Note를 열지만 버튼은 false일 때만 렌더됐다. 별도 Office catalog 조회는 이 Note 경로의 검증을 대신하지 않는다. 기존 실제 문서 메뉴 → 문서 작업 → 목록 새로고침 경로에 같은 metadata-only handler를 노출했다.
+
+불변 후보 `16600bb5e967a6e89778cb418e7777d7ae2984c4`, tree `49a2a95e2c384d38450c7ae111ceaa99a9e6645e`, parent35a97255는 기존 server-workspace.tsx와 navigation.test.tsx 두 파일만 바꾼다. Production 변경은 기존 조건 하나 제거다. 메뉴를 열기 전 panel은 숨겨진다. Source/session/history/input/draft, busy/pending, sticky denied/unknown authority 및 current-client guard는 유지된다. 일반 native2 open/save나 Office callback은 추가하지 않는다.
+
+기존34PASS/새3FAIL을 보존했다. 최종 joined184 검사와 actual Node22.22/pnpm8.15 fullpreflight64472 exit0을 확인했다. 모든 budget은 같다. RESULT `/Users/user/.codex/visualizations/2026/10/10/497-hosted-metadata-refresh-v1/RESULT.json` SHA256 `5fccaa85b3026945a75cea937c15b51e321ea8d5639701d951dc247bc024775d`. Root와 Verification에35→166 두 파일 delta를 직접 전달했다. 실제 캠페인 재검사는 Root가 진행한다. 원래497 다섯 조건,495 여덟 조건,504/Goal/release는 완료가 아니다.
+
+다음 독립504 소스는681 기준의 operation/controller 경계다. 현재497 호스트 두 파일에는 쓰지 않는다. Workspace는 기존503/506/507의 실제 callable seams와 새 read factory의 독립 수명을 재확인했다. 고정 요청을 durable journal에 기록한 뒤 명시적 확인으로만 PUT을 실행한다. Receipt와 fresh A2 reread, unknown/later draft/recovery는 별도 상태로 기록한다. 구체적 파일·기준·원래 baseline을 먼저 고정한다.
