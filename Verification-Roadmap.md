@@ -19,7 +19,7 @@
 | 순서 | 이슈 | 상태와 필요한 결과 |
 | --- | --- | --- |
 | 완료 | [#449 실제 Word 결과 검증](https://github.com/barocss/barocss-editor/issues/449) | local develop a76f571d/tree ed056479의 원래 7개 기준을 Execute Verification이 대조하고 CLOSED로 재조회했다. 실제 v16/v9 증거, controlled17, mixed client 수정, button7/3 Chromium과 최종35-path gate/통합 회귀를 수락했다. final-tree genuine/mixed UI 재실행으로 표시하지 않는다. |
-| 현재 | [#423 native requirement–decision pair](https://github.com/barocss/barocss-editor/issues/423) | 기존 구현의 현재-source 수락 대조를 시작했다. 과거 auth source1309 중 현재1195 같음/114 변경을 확인했다. 기존 auth1와 local copy/restore/refusal/legacy3, 구체적으로 영향받은 native/domain 검사를 준비했다. 실제 현재 실행은 Integration이 담당한다. |
+| 현재 | [#423 native requirement–decision pair](https://github.com/barocss/barocss-editor/issues/423) | 기존 구현의 현재-source 수락 대조를 시작했다. 과거 auth source1309 중 현재1195 같음/114 변경을 확인했다. 현재 소스의 실제 local copy/restore/refusal/legacy 3개가 통과했다. auth1은 편집 직후 전체 native 비교에서 실패했다. #468이 보존하는 marks 필드 생략을 옛 검사만 빈 배열로 바꾸는 원인을 확인했다. 정확한 기대값 수정·필수 검사 후 auth 전체 사례를 다시 실행한다. 실제 서버·DB·브라우저 실행은 Integration이 맡는다. |
 | 다음 | [#428 정확한 criterion 확인](https://github.com/barocss/barocss-editor/issues/428) | #423 원래 기준을 완료한 뒤 실제 trusted-original→local restored/new-ID derived 문서의 confirmation/UI 무상속 및 preview/native 회귀를 확인한다. |
 | 다음 | [#431 실제 등록 검증 실행](https://github.com/barocss/barocss-editor/issues/431) | #423/#428 기준 완료 뒤 기존 실제 버튼 검증 증거와 actual restored-new-ID confirmation/execution/UI 무상속 기준을 대조한다. |
 | 이후 | [#493 Note 업무 흐름](https://github.com/barocss/barocss-editor/issues/493), [#290 연결 업무](https://github.com/barocss/barocss-editor/issues/290) | 현재 구현 상태를 확인하고 실제 업무 결과 검증을 맡은 기존 이슈를 우선한다. 빠진 최소 범위에만 새 이슈를 만든다. |
@@ -38,9 +38,9 @@
 - 실제 변경 v9: 적용된 보호 문단 변경은 failed 영수증을 만들었다. 같은 실행의 보존 사례 실패는 원래 기록에 남긴다.
 - controlled API/전용 PostgreSQL/JWKS: 복사·복원 포함 17개 검사가 통과했다. 원본과 같은 bytes/hash/revision/business metadata의 복사 문서도 원본 결과를 상속하지 않았다. revision 4로 복원한 내용은 revision 2 영수증을 최신 증거로 바꾸지 않았다.
 - gate: Node 22.22.0/pnpm 8.15.0. v16 preflight exit 0과 source32 일치 확인. 후속 copy/restore gate exit 0과 current source32 일치는 독립 qualification에서 확인했다.
-- 최신 회귀: shared verification list의 button/native 혼합 영수증을 기존 button-only decoder가 거부한다. Editor가 정확한 3개 client/strict decoder 파일의 failing test와 수정을 맡았다. 새 failing test·수정 후 결과는 아직 pending이다.
+- 당시 최신 회귀: shared verification list의 button/native 혼합 영수증을 기존 button-only decoder가 거부했다. 이후 정확한 3개 client/strict decoder 파일 수정과 회귀를 완료했다. 최종 수락은 위 기록을 따른다.
 - 별도 기존 button executor 회귀: session39823 exit0, 7 checks/3 actual Chromium invocations. compiled registered executor/private PostgreSQL 증거이며 genuine OIDC/UI는 아니다. 첫 migration catalog assertion 실패를 보존하고 exact catalog 1줄을 수정했다. 추가된 service harness를 포함한 source33 및 이후 client 수정에는 새 gate가 필요하다.
-- 남음: 수정 후 검사, 최종 로컬 통합 HEAD, 필요한 회귀 실행 기록, 원래 7개 기준의 최종 대조. #449는 아직 OPEN이다.
+- 당시 남은 항목: 수정 후 검사·최종 통합·회귀·원래 7개 기준 대조. 이후 모두 완료해 #449를 닫았다.
 
 실제 브라우저·모델 증거와 controlled API/DB 증거의 범위를 구분한다. Chrome 155 close 실패와 physical OS IME 미실행은 별도 한계로 유지한다. 개별 조건 통과를 전체 제품·출시 완료로 바꾸지 않는다.
 
@@ -70,6 +70,18 @@
 - 실제 복사·복원: rich native 내용은 유지하고 독립 파생 항목에는 새 ID를 부여한다. 내부 관계를 새 ID로 remap하고 원본을 보존한다. 같은 항목의 move/view는 ID를 유지한다.
 - 실제 권한·회복: OIDC/API/PostgreSQL/Word 저장·재열기, 동일 DB 재시작, viewer/revoked/cross-tenant 거부. 작성된 metadata가 신뢰된 승인이나 권한을 만들 수 없다.
 - 종료: 원래 7개 기준을 현재 통합 소스에 대조하고 필요한 native/codec/domain/desktop 회귀와 preflight를 통과한다. 이슈 링크에 해시·terminal·화면·cleanup을 남긴다.
+
+#### #423 현재 검사와 수정 순서 — 2026-10-09
+
+| 순서 | 실행과 결과 | 다음 판단 |
+| --- | --- | --- |
+| 1 | a76f571d의 기존 실제 local 브라우저 3개 통과. rich 복사·새 ID 복원·이동·재열기, 잘못된 metadata 거부, legacy 보존을 확인했다. | 같은 소스의 증거로 보존한다. |
+| 2 | 새 OIDC/API/전용 PostgreSQL의 auth 전체 1개 실패. native 작성·원래 Undo/Redo 뒤 일반 입력까지 도달했다. | 저장·재시작·권한 검사는 아직 도달하지 않았으므로 통과로 표시하지 않는다. |
+| 3 | 독립 원인 확인: accepted #468은 원래 marks 생략을 유지한다. 옛 auth 검사는 그 자리에 marks=[]를 만들었다. | 기존 auth spec 1개만 수정한다. 원래 full native strict 비교·정확한 본문·Undo/Redo·버전·관계·권한 기준을 유지한다. |
+| 4 | 기존 datastore 12개와 model 6개의 native insertion 검사를 실행하고 필수 preflight를 통과한다. | 정확한 후보 commit·차이·terminal 결과를 남긴 뒤 순차 통합한다. |
+| 5 | 현재 통합 소스에서 원래 auth 전체 사례를 재실행한다. | 원래 7개 기준의 현재 증거를 대조한다. 실패하면 원인을 고치고 동일한 기준으로 다시 검사한다. |
+
+처음 실패한 실제 native 결과와 로그를 보존한다. 테스트가 실제 출력에서 기대값을 만들거나 marks 생략과 빈 배열을 같은 값으로 정규화하지 않는다. API·DB·브라우저 종료와 cleanup도 별도로 확인한다.
 
 ### 단계 3 — #428 사람이 확인한 정확한 조건의 기록
 
