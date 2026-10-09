@@ -7,7 +7,7 @@ This contract adds immutable bytes to an existing document. It does not change n
 ## Admission and API
 
 - `POST /v1/tenants/:tenantId/documents/:documentId/assets` takes a raw body, `x-asset-attempt-key`, `x-asset-kind` (`image` or `attachment`), and `Content-Type`. No query, JSON body, filename, tenant owner, bucket, object key, or browser path is accepted.
-- `image` accepts only PNG, JPEG, WebP, or GIF when the declared type matches the byte signature. Limit: 4 MiB, nonempty. SVG and HTML are refused.
+- `image` accepts only PNG, JPEG, WebP, or GIF when the declared type matches bounded file structure checks. PNG chunks include CRC checks; the other formats require a frame or image-data block. These checks do not decode pixels or prove a file is safe to render. Limit: 4 MiB, nonempty. SVG and HTML are refused.
 - `attachment` accepts only `application/octet-stream`. Limit: 8 MiB, nonempty. Its original bytes stay opaque. Download uses attachment disposition and nosniff.
 - `GET /v1/tenants/:tenantId/documents/:documentId/assets/:assetId` reads one ready asset through current document authority. The browser receives no bucket, object key, or storage credential.
 - `x-asset-attempt-key` is 1–120 ASCII characters, scoped to the current verified identity and tenant. The service binds its first use to document, kind, media type, byte count, and SHA256. Reuse with a changed request returns `key_reuse`.
