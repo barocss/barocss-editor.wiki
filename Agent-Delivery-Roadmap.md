@@ -287,7 +287,7 @@ Integration의 #497 격리 후보 `f5642e5ba9719538d6ab53317bbf583d0fb81676`/tre
 
 Root receipt는 각 owner metadata/terminal/Note consumer와401/403/불확실 목록 응답의 쓰기·publication retirement 수정 한 번 반영, joined183 및 Node22.22/pnpm8.15 gate98324 exit0/실제 Office emission0을 기록한다. 실제 privatePG probe70734는 완전한4개 schema definition과 S/A/B bytes, 같은 A의A1→A2 **fixture 준비 전환**, 같은 DB에서 API 재시작·현재 자식 종료·DB stop을 확인했다. Agent가 이 실행을 반복한 것은 아니다. 첫 framing/import/cell/socket/cleanup 실패는 원래 receipt에 남아 있다.
 
-재개 순서는 Integration 단독으로 현재 로그인 제품 읽기·전체 A/B materialized model/DOM·원래 root/nested input/history/selection/focus/scroll·expiry/held reached+manual release/authority/no-effects를 #497 원래5 기준에 맞춰 검사하는 것이다. 그 뒤 #508 exact source/policy/Agent assembly와 설치 모델 generation/provenance·현재 canonical/source/pin/권한·무효과·durable recovery를 별도로 증명한다. DB에 검사 자료를 준비한 것, PID 종료나 fixture revision 전환은 제품 읽기/adopt/save 또는 #508 모델 성공이 아니다. 기존 #497/#508 원래 검사를 새 이슈로 우회하지 않는다.
+재개 순서는 Integration 단독으로 현재 로그인 제품 읽기·전체 A/B materialized model/DOM·원래 root/nested input/history/selection/focus/scroll·expiry/held reached+manual release/authority/no-effects를 #497 원래5 기준에 맞춰 검사하는 것이다. #508 exact source/policy/Agent assembly와 설치 모델 generation/provenance·현재 canonical/source/pin/권한·무효과·durable recovery는 별도 증거로 증명한다. 그 Node 검사 준비는 #497 선택 검사 완료를 기다리지 않으며 아래 독립 준비 범위를 따른다. DB에 검사 자료를 준비한 것, PID 종료나 fixture revision 전환은 제품 읽기/adopt/save 또는 #508 모델 성공이 아니다. 기존 #497/#508 원래 검사를 새 이슈로 우회하지 않는다.
 
 이번 intake 시 Agent의 기존 격리 checkout 디렉터리는 없어 접근할 수 없었다. 원인은 확인되지 않았다. 브랜치 `codex/508-native2-agent-review`의 HEAD d9574fb6, Git source와 frozen patch/receipt/logs는 실제로 보존돼 있다. 공유 checkout42e9a88a는 clean이다. 재구현·blind restart·reset·evidence 삭제는 하지 않았다. 현재 source intake는 공통 Git 객체의 read-only 확인으로 수행했다. 새 source 수정이 실제로 필요할 때 보존된 후보와 attachment 상태를 기준으로 workspace를 복구한다.
 
@@ -319,6 +319,23 @@ Node22.22에서 accepted58ba404f의 실제 compiled native/agent 모듈로 세 a
 #502는 최종 original4 기준을 충족해 CLOSED다. #508에서 이 선행은 해결됐다. native2 paragraph capture와 canonical execution의 exact version/type·파일 owner는 아직 합의 전이다. #507 후보 고정과 기존13-field 모델 payload 재사용 방향의 Workspace 합의는 완료됐다. Editor/Workspace에 직접 요청했으며 답변과 현재 source로 계약을 구체화한다. 이 조건을 구현 시작 전에 해결한다.
 
 매 새 증거·실패·인터페이스 변경 때 위 단계와 dependency 표를 갱신한다. 필요한 독립 결과가 빠졌으면 후속 이슈를 사전에 생성하고 목적·범위·검사·선행 조건·담당을 적는다. blocking이 그대로이면 명목 이슈나 같은 상태의 반복 문서는 만들지 않는다. blocked 이슈를 실행 가능 상태로 바꾸려면 기록된 실제 시작 조건이 충족돼야 한다.
+
+## #508 독립 canonical/model 검사 준비 — 2026-10-10
+
+#497의 실제 첫 브라우저 실패는 positive native selection baseline 공백이며 Verification의 한 파일 수정 범위다. 이것을 #508 Node canonical/model 준비 전체의 선행으로 두지 않는다. Integration과 직접 합의한 새 Agent 파일은 **apps/office-api/test/native2-agent-proposal.integration.mjs 한 개**다. 격리 branch codex/508-native2-agent-runtime-test의 후보 `edd1d9a2995486dca9dc2f0e7cc11a03c4026b4f`/tree `16eea820305970681499476fd0f3a5e9a2471e8a`, parent exact Root5be32ec7로 고정했다. clean/easylogic author·committer다. d957 Agent4/Root5be와 모든 첫 실패·원래6 기준은 유지한다. Integration은 한 파일 delta만 coherent source에 한 번 반영한다.
+
+실제 Node22.22/pnpm8.15 offline frozen install0, API·Service build0, syntax0, scoped lint0을 실행했다. 실제 compiled imports가 resolve한 뒤 protected fixture가 없으면 자원 시작 전에 named assertion으로 거부하는 negative guard도 확인했다. final full preflight73791 **exit0**: lint2692/기존533 errors·7381 warnings/new0, source45/known3, test budgets 그대로(API·Service0/0). 첫 prefer-const와 preflight64463 실패를 보존했다. 첫 실패 검사는 build와 겹쳤으므로 최종 gate로 쓰지 않았다. 수정 뒤 completed build 다음에 최종 gate를 별도로 실행했다.
+
+Frozen `508-native2-agent-runtime-preparation-v1/PREPARATION-RESULT.json` SHA-256 `207381bf0a3b39204f5108a85e28c152687e58f82d7f070c3411bb1cc0220d23`; `AGENT-OWNED-1.patch` SHA-256 `dbcd9908993e914359acfea706afc979555b4acfa8fea1f14e341974d566b07c`. **실제 DB/API/OIDC/model/browser 시작0, inference0**이다. 검사 코드가 있다는 것을 실행 증거로 표시하지 않는다.
+
+| 독립 결과물 | 새 검사 파일의 실제 실행 계획 | 필요한 Root 입력 / 남은 증거 |
+|---|---|---|
+| 현재 canonical 성공 제안 | 실제 compiled 동일 policy-aware ProjectStore/Execution/HTTP와 기존 installed model을 그대로 forward. 전체13field/raw/pins/definition/paragraph 및 input/response/proposal/runtime/digest 대조 | Root가 fresh privatePG에 독립5be SOURCE_A/B 전체 pretty raw+newline, 정확 정의·scope·현재 actor/policy를 준비하고 realOIDC editor/viewer/foreign 토큰을 보호 파일로 제공. #497 fixture가 이를 제공한다고 가정하지 않는다 |
+| generation 무효과·영수증 | generation 전후 모든 application/registry/document receipt table 전체 audit. canonical project_executions만 허용. A/B 그대로, currentGET/retry inference0, native2 accept/ack named409 | PG app은 RLS, owner는 관리 변경만, backup audit role은 전체 rows 관찰만. 원래 schema/document/receipt 무효과를 제외하지 않는다 |
+| 실제 model 늦은 응답 | 실제 완료 응답의 reached barrier 뒤 pause/later request/editor role revoke+restore. 각각 named work_paused/project_conflict/authority_changed, blocked durable outcome, 늦은 applicable result0/재추론0 | 계획 positive1+held3 = 실제 inference4이며 Root의 단독 직렬 자원 실행이다. 모델·context/output/prompt 예산 그대로. pause는 기존 cancellation seam이고 새 endpoint를 만들지 않는다 |
+| 원래6 전체 인수 | 이 파일은 green이어도 PARTIAL_RUNTIME_CHECKS_PASSED_ORIGINAL_ACCEPTANCE_INCOMPLETE를 보고 | malformed/unsupported/conflicting/missing/partial/cyclic/oversize 등록 원문, held schema read/source-pin/account 변화/model loss·unknown recovery 및 exact develop 통합의 실제 추가 캠페인은 별도로 필요 |
+
+정확한 protected fixture JSON fields, private socket/role/policy 조건, token 비공개 보존과 명령은 frozen `ROOT-INPUTS.md`에 있다. 준비된 실행 명령은 actual Node22 아래 NATIVE2_AGENT_FIXTURE=보호된 absolute JSON, NATIVE2_AGENT_EVIDENCE=새 absolute directory와 `node apps/office-api/test/native2-agent-proposal.integration.mjs`다. Root만 실행하고 caller body/fixture JSON을 제품 권한으로 쓰지 않는다. 현재 **source preparation ready / runtime fixture·actual campaign incomplete**다. 새 대기 이슈나 controller/helper/config 수정은 만들지 않았다. #508을 닫거나 #512 UI·#497 DOM·whole493/495/Goal/출시를 완료하지 않는다.
 
 ## 후속 사용자 결과 — 기존 #512 검토 전용 Project 화면
 

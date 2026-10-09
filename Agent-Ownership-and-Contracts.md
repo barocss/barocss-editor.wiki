@@ -102,3 +102,8 @@ Workspace는 기존 canonical ProjectExecutionStore/source authorityEpoch/durabl
 ## 2026-10-09 — #508 complete paragraph와 trusted model mode 준비
 
 Editor가 full native2 readonly model과 기존 editable/v1 paragraph capture를 구분했다. Workspace와 Agent는 complete paragraph JSON을13-field target.text에 전달하되 기존 'one complete selected text run' 안내문을 그대로 쓰지 않는 narrow trusted review factory/optional generateNative2Review dispatch 방향에 합의했다. 기존 bounded engine/Word·Notev1 prompt/parser/provenance/budget를 재사용한다. Agent proposed files에 local-agent.ts/test의 static prompt mode만 추가한다. Editor pure helper/type/path와 final raw-derived witness/hash encoding은 pending이며 active writer는 아직 없다. Integration은 같은 configured ProjectStore 인스턴스와 exact current policy를 bootstrap에 연결하고, Workspace는 each historical pinned bundle admission과 named schema error/413 boundary를 맡는다. 상세 계약과 원본 source blob/hash는 Agent-Delivery-Roadmap에 있다.
+
+
+### #508 independent runtime-test source lease — 2026-10-10
+
+Integration과 직접 합의한 ONLY new apps/office-api/test/native2-agent-proposal.integration.mjs. exactRoot5be parent→edd1d9a2/tree16eea820 single-file delta, clean/easylogic. Original d9574 Agent4와 Root5be source는 보존한다. Node22.22/pnpm8.15 fullgate73791 exit0/build·syntax·lint0; actual runtime/model/PG start0. Root alone supplies protected fresh PG/OIDC/registered full A/B/policy/token fixture, reconciles and runs serially. #497 native/DOM authspec repair remains Verification owned and is not a blanket source-preparation dependency. Frozen ROOT-INPUTS/PREPARATION-RESULT/AGENT-OWNED-1 at508-native2-agent-runtime-preparation-v1 detail executable partial scope and remaining original6. No shared main/config/lock/helper/controller or current UI ownership changes. #508 original6 stays OPEN.
