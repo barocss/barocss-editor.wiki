@@ -99,6 +99,18 @@ Node22.22/pnpm8.15 final unchanged-budget preflight50895 exit0. serial develop �
 5. source/pin 변경, account/role retirement/ABA, held read/model, cancel과 늦은 응답이 현재 결과를 바꾸지 않는다. 기존 canonical 실행/폐기 기록을 재사용하고 별도 store/journal을 만들지 않는다.
 6. fixed-output 검사와 실제 모델 검사를 구분한다. actual current OIDC/API/privatePG/model 검사에서 A/B 원문·registry·receipt 전체 무변경을 확인한다. Node22.22/pnpm8.15 예산 불변 preflight와 Integration 영수증까지 충족해야 #508을 닫는다.
 
+### 현재 실제 실행 경로와 계약 결손
+
+Workspace가 기존 canonical 실행 경로를 확인했고 Agent가 accepted58ba404f 소스로 대조했다. `apps/office-api/src/project-routes.ts`의 인증된 GET/POST `/v1/tenants/:tenantId/projects/:projectId/works/:workId/execution`와 accept/ack/reject를 재사용한다. `main.ts`가 ProjectExecutionStore와 기존 local-agent를 연결한다. `apps/office-service/src/project-execution.ts`는 현재 actor/authorityEpoch, 원본·project context, 고정 pin/revision/hash, durable phase와 stale 재검사를 맡는다. 지금의 binding은 `note.paragraph.replace/v1` / `barocss-note@1`이다.
+
+Workspace는 canonical route/service/storage 책임을 유지한다. #507 safe checkpoint 뒤 정확한 후속 파일 amendment를 기록한다. Agent는 독립 모델 adapter, Editor는 지원 native2 paragraph/witness와 원문·전체 schema 보존 admission을 맡는다. native2 review-only input/result에 명시적 version을 정하고, 기존 native-v1 accept/ack가 새 native2 적용 권한으로 사용되지 않도록 경계를 확정한다. 별도 store나 JSON approval/caller actor grant를 만들지 않는다. 준비안: native2 원문에 전체 schemaBundle이 이미 들어 있으므로, 정확한 raw와 독립된 bundle/witness admission이 충분하면 기존13-field 모델 payload를 그대로 재사용하고 확인된 schema provenance·review-only version을 canonical 결과 envelope에 둔다. 이 재사용안은 아직 타입·생산 계약 합의 전이며 새로운 지원 성공이 아니다. 이것은 합의할 인터페이스이며 구현된 타입/성공으로 표시하지 않는다.
+
+### 실행한 선행 조건 검사
+
+Node22.22에서 accepted58ba404f의 실제 compiled native/agent 모듈로 세 assertion이 통과했다. 기존 native capture가 #502의 전체 native2 raw를 unsupported_target으로 거부했다. 기존 모델의 exact DTO에 별도 schemaBundle을 추가하면 not_dispatched/invalid_input으로 거부하고 transport 호출은0회였다. 원문 raw/hash는 그대로다. 두 module hash는 실행 전후 같고 accepted emission과 일치한다.
+
+원문은 독립 선언된 #502 controlled fixture를 전체 그대로 재사용했다. 이 자료의 문단은 여러 text run과 page reference가 있어, 단순 native2 paragraph 지원 성공 자료로 사용할 수 없다. 본 검사는 거부/입력 계약의 baseline이며 새 adapter·모델·API/PG/browser·제품 UI·whole508 통과는 아니다. 첫 probe와 bounded hash probe를 보존한다. 증거: `/Users/user/.codex/visualizations/2026/10/09/508-seam-baseline-v1/RESULT-bound.json`, SHA-256 `15116ef8c08e492cfa91aff9a7e2edd60c10b4a76f8b41df47c3942594ca73e3`.
+
 ### 의존성 대기 중 관리
 
 #502는 최종 original4 기준을 충족해 CLOSED다. #508에서 이 선행은 해결됐다. 새로운 native2 paragraph capture와 canonical execution seam·정확한 file owner는 아직 합의 전이다. Editor/Workspace에 직접 요청했으며 답변과 현재 source로 계약을 구체화한다. 이 조건을 구현 시작 전에 해결한다.
