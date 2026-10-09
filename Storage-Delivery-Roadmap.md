@@ -28,8 +28,10 @@
 | 4 | [#419 지속 가능한 로컬 설치](https://github.com/barocss/barocss-editor/issues/419) | 대기. #412/#416/#414와 원래 제품·관리자 선행 기준 필요. #408은 닫힘. #377/#378은 열려 있음 | 같은 빌드 결과를 두 독립 목적지에 설치하고 일반 시작·종료·재시작 및 데이터 유지 검증 |
 | 5 | [#417 로컬 Site 게시](https://github.com/barocss/barocss-editor/issues/417) | 후속. #416/#414와 기존 설치 우선순위 이후. 외부 alpha 추가 필수 조건으로 취급하지 않음 | loopback 방문 origin의 불변 게시 결과, 원자 활성화와 이전 버전 복구 |
 | 후속 | [#509 Word 비공개 이미지](https://github.com/barocss/barocss-editor/issues/509) | 사전 등록, WAIT_DEPENDENCY. #412/#416 통합 인수와 Word 파일 소유 범위 필요. 기존 복구·설치 우선순위를 유지 | Word 실제 삽입·저장·재열기·다른 계정 읽기, 원본 이미지가 포함된 독립 native 내보내기 |
+| 후속 | [#510 Slides 비공개 이미지·채우기](https://github.com/barocss/barocss-editor/issues/510) | 사전 등록, WAIT_DEPENDENCY. #412/#416 검증과 Slides 파일 범위 필요. #406 snapshot은 닫힘; #372 Yorkie와 구분 | 이미지 객체·paint fill 저장/재열기, 새 덱 복사의 대상 자산 연결, 독립 native 다운로드 |
+| 후속 | [#511 Note 비공개 picture](https://github.com/barocss/barocss-editor/issues/511) | 사전 등록, WAIT_DEPENDENCY. #412/#416과 Note 파일 범위·지원 native mode 필요. native2는 해당 #495/#497/#507 입력·권한, 필요 시 #504 명시적 adoption 의존 | picture 저장/재열기·새 Note 복사, full native/schema context 보존, 독립 native 다운로드 |
 
-기존 #416/#414/#419/#417을 재사용한다. 2026-10-09에는 299개 열린·닫힌 이슈와 정확한 로컬 Word 소스를 대조한 뒤, 빠져 있던 Word 비공개 이미지 소비 범위를 #509로 사전 생성했다. Slides/Note 자산, 공유와 전체 복구의 다음 공백도 로드맵과 실제 코드·기존 이슈에 근거해 준비한다.
+기존 #416/#414/#419/#417을 재사용한다. 2026-10-09에는 299개 이슈와 fixed Word source를 대조해 #509를 사전 생성했다. 이후 301개 이슈와 fixed Slides/Note source `58ba404f68eb80664541efb92afe43d69410bb08`를 대조해 #510/#511을 사전 생성했다. 제품 소비자들은 같은 #412 backend를 사용하며 각자의 native mapping·복사·출력 검사를 갖는다. 새 소비자 이슈가 현재 #412/#416 및 기존 복구·설치 우선순위를 지연시키지 않는다.
 
 ## 의존성 대기 중 준비하는 결과
 
@@ -40,8 +42,21 @@
 | #414 | #412와 #416의 실제 Site fixture, Integration의 독립 복구 자원 | manifest 필드·쓰기 중지 경계, ready와 unresolved 비교, 빈 목적지 거부 규칙, 중단·손상 객체 fixture |
 | #419 | 원래 제품·관리자·자산·복구 인수, Integration 설치 자원 | artifact 식별, 일반 start와 provisioning 분리, 두 목적지의 DB/object/IdP/port 격리 검사 |
 | #509 | #412/#416 결과, Editor와 Word 파일 범위 | 기존 src/native 보존 매핑, local 5 MiB와 서버 4 MiB 제한 처리, 문서 교체·응답 유실·독립 native export fixture |
+| #510 | #412/#416 결과, Editor와 Slides 파일 범위 | image object/paint.src 매핑, slide/component/layout/master 참조, 새 덱 복사·부분 실패·native/playback fixture |
+| #511 | #412/#416 결과, Editor/Workspace와 Note 파일 범위·실제 native mode | picture.src/onFile 매핑, block/root 수명, full native2 envelope/pin 보존, 새 Note 복사·독립 native fixture |
 
 사전 생성한 이슈는 구현 착수 또는 완료를 뜻하지 않는다. 준비된 입력 계약과 파일 범위가 있으면 수행 가능한 독립 부분을 진행한다. 실제 환경이 필요한 검사는 그 환경이 준비된 후 실행하고 결과를 기록한다.
+
+## 네 제품의 자산 결과물 지도
+
+| 제품 | 이슈 | 실제 결과물의 범위 | 추가 확인할 보존 경계 |
+| --- | --- | --- | --- |
+| Site | #416 | page/dataset 이미지와 self-contained native/static export | pages·dataset·중첩 rich content·resource 참조와 export 이름 충돌 |
+| Word | #509 | 이미지·새 server document 복사·self-contained native | full native attrs·alt·layout/crop/caption, local/server 크기 차이 |
+| Slides | #510 | image object·image paint fill·새 server deck 복사·self-contained native | slide/object IDs·connector·component/layout/master·text/notes·placement/crop/paint |
+| Note | #511 | picture·새 server Note 복사·self-contained supported native | full body/attrs/marks·block/root identity, native2이면 exact full schema bundle/pin과 현재 native write 권한 |
+
+실제 유형·파일 version·지원 위치는 각 제품 착수 전에 확정한다. 기존에 지원하던 local 데이터를 서버가 받지 못하면 원본을 보존하고 제한을 표시한다. generic attachment UI, audio/video, 공유와 전체 복구의 추가 공백은 각 원래 parent·기존 이슈와 대조한 다음 별도 필요한 범위로 준비한다.
 
 ## 단계별 결과물과 검사
 
@@ -148,6 +163,26 @@
 
 새 문서 복사 검사: 원본 revision/native 바이트와 대상 문서 생성·쓰기 권한을 고정한다. 복사 대상은 새 document ID와 그 대상에 연결된 자산을 사용한다. 이전 source-document asset ID/URL을 그대로 붙여 대상 접근 권한으로 취급하지 않는다. 실제 복사 후 원본·대상 DB/object 연결과 독립 이미지 해시를 비교한다. 원본 브라우저 cache 없이 다른 현재 권한 계정에서 대상 문서를 재열고, 대상의 self-contained native 파일을 export하여 서비스 없이 다시 연다. 복사 실패·응답 유실·원본/대상 권한 회수에서 source와 copy draft/attempt를 유지하고 미완료 상태를 표시한다. 동일 문서 안의 이미지 이동과 기존 #405 snapshot 복사는 이 새 문서의 private bytes 복사 검사를 대신하지 않는다.
 
+### 후속 #510 — Slides 비공개 이미지 객체와 채우기
+
+계획 근거: fixed local develop `58ba404f68eb80664541efb92afe43d69410bb08`의 `toolbar-actions.ts`는 picked media를 data URL로 image src/alt·크기에 전달한다. `paint-panel.tsx`는 이미지 채우기의 paint.src에 data URL을 쓴다. `deck-file.ts`는 native version-2와 document-owned connector identity를 보존한다. 이 경로에는 #412 소비자가 없으며 #406 snapshot과 #372 Yorkie가 해당 바이너리 매핑을 증명하지 않는다.
+
+결과물: #412를 재사용하는 image/paint 참조 매핑, upload→reference→snapshot 부분 상태, account/document/runtime 수명 처리, 새 server deck에 연결된 자산을 사용하는 copy 복구, 원본 바이트를 포함한 독립 `.slides.json`, 실제 two-account UI/API/DB/object 결과와 runbook.
+
+정상 검사: 실제 화면에서 admitted image object와 image fill을 삽입하고 저장·재열기한다. supported component/layout 위치를 명시해 검사한다. 위치·주변 글 변경 후 원본 해시와 full native 참조·presenter notes·connector를 비교한다. 별도 권한 profile에서 view/playback하고, 새 server deck으로 복사한 대상의 asset/document identity와 권한을 확인한다. copy export를 서비스 없이 독립 재열기한다.
+
+실패 검사: viewer 업로드·변경, 타 document/tenant, 권한 회수, missing/corrupt ready bytes, deferred completion, upload/reference/snapshot/copy 실패·응답 유실·API OS 재시작에서 source/draft/attempt를 보존한다. 원본 덱 asset URL을 대상의 권한으로 사용하지 않는다. 같은 시도 복구는 고정된 결과를 반환하고 duplicate ready 대상 자산이나 false saved/copy 상태를 만들지 않는다.
+
+### 후속 #511 — Note picture와 지원 native 보존
+
+계획 근거: 같은 fixed commit의 `block-model.ts`는 picture.src/alt와 FileReader data URL을 사용한다. `note-view.tsx`의 기존 onFile hook은 Promise<string>이며 durable upload/reference/snapshot receipt가 아니다. `note-file-codec.ts`에는 legacy native1와 명시적 full schemaBundle native2 경로가 있다. 현재 host의 native2 readonly stage를 이미지 read 데이터로 write 활성화하지 않는다.
+
+결과물: 기존 picture/onFile와 #412를 사용하는 supported-native 매핑, original native/schema context 보존 문서, exact account/document/root/block 수명 처리, 새 Note로 복사할 때의 destination asset/attempt, 독립 `.note.json`과 실제 two-account 결과/runbook.
+
+정상 검사: 실제 writer의 picture 설정·저장·재열기·중첩 글 수정, 별도 권한 profile의 이미지 읽기, 새 server Note copy의 대상 자산과 권한, original image hash/native attrs를 비교한다. native2를 지원하면 전체 envelope와 exact pins/definitions/digests도 비교한다. 대상 native export를 asset service 없이 독립 재열기한다.
+
+실패 검사: block 삭제·교체, root/document/account 교체, readonly/disposed host로 늦은 응답을 적용하지 않는다. upload/copy/reference/snapshot 실패·응답 유실·conflict·missing/corrupt bytes·API OS 재시작에서 full original/draft/fixed attempt를 보존한다. schema/pin 변경이 필요하면 기존 명시적 adoption 경로를 사용한다. unsupported native mode를 legacy로 바꾸거나 full registered 필드를 버리지 않는다. viewer·타 scope·revoked/operator-only/anonymous 접근은 canonical effect와 함께 검사한다.
+
 ## 결과 기록과 완료 처리
 
 각 이슈의 완료 기록에는 다음 항목을 남긴다.
@@ -167,11 +202,12 @@
 ## #412 현재 증거
 
 - 로컬 후보: `1e6f4b9229cf8c871e52fbf8dff0a1bb2a83fb51`. 브랜치: `codex/412-private-document-assets`. 기준: `a6151b1e6fbd55e0ebd743043495aab79415a8c6`.
-- 작업 공간: `/Users/user/.codex/worktrees/412-private-assets-20261009/barocss-editor`. 마지막 확인 시 clean. 작업 공간 경로가 바뀌면 이 기록을 갱신한다.
+- 소스 보존 위치: 현재 Git branch `codex/412-private-document-assets`가 위 후보 commit/tree `d8918c41e5cd911d0fdba45635737e929daca3c6`를 보존한다. 이전 `/Users/user/.codex/worktrees/412-private-assets-20261009/barocss-editor` 디렉터리는 후속 확인 시 없었다. Codex attachment 목록에는 active로 남아 있으며 원인은 확인하지 못했다. 현재 작업 공간이 clean이라고 주장하지 않는다. 다음 source 작업 전에 정확한 후보에서 managed checkout을 복구한다.
 - Node 22.22.0/pnpm 8.15.0 서비스 빌드·타입 검사와 집중 서비스 테스트 5개 통과. 네 형식의 작은 이미지 fixture와 잘못된 바이트 거부를 포함한다.
 - 전체 `pnpm preflight`는 `office-api` 타입 검사에서 실패했다. `@barocss/office-service/document-asset-store` package export가 연결되지 않았다. 테스트 타입 검사 단계에는 도달하지 않았다.
 - 실제 PG/OIDC/S3, 두 계정, 응답 유실, 장애, 같은 저장소를 사용하는 OS 프로세스 재시작 인수는 아직 미검증이다. #412를 닫지 않는다.
 - [자산 API·상태 계약](Private-Document-Assets-Contract)을 재사용한다. Integration에 이 정확한 후보와 의존성 작업을 전달했다.
+- 후속 static 확인: local develop `58ba404f68eb80664541efb92afe43d69410bb08`에는 document-asset/private-object source와 service asset export가 아직 없다. 이전 서비스 검사를 이번 계획 갱신에서 재실행한 것으로 표시하지 않는다.
 
 ## 갱신 기록
 
@@ -180,3 +216,5 @@
 2026-10-09 추가: 의존성 대기 중에도 로드맵을 보강하고 후속 이슈를 사전 생성하라는 지시를 반영했다. 전체 299개 이슈와 fixed Word source를 확인해 #509를 등록했다. 상태는 WAIT_DEPENDENCY이며 현재 #412의 통합 검증과 기존 Site·복구·설치 순서를 유지한다.
 
 2026-10-09 #509 보강: 새 server Word 문서 복사의 대상 자산 연결·현재 권한, 원본/복사 초안 보존, 독립 export/reopen을 기존 이슈 범위와 완료 기준에 추가했다. 의존성 대기와 실제 Word 파일 소유 범위 합의 조건은 유지한다.
+
+2026-10-09 후속 준비: 최신 301개 이슈와 fixed local develop을 대조하여 #510 Slides와 #511 Note 비공개 raster 소비자를 사전 등록했다. native/복사/출력·실패 검사와 Note native2 입력 조건을 추가했다. #412 working directory가 없는 사실을 기록하고 보존된 branch/commit을 재확인했다. source/runtime 착수나 새 인수 통과를 주장하지 않는다.
