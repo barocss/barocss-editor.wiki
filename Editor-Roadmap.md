@@ -241,3 +241,13 @@ RESULT `/Users/user/.codex/visualizations/2026/10/10/504-adoption-operation-v1/R
 | 4 | 원래 전체 수용 | Integration은 정확한 source 조립·config·compiled/browser/OIDC/API/SchemaServer/privatePG를 단독 소유. Verification은 합의한 acceptance 소스를 소유 | 실제 A1→A2 확인·재열기와 full B 보존, 마지막 root/nested 입력·history·focus/selection, 현재 actor/권한/expiry/held late/no effect/restart. 원래504/495 criteria를 모두 확인한 뒤만 종료 |
 
 단순 OPEN이나 구조 검사 성공은 이 흐름의 권한이 아니다. 독립 준비는 shared genuine 검사를 기다리는 동안 계속한다. 파일·interface·정확한 base가 준비돼야 실제 host source를 쓴다. 출시와 일반 native2 쓰기는 별도 수용이다.
+
+## #504 명시적 채택 panel — 2026-10-10
+
+독립 후보 `3f22264e77c659298fa274aff31099f6348f2af5`, tree `d74caee481328a42fdc29675e685bb868a8b4e36`, parent122a74a2는 새 panel/test 두 파일만 바꾼다. 사전 범위504댓글6086261066과 원래71 baseline을 기록했다. 실제 NoteEditor와 native 모델로 전체 readonly 후보와 receipt-bound A2를 표시한다. 사용자 preview/구조 검사/명시적 확인/불완전 초안 보관/과거 영수증 확인을 나눈다. 구조 결과는 advisory이며 현재 저장·writer 권한이 아니다.
+
+후속 textarea는 held validation/PUT 중 유지된다. 현재 입력이 미리보기와 다르면 이전 후보 확인을 막는다. 닫기·unmount·host factory 교체는 own operation을 즉시 dispose한다. 늦은 응답은 새 panel에 설치하지 않는다. 원본 S/A1은 dispose하지 않는다. 기존 server-workspace staged-close/onRetire hook은 아직 연결하지 않았다. 이 panel 검사를 그 hook의 증거로 쓰지 않는다.
+
+최종8suites144 PASS(panel10), Node22.22/pnpm8.15 fullpreflight68008 exit0/lint2695·old533·7381warnings·0new/source45·3known/NoteOffice0, 모든 budget 동일과 두 파일 불변을 확인했다. 실제 React/NoteEditor/native 모델은 jsdom geometry stub 아래 실행했다. Panel transport는 typed controlled fixture이고 기존 실제 private Office/WeakMap 검사도 함께 실행했다. 최초 async 완료 대기·frozen spy·record phase fixture 실패는 보존한다. 최종 actual NoteEditor cleanup의 기존 cancelFragmentDrag 경고도 로그에 남겼다. RESULT `/Users/user/.codex/visualizations/2026/10/10/504-adoption-panel-v1/RESULT.json` SHA63d5a793c68f911017ab244d80284a63bca62ff5000c5d6eac68c30f04645817. Root/Workspace는122→3f TWO delta를 직접 받았다. SOURCE+CONTROLLED이며 실제 UI host 연결/Integration/genuine/accepted/released는 별도다.
+
+다음 준비된 기존504 범위는 Note host TWO(server-workspace.tsx/native2-stage.test.tsx)다. Root497 c7d91d9f/tree879c2832의 source·compiled 실제 캠페인/최종 gate/local develop receipt가 생성됐다. 원래497 owner criteria reconciliation은 아직 pending이다. Host source는166과 일치하고 stage test는 현재 author bytes와 일치한다. 고정503/506/507과 같은 계정/document journal/source capture를 재사용한다. 기존 close/onRetire가 operation.dispose를 렌더 전에 호출해야 한다. 새 정확한 joined base와 원래 baseline 및 scope를 먼저 기록하고 연결한다. Office copy513/private host TWO·shared runtime에는 쓰지 않는다. No-receipt exact retry와 original504six/495eight 전체 수용은 계속 별도 작업이다.
