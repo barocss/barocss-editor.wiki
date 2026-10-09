@@ -355,6 +355,16 @@ Agent는 root-fixture-setup-only.log SHA-256 `e5c21946d187012c702ff3b4224bf7b9f3
 
 이는 **실제 fixture 준비/종료 증거**다. API driver·model/inference는0이며 #508 positive/provenance/현재 권한/무효과의 실제 인수 증거가 아니다. 준비 확인 후 DB가 종료·제거됐으므로 그 manifest를 살아 있는 fixture로 재사용하지 않는다. 다음 실행은 Root가 exact30 source를 gate/commit으로 고정하고, 기존 두 계정의 fresh real tokens를 다시 얻고, 새 live privatePG fixture를 만든 뒤 단독 직렬로 수행한다. 짧은 JWT 수명 때문에 IdP 정책을 바꾸거나 토큰을 가짜로 늘리지 않는다. 원래6 기준과 remaining negative/held-read/source-pin/account/unknown/recovery/통합은 계속 OPEN이다. #497 UI 실패를 이 독립 Node 준비의 자동 선행으로 두지 않는다.
 
+## 현재 소스 결합 — #497 인수 뒤 #508 실제 모델 준비
+
+[#497](https://github.com/barocss/barocss-editor/issues/497)는 원래5 기준의 독립 대조 후 CLOSED다. local develop `c7d91d9f1a4a6999be55b4d8057193fdc26e2083`/tree `879c2832c3a3e997920585c3dba75923d82094f6`를 Git으로 확인했다. 실제 SOURCE20825/EMITTED52113과 preflight48063/정상 종료는 해당 Integration·Verification 기록을 재사용한다. Agent가 재실행한 것은 아니다. FINAL-RESULT SHA-256 `9090068a0ca19fe41b239b95832aeaff5fe1a1aef24ea004ba15b487518c15bc`를 확인했다. readonly staging 인수이며 모델·채택·복사·whole495 인수는 아니다. 기존 #497 실패와 모든 frozen 후보를 보존한다.
+
+Root의 #508 fixture source `a77ac9e65dd9e3cfd7bad9ad9df7431f841b490b`/tree `e7aa17944e24d9411ba4c26393811df93431789a`/parent4a는 exact feature28+Agent corrected ONE+Root fixture ONE이다. 공개 ROOT-FIXTURE-RESULT SHA-256 `065cfd13439ddc616aa6ee2b95c4d2f533eca3f758605467c82d9476a6b5c7d8`에 실제 Node22.22/pnpm8.15 preflight77290 exit0/unchanged budgets와 setup52671 종료·제거, modelDispatches0가 기록돼 있다. Agent는 commit/tree/parent와 이 receipt를 대조했다. 이 gate는 a77 시점의 증거이며 이후 결합 소스의 새 gate를 대신하지 않는다.
+
+현재 Root isolate는 `3468f8b20682b98ecb6baf31d47716126ca09850`/tree `1f8dc7e454b4788e651c15b98a1dc347ae649c36`, parents a77+c7이다. 유일한 README 겹침은 review policy와 mixed catalog 두 섹션을 모두 보존했다. corrected driver SHA-256 `e00616fc80d058bcd72b8aeddaf26015d2fa387f37962ada111261c26dd52e84`가 그대로임을 확인했다. Root는 fresh Service/API build0와 target83(policy8/review37/discovery13/Agent25) 통과를 보고했다. **current combined mandatory preflight는 진행 중**이다. shared develop은 c7 그대로이고 #508은 통합·모델 실행 전이다.
+
+다음 순서는 (1) Root의 결합 소스 gate/frozen receipt, (2) 기존 두 계정의 fresh actual OAuth/API identity capture, (3) 새 live privatePG/full A/B/4 versions/current policy, (4) Root 단독 4회 실제 모델 subset, (5) 원래6의 remaining malformed/held-read/source-pin/account/unknown/recovery 검사와 exact develop Integration receipt다. 이미 종료한 fixture나 만료 토큰을 재사용하지 않는다. Agent는 기존 ONE driver 의미 오류가 실제로 드러날 때만 그 파일을 수정한다. Root helper/config/package/lock/runtime 소유는 유지한다. 공개 ROOT-GRAPH-INTAKE-v1.json에 source/receipt/hash와 pending 범위를 고정했다. #512/#513은 기존 별도 owner 이슈이며 새 모델 선행이나 중복 Agent 이슈로 만들지 않는다.
+
 ## 후속 사용자 결과 — 기존 #512 검토 전용 Project 화면
 
 Workspace가 중복 확인 후 [#512](https://github.com/barocss/barocss-editor/issues/512)를 사전 등록했다. 기존 #508은 exact native2 문단 제안 생산 경로이고, #512는 그 canonical 결과를 Project 작업 패널에서 읽는 별도 소비 경로다. Agent가 같은 UI 이슈를 만들거나 Workspace 파일을 수정하지 않는다. #512 등록 시 UI product edit는 아직 시작하지 않았다. #508 원래6 인수와 #512 원래6 인수는 서로 대체하지 않는다. #512 완료를 #508의 추가 완료 조건으로 만들지 않는다.
