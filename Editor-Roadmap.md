@@ -87,7 +87,7 @@ Source/controlled/compiled/integrated/genuine/accepted/released를 같은 상태
 
 ## 후속 인테이크: #505 Word 설계 규칙
 
-Planner가 [#505](https://github.com/barocss/barocss-editor/issues/505)를 누락 Goal 항목으로 등록했다. 한 design-rule 문단을 정확한 requirement version에 연결하는 기능이다. Planner가 #423 인수 뒤 기존 Execute Editor에 계약·native·UI 책임을 배정했다. 현재 P1/contract-triage/backlog/release-none이며 구현 file/runtime lease는 아직 없다. 수용된 #423과 기존 #450을 재사용한다. Word file format v1과 같은 metadata 위치에서 payload v3의 requirement + design, 선택적 기존 decision을 정의한다. `design → addresses → exact requirement version`은 작성자가 선언한 연결만 뜻한다. approval·fulfillment·PASS는 아니다. standalone 작성과 나중 decision 연결을 유지하고, old v1/v2의 supported_by·version·pin 의미, 모든 business-ID copy remap, 전체 payload equality와 #428/#431/#449 회귀를 먼저 확인해야 한다. 현재 #431 검증 파일은 Verification 소유이며 Editor가 쓰지 않는다. source 구현 전에 exact accepted base·파일·소비자 계약·원래 baseline을 기록한다. 이 인테이크는 현재 #449/#497/#504와 #503/#506 의존 순서를 바꾸지 않고, paused #413 Research를 재개하지 않는다.
+Planner가 [#505](https://github.com/barocss/barocss-editor/issues/505)를 누락 Goal 항목으로 등록했다. 한 design-rule 문단을 정확한 requirement version에 연결하는 기능이다. Planner가 #423 인수 뒤 기존 Execute Editor에 계약·native·UI 책임을 배정했다. 현재 P1/source-complete/controlled-verified/release-none이다. 여섯 파일 후보 c324ef63을 Integration에 전달했다. 원래 전체 runtime 인수는 남았다. 수용된 #423과 기존 #450을 재사용한다. Word file format v1과 같은 metadata 위치에서 payload v3의 requirement + design, 선택적 기존 decision을 정의한다. `design → addresses → exact requirement version`은 작성자가 선언한 연결만 뜻한다. approval·fulfillment·PASS는 아니다. standalone 작성과 나중 decision 연결을 유지하고, old v1/v2의 supported_by·version·pin 의미, 모든 business-ID copy remap, 전체 payload equality와 #428/#431/#449 회귀를 먼저 확인해야 한다. 현재 #431 검증 파일은 Verification 소유이며 Editor가 쓰지 않는다. actual source의 exact accepted4a737 base·여섯 파일·소비자 계약과 original72 baseline을 code 전에 기록했다. 이 인테이크는 현재 #449/#497/#504와 #503/#506 의존 순서를 바꾸지 않고, paused #413 Research를 재개하지 않는다.
 
 
 ### #504 첫 preview core checkpoint
@@ -116,7 +116,7 @@ Integration은 기존 office-note-file Node facade index/package-root types/buil
 
 읽기 전용 triage 기준은 accepted74ddee/tree970deb이다. `packages/office-word/src/business-pair.ts`의 native payload/cardinality/read/review/append/link/derive와 기존 테스트, Word business panel/intent/pin 소비자가 후보 파일이다. `packages/office-word/src/criterion-confirmation.ts`는 현재 `relations[0]`을 사용한다. v3를 수용하려면 유일한 `supported_by`를 선택해 기존 confirmation DTO·context와 current authority/epoch/full-source 검사를 그대로 유지해야 한다. 기존 service는 같은 compiled package facade를 소비한다. 새 저장소나 facade를 만들지 않는다.
 
-Verification은 해당 package source/test에 active lease 또는 의미 충돌이 없음을 확인했다. 현재 #431에서는 Office의 `criterion-verification-auth.spec.ts`만 소유한다. Workspace도 Word metadata/copy/criterion storage에는 현재 writer가 없고 #508 Service의 정확한 열 파일만 소유한다고 확인했다. 이 확인은 필요한 단일 작성자 계약이며, #505 구현 완료나 runtime 수용이 아니다. Editor는 exact source/test 파일과 original baseline을 새로 기록한 뒤 독립 Word branch에서 구현한다. #431의 고정74ddee product graph와 공유 검증에는 영향을 주지 않는다.
+Verification은 해당 package source/test에 active lease 또는 의미 충돌이 없음을 확인했다. 현재 #431에서는 Office의 `criterion-verification-auth.spec.ts`만 소유한다. Workspace도 Word metadata/copy/criterion storage에는 현재 writer가 없고 #508 Service의 정확한 열 파일만 소유한다고 확인했다. 이 확인은 필요한 단일 작성자 계약이며, #505 구현 완료나 runtime 수용이 아니다. Editor는 exact source/test와 original72 baseline을 기록하고 독립 Word branch에서 여섯 파일을 구현·검사해 고정했다. #431의 고정74ddee product graph와 공유 검증에는 영향을 주지 않는다.
 
 
 ### #504 고정 요청과 후속 후보의 복구 checkpoint
@@ -130,3 +130,27 @@ Verification은 해당 package source/test에 active lease 또는 의미 충돌�
 기존12 + 신규19 journal 검사31, 실제 mutation/receipt/native/model을 포함한 일곱 suite215가 통과했다. Node22.22/pnpm8.15 exact fullpreflight92161 exit0: lint2688/기존533 errors·7381 warnings/0 new, source45·3 known, Note/Office0/0, 전체 budget 동일. 최초12PASS/15FAIL, 문자열 검색 기대 오류, foreign fixture의 parent:null 누락·잘못된 parsed.digest 및 Note1/0 type gate 실패를 보존했다. 마지막 fixture는 독립 Node SHA256으로 canonical definition을 검증하고 명명된 intrinsic refusal을 확인한다. 앞선 gate2028은 최종 증거로 재사용하지 않았다.
 
 결과 `/Users/user/.codex/visualizations/2026/10/09/504-office-original-journal-v1/RESULT.json`, SHA256 `0a42f918a81d7ca9824912f940c91b7ac7b16baa0509432a904f71c03533ec13`. Integration에 exact parent→child 두 파일 후보를 직접 전달한다. #504 UI/private host와 source/input/history/selection, no-receipt exact retry/current reread/A2 재열기, source/compiled/genuine OIDC/API/privatePG 원래 조건은 아직 남았다. 전체 이슈를 닫지 않는다. 의존 수용 뒤 UI 연결을 진행하며 독립 #505의 정확한 native contract/baseline도 이어서 준비한다.
+
+
+## #505 첫 native/UI 불변 결과물
+
+후보 `c324ef6382579e540f79f2a95aeb77d1b6d8c3e1` / tree `86c86ff08420f2d9438cba04b0086ba306d7843c`, parent accepted `4a737c633507b2eaf64fd1758d22ad0faea867db`. Branch `codex/505-word-design-native`은 clean이고 easylogic author/committer다. 여섯 파일만 변경했다: package business-pair.ts/newbusiness-design.test, criterion-confirmation.ts/기존 test, Wordbusiness-pair-panel.tsx/newbusiness-design-panel.test. 패키지·lock·config·API·PG·Office test는 바꾸지 않았다.
+
+- Word file format1과 같은 wonfficeBusinessPair metadata에 명시적 payload3을 기록한다. requirement+design과 선택적 decision을 지원한다. 기존 v1/v2와 requirement standalone, 기존 supported_by/version/pin 의미를 유지한다.
+- `attachBusinessDesign`은 독립 설계 문단과 정확한 요구사항 보관 버전을 결합한다. `appendDesignVersion`은 새 설계 버전만 보관한다. addresses의 옛 endpoints와 full native pin은 자동 갱신하지 않는다. 영향받은 relation만 별도 re-review로 표시한다. 이는 작성자의 연결이며 승인·충족·PASS가 아니다.
+- 늦은 결정 연결도 design의 ID/전체 raw pins/이력/addresses를 유지한다. 다른 bookmark를 써도 이미 design이 소유한 같은 문단을 decision으로 연결할 수 없다. Planner의 static audit를 독립 RED16PASS/1FAIL로 재현한 뒤 최소 native guard를 고쳤다.
+- 기존 derive는 세 항목 ID와 두 관계 endpoint를 모두 remap하며 derivedFrom과 과거 pin 전체를 유지한다. 새 copy/restore는 server confirmation/work/verification PASS를 상속하지 않는다.
+- 확인 context는 유일한 supported_by를 고르고 requirement/decision의 정확한 current native만 확인한다. design은 decision이나 approval이 아니다. DTO가 같아도 document 전체 raw/hash/revision/CAS/현재 권한이 달라지면 과거 확인·실행이 current가 되지 않는 기존 server/client 계약은 유지한다.
+- 실제 React consumer는 명시적 문단 지정→정확한 요구사항 version 선택→기존 안전한 metadata transaction을 수행한다. root/input/true DOM caret/current readOnly ABA guard와 정리를 재사용한다. 전체 pin·관계 endpoint·local SHA-256을 보여준다. SHA는 보관 data이고 서버 확인이 아니다. 권한 변경·실패 시 선택한 later draft는 남는다.
+
+변경 전 열 suite72 baseline PASS, 마지막 열두 suite93 PASS(새 native17/UI3/confirmation1). UI는 real local Word editor/bookmark/metadata/history/undo/redo/DOM selection을 사용하지만 jsdom layout renderer stub를 명시한 controlled 검사다. genuine browser/OIDC/API/PG가 아니다. Exact Node22.22/pnpm8.15 fullpreflight97943 exit0: lint2682/기존533 errors·7381 warnings/0 new, source45·3 known, Word7/7·Office0/0·모든 budget 동일.
+
+초기 fieldDocTitle fixture는 root metadata만 있어 미지원이었다. 필드를 자르지 않고 실제 docMeta/docTitle을 선언해 전체 native를 유지했다. bookmark가 inline text를 나눈 뒤 raw 연속 문구 기대 오류와 cached model 대신 true DOM caret을 확인하도록 바로잡은 oracle, optional draft 타입 오류, 초기 gate65428과 alias RED는 모두 보존했다. 마지막 source와 최종 gate만 완료 증거다. 결과 `/Users/user/.codex/visualizations/2026/10/09/505-word-design-native-v1/RESULT.json` SHA256 `1457dd3ab43512b1a3e337d527b2b24fc0ab98f338f2ee9b614cdde2864a7e7e`.
+
+Integration에 exact parent→child 여섯 파일을 직접 전달했다. 기존 compiled criterion facade/build와 genuine current writer/viewer/revocation/cross-tenant/source+compiled UI, 같은 API/privatePG save/reopen/restart/copy/no-inherited-confirmation/work/PASS, 전체 입력·포커스·이력 조건은 남았다. 원래 일곱 조건과 전체 Goal은 OPEN이다.
+
+## 다음 현재 우선순위: 기존 #495/#497 mixed Note 목록
+
+Planner와 Verification이 actual genuine 원본을 준비하다 v1 source S와 native2 A1/A2/B가 섞인 목록을 service/Office/Note가 거절하는 선행 결손을 확인했다. Workspace는 기존495/497에서 DocumentStore.list와 Office metadata/catalog/refusal의 정확한 아홉 파일을 소유한다. Editor는 새 이슈를 만들지 않고 다음 안전한 단계에서 `server-documents.ts`/test와 `server-workspace.tsx`/navigation.test 네 Note 파일을 기록한다. 현재는 계약·정확한 base와 Workspace frozen source/dependency 수신 단계이며 Note code는 아직 쓰지 않았다.
+
+목록 metadata만 별도 version1|2 타입으로 수용한다. v2 rows는 그대로 보이며 ordinary-open이 비활성이다. 기존 ServerNoteHead/open/receipt/save literal1은 유지한다. Metadata·creator·version이 private reader/writer grant가 되지 않으며 actual isNotePageId를 재사용한다. Unknown versions/foreign scope/malformed/duplicate/pagination/cancel은 현재 엄격한 원문 보존 경계를 따른다. v2를 v1로 recast하거나 원본 raw/pins/body를 정규화하지 않는다. Actual source S/fullA1/A2/B와 complete B strike는 Root/Verification의 genuine source/compiled/current API/privatePG stage/model/render 수용이 필요하다. 기존504ed217/50863db/505c324와 모든 앞선 후보·증거는 보존한다.
