@@ -24,7 +24,7 @@ Project에서는 저장된 원본의 의견과 수정 요청을 정확한 원본
 | 1 | #497 읽기 수명 종료 시 별도 native2 화면 닫기 | Workspace 후보 `4f153865`와 정확한 소스 검사 완료, Editor/Integration 인계. 이전 후보 `660829ad`와 통합 `383ac5ac` 보존 | Editor 고정 소비03592/의존성 결합87f356과 joined97/preflight 완료 → Integration 화면·만료·계정 전환 검사. 아직 전체 인수 아님 |
 | 2 | [#503](https://github.com/barocss/barocss-editor/issues/503) 현재 Office 로그인으로 정확한 native2 검증·채택 요청 전달 | 고정 로컬 후보 `4ab90400`, focused54/정확한 관련188/전체 preflight 통과. 현재 private context의 고정 ACK 복구 구현, 직접 인계 | Integration의 명시 proxy 설정과 source/compiled/current API/privatePG A/B/CAS/권한/단일 효과 검사. 원래 #503은 OPEN |
 | 2b | [#506](https://github.com/barocss/barocss-editor/issues/506) 새 현재 로그인에서 원래 native2 update 영수증 회수 | 고정135eaa53/관련249/실제전체preflight0. 원래9fields SHA 재계산과 historical GET-only 데이터/terminal 수명 구현·직접 인계 | Integration의 원래AC5/6 compiled/currentJWT/privatePG/browser reload/한 durable 효과/나중 draft 불변 검사. 이슈OPEN |
-| 2c | [#507](https://github.com/barocss/barocss-editor/issues/507) 현재 Note host에 private mutation/recovery callbacks 연결 | read-only main seam만 존재하는 별도 결손을 현재 source/owner/이슈 검색으로 확인·등록. exactbase506135eaa53, 초기4+late-body결함2=Office6files. Editor exactReturnType seam 합의/source63·관련265·Office0/0 | full actual preflight 진행. 최종joinedconsumer/runtime/currentJWT/privatePG는 Integration, 아직 전체 인수 아님 |
+| 2c | [#507](https://github.com/barocss/barocss-editor/issues/507) 현재 Note host에 private mutation/recovery callbacks 연결 | read-only main seam만 존재하는 별도 결손을 현재 source/owner/이슈 검색으로 확인·등록. exactbase506135eaa53, 초기4+late-body결함2=Office6files. Editor exactReturnType seam 합의. 고정8afadb02/source63·관련265·Office0/0·실제전체preflight0, 직접 인계 | 원래AC5/6 joinedconsumer/runtime/currentJWT/privatePG는 Integration. 이슈OPEN, 아직 전체 인수 아님 |
 | 3 | #495 사용자 A만 스키마 v2를 채택하고 B는 v1 유지 | #498 읽기, #500 등록, #501 검증의 제한된 통합 결과 있음. #502의 제한된 MCP 채택은 Agent/Integration의 원래4기준에 따라58ba404f에서 인수·닫힘 | 위 전달 계층과 Editor의 정확한 native 소비 경계를 연결. 같은 원본 revision 경쟁, B 전체 불변, 재열기·재시작 증거 필요 |
 | 4 | #495 일반 발견·편집·사본·백업의 native2 보존 | 전체 완료 아님. 지원되는 기존 codec/store와 보호된 편집 대상 재사용 | 정확한 현재 소스에서 손실/거부를 재현한 작업만 다음 이슈로 선택. catalog/UI를 근거 없이 활성화하지 않음 |
 | 5 | #290 저장된 Word 의견을 현재 Project 원본 pin에 연결 | Workspace `773cc2aa`의 네 파일 후보와 검사 완료, Integration 인계됨 | Editor producer와 실제 UI/API/DB 조립, 과거 의견·새 pin·잃은 ACK·권한 회수 검사 |
@@ -115,7 +115,7 @@ RESULT `/Users/user/.codex/visualizations/2026/10/09/506-receipt-recovery-v1/RES
 
 Integration과 Editor에 불변후보를 직접 인계했다. 원래 #506 AC5/6의 compiled/current signed-JWT/privatePG/browser reload/commit후 ACK손실/현재identity·revocation·foreign denial/한효과/laterdraft불변은 아직 미실행이다. #506/#503/#504/#497/원래495eight는 OPEN이며 전체 인수와 릴리즈를 주장하지 않는다.
 
-## 다음 실행 — #507 Office와 Note의 private host 연결
+## #507 소스 전달 완료 — Office와 Note의 private host 연결
 
 **완성 모습:** 현재 Office Note host가 사용자의 명시 행동 뒤에만 기존 mutation과 receipt-only recovery factories를 제공한다. 계정·host·scope·producer 수명이 종료되면 기존 context/result도 종료된다. 원본·중첩 입력·selection·history는 Editor의 기존 경계로 보호한다.
 
@@ -131,15 +131,27 @@ Integration과 Editor에 불변후보를 직접 인계했다. 원래 #506 AC5/6�
 
 clean135 baseline에서 기존 actualOffice producer3파일120 검사를 통과했고 main read-only seam/staticabsence를 edit전에 기록했다. 첫 신규host4FAIL10PASS에서 wire envelope와 decodedFile(fileVersion)의 oracle 차이, jsdom import URL/file 경로 오류, header건설 시점에 울린 가짜bodybarrier를 보존했다. full decoded oracle는 document/savedAt/schemaBundle/fileVersion 모두를 독립 명시하고 exactwire raw도 그대로 비교한다. truebodybarrier는 highWaterMark0 stream pull이다. authored필드/비교/기대값 삭제나 normalization은 없다.
 
-수정된 body검사들은 통과했지만 별도ignoredAbort lateheaders 검사1FAIL14PASS가 기존135 mutation.ts에서 bodycancel0/expected1을 재현했다. sourcehash·chronology를 late-headers-before-fix.json에 고정했다. 수정 전 #507 exact lease에 mutation.ts/test 두 경로만 추가하고 Editor/Integration에 직접 알렸다. 기존 requestpromise에 abort뒤늦은body cancellation을 붙였으며 권한/receipt/retry/자동 write/native코드는 바꾸지 않았다. 이미 들어간 PUT은 commit됐을 수 있으며 retirement를 rollback으로 표시하지 않는다. focused63/관련11files265/Office0/0, fullpreflight진행 상태다. sourcegraph/actualsharedbrowser/PG/wholeacceptance는 아직 없다.
+수정된 body검사들은 통과했지만 별도ignoredAbort lateheaders 검사1FAIL14PASS가 기존135 mutation.ts에서 bodycancel0/expected1을 재현했다. sourcehash·chronology를 late-headers-before-fix.json에 고정했다. 수정 전 #507 exact lease에 mutation.ts/test 두 경로만 추가하고 Editor/Integration에 직접 알렸다. 기존 requestpromise에 abort뒤늦은body cancellation을 붙였으며 권한/receipt/retry/자동 write/native코드는 바꾸지 않았다. 이미 들어간 PUT은 commit됐을 수 있으며 retirement를 rollback으로 표시하지 않는다. focused63/관련11files265/Office0/0, 실제 전체 Node22.22.0/pnpm8.15.0 preflight exit0이다. joinedsourcegraph/actualsharedbrowser/PG/wholeacceptance는 아직 없다.
+
+### #507 불변 후보와 통합 인계
+
+고정 commit `8afadb02a075e0ee1f08c83464b09f1e82af3b83`, tree `868b9aa3a654cdfd934ea79c43a7a778ac78baf5`, parent506 `135eaa53e59e246ba83d73d639e9858ea67db4b0`이다. clean `codex/507-native2-office-host`에서 기록된 여섯 파일만 변경했다. author와 committer는 easylogic이다. 마지막 source hash와 committed bytes가 일치한다. 실제 전체 preflight는 lint2671/기존533errors·7381warnings/새진단0, source45/known3, 모든 test budget 불변/Office·Note0/0으로 통과했다.
+
+고정 증거는 `/Users/user/.codex/visualizations/2026/10/09/507-office-native2-host-v1/RESULT.json`, SHA256 `d75538a93dd65682c6c912501bc21d5349398498037b4d46de64a0464695e849`이다. 처음 실패와 늦은 응답 결함의 수정 전 증거를 보존했다. [이슈 인계 기록](https://github.com/barocss/barocss-editor/issues/507#issuecomment-6080623851)과 exact candidate를 Integration/Editor에 직접 전달했다. predecessor497/503/506과 Editor504의 변경은 parent-child delta로 한 번만 합친다. 원래507AC5/6의 실제 joined consumer/compiled/currentJWT/privatePG/browser·native/input/history·거부/lostACK/reload/단일효과 검사가 남아 있다. #507은 OPEN이다. source 전달은 통합·인수·출시가 아니다.
 
 ## 후속 인테이크 — 기존 #508 canonical native2 review-only 실행
 
-[#508](https://github.com/barocss/barocss-editor/issues/508)은 Agent가 등록한 다음 실제 모델의 native2 단일 문단 review-only 제안 작업이며 현재 canonical 계약 의존을 확인 중이다. 이 fitting 기존 이슈가 있으므로 같은목적의 Workspace 이슈를 중복 생성하지 않는다. Agent의 producer 준비와 Editor의 지원 paragraph capture는 별도이며 현재 #507 파일/원자gate를 보호한다. Workspace canonical service의 새 exact lease는 아직 없다.
+[#508](https://github.com/barocss/barocss-editor/issues/508)은 Agent가 등록한 다음 실제 모델의 native2 단일 문단 review-only 제안 작업이며 현재 canonical 계약 의존을 확인 중이다. 이 fitting 기존 이슈가 있으므로 같은목적의 Workspace 이슈를 중복 생성하지 않는다. Agent의 producer 준비와 Editor의 지원 paragraph capture는 별도다. #507은 불변 후보로 고정돼 후속 source 준비의 안전한 기준점이 생겼다. Workspace canonical service의 새 exact lease는 아직 없다.
 
 고정135 기반 unchangedcanonical source에서 기존 경로는 OfficeAPI project-routes.ts의 authenticated projects/:projectId/works/:workId/execution과 service ProjectExecutionStore다. ProjectStore current actor/authorityEpoch, exactsource raw/revision/hash/commenttarget/inputpins/projectContext와 durableattempt/phases를 재사용해야 한다. 실제 모델 adapter는 office-api/src/local-agent.ts이며 완전 snapshotText/rawpins/hash를 받지만 admittednative2 bundle/version 계약은 아직 없다. service project-execution-native.ts는 Notev1만 허용하고 execution binding은 note.paragraph.replace/v1/schema barocss-note@1이다. Staticmap일 뿐 새 runtime결과가 아니다.
 
 다음 준비 조건은 Editor의 정확한 native2 paragraph/witness, registeredbundle/currentscope/actor admission을 가진 fullrawsource, 명시 versionedreview-only envelope, authority/epoch/source재검사, durable unknown/retirement와 no autoapply/write/adopt다. source/publicmetadata/JSONapproval/historicalreceipt를 currentgrant로 쓰지 않는다. canonical route/service는 Workspace의 기록된 후속 exactscope, 실제모델/API/privatePG/browser는 Integration 직렬소유다. owner/typedseam/actualreadiness 없이 과거v1 guard를 우회하지 않는다.
+
+### #508 다음 입력 계약과 독립 준비
+
+Agent와 기존 13개 모델 입력 필드를 유지하기로 직접 합의했다. native2 raw 안에 완전한 schemaBundle이 있으므로 별도 schemaBundle 필드를 이 DTO에 추가하지 않는다. 버전·등록 bundle·pin·admission witness는 canonical review-only 결과 계약에서 검증한다. 기존 source capture는 full native2 raw를 unsupported_target으로 거부한다. Agent의 실제 compiled baseline은 extra field도 invalid_input/transport0으로 거부하고 raw 불변을 기록했다. 이 증거는 Agent 소유이며 Workspace의 새 runtime 검사로 표시하지 않는다.
+
+Editor의 정확한 native2 paragraph/witness 계약은 아직 필요하다. 실제 fixture의 여러 runs와 page references를 모두 보존해야 한다. 문단을 단순 텍스트로 잘라 기존v1 guard를 우회하지 않는다. 계약이 정해지면 #508 안에 Workspace의 정확한 base·파일·versioned review-only 결과·현재 authority/epoch/source 재검사·단위 검사 범위를 기록하고 격리된 브랜치에서 이어간다. 현재 canonical 파일의 새 write lease는 없다. 이는 실제 입력 계약 의존이며 Planner 배정이나 #495 종료를 기다리는 상태가 아니다. 공유 모델/browser/API/privatePG 실행은 Integration만 소유한다.
 
 ### #502의 현재 제한된 인수 재사용
 
