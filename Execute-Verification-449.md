@@ -1,5 +1,15 @@
 # Execute Verification: #449 Word result preservation
 
+## Current execution — 2026-10-09
+
+[검증 실행 로드맵](Verification-Roadmap)은 Execute가 직접 관리한다. 현재 상태는 [#449 Current work record](https://github.com/barocss/barocss-editor/issues/449)에 있다.
+
+실제 보존 v16 사례와 실제 변경 v9 사례를 확인했다. 보존은 passed, 보호 문단 변경은 failed 영수증을 만들었다. 보존 v16은 full native/model/history/selection/reference 보존, 재열기, 실제 응답 손실의 정확한 재시도, 동일 DB/API/browser 재시작, latest input와 public x+24 수식 초안 거부, late account response retirement와 cleanup까지 통과했다. 이는 SDK browser 145 범위다. Chrome 155 close 실패는 남긴다.
+
+후속 controlled API/전용 PostgreSQL/JWKS 검사 17개는 복사 문서의 원본 결과 상속 거부와 복원된 새 revision의 과거 영수증 유지까지 통과했다. v16 및 후속 harness의 필수 Node22/pnpm8.15 gate 통과를 확인했다. 실제 UI 복사·복원 워크플로나 전체 제품 완료로 일반화하지 않는다. 순차 로컬 통합·영향받은 회귀·원래 7개 기준 대조가 남아 #449는 OPEN이다.
+
+`word-paragraph-preserved/v1`은 정확한 authored requirement를 사용한다. 현재 bounded evaluator는 그 문장의 유효한 visible formatting을 허용하면서 full native 보호 문단 비교를 유지한다. 아래의 초기 source candidate와 당시 미검증 기록은 이력을 위해 보존한다. 최신 구현·검사 상태는 위 이슈 기록을 따른다.
+
 ## Current scope
 
 Owner: Execute Verification. This page records the implementation contract for [Issue #449](https://github.com/barocss/barocss-editor/issues/449). It does not approve a product release or close the issue.

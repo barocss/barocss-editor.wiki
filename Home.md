@@ -1,3 +1,4 @@
+- [검증 실행 로드맵 — 다음 이슈 선택과 진행](Verification-Roadmap)
 - [Product delivery map and actual implementation owners](Product-Delivery-Map)
 - [Agent ownership and MCP implementation](Agent-Ownership-and-Contracts)
 

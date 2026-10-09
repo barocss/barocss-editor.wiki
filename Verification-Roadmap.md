@@ -1,0 +1,130 @@
+# 검증 실행 로드맵
+
+관리자: Execute Verification. 갱신: 2026-10-09 KST.
+
+## 실행 규칙
+
+사용자의 2026-10-09 지시에 따라 Execute가 다음 작업을 직접 고르고 진행한다.
+
+1. 현재 이슈의 원래 완료 기준과 필요한 검사를 충족한다. 실제 통합 결과를 확인한 뒤 완료 처리한다.
+2. 완료 즉시 열린 이슈·PR·관련 댓글과 이 로드맵을 확인한다. 선행 조건이 충족된 기존 이슈를 먼저 고른다.
+3. 필요한 다음 작업을 맡은 이슈가 없으면 중복을 확인한다. 목적·범위·완료 기준·검증 방법·선행 관계를 가진 이슈를 만든다.
+4. 선택한 이슈와 진행 상태를 이 위키에 기록하고 구현·검증을 계속한다. 매번 Planner의 작업 선택을 기다리지 않는다.
+5. 새 이슈를 만들면 Planner에게 이슈 번호·목적·링크만 짧게 알린다. 상세 상태와 증거는 이슈와 위키에 기록한다.
+
+현재 담당자와 파일 소유권을 확인한다. 공유 API/DB/브라우저 실행과 순차 develop 통합은 기존 Integration 담당자와 직접 연결한다. 사용자가 보류한 작업은 다음 작업으로 선택하지 않는다.
+
+## 현재와 다음 작업
+
+| 순서 | 이슈 | 상태와 필요한 결과 |
+| --- | --- | --- |
+| 현재 | [#449 실제 Word 결과 검증](https://github.com/barocss/barocss-editor/issues/449) | 실제 보존 v16 passed, 실제 변경 v9 failed 영수증, controlled copy/restore 17/17을 확인했다. v16 preflight와 후속 harness의 최종 gate는 통과했다. 로컬 순차 통합·영향받은 회귀·원래 7개 기준 대조가 남았다. |
+| 다음 후보 1 | [#423 native requirement–decision pair](https://github.com/barocss/barocss-editor/issues/423) | 기존 구현과 실제 작성 Word 권한 증거를 재사용한다. 최종 통합 소스와 원래 7개 기준을 대조한다. 이슈를 새로 만들거나 이미 있는 기능을 다시 구현하지 않는다. |
+| 다음 후보 2 | [#428 정확한 criterion 확인](https://github.com/barocss/barocss-editor/issues/428) | #423 완료 기준을 먼저 확인한다. trusted original에서 복원·파생 문서로 옮겨갈 때의 확인 상속과 full native 보존에 대한 원래 남은 기준을 해결한다. |
+| 다음 후보 3 | [#431 실제 등록 검증 실행](https://github.com/barocss/barocss-editor/issues/431) | #423/#428의 선행 기준을 확인한다. 기존 실제 버튼 검증 증거를 재사용하고, 복원된 새 ID가 이전 확인·실행·UI 결과를 상속하지 않는지 남은 기준을 해결한다. |
+| 이후 | [#493 Note 업무 흐름](https://github.com/barocss/barocss-editor/issues/493), [#290 연결 업무](https://github.com/barocss/barocss-editor/issues/290) | 현재 Editor/Workspace/Agent 구현의 준비 상태를 확인한다. 실제 업무 결과 검증에 필요한 기존 이슈를 찾는다. 빠진 최소 검증 범위만 새 이슈로 만든다. |
+
+다음 후보는 실행 시작 때 다시 확인한다. 다른 담당자가 이미 처리한 결과와 새 사용자 지시를 반영한다. 보류된 Yorkie와 #434, 별도 출시 인수 기준은 현재 후보로 추가하지 않는다.
+
+## #449 증거와 남은 작업
+
+- 실제 브라우저: 보존 v16의 전체 사례가 통과했다. `x+24` 수식 초안 중 검사 거부, 계정 전환 뒤 늦은 응답 처리, 동일 DB 재시작, native/history/reference 보존과 cleanup을 확인했다.
+- 실제 변경 v9: 적용된 보호 문단 변경은 failed 영수증을 만들었다. 같은 실행의 보존 사례 실패는 원래 기록에 남긴다.
+- controlled API/전용 PostgreSQL/JWKS: 복사·복원 포함 17개 검사가 통과했다. 원본과 같은 bytes/hash/revision/business metadata의 복사 문서도 원본 결과를 상속하지 않았다. revision 4로 복원한 내용은 revision 2 영수증을 최신 증거로 바꾸지 않았다.
+- gate: Node 22.22.0/pnpm 8.15.0. v16 preflight exit 0과 source32 일치 확인. 후속 copy/restore gate exit 0과 current source32 일치는 독립 qualification에서 확인했다.
+- 남음: 최종 로컬 통합 HEAD, 필요한 회귀 실행 기록, 원래 7개 기준의 최종 대조. #449는 아직 OPEN이다.
+
+실제 브라우저·모델 증거와 controlled API/DB 증거의 범위를 구분한다. Chrome 155 close 실패와 physical OS IME 미실행은 별도 한계로 유지한다. 개별 조건 통과를 전체 제품·출시 완료로 바꾸지 않는다.
+
+## 단계별 결과물과 완료 판단
+
+### 단계 1 — #449 실제 Word 업무 결과의 독립 검증
+
+사용자는 적용된 업무 결과 하나를 선택한다. 확인한 조건과 그 조건의 고정 참조를 보고 검사를 실행한다. 원문과 AI 제안, 사람의 수락, 저장된 적용 결과, 검증 결과를 각각 확인할 수 있어야 한다.
+
+| 결과물 | 완료 판단 | 필요한 증거 |
+| --- | --- | --- |
+| 등록된 native 보존 evaluator와 신뢰된 attempt/output 연결 | 보호 native 문단이 같으면 passed, 다르면 failed. 누락·모호함·다른 업무 결과·미지원 조건은 통과할 수 없다. | 독립 작성한 비교 입력, 원래 전체 native 원본, 실제 적용 attempt, 저장된 output revision/hash, 서버 영수증. |
+| 기존 Word 결과/조건 화면의 deliberate check | not run에서 사용자의 실행으로 진행한다. 실행 상태·결과·과거 상태·거부 이유와 다음 행동을 구분한다. | 실제 두 계정 UI 작성/확인/적용/검사/재열기. 원문과 pinned reference를 확인할 수 있는 화면. |
+| 읽기와 재시도의 안전한 계약 | 검사 때문에 문서·모델·선택·history·저장 결과가 바뀌지 않는다. 응답 손실은 같은 요청으로 회복한다. | before/during/after full native/model/history/reference, DB before/after, 실제 응답 손실과 고정 retry, 동일 DB 재시작. |
+| 복사·복원·계정 전환 경계 | 복사 문서가 원본 결과를 상속하지 않는다. 복원 후 과거 receipt를 최신 판정으로 바꾸지 않는다. 늦은 응답이 새 계정에 적용되지 않는다. | controlled copy/restore 17개와 실제 v16 late-account 검사. 각 증거의 범위를 그대로 표시한다. |
+| 최종 통합 결과 | 이슈의 원래 7개 기준이 정확한 통합 소스에서 충족된다. | candidate/통합 HEAD 및 tree, 해시, 필수 preflight, 영향받은 회귀, terminal 결과, cleanup, 남은 한계. |
+
+현재 실제 v16/v9와 controlled 17 결과를 확보했다. 최종 통합 결과를 확인한 뒤 #449를 끝낸다. 브라우저 SDK 145의 통과를 Chrome 155 호환성 통과로 바꾸지 않는다.
+
+### 단계 2 — #423 업무 원본의 항목·버전·관계 보존
+
+사용자는 requirement와 decision의 작성 내용을 보고 각 항목의 ID·버전과 명시된 방향의 고정 참조 관계를 확인한다. 문서 복사와 이동의 차이가 항목 정체성에 반영돼야 한다.
+
+- 결과물: 기존 native payload/codec/domain/Word 화면과 원래 7개 기준에 대한 최종 수락 기록. 구현된 코드를 재사용한다.
+- 확인할 동작: 저장·재열기·새 runtime에서 항목 ID와 버전 내용 유지, legacy 문서 유지, decision v2 작성 시 v1 reference 보존 및 재검토 표시.
+- 거부 검사: malformed/중복 ID, unknown schema, missing/ambiguous locator, 관계 방향 오류, 없는 target version. 거부 후 full native bytes/storage 불변과 사용 가능한 설명을 확인한다.
+- 실제 복사·복원: rich native 내용은 유지하고 독립 파생 항목에는 새 ID를 부여한다. 내부 관계를 새 ID로 remap하고 원본을 보존한다. 같은 항목의 move/view는 ID를 유지한다.
+- 실제 권한·회복: OIDC/API/PostgreSQL/Word 저장·재열기, 동일 DB 재시작, viewer/revoked/cross-tenant 거부. 작성된 metadata가 신뢰된 승인이나 권한을 만들 수 없다.
+- 종료: 원래 7개 기준을 현재 통합 소스에 대조하고 필요한 native/codec/domain/desktop 회귀와 preflight를 통과한다. 이슈 링크에 해시·terminal·화면·cleanup을 남긴다.
+
+### 단계 3 — #428 사람이 확인한 정확한 조건의 기록
+
+사용자는 화면에 표시된 criterion과 pinned decision을 명시적으로 확인한다. 기록은 서버가 부여한 actor/time과 정확한 확인 당시 내용에 연결돼야 한다.
+
+- 결과물: 신뢰된 confirmation receipt와 현재 Word 화면의 정확한 내용 연결. 입력 source/proposal/confirmation/not-run verification을 구분한다.
+- 원문 보존: 확인은 full native source와 입력·history를 바꾸지 않는다. 확인만으로 proposal 승인, paragraph Apply 또는 검증 passed를 만들지 않는다.
+- 버전·회복: 현재 보이는 기준과 다른 최신/오래된 source, 변경·모호한 locator/reference, 오래된 account/root를 거부한다. 응답 손실·중복 클릭·같은 key 재시도는 같은 서버 기록을 유지한다. 다른 요청의 key 재사용은 거부한다.
+- 복사·복원: trusted original에서 local restored/derived 새 문서로 이동하는 실제 경로를 확인한다. 원래 confirmation이 새 항목에 상속되면 안 된다. imported approved/actor/time과 ordinary save도 신뢰된 확인을 만들 수 없다.
+- 권한·회복: writer/viewer/revoked/cross-tenant의 확인과 private lookup, 실제 저장·재열기·동일 DB 재시작을 확인한다.
+- 종료: #423 선행 수락과 #420의 기존 preview/reject/stale 범위를 보존하고, 원래 6개 기준 및 후보/통합 검사를 완료한다. #420의 unavailable Apply를 이 작업으로 활성화하지 않는다.
+
+### 단계 4 — #431 실제 검사를 실행한 기록과 과거 판정
+
+사용자는 등록된 fictional button 조건의 not run/running/passed/failed/unsupported/error/historical 상태를 구분한다. 실제 terminal 검사만 판정을 만들 수 있어야 한다.
+
+- 결과물: 실제 browser specimen 실행 출력, 독립 수치 판정, 확인한 조건·참조·confirmation·specimen·evaluator의 정확한 연결과 서버 영수증.
+- 결과 검사: 지원되는 실제 색을 읽어 기준을 독립 계산한다. 의도한 실패 specimen은 failed, 미지원 specimen은 unsupported가 된다. 통과를 위해 기준이나 assertion을 낮추지 않는다.
+- 신뢰 경계: client success/actor/time/output, ordinary save, imported/copied/restored fields로 신뢰된 execution record를 만들 수 없다. requester와 executor를 구분한다.
+- 과거·회복: criterion/reference/confirmation/specimen 변경, 응답 손실, 동시 duplicate, key conflict의 결과를 명시한다. 새 버전에 과거 passed를 상속하지 않는다.
+- 권한·저장: current writer/viewer/revoked/cross-tenant request/private lookup, 실제 API/PG 및 같은 DB 재시작에서 정확한 output bytes/digests를 확인한다.
+- 종료: #423/#428/#420 영향 검사, native editing/history/save/reopen 및 preflight를 정확한 candidate/통합 source에서 확인하고 원래 6개 기준을 마친다.
+
+### 단계 5 — 완성된 Note 업무 흐름의 다음 검증
+
+목표 결과는 [#493](https://github.com/barocss/barocss-editor/issues/493)의 request → proposal → review/decline → explicit apply → confirmed save → reopen이다. 부분 adapter, README, 단위 테스트만으로 이 흐름을 완료 처리하지 않는다.
+
+1. 기존 [#290](https://github.com/barocss/barocss-editor/issues/290)의 durable work/result/source/pin 기록, Note native/history/저장 계약, 이미 확보한 모델 실행 증거를 확인한다.
+2. 현재 [#495](https://github.com/barocss/barocss-editor/issues/495)/[#497](https://github.com/barocss/barocss-editor/issues/497)/[#502](https://github.com/barocss/barocss-editor/issues/502) 담당자의 실제 통합 상태를 확인한다. 같은 코드를 중복 구현하지 않는다.
+3. 준비된 Note 전체 흐름에서 무엇이 아직 검증되지 않았는지 실제 source와 실행으로 좁힌다. 사람이 확인한 조건의 지원 범위, 적용 결과의 정확한 native identity/version, 신뢰된 저장과 다시 열기를 확인한다.
+4. 기존 이슈가 해당 검증을 소유하면 그 이슈를 진행한다. 소유한 이슈가 없으면 최소 빠진 결과 하나를 위한 child issue를 만든다. 존재하지 않는 회사 조건을 만들어 passed로 처리하지 않는다.
+5. 흐름 실패를 재현하고 고친 뒤 같은 조건으로 실행한다. 원본·제안·수락·적용·저장·검증의 차이와 실패 원인·복구 행동이 사용자에게 드러나야 한다.
+
+## 완료 시 남겨야 할 결과물
+
+| 결과물 | 기록 내용 |
+| --- | --- |
+| 사용자가 확인할 동작 | 구현된 화면 또는 실행 경로, 정상 결과와 명시된 거부/실패·회복 행동. |
+| 구현 연결 | 재사용한 기존 API/component/store, 소유 파일, candidate SHA/tree와 실제 통합 SHA/tree. |
+| 독립 검증 | 실행 명령과 terminal exit, 테스트 source hash, 전체 native 입력/기대값/결과 digest, 실제 관찰한 상태. |
+| 권한과 회복 | 현재 authority, account/role 전환, stale 입력, 실제 응답 손실, 동일 요청 retry, 저장·재열기·재시작의 해당 증거. |
+| 이력 | 원래 실패, 수정 후 결과, cleanup, 미실행 범위. 실패 기록을 통과 기록으로 덮지 않는다. |
+| 다음 작업 | 해결한 기준, 남은 선행 관계, 다음 기존 이슈 또는 새 이슈의 번호·목적. |
+
+이슈의 원래 완료 기준은 이 표보다 우선한다. 기존 부채나 실행 불가 사유를 통과로 바꾸지 않는다. 비밀정보와 private 원문을 공개 위키에 복사하지 않는다.
+
+## 새 이슈를 만들 때 적을 내용
+
+- 목적: 사용자가 완료할 업무와 현재 실제 막힌 동작.
+- 재사용·중복 확인: 기존 이슈·PR·코드·검사와 빠진 책임 범위.
+- 범위: 한 결과물의 source/API/native/UI 경로와 소유 파일. 선행 이슈·담당자·기준 commit.
+- 완료 기준: 사용자가 확인할 결과, 정상·실패·거부·회복 행동, 보존할 원본과 신뢰 경계.
+- 검사: 필요한 단위·native·실제 desktop/OIDC/API/PG 검사와 정확한 source 연결. 실제 실행과 controlled probe를 표시한다.
+- 제외·한계: 별도 출시·mobile·physical IME 등 이 작업이 완료하지 않는 요구의 기존 위치.
+- 다음 관계: 이 이슈가 완료되면 가능한 다음 사용자 동작과 후속 이슈.
+
+새 이슈 생성 후 이 페이지에 순서를 기록하고, Planner에게 번호·목적·링크만 알린다. 실제 실행 가능한 작업은 이어서 진행한다.
+
+## 관련 기록
+
+- [#449 구현 계약](Execute-Verification-449)
+- [제품 실행 지도](Product-Delivery-Map)
+- [운영 역할과 통합 소유권](Wonffice-Operating-Model)
+- [저장소 로드맵](https://github.com/barocss/barocss-editor/blob/main/docs/ROADMAP.md)
+
+현재 이슈의 실제 상태와 증거는 이슈의 Current work record에 기록한다. 이 페이지는 작업 순서·선행 관계·다음 이슈 생성 판단을 관리한다. 완료된 이슈도 링크와 결과를 남긴다.
