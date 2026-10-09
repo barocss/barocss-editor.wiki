@@ -227,6 +227,14 @@ Wrapper factory 공개 이름은 새 `apps/office-api/src/native2-agent-proposal
 
 Node facade는 기존 `packages/office-note-file/src/index.ts`, root `types.d.ts`, 새 `test/native2-paragraph-review.node.test.mjs`다. 필요한 build/export 변경은 실제 결손이 확인될 때만 Root가 한다. Editor pure helper가 준비된 상태지만 facade build/import/graph 검사와 Workspace service named re-export는 아직 인수되지 않았다. 같은 configured ProjectStore/Execution thirdarg 및 trusted legacy/native2 wrapper의 API main 연결은 Root가 coherent immutable 후보를 받아 진행한다. 이 lease는 모델/API/PG/browser 시작이나 whole508 통과를 뜻하지 않는다.
 
+### Agent 공간에서 실제 dependency 재검사
+
+Root의 고정 부분 후보 `fa0588870bca46fc7dd9dd7c68a61d673ba72e19`, tree `b623ed650f0b9c928ec9eb4a19a458115d6f67a4`, parent74ddee를 확인했다. PARTIAL-RESULT SHA-256은 `13451d9d75c29c6b4359016390f0803d4ba9a02ebbdae8220e8bd3721c9055dc`다. Editor4+Root9 exact13 paths만 Agent 공간에 반영했다. own factory dc7a37be와 공유 checkout/develop은 보존했다. dependency 준비 commit은 `b95e88245d32dd83231cdd6b21bd545cbcd19a62`이며 final Agent 후보가 아니다.
+
+Agent 공간에서 같은 office-service dependency build exit0, actual Node capture/type parity4PASS, 기존 controlled factory24PASS를 실행했다. Root emits를 빌려 사용하지 않았다. Frozen `/Users/user/.codex/visualizations/2026/10/09/508-native2-agent-wrapper-v1/DEPENDENCY-IMPORT.json`, SHA-256 `2f3520190fd0193f949853cb31b4afa57c8d373c93889094feda41c3ec631880`. 실제 Workspace service re-export와 wrapper/final gate·current API/PG/model 검사는 아직 pending이다.
+
+Workspace의 새 canonical 검사에서 safe parser null-prototype 객체와 JSON 복원 객체의 strict 비교로 복구2개가 실패했다. 첫 실패는 Workspace가 보존한다. Agent wrapper는 JSON own fields/값/array order를 비교하며 plain/null-prototype 차이는 동일한 JSON 값에 영향을 주지 않는다. raw/paragraphJSON/hash는 exact이며 단순 stringify normalization으로 extra undefined fields를 지우지 않는다. 실제 wrapper 검사에서 직접 capture witness와 JSON 복원 witness를 모두 검증할 예정이다. 이를 실행한 Agent RED나 통합 성공으로 표시하지 않는다.
+
 ### 다음 wrapper 검사 계획 — 실제 공통 bytes가 준비되면 실행
 
 현재 local develop은 `74ddee637f4213636f4f36fee6cb71674cc021a8`, tree `970deb228bedaf820919b783482edc01cd45c948`다. Git diff로 e0 이후 변경이 #428 검사 두 파일뿐임을 확인했다. #508 소스가 통합됐다는 뜻은 아니다. Agent 후보 dc7a37be와 고정 e0 base는 유지한다. Editor4/Workspace10 파일 준비는 진행 중이다. 최종 helper·Node facade·service re-export가 준비되면 Agent의 새 wrapper/test/API README를 연결한다.
@@ -234,7 +242,7 @@ Node facade는 기존 `packages/office-note-file/src/index.ts`, root `types.d.ts
 | 독립 검사 자료 | wrapper에서 확인할 값 | 기대 결과 / 증거 경계 |
 |---|---|---|
 | 같은 paragraphJSON이 서로 다른 두 위치에 있는 전체 원문 | 전달받은 정확한 paragraphIndex로 같은 pure capture 실행; nativePath·witnessHash 대조 | quote 검색0; 서로 맞지 않는 index/path/hash/sidecar는 inference 전 named refusal. 기대 hash는 fixture 원문·domain tuple에서 독립 계산 |
-| 완전한 marked multi-run/pageReference 문단 | raw/page/full bundle/pin order/모든 segments·paragraphJSON·세 hash·target.text/from/to | 모든 witness 필드와 전체 객체 값 대조. 객체 key order가 바뀐 JSONB 복구는 의미가 같으면 허용하되 array order·raw string·paragraphJSON은 그대로 비교 |
+| 완전한 marked multi-run/pageReference 문단 | raw/page/full bundle/pin order/모든 segments·paragraphJSON·세 hash·target.text/from/to | 모든 witness 필드와 전체 객체 값 대조. 객체 key order/prototype이 바뀐 JSON 복구는 모든 JSON 값이 같으면 허용하되 extra/missing own fields·array order·raw string·paragraphJSON은 그대로 비교 |
 | witness 한 필드씩 변경, extra/missing 필드, 다른 raw/page/bundle/target | 같은 raw에서 새로 얻은 witness와 전체 구조 대조 | 해시만 같다는 이유로 승인하지 않음; 모델 metadata/generation 호출0 |
 | missing/partial/cyclic/conflicting bundle, unsupported/empty/all-reference paragraph, 큰 입력 | 실제 pure helper의 named refusal 및 기존 input/prompt 제한 | guard 복제·stub 성공 없음. original full raw 보존; inference0. current registered policy는 Workspace 별도 검사 |
 | native2 factory의 opt-in과 실패 | trusted factory만 연결; 기존 parser/transport 재사용 | disabled/unavailable은 v1 fallback0; malformed output과 transport loss는 기존 named outcome/no retry |
