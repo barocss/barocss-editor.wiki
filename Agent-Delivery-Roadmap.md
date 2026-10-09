@@ -312,6 +312,19 @@ Node22.22에서 accepted58ba404f의 실제 compiled native/agent 모듈로 세 a
 
 매 새 증거·실패·인터페이스 변경 때 위 단계와 dependency 표를 갱신한다. 필요한 독립 결과가 빠졌으면 후속 이슈를 사전에 생성하고 목적·범위·검사·선행 조건·담당을 적는다. blocking이 그대로이면 명목 이슈나 같은 상태의 반복 문서는 만들지 않는다. blocked 이슈를 실행 가능 상태로 바꾸려면 기록된 실제 시작 조건이 충족돼야 한다.
 
+## 후속 사용자 결과 — 기존 #512 검토 전용 Project 화면
+
+Workspace가 중복 확인 후 [#512](https://github.com/barocss/barocss-editor/issues/512)를 사전 등록했다. 기존 #508은 exact native2 문단 제안 생산 경로이고, #512는 그 canonical 결과를 Project 작업 패널에서 읽는 별도 소비 경로다. Agent가 같은 UI 이슈를 만들거나 Workspace 파일을 수정하지 않는다. #512 등록 시 UI product edit는 아직 시작하지 않았다. #508 원래6 인수와 #512 원래6 인수는 서로 대체하지 않는다. #512 완료를 #508의 추가 완료 조건으로 만들지 않는다.
+
+| 단계 | 결과·인터페이스와 owner | 시작 조건·검증 |
+|---|---|---|
+| 기존 결과 DATA 읽기 | Workspace의 좁은13개 lease: Office Project client, shared coordination record/feedback DATA 및 locale, workspace control/panel/test/README. 전체 paths는 #512 원본 기록을 따른다. Agent producer4/Editor native 모델/Root 설정은 기존 owner 유지 | canonical selector2 및 `note.paragraph.review/native2-v1`/envelopeVersion1/fileVersion2를 그대로 읽는다. Root5be source와 Workspace08d1 source를 한 번만 재사용한다. 완전한 A/B fixture를 먼저 선언하고 actual controlled RED를 보존한다 |
+| 검토 화면 | 원문/교체문/이유/가정과 전체 raw·source·ordered pins/definitions/segments·witness를 escaped text/details로 표시한다. native host 없이 이미 생성된 결과를 읽는다 | mount/refresh의 generation0/write0. model/native/schema authority를 복원하지 않는다. malformed/foreign/stale 결과는 UI 사용 전에 거부한다 |
+| 무효과·현재 상태 | native2 origin은 copied legacy/forged accepted라도 accept/apply/save/ack/resume/native-preview0. 명시적 decline만 기존 canonical reject 사용 | account/role/scope/revision retirement 및 held late response, canonical401/403/409에서 stale applicable 상태를 만들지 않는다. 원래 request/draft/source/history/input을 보존한다 |
+| 실제 인수 | Workspace immutable delta·affected units/build·Node22.22/pnpm8.15 unchanged-budget preflight 후 Integration 단독 직렬 검사 | 같은 joined source의 현재 OIDC/API/privatePG/browser review/refusal/lifetime/no-effects receipt. #508 actual installed-model receipt는 별도다. #493 whole apply/save/reopen 및 출시 상태는 계속 미완료다 |
+
+현재 Agent의 다음 행동은 d957/Root5be 후보를 보존하고 #508 실제 canonical/model/current-authority/no-effects/recovery 결과를 대조하는 것이다. #512의 UI 진행을 모델 실행이나 Agent 코드 수정 승인으로 해석하지 않는다. 기존 #420 Apply off·ordinary native2 open/write 제한과 모든 hold는 그대로다.
+
 ## 3단계 — #495 전체 제품·운영 증거와 연결
 
 | 사용자에게 필요한 결과 | 실제 확인 | 담당 연결 |
