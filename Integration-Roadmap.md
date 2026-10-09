@@ -57,6 +57,16 @@ Editor supplies one shared pure office-note paragraph/context/vocabulary/witness
 
 Workspace re-exports the same helper/type from its owned existing `office-service/project-execution` entry so Agent/API can reuse their existing service dependency. This avoids an unnecessary direct API dependency and a duplicate helper. The final pure public symbols, witness encoding/domain, Editor paths and ownership amendment are recorded in existing #508 and its immutable candidate receipts. An immutable source proposal and a build claim alone do not enable a review operation, model inference, native2 writes or release.
 
+## Current genuine-read fixture preparation — 2026-10-10
+
+Root `codex/497-genuine-read-fixture` starts from accepted4a plus exact Office dependency0cf. Workspace08 TEN, original read4, Editor035 terminal4 then707 metadata4 and the explicit35a denial TWO are reconciled once. Denied or uncertain metadata retires writing/publication while preserving source/input/history; later catalog success is not a new writer grant. Current joined seven-suite183 passed; final unchanged-budget gate is running. The24 source files have an exact byte backup. No develop merge or original497 acceptance is claimed.
+
+The actual private PostgreSQL setup probe registered four complete versions and installed exact compact S/A1/B rows. A1/A2 are two explicitly installed fixture revisions of one target because they share a page identity. Protected advance-to-A2 is SETUP ONLY, not product adoption/save. Full A/B bytes and definitions stay equal to the independent corpus. Complete S includes root text, table, linked noteDatabase/dataset row/richText and preserved resource; actual v1 codec whole-document equality is checked before seed. Public nested-input reachability still requires genuine UI observation.
+
+A separately forked actual compiled SchemaServer shares the private app role and configured real OIDC verifier. Its public policy grants only owner/viewer reads, with registry-register/preserve/adopt denied. Actual response bytes can be held at onSend; armed alone is not reached. The genuine test must observe held document/part/hash and explicit manual release, separately from timeout/shutdown. Existing protected membership/inspection/restart controls are reused.
+
+The current setup/restart probe70734 passed exact source/registry/application-table audits, new API PID with the same DB generation, and current API/Schema child exit0/null/notforced plus PID absence. Earlier framing/import/cell/socket failures and reviewer-discovered cleanup evidence gaps remain preserved. The cleanup fix clears stale exit records and validates the current child even when already exited. This is actual fixture/process proof, not authenticated product read, manual hold, model, DOM/history/input or whole alpha acceptance. Verification authors only its reserved genuine authspec; Integration remains the sole runtime producer. Artifacts: `/Users/user/.codex/visualizations/2026/10/10/497-genuine-read-fixture-v1`.
+
 ## Integration order and verification
 
 1. Preserve immutable author candidates, first failures and exact file ownership. Readiness must cite an actual accepted result, not an open Issue or a future README.
