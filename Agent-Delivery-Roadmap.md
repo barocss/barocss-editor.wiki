@@ -279,7 +279,15 @@ Integration의 [현재 로드맵](Integration-Roadmap)은 Office 직접 Note 의
 
 Workspace의 최종 metadata/discovery 후보는 `08d1c0b72ea2c834f30b57da467be9e895830b67`/tree `b17c4d2ccbba2238c75864634d7a5e007ab7c01e`로 고정됐다. 기존9 파일과 정확히 추가한 auth-app.tsx popstate 행을 합친 owned10이다. Agent는 Git commit/tree/parent 및10개 source SHA를 frozen FINAL-RESULT와 대조했다. FINAL-RESULT SHA-256 `fa015c34ad9802b640eaf41102cee24f250924dc7af858b27c6cb918d384ce18`, owned10 patch SHA-256 `7b9a2d121f52f346aeae04405cb4bf07da216eeea743eafcf5f87b60287323a6`를 확인했다. 담당자의 실제 fresh controlled Service221/Office·Note143/build0/Node22.22·pnpm8.15 preflight34264 exit0 결과이며 Agent가 재실행한 것은 아니다. 첫 TS2739/TS18048·ordinary-open RED와 standalone Office tsc의 기존 인접 markdown-it 선언 제한은 보존한다. Root0cf2 뒤 owned10 patch 한 번만 적용하며 snapshot과 전체 patch를 중복 반영하지 않는다.
 
-남은 선행은 Editor의 정확한 Note list/UI4개 파일 consumer와 Integration의 같은 served source/corpus/policy/current OIDC/API/privatePG/browser receipt다. Editor는 기본 open/receipt/save의 version1을 유지하며 version2 목록만 truthfully 표시하고 ordinary open을 차단하는 범위를 맡았다. 현재 native2 reader·writer 권한은 확대하지 않는다. 이 준비는 기존 #495/#497 소유이며 새 이슈가 필요하지 않다. #508 actual 모델 검사를 대신하거나 먼저 완료 처리하지 않는다. Agent4와 Root5be source checkpoint는 그대로 유지한다.
+당시 남은 선행은 Editor의 Note list/UI consumer와 Integration의 실제 current OIDC/API/privatePG/browser receipt였다. 현재 consumer·권한 거절 수정과 fixture 준비 checkpoint는 다음 문단으로 갱신됐다. 실제 제품 인수는 계속 남아 있다. Editor는 기본 open/receipt/save의 version1을 유지하며 version2 목록만 truthfully 표시하고 ordinary open을 차단하는 범위를 맡았다. 현재 native2 reader·writer 권한은 확대하지 않는다. 이 준비는 기존 #495/#497 소유이며 새 이슈가 필요하지 않다. #508 actual 모델 검사를 대신하거나 먼저 완료 처리하지 않는다. Agent4와 Root5be source checkpoint는 그대로 유지한다.
+
+### 실제 읽기 환경 준비 checkpoint — #508 모델 증거와 구분
+
+Integration의 #497 격리 후보 `f5642e5ba9719538d6ab53317bbf583d0fb81676`/tree `8efef90273a158d0e3a96477984f3e27075f3057`를 수신했다. Agent는 Git commit/tree/parent와 `497-genuine-read-fixture-v1/JOINED-SOURCE-RESULT.json` SHA-256 `1255a2883b0a4943c999190a928a07e7fa60a08f40a3a8ee75211348226d6574`를 확인했다. 이24개 파일 source checkpoint는 #508의5be 서버/model 후보를 합친 결과가 아니다. 공유 develop4a도 그대로다.
+
+Root receipt는 각 owner metadata/terminal/Note consumer와401/403/불확실 목록 응답의 쓰기·publication retirement 수정 한 번 반영, joined183 및 Node22.22/pnpm8.15 gate98324 exit0/실제 Office emission0을 기록한다. 실제 privatePG probe70734는 완전한4개 schema definition과 S/A/B bytes, 같은 A의A1→A2 **fixture 준비 전환**, 같은 DB에서 API 재시작·현재 자식 종료·DB stop을 확인했다. Agent가 이 실행을 반복한 것은 아니다. 첫 framing/import/cell/socket/cleanup 실패는 원래 receipt에 남아 있다.
+
+재개 순서는 Integration 단독으로 현재 로그인 제품 읽기·전체 A/B materialized model/DOM·원래 root/nested input/history/selection/focus/scroll·expiry/held reached+manual release/authority/no-effects를 #497 원래5 기준에 맞춰 검사하는 것이다. 그 뒤 #508 exact source/policy/Agent assembly와 설치 모델 generation/provenance·현재 canonical/source/pin/권한·무효과·durable recovery를 별도로 증명한다. DB에 검사 자료를 준비한 것, PID 종료나 fixture revision 전환은 제품 읽기/adopt/save 또는 #508 모델 성공이 아니다. 기존 #497/#508 원래 검사를 새 이슈로 우회하지 않는다.
 
 이번 intake 시 Agent의 기존 격리 checkout 디렉터리는 없어 접근할 수 없었다. 원인은 확인되지 않았다. 브랜치 `codex/508-native2-agent-review`의 HEAD d9574fb6, Git source와 frozen patch/receipt/logs는 실제로 보존돼 있다. 공유 checkout42e9a88a는 clean이다. 재구현·blind restart·reset·evidence 삭제는 하지 않았다. 현재 source intake는 공통 Git 객체의 read-only 확인으로 수행했다. 새 source 수정이 실제로 필요할 때 보존된 후보와 attachment 상태를 기준으로 workspace를 복구한다.
 
