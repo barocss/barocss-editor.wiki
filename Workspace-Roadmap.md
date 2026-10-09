@@ -300,3 +300,12 @@ wire는 기존DocumentHead14fields/{documents,nextCursor} 그대로다. 현재me
 최초 Officegreen은actual@barocss/office-note/file을 해석하지 못해4failedsuites/18failedtests다. Officepackage가직접Note의존성을선언하지않은실제결손이며원래로그를보존했다. Root만apps/office/package.json+pnpm-lock importer의exact2path를수정한다. Workspace는중복guard/app-relativeimport/임시link/packageedit로우회하지않는다. actualpureguard재사용계약은그대로이며고정dependency를받고Officeaffectedtests/fullNode22.22/pnpm8.15unchangedgate/최종localcommit을완료한다.
 
 현재source9는uncommitted고정준비이며PREPARATION.json SHA256b70a616994c81a43ba8e682c2024e06f81dcbfa1efc66a1e9a3279d3f769e7a4를497-mixed-native2-discovery-v1에보존했다. 아직finalhandoff나통합/원래495eight·497criteria완료가아니다. actualsame-privatePG/currentOIDC독립S+A1/A2/fullB의metadata/fullraw/pins/admission/read-stage/model/DOM/history/selection/focus/expiry/heldlate/noeffects는Root/Verification인수다. 일반native2writer/UI활성화와493후속UIIssue는시작하지않았다.
+
+
+### #508 isolated joined source checkpoint — shared develop 통합 전
+
+Integration의 고정된5be32ec7b701861aadc193843060e4e8dd9d4399/tree7fb0e5d58c295cc2c0851b3300ea07703d9a922d, parentba52를 직접 대조했다. JOINED-SOURCE-RESULT SHA99a00cad44ec98570a2165ddc9da3811e1055b13aafdc1fb48c5df55ff12ebe0/manifest8b8010a4912624a8a9f1f2c0d24c6ec696cd01afba4ab0fad3d5bc0feb06bab5가 일치하며 actualcommit13path hashes와 자체Workspace6checkedbytes가 모두 같다. Agent4/Workspace6/Editor4/Rootfa·ba dependencies가 각각한번결합된 sourcecheckpoint다.
+
+Root가 실행한 실제검사는 targetedAPI74, joinedpolicy/review58, adjacentexecution63과 compiledAPI/Servicebuild0, fullNode22/pnpm8.15preflight18744 EXIT0이다. 최초 invalidoperatorpolicy를무시하고listener가열린 startupRED는Root수정후server22/policy3에서통과했으며원래실패를보존했다. 이는 별도로실행된source/controlled검사 수이며 합쳐서wholeacceptance로세지않는다.
+
+이현재후보는acceptedshareddevelop4a에아직통합되지않았다. installedmodel/digest/runtime metadata는확인했으나inference는실행하지않았다. actualcurrentOIDC/API/privatePG/model/noeffects/epochABA/latecancel/source/pins인수와원래508closure는남아있다. Root는현재508checkpoint를안전하게마친뒤495/497의OfficeNote직접dependency2를별도준비한다. Workspace9metadataWIP와첫실패는그대로보존하고고정수정본뒤Office/fullgate를계속한다.
