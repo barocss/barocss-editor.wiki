@@ -142,8 +142,11 @@
 - #412를 재사용하는 명시적 업로드와 현재 권한에 따른 해석, upload/reference/snapshot의 순서·부분 실패·고정 시도 복구.
 - 계정·문서·runtime 교체 후 늦은 응답을 적용하지 않는 처리와 owned temporary URL 수명 관리.
 - 원본 이미지 해시가 같은 독립 `.word.json` artifact, 실제 두 계정 UI/API/DB/object 결과와 private runbook.
+- 새 서버 Word 문서로 복사할 때의 대상 자산 연결과 고정 시도·부분 실패 복구 계약. source 문서·이미지 바이트와 복사 초안을 보존한다.
 
 검사: 실제 작성자 삽입·저장·재열기와 주변 글 수정, 별도 profile 뷰어 읽기, viewer 업로드/변경·다른 문서/tenant·권한 회수·operator-only 거부를 확인한다. 응답 유실, upload/snapshot 실패, missing/corrupt 객체, 같은 DB/object를 쓰는 API OS 재시작에서 원본·draft·고정 시도를 유지한다. local 5 MiB와 서버 admission 차이는 명시적으로 처리하고 snapshot 한도를 높이지 않는다. native artifact를 서비스 연결 없이 다시 열며 private URL·credential 유출을 확인한다. 새 Word 교환 기능이나 Yorkie media synchronization은 이 이슈에 추가하지 않는다.
+
+새 문서 복사 검사: 원본 revision/native 바이트와 대상 문서 생성·쓰기 권한을 고정한다. 복사 대상은 새 document ID와 그 대상에 연결된 자산을 사용한다. 이전 source-document asset ID/URL을 그대로 붙여 대상 접근 권한으로 취급하지 않는다. 실제 복사 후 원본·대상 DB/object 연결과 독립 이미지 해시를 비교한다. 원본 브라우저 cache 없이 다른 현재 권한 계정에서 대상 문서를 재열고, 대상의 self-contained native 파일을 export하여 서비스 없이 다시 연다. 복사 실패·응답 유실·원본/대상 권한 회수에서 source와 copy draft/attempt를 유지하고 미완료 상태를 표시한다. 동일 문서 안의 이미지 이동과 기존 #405 snapshot 복사는 이 새 문서의 private bytes 복사 검사를 대신하지 않는다.
 
 ## 결과 기록과 완료 처리
 
@@ -175,3 +178,5 @@
 2026-10-09: 사용자의 직접 지시에 따라 이 실행 로드맵과 다음 이슈 선정·생성 규칙을 기록했다. 기존 #412/#416/#414/#419/#417을 대조했다. 현재 이슈는 #412이며, 다음 우선 후보는 #416이다. [전체 alpha #322](https://github.com/barocss/barocss-editor/issues/322)의 별도 완료 기준은 계속 유지한다.
 
 2026-10-09 추가: 의존성 대기 중에도 로드맵을 보강하고 후속 이슈를 사전 생성하라는 지시를 반영했다. 전체 299개 이슈와 fixed Word source를 확인해 #509를 등록했다. 상태는 WAIT_DEPENDENCY이며 현재 #412의 통합 검증과 기존 Site·복구·설치 순서를 유지한다.
+
+2026-10-09 #509 보강: 새 server Word 문서 복사의 대상 자산 연결·현재 권한, 원본/복사 초안 보존, 독립 export/reopen을 기존 이슈 범위와 완료 기준에 추가했다. 의존성 대기와 실제 Word 파일 소유 범위 합의 조건은 유지한다.
