@@ -166,6 +166,19 @@ Integration이 확인한 Node facade 담당 경로는 `packages/office-note-file
 
 8개 actual source blob의 static 모듈 계약 기록: `/Users/user/.codex/visualizations/2026/10/09/508-module-boundary-v1/SOURCE-BOUNDARY.json`, SHA-256 `d83f08b98d9a961a39ea6e7bafdd53ebffa85e8da00d881d3114497bf7052e80`, basee0d5f75a. 이 기록은 build/import 실패를 실행한 RED가 아니다. 정확한 shared pure helper/export/type/consumer paths와 base/tree를 #508에 final로 게시한 뒤 생산 코드를 시작한다. 현재 #504 UI/journal 원자 작업과 Root #428 serial resource는 보존한다. Planner의 추가 기술 ACK나 별도 child가 시작 조건이 아니다.
 
+### 공통 source 준비 범위 고정 — 2026-10-09
+
+현재 accepted base는 `e0d5f75a2d3f5f43d0984a5cdbb45217132930aa`, tree `9981e67ab4694ebe261367ae7b2b087e4475af4d`다. #508은 **scoped source preparation 진행 / 실제 helper bridge·canonical·모델 통합 미완료**다. 위 PLANNED 기록은 등록·협의 시점의 이력이다. 원래 완료 기준과 실제 runtime 시작 조건은 그대로다. function/type `captureNative2ParagraphReview` / `Native2ParagraphReviewWitness`, complete ordered segment witness와 앞의 raw/domain tuple 방향으로 공통 pure 경로를 정했다.
+
+| 담당 | 고정 source 준비 파일 | 실행 조건 / 보존 |
+|---|---|---|
+| Editor | 새 `packages/office-note/src/native2-context.ts`, 새 `src/native2-paragraph-review.ts`, 새 `test/native2-paragraph-review.test.ts`, 기존 `src/native-session.ts` | 기존 context/error/private WeakSet와 같은 supported vocabulary guard를 pure module로 이동. 기존 native-session public names를 re-export하고 같은 brand/guard를 호출; model/session 동작은 그대로. #504 UI/journal 및 core5464770 불변 후보 보존 |
+| Agent | 기존 `apps/office-api/src/local-agent.ts`, `test/local-agent.test.ts`; 이후 새 `src/native2-agent-proposal.ts`, `test/native2-agent-proposal.test.ts`, 관련 API README | 지금 독립된 trusted review prompt factory/unit 준비. 기존13-field/v1 prompt/transport/parser/provenance/예산 유지. wrapper는 actual same pure capture의 Node bridge·Workspace re-export bytes를 받아 연결. 다른 파일은 read-only |
+| Workspace | 기존 project-store/project-execution/project-execution-native와 named 기존 tests/service README | 같은 source transaction의 등록·현재/과거 pin admission,13-field reviewmethod dispatch, explicit noApply/accept/ack refusal,413 mapping, 기존 execution publicentry helper/type re-export. 담당자가 exact test/file 목록을 #508 current comment에 기록 |
+| Integration | 기존 `packages/office-note-file/src/index.ts`, `types.d.ts`, 필요한 기존 build wiring; scoped policy/config/main | actual Node22 pure bridge와 exact declarations·legacyexports 확인, 한 configured ProjectStore와 distinct trusted methods 연결. 공유 runtime는 기존428 serial 검증 순서 유지 |
+
+native-session.ts는927→e0에서 바이트 변경이 없다. local-agent는 이전 accepted 모델/transport 변경이 있어 e0 원본을 그대로 기준으로 삼는다. 새 source는 managed `508-native2-agent-review` 공간에서 작업하며 human checkout42e9와 develop을 편집하지 않는다. 공유 package/lock/config/preflight budget은 바꾸지 않는다. Source factory 통과를 capture/authority/API/PG/actual model 인수로 표시하지 않는다. 각 author의 한 불변 후보와 실제 검사를 Integration에 직접 인계하며 원래 whole508 통합 조건이 충족돼야 닫는다.
+
 ### 실행한 선행 조건 검사
 
 Node22.22에서 accepted58ba404f의 실제 compiled native/agent 모듈로 세 assertion이 통과했다. 기존 native capture가 #502의 전체 native2 raw를 unsupported_target으로 거부했다. 기존 모델의 exact DTO에 별도 schemaBundle을 추가하면 not_dispatched/invalid_input으로 거부하고 transport 호출은0회였다. 원문 raw/hash는 그대로다. 두 module hash는 실행 전후 같고 accepted emission과 일치한다.
