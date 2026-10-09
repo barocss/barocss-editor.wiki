@@ -16,7 +16,7 @@ Editor 결과물은 실제 원본의 전체 native와 렌더링된 모델, 마�
 |---|---|---|---|---|
 | 1 | [#497](https://github.com/barocss/barocss-editor/issues/497) 읽기 전용 Note 단계의 권한 종료 | 표시된 단계가 캡처 읽기 권한 종료 즉시 닫히는 네 파일 후보와 보존 검사 | accepted local develop 927be205; Workspace의 terminal subscribeRetirement 계약 | 구현·통제된 검사 진행. 기존 Office/Note 호스트는 383ac5ac에 통합됨. 실제 OIDC/API/PG 인수는 남음 |
 | 2 | [#449](https://github.com/barocss/barocss-editor/issues/449) 기존 버튼 검증 목록의 mixed receipt 오류 | legacy·native 결과가 함께 있어도 기존 버튼 검증을 재열 수 있는 엄격한 클라이언트 | Integration의 정확한 불변 기준 커밋. 두 Word 파일 소유 범위 | 다음 기존 이슈. 새로운 native 결과를 legacy로 검사해 목록이 실패하는 소스 결함이 보고됨. Editor RED는 아직 실행 전 |
-| 3 | #495의 명시적 native2 편집 호스트 연결 | 이미 있는 보호된 target 편집 코어를 실제 Note 호스트와 현재 writer 권한에 연결하는 bounded child | #497 권한 종료 후보 수용, #502 실제 선택 pin 변경 인수, Workspace의 fresh writer 계약. 기존 이슈와 중복 확인 | 다음 이슈가 없을 때 등록할 후보. 새 이슈·구현·writer grant는 아직 없음 |
+| 3 | #495의 명시적 native2 편집 호스트 연결 | 이미 있는 보호된 target 편집 코어를 실제 Note 호스트와 현재 writer 권한에 연결하는 bounded child | #497 권한 종료 후보 수용, #502 실제 선택 pin 변경 인수, [#503](https://github.com/barocss/barocss-editor/issues/503)의 fresh writer 계약. 기존 이슈와 중복 확인 | 다음 이슈가 없을 때 등록할 후보. 새 이슈·구현·writer grant는 아직 없음 |
 | 4 | [#446](https://github.com/barocss/barocss-editor/issues/446) 한 Note 블록의 의견·수정 요청 | 실제 블록 선택, 저장·재열기·위치 찾기, 역사적 버전 및 별도 revision request | durable block locator, codec/history/copy 계약과 현재 feedback 저장 인터페이스 | 조건부 후속. transient SID·동일 문장으로 재연결하지 않음 |
 | 5 | [#312](https://github.com/barocss/barocss-editor/issues/312) Note 호스트 문서 | 실제 지원 명령·저장 위치·복구·권한 종료·native 제한을 실행 예와 함께 설명 | 수용된 제품 흐름과 정확한 source/build/consumer 결과 | 실제 지원 범위를 확인한 뒤 기존 이슈를 재사용 |
 
@@ -39,7 +39,7 @@ Workspace는 `auth-client.ts`, `native2-authenticated-reader.ts`, `main.tsx`, �
 5. unsubscribe, model close, factory retire는 자신의 자원만 한 번 정리한다. 원본은 계속 mounted 상태다.
 6. Node22.22/pnpm8.15의 변하지 않은 preflight와 영향받은 native·host 검사가 정확한 후보에서 통과한다. Integration은 동일한 Workspace/Editor 후보를 한 번 조립해 source/compiled desktop과 실제 OIDC/API/privatePG·만료·계정 변경 경로를 확인한다.
 
-첫 통제된 Note-host 실패는 기존 5 PASS/신규 2 FAIL이었다. 종료 알림을 보내도 표시 단계가 남았다. 수정 뒤 영향받은 다섯 파일 83개 검사는 통과했다. 전체 preflight와 실제 토큰 deadline/clearSession 연동은 Workspace 후보 조립 뒤 확인한다. 결과 위치: `/Users/user/.codex/visualizations/2026/10/09/497-read-lease-retirement-v1`. 첫 RED와 검사 기대 오류를 수정한 중간 실패도 삭제하지 않는다. 이 기록은 원래 #497의 실제 인수를 완료하지 않는다.
+첫 통제된 Note-host 실패는 기존 5 PASS/신규 2 FAIL이었다. 종료 알림을 보내도 표시 단계가 남았다. Editor 네 파일 후보 `03592b00d311c95eced49ebfd84180530e41b3b3`에서 영향받은 다섯 파일 84개 검사가 통과했다. Workspace 불변 후보 `4f153865942ed3150193212f000ab0e5d2d1ccdc`를 조립한 `87f356401b58580a2ac382a9eeccaf49390fa2e9`에서 여섯 파일 97개 검사가 통과했다. 전체 preflight가 진행 중이다. 실제 토큰 deadline/clearSession의 화면·API·PG 인수는 Integration이 별도로 실행한다. 결과 위치: `/Users/user/.codex/visualizations/2026/10/09/497-read-lease-retirement-v1`. 첫 RED와 검사 기대 오류를 수정한 중간 실패도 삭제하지 않는다. 이 기록은 원래 #497의 실제 인수를 완료하지 않는다.
 
 ## 2. #449 mixed receipt 오류
 
@@ -52,6 +52,8 @@ Editor 최초 소유: `apps/word/src/criterion-verification-client.ts`, `criteri
 ## 3. 다음 native2 편집 이슈의 등록 조건
 
 새 parent는 만들지 않는다. 기존 #495의 아직 빠진 호스트 기능 중 Editor 책임만 bounded child로 등록한다. 기존 보호된 target editing·codec·저장 CAS·fixed request recovery를 다시 구현하지 않는다.
+
+[#503](https://github.com/barocss/barocss-editor/issues/503)은 Workspace가 등록한 mutation transport 선행이다. 캡처 Office 로그인·scope에 묶인 validation POST, snapshot PUT, update-receipt GET과 고정 raw/revision/hash/prior-pin/key를 제공할 예정이다. 현재 Note UI에는 연결되지 않았다. 정확한 불변 API와 실제 인수 결과를 받은 뒤 소비한다.
 
 새 이슈에는 실제 사용자 행동, 현재 accepted base/tree, 정확한 native·host 파일, Workspace writer grant 인터페이스, #502 실제 A의 선택 pin v1→v2/B 불변 결과, Integration runtime 범위, whole native/model 기대값을 적는다. readonly read provenance를 writer 권한으로 사용하지 않는다. dirty/pending/composition·stale authority·revocation·외부 source 변경·저장 응답 유실·후속 초안·재열기 조건을 명시한다. 선행 계약이 준비되지 않았다면 등록·독립 검사 준비와 실제 편집 활성화를 구분한다.
 
