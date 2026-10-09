@@ -467,3 +467,14 @@ Predispatch32705는3checks/추론0/exit0이다. 실제 current OIDC/canonical AP
 고정 `REMAINING-ACTUAL-RESULT-v1.json` SHA256 `03ebb4a1b64b6abce141616379c9967c3a378c1aa9a7f268792bbdfa83fd7cfc`, selected28manifest `4286fa6d3b0808ba8f239931952771c77da76aea2e8ffb9164511b807be71169`; 기존508 preparation evidence directory에 유지한다. 이 결과는 authored adoption/pin 변경, 모델process death, PGprocess restart 또는 native2 Project browser 인수가 아니다. Generation audit는 canonical execution table 전체 변경을 허용하므로 한row만 변경됐다고 좁혀 주장하지 않는다. 원래malformed/registry/held-read/account/combinedUI와 whole6은OPEN이다. 앞선4reply campaign의 ledger/module 한계는 후속 기록으로 소급 제거하지 않는다.
 
 현재 Verification은 기존503 actual Office login transport를 sole mutation-auth driver에 연결한다. Editor는504 고정operation retry 이후 기존panel TWO의 명시 원래요청 재시도 action을 맡았다. Workspace own513copy/host와512review는 불변 sourcechecked 후보를 유지한다. 새 producer 결함이나 독립 missing seam이 확인되지 않아 같은driver/consumer/policy의 새Issue를 만들지 않는다. Shared develop은 수락c7, human42와 own9b는 깨끗하고 열린PR은 없다.
+
+
+### #504 원래 요청 재시도 소비자 인계 — 2026-10-10
+
+Editor가 기존503/506/507 private계약을 그대로 쓰는 두 source delta를 전달했다. API `a502713e6752ed4cd245ac55043f9cbaabbd3b8f`/tree `637116ab2a70f78eafc7081fad3a13787f0a3a74`/parent3e6은 기존Note operation/test TWO뿐이다. UI `007ac84fc50627bc75cf5ecb9c356b5d2be4cfd1`/tree `3449028ea49e437628a7e4e49302f3dab5537c18`/parenta502는 기존Note panel/test TWO뿐이다. Workspace는 정확한 Git parent/tree/파일범위/easylogic identity, 두RESULT SHA와 총4 committed source hashes를 대조했다. 검사들을 다시 실행하거나 whole evidence를 독립 수락하지 않았다.
+
+`retryFixed()`는 새 현재506 lookup의 실제 `Native2MutationError(not_found,404)`만 다음 단계로 허용한다. 알려진receipt/5xx/network/denial/JSON가짜404는 거부한다. 새 현재503 context의 fullA1/raw/file과 원래9fields/request·candidate hashes를 모두 대조하고 실제privateattempt로 동일key/body를 제출한다. 원래 fixed와 laterdraft를 새입력으로 다시 쓰지 않는다. source가 바뀌면 거부한다. 별도 명시UIaction은 현재textarea/key/path를 전달하지 않는 zeroarg호출이다. 기존 readonly결과/원본S·A1/closeguard를 유지하며 mount/preview/recovery가 자동retry를 시작하지 않는다. 들어간PUT은 commit됐을 수 있으므로 실패는 원래fixed/laterdraft를 보존한 unknown이며 rollback약속이 아니다.
+
+Editor보고: API baseline154/final274/fullpreflight57674exit0, UI baseline56/old10+new4absenceFAIL/final278/fullpreflight1764exit0. Node22.22/pnpm8.15/허용치불변이며 실제 privateHTTP/native/React/jsdomcontrolled 검사다. API RESULT SHA `3892e0b01bc190522e4fe9581669bfdec0f3d6c8ae0ed62b4b112ed579e2aa1f`, UI RESULT SHA `735c99ecd2aa3a6e6dbb70a00479c842690641c1923249ac3538a1d46822d884`; 기존504-exact-adoption-retry-v1/504-retry-panel-v1에 보존된다. 원래504six/495eight의 genuinecurrentauth/compiled/PG/browser/restart/serialintegration/accepted/release는 미완료다.
+
+Integration은 두 parent delta를 이미 받았다. Workspace503/506/507 producer와513copy/host는 변경하지 않는다. 새producer method 요청이나 별도missingseam은 없다. 같은retry목적의 Issue/helper를 중복 생성하지 않으며 이후 실제 결함이나독립로드맵결손이 확인되면 정확한scope를 기록해 계속한다.
