@@ -205,13 +205,23 @@ Workspace의 `31abb1eb41d9d3af5fdc2d6ff743c62e7a0fe75d`, tree `dd62537465d216033
 
 Frozen `/Users/user/.codex/visualizations/2026/10/09/508-project-review-workspace-v1/POLICY-RESULT.json`, SHA-256 `815f9c82dfa021774b47c09d920bb316588f0a05a529c6bc100a9ac44a0d7806`. 부분 source checkpoint이며 final canonical 후보나 develop import 요청이 아니다. 남은 연결은 실제 pure helper/Node facade/service re-export, 새 target/selector와 review binding·GET currentness·accept/ack refusal, Agent wrapper, Root policy/bootstrap과 원래 actual Integration 증거다. 독립 선행 준비의 진전으로 기록하며 #508을 닫거나 기존 실패를 없애지 않는다.
 
+### Editor 공통 pure helper 후보 수령
+
+Editor 후보 `63db1fb285471e706000c22388f21f6f1fa567c7`, tree `836dd28c3b7642e2eeec9079da0c77b413a752d3`, parent e0d5f75a의 네 파일과 실제 capture/type/error bytes를 확인했다. 네 source SHA-256은 frozen RESULT와 일치한다. receipt `/Users/user/.codex/visualizations/2026/10/09/508-native2-paragraph-witness-v1/RESULT.json`, SHA-256 `2f31c82f45a2e8e634e40ce63759e4a01f7ca75608505b64f9bf5d074a61d3ea`.
+
+Editor의 실행 증거는 baseline67 → 최종80(신규13), 기존 context/guard 본문 동일, Node22.22/pnpm8.15 full preflight0이다. B fixture의 처음 잘못된 index1/resources 실패는 보존됐고, 전체 complex B의 실제 paragraph index0으로 검사했다. Agent는 source/receipt를 대조했으며 검사 재실행·Node facade·canonical 통합으로 표시하지 않는다. **공통 pure producer 후보가 준비됐다.** Root의 실제 facade/build/타입과 Workspace named service export는 아직 필요하다.
+
+Wrapper factory 공개 이름은 새 `apps/office-api/src/native2-agent-proposal.ts`의 `createNative2AgentProposal(env, transport?)`다. null 또는 `generateNative2Review(input,witness)`만 제공하고 내부 trusted `createNative2ReviewAgent` 엔진을 호출한다. Root가 기존 v1 generate와 별도 native2 method를 existing bootstrap에서 결합한다. method 없음은 named refusal/v1 fallback0이다. source·witness 불일치 reason은 `native2_paragraph_review_witness_mismatch` 방향이며 실제 helper의 named code는 기존 LocalAgentError/not_dispatched 경계로 전달한다. 실제 exported type/Node bytes가 준비된 뒤 구현한다.
+
+**위치의 권한과 일관성:** wrapper는 전달받은 index로 samecapture를 실행해 전체 witness/raw/target와 일관성을 검사한다. 동일 paragraphJSON이 반복되고 index·path·hash를 모두 일관되게 바꾼 경우, 모델13필드만으로 원래 selector를 판정할 수 없다. canonical Workspace가 저장된 원래 selector를 현재 locked source에 바인딩하고 결과 envelope를 고정한다. wrapper의 incoherent-sidecar 거부를 arbitrary coherent selector 변조 방지나 현재 권한 증거로 확대하지 않는다.
+
 ### 다음 wrapper 검사 계획 — 실제 공통 bytes가 준비되면 실행
 
 현재 local develop은 `74ddee637f4213636f4f36fee6cb71674cc021a8`, tree `970deb228bedaf820919b783482edc01cd45c948`다. Git diff로 e0 이후 변경이 #428 검사 두 파일뿐임을 확인했다. #508 소스가 통합됐다는 뜻은 아니다. Agent 후보 dc7a37be와 고정 e0 base는 유지한다. Editor4/Workspace10 파일 준비는 진행 중이다. 최종 helper·Node facade·service re-export가 준비되면 Agent의 새 wrapper/test/API README를 연결한다.
 
 | 독립 검사 자료 | wrapper에서 확인할 값 | 기대 결과 / 증거 경계 |
 |---|---|---|
-| 같은 paragraphJSON이 서로 다른 두 위치에 있는 전체 원문 | 전달받은 정확한 paragraphIndex로 같은 pure capture 실행; nativePath·witnessHash 대조 | quote 검색0; 잘못된 index/hash/sidecar는 inference 전 named refusal. 기대 hash는 fixture 원문·domain tuple에서 독립 계산 |
+| 같은 paragraphJSON이 서로 다른 두 위치에 있는 전체 원문 | 전달받은 정확한 paragraphIndex로 같은 pure capture 실행; nativePath·witnessHash 대조 | quote 검색0; 서로 맞지 않는 index/path/hash/sidecar는 inference 전 named refusal. 기대 hash는 fixture 원문·domain tuple에서 독립 계산 |
 | 완전한 marked multi-run/pageReference 문단 | raw/page/full bundle/pin order/모든 segments·paragraphJSON·세 hash·target.text/from/to | 모든 witness 필드와 전체 객체 값 대조. 객체 key order가 바뀐 JSONB 복구는 의미가 같으면 허용하되 array order·raw string·paragraphJSON은 그대로 비교 |
 | witness 한 필드씩 변경, extra/missing 필드, 다른 raw/page/bundle/target | 같은 raw에서 새로 얻은 witness와 전체 구조 대조 | 해시만 같다는 이유로 승인하지 않음; 모델 metadata/generation 호출0 |
 | missing/partial/cyclic/conflicting bundle, unsupported/empty/all-reference paragraph, 큰 입력 | 실제 pure helper의 named refusal 및 기존 input/prompt 제한 | guard 복제·stub 성공 없음. original full raw 보존; inference0. current registered policy는 Workspace 별도 검사 |
