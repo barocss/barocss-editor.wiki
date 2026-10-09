@@ -71,7 +71,9 @@ Verification was asked to update obsolete Oct4/#468-single-Execute current heade
 
 The existing Planner heartbeat remains ACTIVE on the same thread every ten minutes, with its original failed-runs-only notification setting. The saved prompt now includes bounded multi-agent audits when roadmaps/owners/Issues change or a real planning boundary arises, exact-source/current-cursor checks, deduplication and missing approved work routing. All prior prompt/checkpoints, full Goal, cadence, target, model/supervisor and holds remain intact. Unchanged/non-actionable state stays quiet; meaningful verified completion/failure/direction change or required human action is reported.
 
-## Immediate implementation responsibilities
+## Historical implementation checkpoint — 2026-10-08
+
+The following tables retain the earlier snapshot. Their candidate/readiness labels are superseded by the current 2026-10-09 roadmap above and fresh Issue records. Preserve their bounded evidence and original criteria; do not use them as current execution status.
 
 | User capability | Existing task and owner | Dependency and honest boundary |
 |---|---|---|
@@ -84,7 +86,7 @@ The existing Planner heartbeat remains ACTIVE on the same thread every ten minut
 
 Editor and Agent must implement the scoped functionality once real prerequisites are ready; a README/adapter declaration alone is not completion. Scope/file/API/dependency records precede code. A true missing dependency is named; do useful independent owned implementation/baselines rather than inventing backend readiness. Parent #495 original eight criteria remain open and unchanged.
 
-## Parent acceptance and retained follow-ups
+## Historical parent acceptance map — 2026-10-08
 
 | Goal area | Reuse these original Issues | Planner decision |
 |---|---|---|
