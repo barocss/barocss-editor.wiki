@@ -321,3 +321,12 @@ Workspace는 현재 en/ko 및378 companyTEN 단일 writer다. note.schemaAdoptio
 ONLY 기존 panel.test.tsx WIP에 OfficeLocaleProvider의 runtime locale switch 의미 회귀2개를 준비했다. 기존14PASS/new2FAIL(영어로 전환해도 제목이 한국어)을 보존했다. Held validation의 후속 textarea·focus/selection·완전 source/native/history/journal와 current receipt read-view/fixed original의 언어 전환 보존을 요구한다. React/jsdom geometry의 controlled regression이며 genuine browser/UI 인수가 아니다. Production panel은007 hash ec489942 그대로다. WIP test SHA2a11f895b5c67f0a27b39df3cc010e0314c731b9019366b38266d2b550959efb, RED log SHA530041f9bcc2cf5230a33631d0065ed31920d006608631a009f5374fdaefc2d6.
 
 Workspace는 회사TEN의 원자 소스·최종gate·불변 인계를 먼저 끝낸 후 독립 중앙23키 THREE를 제공하기로 직접 기록했다. Namespace 충돌은 없다고 보고했다. 실제 source parent-child/key/byte receipt는 아직 받지 않았다. 소비자 production/new-key code는 그 의존성을 받은 뒤 이어간다. 새 검증 PASS·전체preflight·완료 커밋은 아직 없다. 현재 branch codex/504-adoption-locale와 WIP/backup/실패 evidence를 보존한다.
+
+
+## #503 원래 여섯 조건 수용과 현재 Editor 의존성 — 2026-10-10
+
+Fresh GitHub503은2026-10-10T02:02:01Z에 CLOSED다. 독립 Verification FINAL-ORIGINAL-SIX-ACCEPTANCE.json SHA5669b630e4e963fb9e769c95262bb90a3bd037e52bd8f64ab14afadf69220fef와 Root FINAL-LOCAL-INTEGRATION-v1.json SHAebf5e541469e4dcb117a41f7700b5dfeb63ba8d7ae1899aa341843aa12f1ab48을 실제 파일 hash로 확인했다. 현재 localdevelop b921b08785370d2d7ef5cfa83abb7a00098d640c/tree5f7105ef1568dbe3a0a60cf993df6c50ecc03d42도 Git로 확인했다. Human42와 Editor007 production/testWIP는 유지된다.
+
+Root final mandatory Node22.22/pnpm8.15 preflight66267 exit0/unchanged budgets 뒤 c7→exactb921 serialFF를 기록했고 Verification은3646 regularsource·13 symlink blob·currentclean tree를 독립 대조했다. 실제 source58011과 separatewholecompiled15392는 각onecase PASS/skipped0/flaky0, 각각32 reporter checkpoint를 보존한다. 두 실제 OIDC계정·API·별도SchemaServer·privatePG·전체A1/A2/B·선택pinCASoneeffect·ACKloss/currentGET/동일원래retry·samePGrestart·UIlogoutterminal/pendingcancel/manualrelease/noeffects·freshloginhistorical·capturedclientdeadline 범위다. 최초3실패/설정·observer기대오류/controlled delivery timing을 보존한다.32records는32tests가 아니다.
+
+이 수용은 원래503six만 포함한다. #504 실제 Note 패널·textarea/confirm/retry·native/model/history/input/focus/selection/reopen의 원래six, #506 원래freshlogin negatives, #507 hosttransition, #495eight·Goal·release는 미완료다. 기존 typed503/506/507 source를 다시 만들거나 transport PASS로504를 닫지 않는다. Editor는 기존504 locale TWO/testRED와 Workspace 중앙23키 THREE dependency를 이어간다. Workspace의378 companyTEN6dc3fd56/treeb43e57ba/parent7b4b는 불변 Root인계됐고 후속centralTHREE는 아직 작성·gate 중이다. 키 receipt 전production호출없음. 실제runtime는Integration 단독 소유다.
