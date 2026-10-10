@@ -12,7 +12,7 @@ Mark an unready Issue **PLANNED / dependency blocked**. State the exact missing 
 
 ## Current accepted local checkpoint
 
-Local `develop`: `c7d91d9f1a4a6999be55b4d8057193fdc26e2083`, tree `879c2832c3a3e997920585c3dba75923d82094f6`. #497 is closed; later candidates below remain separate until serial integration and their actual acceptance. The human checkout is preserved at `42e9a88a6cd8d3ffc002d14cd29ef6905a3769c1`. Product code has not been pushed and no development PR or deployment was created.
+Local `develop`: `b921b08785370d2d7ef5cfa83abb7a00098d640c`, tree `5f7105ef1568dbe3a0a60cf993df6c50ecc03d42`. #497 is closed. #503 has completed its exact source, actual scenario and final serial integration checkpoint. Included #504 source foundations do not establish its original native/panel acceptance. Other candidates below remain separate until their exact acceptance and serial integration. The human checkout is preserved at `42e9a88a6cd8d3ffc002d14cd29ef6905a3769c1`. Product code has not been pushed and no development PR or deployment was created.
 
 | Bounded completed result | Existing Issue | Actual proof and limit |
 | --- | --- | --- |
@@ -241,3 +241,10 @@ On immutable b921b087/tree5f7105ef, fresh source58011 exited0 (one case9697ms/re
 These runs include full A1/A2/B and registered closure, actual selected-pin CAS winner/conflict, committed lost acknowledgement/current receipt/identical retry, same-PG Schema restart, actual UI logout terminal retirement/pending cancellation/manual validation release/no-effects, same discovery/provider continuation, fresh-login historical read and captured-client-clock deadline. They do not prove #504 model/panel/native editing, physical OS IME, unobserved authority ABA or full Goal/alpha. Both owned supervisors report0/null/notforced/databaseStopped; actual final PIDs and owned ports are absent. Compiled host closed0/PID absent.
 
 Source result SHA8d55082b/selected37 manifest1468db89; compiled result SHAb82709a1/selected37 manifest89d9e7cd. Full immutable receipts remain under503-current-mutation-runtime-v1; first three actual failed campaigns remain. [Public evidence checkpoint](https://github.com/barocss/barocss-editor/issues/503#issuecomment-6092410627). Root is running the final unchanged-budget mandatory gate and reconciling original criteria before serial integration. Original503 remains OPEN until its exact child criteria are complete. No product push/PR/deployment.
+
+
+## Exact serial local integration — current mutation
+
+Root final mandatory preflight66267 exited0 on unchanged b921, Node22.22.0/pnpm8.15 with unchanged budgets and retained existing debt. Clean shared develop fast-forwarded c7→exact b921/tree5f7105ef. All3646 working source hashes match the frozen tested source after integration. Human42 remains clean and unchanged. No rewritten candidate or repeated runtime was needed. FINAL-LOCAL-INTEGRATION-v1 SHAebf5e541 records the exact gate, two actual scenario receipts and final readback. Verification owns the final original-six child record; #504/#506/#507/#495/full Goal/alpha/release are separate.
+
+#508 corrected helperc0a and driver6eaf full-wire review found no functional mismatch. Root applied the exact fdd→6eaf ONE driver once onto helperc0a, passed joined mandatory gate51393 with unchanged budgets, then committed local9e16bd40/tree44df998a. Fresh existing-two-account OAuth/API identity acquisition29583 passed and its private resources closed normally. Product-emission build and actual registered negative campaign are the next serial checks; source readiness is not actual refusal/no-effect acceptance. Existing DATA12, wrong v1, d332 and903 intermediate evidence remain preserved. No new Issue/PR/deployment.
