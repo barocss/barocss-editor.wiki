@@ -239,3 +239,10 @@ Workspace: en/ko additive12 ONLY c526→c69, catalogs.ts byte-exact/no params. E
 Editor: copy journal c3bb NEW TWO와 coordinator586d NEW TWO는 고정 source/control. 다음 fixed retry/historical GET amendment 후 패널/Notehost를 따로 선언한다. Workspace는 Note producer·consumer에 쓰지 않는다. Main/policy/vite/ONEprefix와 실제 runtime은 Root가 단독 소유한다.
 
 Root의 company81718/directory38717 실제 OIDC baseline EXIT0 보고 뒤 Workspace는 exactc345 기준 existing member-directory.oidc.integration.mjs ONE source lease를 받았다. Scope6093238743 전후로 계정/profile/18200/API/PG 실행을 변경하지 않는다. Driver의 full25 HTTP captures/ONE audit or zeroaudit/고정2→3 revision/guarded microsecond SQL fixture/503 rollback/restart equality source 준비만 맡는다. Root alone genuine producer after candidate. #377 original4/#378 human-target UI 인수·활성화는 별도이며 아직 완료가 아니다.
+
+
+## #377 directory matrix source lease 완료
+
+Scope6093238743/coverage6093402382, c345→4bf37a78199a3e66223db6c041a6dff3ae7c3e4a existing directory driver ONE. Workspace source/control31/full12605 EXIT0 인계. Root가 source ONE만 한 번 결합하고 0017/compiled source/actual OIDC/privatePG/API/browser/callback18200/API14208/PID cleanup을 직렬 소유한다. Fresh nonexistent child env WONFFICE_377_DIRECTORY_EVIDENCE_DIR required. 이전 production16/e6/companyc345/다른 소유자의 source와 gate 자료는 불변이다.
+
+ONE audit403/409와 zeroaudit401/400/503, full25·nested arrays·모든 과거 rows/columns/multiplicity 비교를 유지한다. Row/object-key order만 무관하다. Source role/identity/trigger setup은 private fixture이며 제품 권한 생성 증거가 아니다. SQL raw microseconds guard와 선언한 target2→3/owner1/events4, preprobe restart equality를 사용한다. Available error evidence를 먼저 저장하되 missing capture를 재호출로 만들지 않는다. 원래4 독립 genuine 인수 전 IssueOPEN/#378human-target 미활성/Goalrelease 미완료다.
