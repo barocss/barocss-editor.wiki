@@ -259,3 +259,12 @@ Workspace READONLY: correctedv2 106hash/source17/emits46/HTTP80 전체25 ledger,
 
 
 495 implementation header는 fresh record의 Workspace 소유를 확인해 accepted503/506 SIX/current9ad로 정정했다. 원래eight·history는 유지한다. 290 header는 Planner owned/current9ad이므로 쓰지 않는다. Editor retry/history e9a702b existingTWO source/control 보고 뒤 다음 panel/test/Notehost는 exactscope별 Editor 소유다. c69 central12와 Workspace Office FOUR의 불변을 유지하며 wholebranch replay/runtime 또는 원래513/495 수용은 추론하지 않는다.
+
+
+## 현재 완료/소유: 377accepted·378FIVE·512THREE·416dataFOUR
+
+377 originalFOUR accepted/CLOSED efc/tree4080/parent9ad, current6546EXIT0/actual17+46/Plannercfea report 재사용. Source3774bf는 불변이다. 378 scope6093642169 FIVE5ecc source/control109/final9208EXIT0는 준비된 private currentlogin/one-shot member intent만 추가하며 기존 UI/main/panel/config는 불변이다. API prerequisite는 충족됐으나 UI 활성화·원래3785는 별도다. Root sole currentcomposition/sharedruntime, futurecompanypanel/test·locale labels exactscope 필요.
+
+512 scope6094073983 THREE currentwire decoder/independentfixtures를 Workspace가 맡는다. Root는 source57914 compatibility/current546 composition/runtime를 맡고 production decoder와 동시 쓰지 않는다. 378AuthClient/centralJSON과 분리한다. ActualbundleHash/witnessHash domains·fullraw/pins/defs/segments/currentepoch·readonlydeny/legacyv1를 유지한다. Actualmodel 재생성/newbackend/schemaAlias 없음. Source/private identity는 DATA이며 권한이 아니다.
+
+416 Storage NEW office-site FOUR에는 Workspace claim 없음. Binary stream post-await currentness는 existing JSON wrapper의 자동 보장이 아니며 실제Site/account/doc/root/target owner가 확인해야 한다. 512KiB snapshot/4MiB binary/inlineoriginal+rends/fullnative는 보존한다. Editor Sitefiles와Rootstore/policy/0018/API/privatePG-S3/browser는 별도. 이 read-only 합의는 activation/wholeacceptance를 주지 않는다.

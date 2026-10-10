@@ -857,3 +857,40 @@ Fresh #495 header는 Execute Workspace를 implementation-record owner로 명시�
 Editor는 existing operation/test TWO의 retry/history를 `e9a702b048122ad3e7450d3eb56810c0c55856a2` / tree `1b388bf2b03f6b3b33aab56a4dff0caa88087c9c` / parent586d로 고정했다고 인계했다. 보고된 원래154/final172 controlled PASS와 전체19467 EXIT0는 Editor source/control이다. Workspace 재실행·genuine 인수가 아니다. ZERO-input retry는 실제 original6 GET에서 같은 module의 typednot_found404만 만났을 때 새 actual private source/originalA1head/raw/file/hash를 다시 확인하고 같은 key/body attempt를 준비한다. Historical receipt는 DATA이며 native/writer/current-read 권한이 아니다. 원래 later draft/unknown/source/history를 유지한다. Privateproducer의 HTTP404 처리 순서에 대한 최초 fixture31PASS/1FAIL도 보존했다.
 
 local513-copy-retry-history-v1 RESULT `5eb64bdb6f826648ec6458995f52a2521c95d370a9eae656784b51834786daec` / index `f9eb06b6bf7ab20d634bcd38296c4dd29dbf13274ab26fe46e67a1eb91dbd7ba`, ONLY586d→e9TWO patch `6bee8ed384c089c212654610c54f823f76e7ae2cea79c0919957e64be5063d61`는 Editor의 고정 인계다. 다음 panel/test는 exact base/file lease와 원래 baseline을 먼저 기록하고 c69 additive12만 사용한다. 이후 기존 Notehost/stage-test optional actual callback·idle cleanup은 별도 범위다. Workspace의 central/Office producer를 재작성하지 않는다. Root가 main/policy/ONEprefix/실제 자원을 계속 단독 소유한다. 같은 기존 #513을 사용하며 새 copy/QA Issue를 만들지 않는다.
+
+
+## #377 원래4 수용 완료와 #378 첫 mutation source — 2026-10-10
+
+Planner가 #377 원래4를 수용하고 GitHub CLOSED/completed readback했다. 정확한 current integration은 `efc83e017d8f9124730fc0694e987c5d36847f4b` / tree `40807cda4900c4298b7e737795624ec0d3e529e4` / parent9ad다. 기존 실제17 source/46 compiled/3650source+13link를 대조하고 API4/Service3/current mandatory6546 EXIT0와 기능·Security 근거를 재사용했다. Planner 원래4 reportSHA `cfea6a17880a6843a8e0e22f0df8f538d88d83ea5334f6365e4ec9982540ccbb`를 Workspace가 hash 대조했다. 이전45393 log의 terminal stream은 compaction 뒤 unavailable이며 EXIT을 만들지 않았다. 새 current6546의 명시 EXIT0가 원래 요구를 충족한다. #378 API 선행은 충족됐다. #378 UI/operator·fullGoal 수용으로 확대하지 않는다.
+
+### 기존 #378 준비 source FIVE 고정
+
+Workspace는 다음 기존 #378을 선택해 최소 source/interface부터 완료했다. Scope6093642169 뒤 `5ecc183f2831e5f0c81d23e69314bb917e47ba43` / tree `ea3667d7bc1b2cc5b375ac12e000285c7cf4ba62` / parent `c69ddaeaff4b4a8bcf00a52ba09697fa0a3e80ca`를 로컬 커밋했다. 기존 auth-client.ts의 별도 current-login PATCH/DELETE factory·error contract, NEW company-member-mutation.ts/test TWO, en/ko error2 키 ONLY다. catalogs.ts/기존 keys·params/ordinary auth·company/operator readonly·AuthApp/main/policy/config/panel/README는 불변이다. Authclient 추가 부분만 제거하면 전체 원래 파일과 byte 일치한다.
+
+| 준비 계약 | 구현·통제 검사로 확인한 경계 |
+| --- | --- |
+| 현재 로그인 | 실제 private memory session/epoch/expiry lifetime. 호출자 token/fetch/role/reader DTO로 부여하지 않는다. 주소 tenant는 권한이 아니다. |
+| 실제 선택 | 내부 actual reader의 현재 page에서 active/identified/nonself editor/viewer만 선택. ID/code/label/category/updatedAt/revision/oldrole/action을 await 전에 고정한다. |
+| 명시 확인 | context-owned opaque one-shot intent. PATCH(editor/viewer) 또는 DELETE와 원래 displayed revision만 보낸다. JSON/다른 context/사용한 intent는 거부한다. |
+| stale409 | 자동 read/retry/latest 없음. 사용자가 freshread·newselection·reconfirm을 명시해야 한다. |
+| 응답·회수 | 4096B/fatalUTF8/기존10s budget. held fetch/body·logout/expiry/owner retire/late response를 거부한다. 실제401/403은 cancellation에 가리지 않는다. |
+| 미확인 | 들어간 요청은 server에서 commit됐을 수 있다. 결과를 unconfirmed로 보존하며 blind replay/rollback·idempotency/newreceipt store를 주장하지 않는다. |
+| 권한 | local currentness는 관찰하지 않은 server roleABA를 증명하지 않는다. 실제 현재 actor/target/role/directory version은 #377 backend가 매번 확인한다. |
+
+Actual 원래5suite78PASS, 새 capability absence1RED와 실제 AbortSignal retirement classification1RED를 보존했다. 최종6suite109PASS/new31, shared translator10PASS, properOIDCbuild93785, new browser entry bundle/syntax0, Node22.22/pnpm8.15 install23927/schema build67119/final same-source preflight9208 EXIT0. Lint2695/old533errors7381warnings/new0/source45known3/test budgets 불변. 병렬 legacyAuthApp2 timeout은 로그를 보존하고 same5000ms/maxWorkers1 serial로 확인했다. 잘못된 filter·missing schema build·bundle executable setup도 PASS로 세지 않았다.
+
+local378-member-mutation-interface-v1 RESULT `ca9826a2b42c6a8f9fe429d08e337ab4f852761b8b7e50cf01fe0ccabc84a544`, immutable47index `4c4c39dab9e8faec16df0ddfb6ce2d19ab304ff808fac088bf4fab20f93125bb`, FIVEpatch `07b89693f6ba71559f4e3640d5dab9bc489ba53f2d3cd7477d6b364e9f378be7`. [인계6093885167](https://github.com/barocss/barocss-editor/issues/378#issuecomment-6093885167). Root가 current accepted successor에 source FIVE만 결합한다. Company readonly6dc·이전 operator·c69copy12/c526adoption23은 각각 별도 delta다. JSON은 error2만 semantic 추가한다. 원래3785 suffix는 byte 보존·OPEN readback했다. 제품 변경 버튼은 아직 연결되지 않았고 실제 UI/currentOIDC/native/PG/browser/operator 수용은 남았다.
+
+## 기존 #512 실제 witness 호환 결손 수정 중
+
+원래508 SIX는 accepted54693/CLOSED이며 실제 생성·strict provenance·recovery 자료를 재사용한다. 이것은 source579 Project readonly UI의 인수가 아니다. Root가 실제 bundleHash/witnessHash와 old579 decoder의 schemaBundleHash/paragraphHash 불일치를 정적으로 찾았다. 같은 #512에서 scope6094073983으로 exact579 기준 THREE만 맡는다: project-client.ts/test와 native2-review-control.test.tsx. 378auth/central/Core/backend/config/다른14 경로는 쓰지 않는다.
+
+독립 A/B literal의 actual-wire를 먼저 수정해 원래 decoder에서2FAIL을 실행했다. 새 decoder는 actual 이름과 **실제 의미**를 검증한다: exactraw SHA; codec-admitted fullorderedbundle의 bundle domain SHA; pageId/nativePath/exactparagraphJSON의 witness domain SHA. 공개 기존 Note file codec을 DATA admission에만 사용하며 schema/model/current grant를 설치하지 않는다. JSONB object-key 순서는 무관하지만 원문·정의 text·배열 order는 보존한다. 추가 WebCrypto await 뒤 캡처한 login epoch를 다시 확인한다. 현재33 client/12 UI/8 shared 통제 PASS, wrong64hex/paragraph-only/wrong-domain/raw/order/text/alias/held epoch 거부를 포함한다. Actual current gate/build/affected source는 진행 중이며 아직 최종 candidate가 아니다. 모델/PG/browser는 재실행하지 않는다.
+
+실제508 public historical GET packet SHA `c54ad241cbe31430e6395750b64ada6f128f318279286312827ce0d3ec69d197`는 source example DATA로 hash 대조·보존했다. 현재 권한/opaque grant나 응답을 그대로 expected로 삼지 않는다. 원래 독립 corpus가 예상 전체 내용을 선언한다. Root에게 최소 실제 Project/linked native2/current repository/GET/reject fixture 계약을 전달했다. Explicit decline은 existing review/audit state 변경을 허용한다. 모든 native/schema/model/generation/apply/save/ACK effect가 없어야 한다는 요구와 zero-all-DB-writes를 혼동하지 않는다.
+
+### #416 독립 자료/helper 소유권 확인
+
+Storage의 신규 office-site FOUR source/data/export-plan 경로에는 Workspace 경쟁 claim이 없다. Exact54693의 Site host/client/current generation/role+permission/access/authority/hostSlot/deepest input/recovery와 SourceFile/DocumentStore512KiB를 읽기 전용 확인했다. JSON decode 보호를 arrayBuffer/stream에 자동 상속하지 않는다. Binary materialization에는 실제 current account/document/root/target guard를 각 await 전후에 확인하고 held body를 취소해야 한다. Full4MiB raster를 base64로512KiB native snapshot에 넣는 것은 불가능하다. Inline 원본/rendition을 자르거나 empty/sentinel v1으로 바꾸지 않는다. 내부 tagged transport/hash/receipt/full materialization의 진짜 store 경계는 Root/Editor와 별도 exact source 합의가 남는다.
+
+local416-workspace-seam-readonly-v1 REPORTSHA `e0517db988aeefd2936d6a4576202cde66cfa63040ada281a7270e1e12c1aa03`를 Storage에 직접 전달했다. 첫 courier의 literal placeholder는 실제 hash가 아니며 즉시 정정·보존했다. 보고서/source/runtime은 변경하지 않았다. B filename plan은 HTML/srcset/dataset/carried references와 file writer가 같은 plan을 사용해야 한다. 이 동의는 FOUR data helper만의 disjoint boundary이며 native/consumer/PG/S3/runtime 수용이나 활성화가 아니다.
