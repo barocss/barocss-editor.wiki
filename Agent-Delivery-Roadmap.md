@@ -738,3 +738,10 @@ Issue의 Original acceptance criteria 전체 suffix SHA **142117de5bb1104bfa5df0
 | Agent producer 변경이 실제로 필요한 다음 원래 경계 | 현재 새 이슈 없음. Source755/원래 후보/모든 증거 보존; Agent의 기존 ONE driver는 새 구현 writer로 자동 활성화하지 않음 | 새로운 실패·원래 미충족 산출물·정확한 interface 변경이 확인될 때 기존 #493/#495/#512와 중복을 검사한다. 필요하면 purpose/files/interface/owner/선행/검사/original criteria가 있는 독립 issue를 사전 등록한다. 일반 Planner ACK 대기는 추가하지 않는다. |
 
 #493 전체 apply/save/reopen, #495eight/Goal13/privacy/account/operator/backup/install/release는 계속 미완료다. #434 hold/#420 Apply unavailable/Yorkie·Research PAUSED/mobileQAoff/physicalIME별도/productlocalonly는 그대로다. 자동화 설정은 바꾸지 않았다.
+
+
+## 2026-10-10 #508 post-FF 빌드 준비 오류 수정 — 추가 증거
+
+공유 develop54693에서 추가 검사를 실행할 때 이전 `office-note-file/dist`에 `Native2ParagraphReviewError` export가 없었다. 첫 Node consumer 검사는 모듈 import 단계에서 EXIT1이었다. 테스트 assertion 실패는 아니다. 첫 receipt8dc17916과 logf07640e9를 보존했다. Integration이 `office-note-file` 파생 출력만 다시 빌드한 뒤 **public Node5/native currentness44 PASS**를 확인했다. 빌드와 두 검사 모두 EXIT0이다. 제품 소스 변경이나 추가 모델 호출은 없었다.
+
+Root final integration v2 SHA **ca89ac1fde6a298676ae71aca622e47205f4db851dfbf6d0613963a90a0160dc**, selected7 index v2 SHA **4a59a88f6cb2f6a0182a3140a1101c8cc48aed760f0ebd54dc4f3aab6d3a8f14**, corrected checks SHA **68c13ca5e56ee3f50f0362192073a2d3b0e2140dfc802cc9463498d9adfcd03a**. Agent는 selected7 hash와 clean shared54693의 소스3663개를 직접 대조했다. 읽기 전용 추가 intake `508-actual-supported-intake-v1/POST-FF-V2-RECEIPT-INTAKE-v1.json` SHA **b1f44860c0064f554327e6e60a087bd182dce6114c5923dee1086ae107e95613**. 기존 v1e423/원래6 acceptance86d5/고정 selected6 manifest와 CLOSED 상태는 그대로다. Mandatory85754 증거를 재사용한다. 다음 #512의 원래 UI 기준과 전체 제품 인수·출시는 별도다.
