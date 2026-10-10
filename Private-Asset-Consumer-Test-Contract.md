@@ -106,11 +106,31 @@ native2 copy를 지원할 때만 기존 #513을 입력으로 재사용한다. #5
 
 ## 직접 owner interface checkpoint
 
+### Agreed FOUR helper source delivery — 2026-10-10
+
+Immutable local candidate `51d33a7442a19292859eb0784a505118db39ad52`, tree `82f8d02b047c29f38940da115941719475df0996`, exact parent `54693e7f3234dda90192266b5c7aca1a0ffe93b6`. Clean worktree `/Users/user/.codex/worktrees/416-private-asset-helpers/barocss-editor`, branch `codex/416-private-asset-helpers`, easylogic author/committer. Exactly FOUR new files: package office-site `src/private-asset-sources.ts`, `test/private-asset-sources.test.ts`, `src/asset-export-plan.ts`, `test/asset-export-plan.test.ts`. Existing host/renderer/codec/index and shared package/config/lock are unchanged.
+
+Editor directly agreed the four disjoint paths. Workspace directly confirmed no competing claim on exact54693; its readonly report SHA256 is `e0517db988aeefd2936d6a4576202cde66cfa63040ada281a7270e1e12c1aa03`. Its earlier courier placeholder is not a receipt. Existing Site files still require a separately named lease. Root owns shared snapshot/wiring/runtime.
+
+| Actual helper API | DATA and alias/lifetime semantics |
+| --- | --- |
+| collectPrivateRasterSources(native, {names,maxSlots,maxTotalBytes}) | Capture selected original/rendition slots before awaits, preserve native names/fields/all array order. Hard per-image 4 MiB; caller processing bounds are not a new server quota. Return frozen name/slot/width/path/nativeMediaType/media hint/count/hash and a bytes getter that copies fixed bytes. Parent MIME stays untouched; rendition hint may differ. Full media admission remains #412. |
+| matchReadyAsset(source,destinationDocumentId,unknown) | Match exact seven public receipt fields, ready state and destination/media/count/hash. Return frozen ReadyAssetData; this is not current login/read/write/native authority. |
+| async planAssetExport(readonly Asset[]) | One completed AssetExportPlan with readonly files `{file,type,bytes:base64}[]`, original(name) and rendition(name,width) lookups. Capture inputs before awaits. Preserve all source data/names/renditions; collide originals AND variants with conservative case-insensitive keys. Uncollided paths keep existing projection; colliding paths use full filename identity SHA over the declared name/type/kind/width tuple. Reject remaining ambiguity/collisions/invalid width/unknown lookup. |
+
+Editor confirmed existing exportPage/exportSite/drawn are synchronous. Future RenderEnv/assetSrc/srcset/favicon/dataset/carried lookup and file writer must consume the SAME completed plan. Do not await/recompute per asset, change public synchronous APIs or fix only zip entries. The current candidate performs no export/native apply/HTTP operation.
+
+Workspace identified reusable host fields: tenant/workspace/issuer/subject/authorizedFetch/client ownership, isAuthorized, role/permission epoch, authority/access epoch, native generation/hostSlot and deepest input/pending/recovery. Existing dispatch/header and JSON guards do not qualify later arrayBuffer/stream bytes. Materialization must bracket each await with actual current account/document/root/target and cancel held body. An old ready receipt remains DATA. The accepted private transport/full materialization/512 KiB hash-receipt-recovery boundary is still unresolved with Root; original asset.data is not stripped or replaced by a sentinel.
+
+Actual checks: new helper 13, affected 40 across five files PASS; final amended Node22.22.0/pnpm8.15.0 unchanged-budget preflight EXIT0. Source gate 45 projects/3 configured known-broken; Site test type budget21/21 unchanged. Raw package tsc still failed on existing sibling noUnused diagnostics with no helper diagnostic; it is not relabeled PASS. Preserved failures include missing future helper imports, explicit absent esbuild path, nested base64 regex stack overflow corrected by size-first linear matching, and NaN lookup wrongly selecting an original corrected by a positive-safe-integer guard. First completed preflight precedes that final amendment; the final gate applies to the amended committed source.
+
+Source/check receipt `/Users/user/.codex/visualizations/2026/10/10/416-private-binding-interface-v1/RESULT.json` SHA256 `49ad27d6198ce5ca4016d6b8d7a8bbb0a6762844551bca0f2d766091d28e06e3`; 25-file manifest `f34896366a3a7cdcca502c2f81483af38ca36db4186eb0f9dc3a3dc5365e5b6d`; exact FOUR patch `c4a71658ff3bda6a9320811cd5ca119e9a4c3fcade6ed447f74bd6a5f1c3513a`. Source-only handoff delivered directly to Editor/Workspace/Integration. Actual consumer/current-authority/backend/copy/export/PG/S3/browser/restart acceptance remains unrun. #4121e6f/0018 and original #416 criteria stay intact.
+
 | 실제 owner | 합의할 입력·출력 | 현재 상태 |
 | --- | --- | --- |
 | Storage ↔ Integration | immutable #412 code/DTO/attempt, exact migration/export/config/registrar transaction, 실제 ready/read 객체 대조와 실패 위치 | #503 CLOSED; candidate/0018 예약 보존. 실제 현재 serial 작업의 안전 checkpoint와 #412 wiring/resource 준비를 Root가 조정 |
-| Storage ↔ Editor | full native fixture/expected transform, ready asset mapping, current target lifetime, native/export 완전성 | 준비 문서. 각 product exact files와 mapping은 직접 합의 전 미확정 |
-| Storage ↔ Workspace | 현재 verified host request/document create/update/recovery, account/document lifetime, #511 지원 native mode | #513 source/host seam 확인. 실제 bridge/policy/authority join과 accepted dependencies는 미검증 |
+| Storage ↔ Editor | full native fixture/expected transform, ready asset DATA mapping, current target lifetime, native/export 완전성 | FOUR pure helper source/test lease agreed and51d33 delivered. Existing Site renderer/host/codec files and actual private mapping still separately agreed |
+| Storage ↔ Workspace | 현재 verified host request/document create/update/recovery, account/document/binary lifetime, #511 지원 native mode | exact546 readonly seam/no FOUR conflict confirmed. Binary awaits need explicit currentness/cancel; real join remains pending. #513 reuse remains conditional source input |
 | Integration ↔ 실제 campaign | protected current actor/source/destination, canonical before/after, stage failure/held reply/control, 같은 DB/object restart | owner가 실제 실행 자원과 control을 제공한 뒤 실행. 가짜 backend/authority/global을 만들지 않음 |
 
 실제 실행 기록에는 case ID, complete source/expected artifact hashes, original/request/native/object/export digest 이름, stage별 fixed key/receipt/revision/identity, 명령과 exit code, 실제 권한/dispatch 상태, canonical before/after, 남은 draft/uncertain evidence를 남긴다. private fixture·credential은 공개 Wiki/Issue에 복사하지 않는다.

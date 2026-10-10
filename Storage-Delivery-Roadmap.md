@@ -6,6 +6,8 @@
 
 최신 checkpoint — 2026-10-10: #503 CLOSED와 fixed local develop `9ad7597d410478e0bcf0a2fd0d13fd004463d658`를 확인했다. 마지막 Integration owner snapshot은 #377 통합 후보의 최종 preflight 진행과 #504 실패·재시도·재열기 검사 준비이며 그 관측으로 최종 통과를 추론하지 않는다. #412 wiring/실제 인수는 여전히 대기하며 Root가 실제 현재 serial 작업의 안전 checkpoint를 정한다. Storage는 기존 #416의 [Site full-native A/B/C packet](Private-Asset-Consumer-Test-Contract)을 준비했다. 제품 source/test lease나 shared runtime을 새로 사용하지 않았다.
 
+후속 현재 checkpoint — 2026-10-10: accepted source base54693에서 Editor/Workspace가 충돌 없는 FOUR helper 경계를 직접 확인했다. Storage candidate `51d33a7442a19292859eb0784a505118db39ad52`는 원본/rendition byte·ready-receipt DATA와 공통 export path-plan source/tests만 구현했다. New13/affected40와 final unchanged preflight0. 기존 Site host/renderer/codec/index는 readonly다. Integration의 마지막 관측은 기존 재시도 시나리오의 source/compiled 결과와 남은 권한·입력 검사 기록 작업이며, 다음 Root 안전 checkpoint는 별도 확인한다. 진짜 #412 readiness와 private snapshot512KiB/full materialization interface는 여전히 남아 있다.
+
 2026-10-10 의존성 번호 예약: Integration/Root가 #377 Workspace 준비의 `0017_company_member_confirmation` 다음 `0018`을 #412 private-assets additive migration/wiring에 예약했다. #412 후보에는 migration source나 별도 고정 ID가 없으므로 충돌하지 않는다. 최종 full ID/SQL/checksum/registration은 Root가 안전 checkpoint에서 확정한다. 현재 코드에 migration이 생겼거나 실행됐다는 뜻이 아니다. 기존 `0006`/`0010`을 유지하며 당시 #503 우선순위는 위 최신 상태로 대체한다.
 
 사용자는 이 대화에서 이슈 완료 후 다음 이슈를 직접 찾고, 필요한 이슈가 없으면 로드맵에 맞춰 만들고, Wiki를 직접 관리하며 진행하라고 지시했다. 추가 지시에 따라 의존성이 준비되지 않은 동안에도 로드맵을 계속 보강하고 필요한 후속 이슈를 사전 생성한다. Planner에는 새로 만든 이슈의 번호·제목·링크만 알린다. 이 지시는 이 실행 영역의 다음 작업 선정과 이슈 생성에 적용한다. 기존 이슈의 원래 완료 기준과 다른 작성자의 진행 중 변경을 보존한다.
@@ -54,6 +56,8 @@
 2026-10-10 추가 입력: #511이 native2 복사를 지원하면 기존 [#513 copy/create-receipt transport](https://github.com/barocss/barocss-editor/issues/513)를 재사용한다. source `bebff553`와 host `9b43b55f`는 source/controlled 준비이며 실제 통합 인수는 남아 있다. 기존 same-tenant/workspace create·opaque attempt·GET-only historical recovery와 full native/pin rules를 보존하고 새 create protocol을 만들지 않는다. 역사적 receipt는 현재 asset/native write 권한이 아니다.
 
 사전 생성한 이슈는 구현 착수 또는 완료를 뜻하지 않는다. 준비된 입력 계약과 파일 범위가 있으면 수행 가능한 독립 부분을 진행한다. 실제 환경이 필요한 검사는 그 환경이 준비된 후 실행하고 결과를 기록한다.
+
+#416 독립 부분은 FOUR 신규 helper/test로 직접 합의하여 소스·검사를 완료했다. 다음은 Editor의 별도 최소 기존 exporter/renderer/test lease와 SAME completed plan 연결이다. Workspace의 binary await currentness/cancel 조건, Root의 실제 private snapshot format/hash/receipt/recovery와 #412 backend는 true dependencies다. Scope와 원래 완료 기준을 줄여 consumer 완료로 표시하지 않는다.
 
 ## 네 제품의 자산 결과물 지도
 
@@ -253,3 +257,5 @@
 2026-10-10 번호 checkpoint: #412 immutable seven-file delta와 manual을 확인하여 다른 migration ID 요구가 없음을 확인했다. Root의 `0018` dependency reservation을 계약·이슈에 기록했다. Migration 등록·DB/S3 실행·source activation은 수행하지 않았다.
 
 2026-10-10 Site 준비 완료: source/native gate 수준 A/B/C와 별도 unresolved 변형, exact native asset/rich references와 source/native bytes/hash, 독립 materialized-copy/native/static-export 기대값, current-authority/stage-failure 기대값을 owned artifact에 준비했다. Manifest SHA256 `473b14328d8c4f47e988bc8e07145bfb164bbae76368fe24f318ca1c0a1cbf3f`. 모델과 첫 fixture/setup 실패를 보존했으며 실제 consumer/권한/DB/object/export/browser/restart 인수는 미실행이다. #503 CLOSED 상태로 현재 문구를 정정하고 옛 이력은 남겼다.
+
+2026-10-10 FOUR helper handoff: exact54693→51d33, four-only patch/source/checks/25-file receipt frozen. Direct Editor/Workspace ownership and reusable host/binary limits recorded. Original/rendition MIME hint and copied-byte getter remain DATA; unique B/casefold/original-rendition filenames are one future renderer+writer plan. No shared runtime/consumer/API/format activation. Original1e6f/0018 remain untouched; original412/416 acceptance stays open.
