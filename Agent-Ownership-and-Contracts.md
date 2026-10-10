@@ -276,3 +276,9 @@ Workspace의 직접 질문에 따라 accepted54693의6개 store/route/main/adapt
 기존 #512의 live UI setup 경로는 다음과 같다. Integration이 fresh current OIDC/privatePG와3 exact registered versions/full A·B/receipt/closure를 준비한다. ONE `ProjectStore(pool,{noteSchemaPolicy})`를 HTTP Project 경로와 `ProjectExecutionStore(pool,actualAdapters,projects)`에 함께 전달한다. Signed create Project → revision-bound link-result → exact native2 target/source comment → request → **별도로 표시한 ONE explicit setup POST execution {expectedRevision}**를 사용한다. 기존 `main.ts`24–35와 driver `seedWork`620–646이 이 인터페이스를 제공한다. 새 실행은 새 attempt와 현재13input/authority/provenance를 갖는다. 과거 #508 attempt 또는 모델 결과와 동일하다고 표시하지 않는다. 이 설명은 Integration의 다음 setup 선택을 위한 소스 지도이며, Agent의 새 runtime/model 요청이 아니다.
 
 새 canonical proposal가 준비된 뒤 **같은 live DB/API/Project/actor/source/attempt**를 browser 단계까지 유지해야 #512 실제 읽기·refresh·decline 검사를 시작할 수 있다. Setup 완료 후 full26 baseline을 기록하고 browser generation0/observation effect0를 대조한다. 명시적 decline만 선언된 review-state/audit 효과를 별도 대조한다. Native/schema/receipt/captured input/다른 실행은 불변이다. 과거 실행 SQL 주입·응답 adapter 대체·claim 복사·정책 없는 별도 store·새 공개 API는 이 준비 경로가 아니다. Canonical setup이 거부되면 기존 #512에 실제 원인과 재개 조건을 남긴다. Agent 새 이슈나 #508 검사 재실행으로 우회하지 않는다. 원래 #512six/전체 제품 인수는 미완료다.
+
+## 2026-10-10 06:12Z — #512 후속 writer와 완료 순서
+
+현재 Agent producer54693/driver755 인수는 유지한다. Workspace의 기존512 후속 lease6094490675는535 이후 **apps/office/src/project-client.ts와 project-client.test.ts TWO**다. Integration만 현재4fd와 후속 delta를 조합하고 실제 OIDC/API/privatePG/browser/모델 자원을 직렬 사용한다. Agent는 producer 인터페이스·기존 증거를 제공하며 이 두 파일이나 공유 runtime의 writer가 아니다. 실제 source/compiled review와decline RESULT는 관찰됐지만 원래512six의 권한/지연/만료/최종통합이 남아 있다. RESULT 해시 확인과 전체 실제 원시 증거 재검증을 구분한다.
+
+최신 인간 지시는 마일스톤에 이슈를 연결하고 하나씩 완결하는 순서다. Planner가 전체 순서를 확정하며, 새 Agent 작업은 그 순서와 원래 완료 기준·파일 소유에 맞춘다. 진행 중인 owner의 atomic 작업과 후보를 보존한다. 기존512 검증을 새 이슈로 우회하거나 대기만을 이유로 새 writer/runtime을 시작하지 않는다.
