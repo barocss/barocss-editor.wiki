@@ -96,6 +96,8 @@ R1/R2의 predispatch no-effect와 P5의 entered-write uncertain outcome을 혼�
 
 ## Measured Site native-load metadata boundary — 2026-10-10
 
+Follow-up qualification: unchanged51d의 실제 app Site runtime에는 `loadNativeDocument`/`exportNativeDocument`와 `mapNativeSource`/`reconcile`의 sanctioned value/omission 복원 경로가 있다. Static source는 이 경로의 존재를 확인했으며 actual runtime의 full-original metadata value+omission baseline은 아직 별도 실행해야 한다. Generic createSiteEditor/loader 실패만으로 product runtime에 복원 코드가 없거나 새 shared-loader fix가 필요하다고 확정하지 않는다. 최초 generic failure와 operated-state oracle은 보존하며 sanctioned 경로도 blanket metadata 무시로 바꾸지 않는다.
+
 Editor의 실제 B consumer 검사 `consumer-second.log`, session93578에서 7PASS/1FAIL을 기록했다. 첫 full original native 대조는 exporter assertion 전에 실패했다. Unchanged51d/accepted54693 `packages/datastore/src/loader.ts:80`은 모든 노드에 새 metadata.loadedAt을 넣고 root의 `fixed-native-time`도 덮어쓴다. 정확한 loader SHA256 `5550e662a8a149ce9d07503341ad731e2f0beb41b761d6f02b32bba9b3dad20c`를 Git source와 독립 대조했다. Finding SHA256 `a25e1902f020687618a4ed59a454c5b49987eaa14b51eacd7a1565185cdff62d`, 원본 Editor artifact `416-editor-export-plan-v1/LOAD-METADATA-FINDING.json`; Storage 보존 artifact `416-native-load-boundary-v1`.
 
 이 결과는 기존 loader의 full-native load-roundtrip 공백이며 filename plan의 변경 효과나 private consumer 인수가 아니다. Original input raw는 보존된다. Editor의 filename slice는 **complete operated model/native/history의 export 전후**를 비교하며 이를 original load-roundtrip PASS로 표시하지 않는다. 기존 Source fixture gate는 원래 envelope/document를 반환하는 검증과 codec template 비교였고, 로드 후 모델이 원본과 같다는 검사는 아니었다. FOUR helper51d의 source/data/path-plan 자격도 해당 범위로 유지한다.
@@ -143,10 +145,19 @@ Source/check receipt `/Users/user/.codex/visualizations/2026/10/10/416-private-b
 
 ### Editor consumer lease amendment — EIGHT, separate from Storage FOUR
 
+Latest declaration is TEN: Editor adds existing `apps/site/src/runtime.ts` and `apps/site/test/runtime.test.ts` to the EIGHT below after its immutable earlier gate completes. Zero-argument input witness retains its original refusal semantics; only the exact current entered exportSite/exportPage command may use the additional reader-command guard. Source/host callback and full-native actual runtime baseline still need their own executed evidence. No shared/core/auth/native-format lease follows this declaration; Storage's NUL TWO is disjoint.
+
 Editor declared its next exact slice on immutable51d: existing package office-site `src/assets.ts`, `src/export-html.ts`, `src/renderers.ts`, `src/publish-commands.ts`, `test/assets.test.ts`, new `test/asset-export-consumer.test.ts`, plus existing app Site `src/app.tsx` and `test/input-readiness.test.tsx`. These eight paths do not overlap Storage's four. The earlier immutable SIX gate94543 covers only that earlier tree; Editor waits for its terminal result before adding the TWO and runs the original App baseline5 before those writes. This is a scope/chronology record, not an EIGHT acceptance result.
 
 The added App boundary is needed because digest planning introduces an await between flush and output delivery. Capture the existing lifecycle.captureInputIntent after flushBodies; enforce its owner/currentness and hasPendingInput across command preparation and package/host delivery. New composition/input, editor/root/model replacement, permission epoch or disposal must refuse stale output without losing the original or newer draft. The package and host must share this captured boundary, not rely only on editor/root equality. Preserve synchronous public APIs, full source/operated/native/history and all binary data; no format/auth/backend/shared-loader takeover follows this lease. The measured loadedAt gap stays separately unresolved.
 
+### NUL name refusal successor — existing #416 scope
+
+Original51d remains immutable. Minimal actual helper baseline returned NUL-containing original/rendition paths with native input unchanged. Independent refusal/no delivery/source-preservation expectations preceded production repair; source test measured1FAIL6PASS. This is helper source RED, not executed filesystem/real exporter/API/private runtime acceptance.
+
+Successor `f421a8e5ef23a17d756886a569290b4c85db87ff`, tree `4e619147cdf6a3e458273cc28c6ee50643f39c43`, parent51d, easylogic both. Exactly TWO owned files: one NUL-name rejection in asset-export-plan.ts plus13 lines in its test. Refuse `invalid_export_name` before exposing output; no sanitizing/renaming/reencoding or replacement protocol. Native names/bytes/renditions and ordinary collision/data semantics are preserved.
+
+Affected5files41PASS/new14 and final unchanged Node22.22/pnpm8.15 preflight EXIT0 (source45/known3; Site tests21/21). Source receipt `416-nul-name-refusal-v1/RESULT.json` SHA `fefd7db501ada3a75530d360d549d58fd31183f38987871d1b6f2939e8c8e234`; 13-file index `918c4d899187dd8fc08dfcfe183fa2bccb365c90e34c551dca1f1e8dbffa0298`; exact51d→TWO patch `9cd0d2cffb7fc71a3f4dcc41271f2e9d456ea6996880ea2f5c63e75afa3b5bb1`. Deliver the narrow successor after original FOUR once; no whole branch/Four replay or runtime interruption. Original first evidence,51d qualification,1e6/0018 and all true consumer/transport/current-authority/native criteria remain.
 | 실제 owner | 합의할 입력·출력 | 현재 상태 |
 | --- | --- | --- |
 | Storage ↔ Integration | immutable #412 code/DTO/attempt, exact migration/export/config/registrar transaction, 실제 ready/read 객체 대조와 실패 위치 | #503 CLOSED; candidate/0018 예약 보존. 실제 현재 serial 작업의 안전 checkpoint와 #412 wiring/resource 준비를 Root가 조정 |

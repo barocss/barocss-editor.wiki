@@ -63,6 +63,8 @@
 
 #416 후속 Editor 범위는 EIGHT로 선언됐다. 기존 package assets/export-html/renderers/publish-commands/assets.test와 new asset-export-consumer.test의 SIX에 app.tsx/input-readiness.test.tsx TWO가 추가된다. Storage FOUR와 경로 충돌은 없다. 기존 SIX gate terminal 뒤 original App baseline5를 먼저 기록한다. Flush 후 input intent/hasPendingInput을 async plan과 package/host delivery에서 확인하는 Source 동작이며, actual private snapshot/auth/backend/shared loader 활성화는 아니다.
 
+#416 최신 후속 범위: Editor는 실제 current reader command의 input witness를 위해 runtime.ts/runtime.test.ts TWO를 추가해 TEN을 선언했다. Atomic earlier gate와 baseline을 먼저 보존하며 public zeroarg refusal·전체 source metadata·기존 user pending input은 유지한다. Storage는 별도 NUL TWO successor51d→f421을 완료했다. Actual sanctioned runtime native import/export에는 metadata value/omission reconcile 경로가 있으므로 generic loader 실패와 product roundtrip 판정을 구분한다; 실제 baseline은 미검증이다.
+
 ## 네 제품의 자산 결과물 지도
 
 | 제품 | 이슈 | 실제 결과물의 범위 | 추가 확인할 보존 경계 |
@@ -265,3 +267,5 @@
 2026-10-10 FOUR helper handoff: exact54693→51d33, four-only patch/source/checks/25-file receipt frozen. Direct Editor/Workspace ownership and reusable host/binary limits recorded. Original/rendition MIME hint and copied-byte getter remain DATA; unique B/casefold/original-rendition filenames are one future renderer+writer plan. No shared runtime/consumer/API/format activation. Original1e6f/0018 remain untouched; original412/416 acceptance stays open.
 
 2026-10-10 load-metadata finding: actual consumer-second7PASS1FAIL과 original B failure를 확인했다. Loader hash5550e662와 finding a25e1902를 보존했다. 입력 원문은 유지되며 helper 자격과 operated-state export 검사는 각 범위로 유지한다. 전체 original native load-roundtrip/실제 private snapshot hash 문제는 기존416 안에서 미해결이며 새 이슈·source takeover는 없다.
+
+2026-10-10 NUL repair: actual51d helper NUL path baseline, independent refusal oracle와 before-fix1FAIL6PASS를 보존했다. f421 immutable TWO는 NUL 이름을 source mutation 없이 거부한다. Affected41/final unchanged preflight0; Root/Editor에 narrow successor만 직접 전달했다. No newIssue/protocol/runtime; original51d/1e6/0018 preserved. EditorTEN과 sanctioned runtime metadata 경로는 별도 실제 baseline·기존 계약 범위로 추적한다.
