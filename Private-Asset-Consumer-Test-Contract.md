@@ -94,6 +94,21 @@
 
 R1/R2의 predispatch no-effect와 P5의 entered-write uncertain outcome을 혼동하지 않는다. source-read와 destination server authority도 하나의 atomic ACL 검사가 아니다. 판정은 실제 요청 dispatch, receipt/currentness, 독립 canonical before/after를 함께 기록한다.
 
+## Measured Site native-load metadata boundary — 2026-10-10
+
+Editor의 실제 B consumer 검사 `consumer-second.log`, session93578에서 7PASS/1FAIL을 기록했다. 첫 full original native 대조는 exporter assertion 전에 실패했다. Unchanged51d/accepted54693 `packages/datastore/src/loader.ts:80`은 모든 노드에 새 metadata.loadedAt을 넣고 root의 `fixed-native-time`도 덮어쓴다. 정확한 loader SHA256 `5550e662a8a149ce9d07503341ad731e2f0beb41b761d6f02b32bba9b3dad20c`를 Git source와 독립 대조했다. Finding SHA256 `a25e1902f020687618a4ed59a454c5b49987eaa14b51eacd7a1565185cdff62d`, 원본 Editor artifact `416-editor-export-plan-v1/LOAD-METADATA-FINDING.json`; Storage 보존 artifact `416-native-load-boundary-v1`.
+
+이 결과는 기존 loader의 full-native load-roundtrip 공백이며 filename plan의 변경 효과나 private consumer 인수가 아니다. Original input raw는 보존된다. Editor의 filename slice는 **complete operated model/native/history의 export 전후**를 비교하며 이를 original load-roundtrip PASS로 표시하지 않는다. 기존 Source fixture gate는 원래 envelope/document를 반환하는 검증과 codec template 비교였고, 로드 후 모델이 원본과 같다는 검사는 아니었다. FOUR helper51d의 source/data/path-plan 자격도 해당 범위로 유지한다.
+
+| 해시·대조 경계 | 요구하는 의미 |
+| --- | --- |
+| Original source raw/native | 원본 file bytes, full metadata와 arrays/asset bytes를 그대로 보존한다. |
+| Materialized complete pre-load native | private bytes 복원 후 실제 load 전에 원본 또는 명시적으로 선언한 copy 변환과 전체를 비교한다. |
+| Operated post-load model/native | 현재 loader의 runtime 주입/overwrite를 별도로 기록한다. export 전후 전체 operated state/history 불변은 이 경계의 증거다. |
+| Export artifact | 완전한 native/static output과 bytes/hash를 기록한다. 앞선 loader 변화를 숨기거나 original roundtrip 성공으로 상속하지 않는다. |
+
+`loadedAt`을 일괄 무시하거나 metadata를 잘라내는 normalizer로 원래 기준을 통과시키지 않는다. User-defined source metadata와 runtime-only state의 소유·저장 경계, actual private snapshot/raw/hash domain은 기존 #416 안에서 Root/정확한 shared loader owner와 합의해야 한다. Shared loader는 Storage FOUR와 Editor SIX 밖이므로 여기서 고치지 않았다. 원래 full native/byte/current-authority/export 기준은 남아 있으며 새 이슈·release gate·runtime activation을 추가하지 않는다.
+
 ## #511 native2 복사에서 재사용할 #513
 
 native2 copy를 지원할 때만 기존 #513을 입력으로 재사용한다. #513의 source/controlled 준비를 accepted runtime으로 표시하지 않는다.

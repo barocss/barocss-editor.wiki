@@ -59,6 +59,8 @@
 
 #416 독립 부분은 FOUR 신규 helper/test로 직접 합의하여 소스·검사를 완료했다. 다음은 Editor의 별도 최소 기존 exporter/renderer/test lease와 SAME completed plan 연결이다. Workspace의 binary await currentness/cancel 조건, Root의 실제 private snapshot format/hash/receipt/recovery와 #412 backend는 true dependencies다. Scope와 원래 완료 기준을 줄여 consumer 완료로 표시하지 않는다.
 
+#416 현재 native 경계: Editor의 B 실제 consumer 검사에서 unchanged loader가 metadata.loadedAt을 모든 노드에 추가하고 root 사용자 값을 덮어써 원본과의 전체 native 대조가 exporter 전에 실패했다. 기존 이슈의 full-native/raw/hash 계약 공백으로 추적한다. Filename slice의 complete operated model/history export 전후 불변을 original load-roundtrip PASS로 바꾸지 않는다. Source/pre-load materialized/operated model/export artifact를 각각 대조하고, shared loader와 private snapshot hash domain은 Root/정확한 owner와 별도 합의한다. FOUR51d/SIX 범위 밖 loader는 수정하지 않았다.
+
 ## 네 제품의 자산 결과물 지도
 
 | 제품 | 이슈 | 실제 결과물의 범위 | 추가 확인할 보존 경계 |
@@ -259,3 +261,5 @@
 2026-10-10 Site 준비 완료: source/native gate 수준 A/B/C와 별도 unresolved 변형, exact native asset/rich references와 source/native bytes/hash, 독립 materialized-copy/native/static-export 기대값, current-authority/stage-failure 기대값을 owned artifact에 준비했다. Manifest SHA256 `473b14328d8c4f47e988bc8e07145bfb164bbae76368fe24f318ca1c0a1cbf3f`. 모델과 첫 fixture/setup 실패를 보존했으며 실제 consumer/권한/DB/object/export/browser/restart 인수는 미실행이다. #503 CLOSED 상태로 현재 문구를 정정하고 옛 이력은 남겼다.
 
 2026-10-10 FOUR helper handoff: exact54693→51d33, four-only patch/source/checks/25-file receipt frozen. Direct Editor/Workspace ownership and reusable host/binary limits recorded. Original/rendition MIME hint and copied-byte getter remain DATA; unique B/casefold/original-rendition filenames are one future renderer+writer plan. No shared runtime/consumer/API/format activation. Original1e6f/0018 remain untouched; original412/416 acceptance stays open.
+
+2026-10-10 load-metadata finding: actual consumer-second7PASS1FAIL과 original B failure를 확인했다. Loader hash5550e662와 finding a25e1902를 보존했다. 입력 원문은 유지되며 helper 자격과 operated-state export 검사는 각 범위로 유지한다. 전체 original native load-roundtrip/실제 private snapshot hash 문제는 기존416 안에서 미해결이며 새 이슈·source takeover는 없다.
