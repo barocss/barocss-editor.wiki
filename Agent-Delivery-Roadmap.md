@@ -525,3 +525,41 @@ Agent는 source RESULT8d55082b/selected37 manifest1468db89, compiled RESULTb8270
 | 원래 #508 six 인수 | 기존 actual scoped receipts 재사용. held-read/account/process/recovery/exactdevelop 원래 검사 미완료 | Integration exact receipt와 원래 AC 충족 때만 완료 처리. parent503·native504·495/Goal/alpha/release 완료로 확대하지 않음 |
 
 #503과 #508은 OPEN이다. 선행 시나리오 통과는 #508 실행·완료 승인이 아니다. 필요한 작업은 기존 이슈에 모두 있으므로 새 명목·중복·우회 이슈를 만들지 않았다. 자동화와 모든 hold/owner/원래 완료 기준은 유지한다.
+
+
+## #508 실제 등록·원본 거부 검증과 다음 AC4 후보 — 2026-10-10
+
+### 선행 종료와 정확한 소스
+
+#503 originalsix는 CLOSED다. Root final66267 EXIT0와 Verification 원래six receipt5669b630, Root local integrationebf5e541 및 실제 clean localdevelop b921b087/tree5f7105ef를 확인했다. 기존 source/wholecompiled actual receipts와 first3 실패는 그대로다. 이는503 child만의 완료이며508/504/506/507/495/Goal/출시 인수가 아니다.
+
+Root는 helperc0a와 driver6eaf를 한 번만 합쳐 **9e16bd40e7cad6652a91eab9beaf60a29aae32d4/tree44df998a70d6bb977e94392c38d2822f37811d6e**로 고정했다. joined51393 EXIT0, APIbuild94341/Schema65777 EXIT0 기록을 exact source에 묶어 확인했다. Agent delta는 ONE driver이며 fdd→9e16의 제품 변경은 두 검사 파일뿐이다. fresh two-account acquisition29583은 Root 기록으로 구분한다.
+
+### 이번에 실제 확인한 범위
+
+Root74648 EXIT0, 서로 다른 freshprivatePG8개에서 canonical7/registry4 **named refusal11개**, drivercheck27/model0다. Agent가 corrected RESULT-v2 SHA6b81feeba5c046e67393890e3cd9e65819e27b7a9b1e33204a75f7aba071c3e0와 selected105 MANIFEST-v2 SHAfceba11430a207fb11cd0e35f56ffdb3f08fca31d918889e0be1802e4c4e1984를 검증했다. Raw response의 body.status에서 named reason을 확인했다. 각11 before/after **전체26 table**이 같았다. 입력 manifest는 원본과 byte-equal이며 A/B full raw·hash·revision 및3등록/receipt(공통root누락은2/2)를 확인했다. runtime 뒤3642 trackedsource/60emittedJS도 고정 inventory와 같았다. 정상 child0/null·PIDabsence·PGstop/clusterremoved는 실제 producer cleanup 기록에 묶어 보존했다. Agent가 새 runtime을 실행하지 않았다.
+
+- valid74572 oversize는 signed Project201/link200/revision2가 baseline 전 준비다. 실제 fullparagraph comment413 native2_paragraph_review_too_large 뒤 table/noexecution/noinference를 확인했다.
+- invalid native5는 Project link-result422 invalid_snapshot 경계다. 전체 paragraph generator 경계나 수락된 native edit의 증거로 바꾸지 않는다.
+- missingroot422 dependency_missing은 B의 원문도 유지하지만 같은 빠진root 때문에 B registry admission을 주장하지 않는다.
+- registry4는409 immutable_version_conflict,422 dependency_missing,422 dependency_cycle,413 definition_too_large다. cycle/size intrinsic parser는 인증 전에 거부할 수 있으므로 authority proof로 바꾸지 않는다.
+
+Root의 초기 v1 문장은 inject로 잘못 분류했다. 실제 고정 driver는 fetch와 실제 API/별도SchemaServer loopbackport0 listen을 사용한다. **실제 loopbackHTTP/JWT/JWKS/privatePG 증거**다. v1/result7bae25c4/index104를 그대로 보존하고 correctedv2/index105를 확인했다. source/runtime 재실행이나 기대값 완화는 없었다. Courier의 reason:null은 body.reason projection이며 실제 body.status의 named outcomes를 독립 확인했다. browser/nativeUI/modelgeneration/processdeath 인수는 아니다.
+
+고정 Agent intake `/Users/user/.codex/visualizations/2026/10/10/508-actual-registered-negative-intake-v1/INTAKE-v1.json` SHAfa4831ca676136ed62a69035675e88fd76062bd7025a7442edf7876d58919869. original-six qualification2ad10960은 각 기준의 증거와 공백을 보존한다.
+
+### 다음 실제 검사를 위한 ONE 소스 준비
+
+Root와 exact ONE 책임·flag·실제 barrier·control/oracle를 합의했다. Agent는 자신의 clean6eaf worktree에서 새 codex/508-held-read-source branch를 만들었다. **de3759ab54e3ad82bfd36e76c955df93904217b7/treed97713f548cf91b41fa35ba5289218bc92a2740f/parent6eaf**가 고정 후보다. ONLY apps/office-api/test/native2-agent-proposal.integration.mjs156+/3-. easylogic author+committer/clean. sourceSHA6fd2e1975768a5ce6fff8592f440a2505f4b33495284c30737bc187191e77114, ONE6eaf→candidate patchcc87b7b2844374eb5a27bc3027e423a9158b44e5b34b71da11a36446b1bb9499. 이전 four-call/predispatch/loss/negative 전체 본문과 원본 oracle은 byte-exact다.
+
+| 다음 결과물 | 정확한 파일·인터페이스 owner | 실제 시작 조건·검증 순서·완료 경계 |
+|---|---|---|
+| matching held-read input | Root ONE fixture helper3186f371/tree6ccf07d4/parent9e16; Agent ONE driverde3759 | NATIVE2_AGENT_CASES=held-read와 required NATIVE2_AGENT_HELD_READ_SOURCE_CONTROL=revision-plus-one. 다른subset에 이 control을 금지. 기존 freshprotectedfixture/currentOIDC/fullA-B/closure를 재사용. Root helper49280 EXIT0/source678206f3와 indexed12 검증 |
+| genuine captured-result barrier | Agent ONE driver의 public ProjectStore.withExecutionContext forwarding wrapper | 원래 call/callback/result를 그대로 전달. 원래 Promise가 COMMIT/reset/clientrelease 뒤 resolve한 **첫 실제 writable started dispatch reservation**만 잠시 보류. fake/clone context나 activeSQLtransaction hold가 아님. full26·실제 attempt/input/witness/target을 먼저 기록; model0 |
+| 현재 source control와 실제 완료 | Root만 privatePG/owner/model/runtime; 검사 driver의 합의한 제어 | declared SOURCE_A revision1→2 ONLY, tenant/doc/oldrevision/fullraw/hash WHERE 및RETURNING whole row/count1. 실예약 뒤 제어·새full26baseline. 같은 실제 capture를 전달하고 설치modelONE 응답/원래revision1 lineage를 확인. POST409source_conflict/noexecution, 정확한 attempt 하나의 servercompletion만 blocked/reason/proposal/provenance/generatedphase/updated_at 변경. claim/IDs/created/input/binding/나머지rows 동일 |
+| recovery와 안전한 restoration | 같은 ONE driver, Root 실제 실행 | revision2 GET/samePOST409/noextra inference. **이 증거 뒤에만** guarded2→1restore. 복구GET/POST200의 terminalblocked+기존 실제proposal은 nonapplicable; accept/ack409native2_review_only. 모든full26/noextra inference. Durableblocked proposal/provenance를 없는 값으로 기대하지 않음 |
+| 원래six의 나머지 | Integration/해당 기존 owner, Agent scoped record | 실제 held-read run은 아직 UNRUN. heldSQLlocks/account/schema-change/sourceABA는 이번 post-reservation barrier와 구분. 기존 model/response-loss/pause/later/roleABA 증거는 정확한 lineage로 재사용·대조. 실제cyclicbundle/unsupportedtarget/revoked-before-dispatch 변형의 명확한 coverage와 exact accepteddevelop join/affected receipt를 원래 AC에 대조. 제품UI/Apply/Save와 processdeath 등 미검증은 완료로 바꾸지 않음 |
+
+Agent final frozen **preflight57008 EXIT0** actualNode22.22/pnpm8.15 unchangedbudgets: lint2698/기존533errors7381warnings/new0/source45known3/testbudgets/API-Service-SchemaServer0/0. syntax0/focusedlint0/controlledpure35PASS/Rootmatchinghelper patchcheck0. gate 중 source/commit/tree가 같았다. Pure fixture의 before/after nested alias 때문에 tamper assertion이 처음 실패했다. 독립 clone으로 fixture를 고치고 firstscript/record를 보존했다. 실제 product/runtime 실패가 아니다.
+
+Frozen `/Users/user/.codex/visualizations/2026/10/10/508-held-read-source-v1/RESULT-v1.json` SHA565ca54fb61d3f5dea7965834511b344e10a4ab81ed3d847aed3558c7ca25325, selected13 MANIFESTacf103d9b0b69d19583cbdee1b34e910896e115fcd1df59e12e6fd3ddfa0ef48. Root는 helper3186 그래프에 ONE6eaf→de3759를 한 번만 소비하고 자신의 실제 직렬 slot을 정한다. 실제모델/PG/API/Schema/OIDC/browser/build/emission을 Agent가 시작하지 않았다. SQL writer를 held FOR SHARE에 겹친 과거 계획은 철회 상태를 유지한다. 새 이슈나 우회 완료를 만들지 않으며 **#508 OPEN/originalsix 미완료**다. 모든 후보/실패/holds/자동화 설정을 보존한다.

@@ -138,3 +138,14 @@ Root만 helper/emissions/private setup/shared runtime/develop을 소유한다. #
 Root는6eaf ONE driver와c0a helper를 수신했다. Agent의 소스 준비 책임은 완료됐으며 새 코드 lease는 없다. Root의 exact-base one-time intake·final #503 same-tree gate/안전한 자원 checkpoint 뒤 fresh 보호 manifest/current OIDC/privatePG/API/Schema/modeldisabled negative run을 이어간다. 기존 token 획득·재사용이나 공유 runtime 시작은 Agent가 하지 않는다. 일시 read-only 검토는 새 승인 gate나 owner가 아니다.
 
 Agent는 #503 source/wholecompiled 각 한 시나리오 RESULT/selected37을 받아74 full artifact hashes와 두 실제 report stats를 검증했다. Producer의 source3646/compiled144/cleanup·PID·port 기록은 새 Agent runtime 검사로 쓰지 않는다. 원래503six와508six·develop acceptance는 pending이며 hold와 기존 파일 lease를 그대로 유지한다. 자세한 시작 조건과 exact receipt2292069f는 Agent-Delivery-Roadmap 최신 dependency checkpoint다.
+
+
+## #508 actual-negative 완료 범위와 held-read ONE lease — 2026-10-10
+
+Root9e16의 actual loopbackHTTP canonical7/registry4/model0를 Agent가 selected105/raw named outcomes/11×full26 ledgers와 source3642/emitted60으로 확인했다. 초기Rootinject prose는 v1 보존 후v2에서 바로잡았다. native invalid5의 link422/cycle-size intrinsic/missingrootB admission 미주장 경계를 유지한다. 이는 originalsix completion이나 browser/nativeUI/modelgeneration 인수가 아니다. #503 originalsix만 accepteddevelopb921/CLOSED다.
+
+합의한 Agent ONE path는 기존 integration.mjs다. source6eaf→de3759/treed977/source6fd2e197/patchcc87b7b2, fullgate57008EXIT0/pure35/syntax/lint0이며 oldfour bodies/raworacle byte-exact. Root ONE helper3186/source678206f3/gate49280/selected12와 explicitheld-read+revision-plus-one flags가 맞는다. 다른 product/helper/config/package/lock/메타 정책 파일 lease는 없다.
+
+실제 public withExecutionContext 결과를 원래 COMMIT/reset/release 뒤 한 번 보류한다. 원래 args/callback/object를 바꾸지 않는다. 예약 attempt와 source lineage를 기록한 후 Root의 exact one-row private revision1→2 control·fresh baseline·설치모델ONE을 검사한다. Expected409source_conflict/noexecution, sameattempt blocked completion의 실제proposal/provenance는 보존한다. claim/입력/binding/다른rows는 같다. staleGET+samePOST409 후 guardedrestore만 허용하고 terminalblocked/acceptACK refusal/noextra inference를 확인한다.
+
+Root만 freshprivatefixture/emissions/model/PG/API/OIDC/browser/shareddevelop/runtime을 소유한다. Author source준비는 READY지만 실제 held-read는 UNRUN이다. 이 barrier는 heldSQLtransaction/account/schema-change/sourceABA proof가 아니다. 원래 six 공백은 최신 Agent-Delivery-Roadmap에 남겼다. 새 이슈/모델실행권/인수/출시 승인이나 Planner technical-ACK gate를 추가하지 않는다.
