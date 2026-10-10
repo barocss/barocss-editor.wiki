@@ -26,10 +26,10 @@ Project에서는 저장된 원본의 의견과 수정 요청을 정확한 원본
 | 1 | #497 읽기 수명 종료 시 별도 native2 화면 닫기 | c7d91d9f에서 원래5 수락·CLOSED. Workspace4f lifetime/read source와 Editor 소비자, Root 실제 source/compiled OIDC/API/SchemaServer/privatePG 검증·필수48063gate0·serial clean develop 확인 | local clock/공개activation/ACK-delay interventions와 일부 reference-ledger/physicalOSIME 한계 보존. mutation/adoption/copy나전체495/release 수락으로 확대하지 않음 |
 | 2 | [#503](https://github.com/barocss/barocss-editor/issues/503) 현재 Office 로그인의 native2 검증·채택 transport | originalSIX independentaccepted/CLOSED, cleanlocaldevelopb921b087/tree5f7105ef. Source58011+compiled15392 individuallyqualified/final66267gate0; immutable4ab source와첫3실패보존 | boundedSDK/protocol인수다. 전체504nativeUI/506freshnegative/507host/495eight/Goal/release는별도OPEN |
 | 2b | [#506](https://github.com/barocss/barocss-editor/issues/506) 새 현재 로그인에서 원래 native2 update 영수증 회수 | 고정135eaa53/관련249/실제전체preflight0. 원래9fields SHA 재계산과 historical GET-only 데이터/terminal 수명 구현·직접 인계 | Integration의 원래AC5/6 compiled/currentJWT/privatePG/browser reload/한 durable 효과/나중 draft 불변 검사. 이슈OPEN |
-| 2c | [#507](https://github.com/barocss/barocss-editor/issues/507) 현재 Note host에 private mutation/recovery callbacks 연결 | read-only main seam만 존재하는 별도 결손을 현재 source/owner/이슈 검색으로 확인·등록. exactbase506135eaa53, 초기4+late-body결함2=Office6files. Editor exactReturnType seam 합의. 고정8afadb02/source63·관련265·Office0/0·실제전체preflight0, 직접 인계 | 원래AC5/6 joinedconsumer/runtime/currentJWT/privatePG는 Integration. 이슈OPEN, 아직 전체 인수 아님 |
+| 2c | [#507](https://github.com/barocss/barocss-editor/issues/507) 현재 Note host에 private mutation/recovery callbacks 연결 | 기존135 기준에서 확인한 결손을 고정8afadb02 Office6files로 구현·직접 인계. 현재 acceptedb921에는 mutation/recovery callbacks가 결합돼 있다. source63·관련265·Office0/0·전체preflight0은 당시 고정 소스 검사 | 원래AC5/6 joinedconsumer/runtime/currentJWT/privatePG는 Integration. 이슈OPEN, 아직 전체 인수 아님 |
 | 2d | [#508](https://github.com/barocss/barocss-editor/issues/508) 현재 exactnative2 bundle의 문단검토제안 | Workspace2aa source271/fullgate0 인계. Root3468의7checks/4responses 뒤 fdd58의 실제 source/pin 거부3checks/추론0 및 응답 유실·API 재생성2checks/실제 모델1call 기록됨; c7 develop와 별도 | malformed/registry·held-read/account·coherentProjectUI와 원래6AC 남음. API 재생성은 PG 재시작/모델 process death가 아님; OPEN |
 | 2e | [#513](https://github.com/barocss/barocss-editor/issues/513) 현재 Office 권한으로 exact native2 사본 생성·원래 create 영수증 복구 | 고정copybeb2와host9b43b55f2/treedelta6c3722a2 직접인계. Hostscope/privateattempt/historicalDATA/독립A1수명; focus49/관련237/Officebuild0/새hostentrybundle·syntax0/전체95063exit0 | Root ONE-prefix/config/exactjoined/currentOIDC/SchemaServer/privatePG/browser/원래7AC. main/Noteprops/UI 소비자는 별도 exact계약; OPEN |
-| 2f | [#377](https://github.com/barocss/barocss-editor/issues/377) 표시한 구성원 식별 revision의 재확인 | 실제 oldSQLRED22570 확인 후 로컬1d8bdefd/tree8f79ed2f에 합의16파일 구현·관련16PASS·빌드0·최종76836preflight0. ONEdelta와 불변36파일 근거를 직접 인계 | Root만0017등록·guarded실제PG/잠금/감사/권한/OIDC/browser 실행. 원래4인수와378회사변경UI·release OPEN |
+| 2f | [#377](https://github.com/barocss/barocss-editor/issues/377) 표시한 구성원 식별 revision의 재확인 | 실제 oldSQLRED22570 후 고정1d8bdefd16파일과 검사 인계. Root 첫 guarded51575의 행 순서 단언 실패를 보존하고 e6d0c798 검사ONE 수정 인계·38976preflight0. Root가 ONEdelta·17index를 확인하고 새 DB 검사 진행 | Root만0017등록·guarded실제PG/잠금/감사/권한/OIDC/browser 실행. 원래4인수와378회사변경UI·release OPEN |
 | 3 | #495 사용자 A만 스키마 v2를 채택하고 B는 v1 유지 | #498 읽기, #500 등록, #501 검증의 제한된 통합 결과 있음. #502의 제한된 MCP 채택은 Agent/Integration의 원래4기준에 따라58ba404f에서 인수·닫힘 | 위 전달 계층과 Editor의 정확한 native 소비 경계를 연결. 같은 원본 revision 경쟁, B 전체 불변, 재열기·재시작 증거 필요 |
 | 4 | #495 일반 발견·편집·사본·백업의 native2 보존 | 전체 완료 아님. 지원되는 기존 codec/store와 보호된 편집 대상 재사용 | 정확한 현재 소스에서 손실/거부를 재현한 작업만 다음 이슈로 선택. catalog/UI를 근거 없이 활성화하지 않음 |
 | 5 | #290 저장된 Word 의견을 현재 Project 원본 pin에 연결 | Workspace `773cc2aa`의 네 파일 후보와 검사 완료, Integration 인계됨 | Editor producer와 실제 UI/API/DB 조립, 과거 의견·새 pin·잃은 ACK·권한 회수 검사 |
@@ -693,3 +693,20 @@ Artifacts local `377-ledger-ordering-v1`: RESULT `46449d7459a084b55a8887ef6658ba
 Rootsource-design제안은SAMEONEnative2prefix에optionalcopyFlag(defaultdisabled)와independent`VITE_OFFICE_NATIVE2_COPY_BRIDGE=enabled`다. OIDC+기존readbridge를요구하며exactcreatePOST/bodylesscreate-receiptGET만추가한다. 기존mutationflag제약은그대로다. 아직정확한Rootscopedpolicy/config/main소스수정이나runtime/consumer활성화는없고safeparent는actualserialintegration후다시대조한다.
 
 Editor는504localeTWO가clean48e인safecheckpoint에서optional`createNative2CopyLease:()=>Promise<ReturnType<typeof createAuthenticatedNative2Copy>>`의이름·actualtype을직접합의했다. 향후EditorNotehost소유는server-workspace.tsx와existingserver-workspace-native2-stage.test.tsx이며unusedprop활성화/현재filelease전달은아니다. Explicitcoordinator/원래original6durable과나중title-keydraft/implicitPOST금지/독립readonlyreceipt와freshcurrentread/sourceS-A1/nativehistory를정의한후기존513내exactbase/두파일baseline을기록한다. Root만main/policy/vite/ONEprefix다. Workspace는현재readonlyreport와fixedproducer후보를보존하며nativeprop나현재copy권한을추정하지않는다.
+
+
+## #513 복구 자료 journal의 담당 소유권 — 2026-10-10
+
+Editor가 [수정 전 TWO 범위](https://github.com/barocss/barocss-editor/issues/513#issuecomment-6092927188)를 기록했다. 정확한 격리 기준은 `5d14e636ff4858b87123e37d08db79cdb61a57e1`이다. accepted `b921b087` 위에 Workspace의 고정 copy TWO와 host TWO만 각각 한 번 적용한 조립 기준이다. Editor의 독립 네 파일 일치 보고를 읽었다. Workspace가 이 조립 검사를 다시 실행하거나 실제 copy 인수로 판단한 것은 아니다.
+
+| 결과 | 담당과 정확한 경계 | 현재 상태·남은 조건 |
+| --- | --- | --- |
+| 원래 copy 복구 자료 | Editor NEW `apps/note/src/native2-copy-pending.ts`와 `.test.ts` ONLY | 수정 전 범위 기록. 기존 Storage·strict scope/base/freeze·bounded JSON helpers 재사용. 완성 후보와 실제 검사 인계 전에는 구현 완료가 아님 |
+| 고정 자료 | full source head/raw, original6, title/key/private attempt requestHash | 향후 POST 전에 고정. 나중 불완전 title/key draft는 별도 보존. fixed original을 latest 값으로 교체하지 않음 |
+| 저장 경쟁과 종료 | generation/CAS/origin-current 검사로 await와 write 경계 확인 | digest 중 경쟁·origin 종료·새 journal·corrupt/denied/cross-format 자료의 거부와 전체 원본 불변 검사 필요 |
+| 수명과 권한 | journal의 read/writeDraft/fix/markUnknown만 사용 | JSON이 private WeakMap attempt를 복구하지 않음. 이 TWO에는 POST/GET/receipt/native/UI/host 활성화 없음 |
+| 이후 연결 | Editor의 명시적 coordinator/panel·독립 현재 readonly 확인, Root의 main/policy/config | 각각 다음 exact scope가 필요. receipt DATA가 writer나 원본 교체 권한이 되지 않음 |
+
+기존 adoption original9 journal, Workspace copy `bebff553`/host `9b43b55f`, Editor locale `48e10317`, 중앙23키 `c526d6e1`과 현재 원본 selection/history를 보존한다. Workspace는 이 Note TWO에 쓰지 않는다. sourceDocumentId는 client DATA이며 서버 create hash 밖에 있다. client source 권한과 server destination 권한은 별도다. entered POST 뒤의 종료가 rollback을 보장하지 않는다. 원래 #513seven/#504six/#495eight와 운영·출시 인수는 OPEN이다.
+
+현재 Workspace가 맡은 완료 source 후보에는 추가 수정 요청이 없다. Root는 #377 새 guarded 실행과 #508 직렬 검사를 맡고, Verification은 #506 실제 복구 검사를 맡는다. #479/#468은 여전히 PAUSED이며 읽은 이슈가 OPEN이라는 이유로 재개하지 않는다. 같은 범위의 journal/transport/검사 이슈를 추가하지 않는다. 다음 독립 Workspace 구현은 실제 결손과 소유권이 확인되면 기존 이슈에서 바로 진행한다.
