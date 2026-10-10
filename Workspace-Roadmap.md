@@ -585,3 +585,23 @@ Artifacts `377-directory-reconfirmation-implementation-v1`: RESULT `e67720995a8d
 **필요한 결과:** 현재serverowner/admin만자기tenant의기존member/role/active/self를읽는다. 식별된entry는approvedlabel+stablememberCode+revision을보존하고,unidentified는추정이름/email로대체하지않는다. Unicode/동명이인을텍스트와code로분리표시한다. 페이지/재조회/조회완료시각과401403/503/currentlogin/roleloss/lifetime을구분한다. 초대·승격·회수·변경controls나고객본문은추가하지않는다.
 
 **원래criterion대조:** 378#1의현재server회사role경계와#2의목록부분만준비한다. #2의사람확인/변경/재조회/회수는377의실제contract를소비할별도회사쓰기단계다. #3운영자UI와회사UI는독립판정한다. #4모든계정/이력/다른탭과focus, #5정확한통합gate/실제browser/QA/Security는별도남는다. OPEN이라는이유로humanhold·470waiting·479paused를활성화하지않는다.
+
+
+## #378 새 운영 문구의 중앙 JSON 다국어 수정 — 2026-10-10
+
+Root가현재사용자의중앙JSON다국어/파일별한국어·legacyCodes금지요구를전달했다. 기존26bf운영후보와166index는그대로보존하고,같은auth-client/app에겹칠회사읽기코드전에별도translation수정을완료했다. 오래된무관한AuthApp/native문구전체를정리하는작업으로넓히지않았다.
+
+**새불변후보:** `7b4b25198b71600715dc234b8b19516e2bf91da2`/tree `23521e3cd17e5eb4492334c36a1d452d41982a99`/parent26bf, clean/easylogic-cyberulsboth, codex/378-operator-i18n. [수정 전10path 범위](https://github.com/barocss/barocss-editor/issues/378#issuecomment-6092146185)는기존operator7+sharedcentralen/ko+catalogs.ts의newmessageParameters2선언이다. Root가직접solewriter범위를합의했다. locale-runtime/새library/package/config/lock/schema는바꾸지않았다.
+
+| 실제 단계 | 근거·상태 |
+| --- | --- |
+| 수정전반증 | 기존26bf의실제React/jsdomconsumer에English/locale-change4검사를추가하고4FAIL(session31975EXIT1)을보존. 다른10기존case는그선택에서미실행이다. 첫69099와정확한provider-modulebinding후재검사도보존 |
+| 문구관리 | 중앙en/ko 각각새26key,기존모든key/value불변. probe의label/httpStatus/status와page-limit을typedmessageParameters2선언으로관리. per-filedictionary/새legacyalias없음 |
+| 오류와locale | 기존error.kind와serverstatus는code그대로. 새OperatorReadError는typedcentralkey를저장하며Office의기존useOfficeLocale/sharedtranslator가렌더시언어선택. 이미blockederror와readydata의locale변경은API재시도/retirement/data변경을하지않음 |
+| 관련검사 | owned32,중앙translator10/native13/frame7/proxy3포함6files65PASS27049EXIT0. 권한/JSON지연/수명/no-effect기존검사를유지. 겹친32/65를합산하지않음 |
+| 실제빌드·gate | AUTH_MODE=oidc73730EXIT0/한privateauth-memory+fixedoperatorGETchunk/centralEnKocontent검증. 실제Node22.22/pnpm8.15 same-source32803preflightEXIT0/최종10SHA불변·허용치불변 |
+| 인계·한계 | Root에26bf→7b4b TENdelta를한번소비하도록직접인계. source/controlled/compile이며actualOIDC/API/privatePG/browser/whole3785/470전체i18n/QA/release수락이아님 |
+
+Artifacts local `378-operator-i18n-v1`: RESULT `93e1281f49b064ec10c12f6da3ff73b55aa0d2a9e242fa7b116ec34c9b4ce934`; immutable165 index `31bba28ea7119749d52284b80a3383669226f90b10adfbf28d4b8df3edc82c2f`; 26bf→TENpatch `021c62aa7d071a742f56841a59a210f93a51683e5b188dfa2f75341e41b976b7`. Issue원래suffix는byte보존/currentrecord readback확인했다. productpush/PR/실제listener/PG/browser/모델/native실행없음.
+
+**다음단계조건갱신:** 회사READ-ONLY seven-path intent는Root가원칙적으로직접확인했다. base는이수정의7b4b/tree23521로갱신한다. 다음explicit범위는기존companyclient/panel7와같은중앙en/ko,필요한새parameter선언만이며,모든새회사문구도중앙catalog를쓴다. 아직다음product/worktree/runtime은없다. read-only목록/식별표시만지원하며human-targetrole/revoke는actual377인수전까지Unavailable이다. Plannerdispatch/495closure를기다리지않고실제다음source범위를기록해진행한다.
