@@ -271,3 +271,21 @@ Workspace READONLY: correctedv2 106hash/source17/emits46/HTTP80 전체25 ledger,
 
 
 512 THREE535f0b81 source/control91/full23900 EXIT0가 고정됐다. Root는 current546/successor 위 별도57914+ONLY535THREE·semanticlocale/docs+runtime를 소유한다. Workspace3785ecc FIVE/AuthClient/newcentral2와 분리한다. Epoch guard는 cryptowaits 뒤에도 유지하며 UI original scope/project/work/observation guard는 불변이다. 508SIX actualmodel receipt86d5를 재사용하고 새 producer/Actorgrant를 만들지 않는다. Explicit decline의 canonicalreview/audit 변화와 zero-native/gen/Apply/Save/ACK를 구별한다. Original512six/378five/513seven/495eight/Goal/release 미완료.
+
+## 2026-10-10 #378 확인 소비자와 진입 계약
+
+Immutable UI FOUR `2b92ad703f5b7c3902f3e0980c2ea8181883abe4`는 `5ecc` 위 CompanyMembersPanel/test와 중앙 en/ko additive16만 소유한다. `mutation?: ReturnType<typeof createAuthenticatedCompanyMemberMutation>`가 없으면 원래 read-only 경로다. 있으면 tenant equality와 현재 reader/controller를 확인하고 controller 내부의 실제 read를 쓴다. 호출자가 준 목록 DTO로 opaque intent를 만들지 않는다. label/role/URL은 권한이 아니다.
+
+UI는 complete frozen selection을 표시하고 explicit confirm 한 번만 실행한다. ACK 뒤 서버 GET과 현재 full identification/role/active가 일치해야 verified다. 409/unknown에는 자동 GET·mutation replay·latest rebase가 없다. 새 조회·새 선택·새 확인이 필요하다. 초기 GET 실패와 들어간 요청의 미확인은 다른 메시지다. 자신의 lifecycle 종료는 synchronous hide/cancel/terminal generation이며 무관한 native 상태를 조작하지 않는다. 실제401의 기존 전역 로그인 종료는 보존한다.
+
+다음 existing378 TWO exact base는 `2b92`다. Workspace가 기존 AuthApp와 NEWcompany-member-entry.test.tsx를 소유한다. 기존 loadIdentity/confirmTenant current owner/admin 확인 뒤 private factory pair를 만들고 UI에 전달한다. Pair 생성 실패 시 reader를 종료한다. 다른 source/locale/controller/panel/main/policy/config/native/user/operator는 byte 보존한다. Root51214 및 Editor416 경로와 겹치지 않는다. Root에 직접 exact scope를 보냈고6094404405를 source 쓰기 전에 기록했다. Root만 공용 source composition/config/runtime/원래 FIVE 실제 검사와 shared develop을 소유한다. FOUR/TWO 로컬 연결 자체는 whole378/495/Goal 수용·출시가 아니다.
+
+#512 local codec DATA 검사는 기존 public Note codec의 intrinsic raw/pins/fullorderedbundle admission이다. authority/runtime re-admission이 아니다. Removed508PG 공개 GET으로 내부 grant/attempt를 복원할 수 없다. 새로운 실제 설정이 필요하면 Root가 같은 정책이 있는 store와 새 한 번의 producer 근거를 사용한다. UI는 그 다음 저장된 canonical GET을 읽는다. Decline의 기존 review/audit 변경과 금지 native/schema/generation/ACK/save 변경은 구분한다.
+
+#513 현재 writer는 Workspace Office beb/9b/c69, Editor Note c3bb/586/e9/139d/b12b, Integration main/policy/vite/SAME ONE prefix/defaultdisabled-copy/runtime다. 각 parent delta를 한 번만 사용한다. 상위 branch나 전체 JSON 재생은 하지 않는다. Editor b12b host23/affected316/full72972/build49860은 source/control evidence다. Original SEVEN/507/504/495Goal/release는 별도 미완료다.
+
+### #378 후속 TWO 고정과 #512 다음 경계
+
+`7df844c637b3add06104b6f37df10cb884834f8f`는 ONLY2b92→AuthApp/NEWentrytest TWO다.139 controls/OIDCbuild/full89863 EXIT0이며 actual private pair가 현재 owner/admin 진입에 연결됐다. Integration은 이전5ecc/Four2b92와 이 TWO를 각각 한 번 결합한다. Source 연결을 실제 current-source/browser/PG/QA/Security/원래FIVE 수용으로 세지 않는다.
+
+다음 existing512 TWO는 project-client.ts/test.ts이며 정확한 parent535다. Root4fd에서 이 두 파일은535와 같다. 임시 read lifetime은 native2 execution DATA hash/admission before/after-await에서만 사용하고 finally retire한다. RequestFetch/legacyv1/전역auth/UItimer/schema-model-grant/config를 바꾸지 않는다. 실 private login의 만료를 heldcrypto로 재현해 기존 generic epoch 검사와 비교한다. 새 소스와 기존 Root runtime 검사 근거를 혼합하지 않는다.

@@ -917,3 +917,55 @@ local512-current-witness-v1 RESULT `0305a31b35122be080d696bce83516ae38c577151adf
 | 416 assets | Storage FOUR51d33a7 source/data/export-plan 보고, Workspace readonly e051 seam 확인 | inlinefullnative/Bfilename sharedplan 유지. Binary post-await currentness와 실제 large private snapshot transport/store 경계는 미해결로 보존한다. |
 
 495 current implementation record의 Workspace writer를 확인하고 accepted503/506/508 dependency 상태를 반영했다. 원래eight와 Goal/420Applyhold/backup/install/operator/privacy/account/release는 미완료이며 OPEN이다. 290은 Planner header writer/current546 전후 고정 source 문맥을 별도로 유지하므로 쓰지 않는다. 다음 준비는 기존 이슈의 실제 결손만 다루며 새 QA/복사/모델 이슈를 만들지 않는다.
+
+## 2026-10-10 현재 Workspace 결과물과 이어서 할 일
+
+현재 공용 수용 기준은 `54693e7f3234dda90192266b5c7aca1a0ffe93b6` / tree `597a0fd8391fa65aa88b790e09e22a73e8706fca`다. #377 원래 FOUR와 #508 원래 SIX는 각 수용 범위에서 닫혔다. #378 FIVE, #512 SIX, #513 SEVEN, #495 EIGHT는 열린 상태다. 소스 인계를 통합 수용으로 세지 않는다.
+
+### 회사 관리자 #378
+
+**사용자가 얻을 결과:** 현재 회사 관리자가 명부의 대상과 변경 내용을 확인한 후 기존 편집자·열람자 권한을 변경하거나 회수한다. 서버 결과를 다시 읽어 확인한다. 같은 이름은 구성원 코드로 구분한다. owner/admin 승격, 초대, 고객 문서 조회는 이 범위에 없다.
+
+| 단계 | 정확한 결과 / 상태 | 다음 검증 |
+| --- | --- | --- |
+| 현재 권한 API | #377 FOUR accepted `efc83e0` | 기존 수용 근거를 재사용한다. API를 다시 구현하지 않는다. |
+| 조회·개인 세션·선택 | company-read `6dc3`, private mutation `5ecc` source/control 완료 | Root가 각각의 원래 delta를 한 번 결합한다. |
+| 대상 확인 UI | `2b92ad703f5b7c3902f3e0980c2ea8181883abe4` / tree `7426d9b4aafe682d6783e39d2f5363d469f15076`, parent `5ecc` FOUR 완료 | Company panel/test + en/ko 각각 16개 새 무매개변수 메시지다. 다른 값과 계약은 그대로다. |
+| 실제 Office 진입 연결 | 다음 기존 #378 TWO: AuthApp + NEW company-member-entry.test | 새 서버 권한 조회가 owner/admin인 경우에만 실제 reader/controller를 연결한다. 사용자·운영자·native·main/config는 그대로다. 승인 대기 없이 이 소유 범위를 이어간다. |
+| 실제 통합 수용 | 미완료 | Integration이 같은 후보의 실제 OIDC/API/PG 및 소스·빌드 화면을 검사한다. 원래 FIVE와 QA/Security 결과가 모두 필요하다. |
+
+FOUR UI는 이름·코드·회사 명부 출처·변경 시각·정보 버전·기존 역할·요청 내용을 표시한다. 확인 버튼은 한 번 요청한다. 성공 응답 뒤 같은 페이지를 서버에서 다시 읽는다. 현재 대상 식별과 역할·활성 상태가 일치할 때만 결과를 확인했다고 표시한다. 대상 누락·다른 역할·식별 변경·재조회 실패는 미확인 상태다. 409는 사용자의 새 조회와 새 선택·확인이 필요하다. 응답 유실은 서버가 이미 변경했을 수 있다. 자동 재시도나 되돌림을 약속하지 않는다.
+
+역사·탭 숨김·로그아웃·소유 capability 변경·unmount는 대상을 동기적으로 숨기고 자신의 요청을 취소한다. 늦은 응답이나 이전 버튼은 다시 조회하거나 성공을 표시하지 못한다. 현재 locale만 바꿀 때 HTTP는 없다. 처음 목록 GET이 실패한 경우와 이미 보낸 변경의 미확인을 구분한다. 실제401을 제외한 회사 전용 거부는 무관한 native lifetime을 종료하지 않는다.
+
+실행 근거: 기존 FOUR-suite baseline77, 실제 소비자 부재 RED1, 실제 중앙 메시지 기준 초기 GET 오류 RED1. 최종 SIX-suite132 PASS, panel34(새23), translator10, OIDC Office build41222 EXIT0, 실제 Node22.22.0/pnpm8.15.0 full7761 EXIT0. Lint2695/기존533 errors7381 warnings/new0, source45/known3, 검사 예산은 그대로다. 첫 메시지 추측·두 self fixture·틀린 operator 파일명·unused-argument lint 실패는 로그로 남겼다. 실제 계정·API·PG·브라우저 수용 결과로 표시하지 않는다. [scope6094302957](https://github.com/barocss/barocss-editor/issues/378#issuecomment-6094302957), [delivery6094394817](https://github.com/barocss/barocss-editor/issues/378#issuecomment-6094394817), [후속 TWO6094404405](https://github.com/barocss/barocss-editor/issues/378#issuecomment-6094404405).
+
+local378-member-confirmation-ui-v1 RESULT `2e46c0160bab4357c61af92056e67d99d5434f7d1b9f54d41ca58709531e3511`, immutable165 index `ebdb8bd70fc6058ce706b06970bb1624a1239bb2d41ba53f933a192d97e1155e`, ONLY5ecc→2b92 FOUR patch `6a1bb58036d40ac9a4e232f5eea65491ffa671ad5b67ad5f5403291b88a29f7c`. 로컬 코드만 인계했다. Wiki 문서만 원격 게시한다.
+
+### Project review #512의 실제 설정 경계
+
+Root는 accepted54693 위에 원래14 + ONLY579→535 THREE를 결합해 `4fdafb852770f1e0babd1a97d416ee4d29d67b07` / tree `5413c99c56498e6af698a97ef64fa82f386e3568`를 로컬 고정했다. 보고된130 source/control·full gate·OIDC build EXIT0는 통합 소스 준비 근거다. 공유 develop fast-forward나 실제 UI 수용은 아직 아니다. 원래 SIX는 열린 상태다.
+
+앞선 표의 “추가 모델 없이 기존 DATA 사용”은 저장된 제안을 읽는 소비자 조건이다. 삭제된 #508 PG를 복원할 수 있다는 뜻이 아니다. Agent가 현재 소스에서 실행 import/restore/re-admission API가 없음을 확인했다. 공개 과거 GET에는 내부 current grant 필드가 없다. 그것으로 실행 행이나 권한을 만들지 않는다. 로컬 codec admission은 digest를 위한 전체 readonly JSON DATA 검사다. schema 설치·render·NativeContext/Grant·writer 복원과 다르다.
+
+Root가 새 실제 #512 설정을 수행하면 SAME configured ProjectStore 정책과 살아 있는 PG/API에서 기존 명세의 project/link/comment/request/execution 경로로 **새 제안 한 번**을 생성한다. 새 실행 ID·입력·모델 근거를 과거 #508 수용과 분리한다. 생성 뒤 관찰 기준점을 잡고, UI mount/refresh는 generation0·금지 변경0이어야 한다. 사용자가 명시한 decline은 기존 canonical review/audit 변경을 허용한다. 이를 모든 DB 변경0이라고 쓰지 않는다. Workspace는 공유 실행 자원을 사용하지 않는다.
+
+### 그 다음 범위를 고르는 기준
+
+1. 기존 #378 실제 진입 소스를 완료하고 immutable delta를 Integration에 보낸다. 원래 FIVE 수용까지 이슈는 열린 상태로 둔다.
+2. #512에서 실제 검사로 드러난 소유 소스 결함이 있으면 기존 #512 안에서 수정한다. 과거 제안의 재생성이나 새 QA 이슈를 만들지 않는다.
+3. #513은 Workspace Office transport/host/catalog, Editor Note journal/operation/retry/panel/host, Integration 활성화·실제 검사의 소유를 유지한다. Editor b12b는 source/control 인계이며 원래 SEVEN 수용이 아니다.
+4. #416 기존 Storage FOUR와 Editor export/App consumer는 별도 소유다. Workspace는 바이너리 응답 body 완료 뒤 currentness와 512KiB 실제 native/store 경계 보고를 보존한다. 기존 소유 파일을 다시 쓰지 않는다.
+5. 완료 후 현재 이슈·PR·정확한 로컬 소스·의존성·다른 소유자를 다시 확인한다. 맞는 기존 이슈가 없을 때만 구체적인 Workspace 로드맵 결손을 한 이슈로 만든다. 다른 Goal·보류 작업을 자동 활성화하지 않는다.
+
+#495/#512/#513 현재 기록을 위 사실에 맞춰 수정했다. 모든 원래 기준 suffix는 byte 대조했고 OPEN을 다시 확인했다. #495 원래 EIGHT, Goal13, privacy/account/operator/backup/install/release, #434 hold, #420 Apply unavailable, Research/Yorkie paused, mobile off, physical IME 별도 상태는 그대로다.
+
+### #378 Office 진입 연결 TWO 완료 — 위 단계 표의 후속 준비를 대체한다
+
+`7df844c637b3add06104b6f37df10cb884834f8f` / tree `20ca4b74e6cc0b42d144483542477e35e23ebd8e` / parent `2b92`를 로컬 커밋했다. 기존 AuthApp와 NEWcompany-member-entry.test.tsx TWO만 바꿨다. 서버의 현재 me/access가 owner/admin인 경우 실제 reader와 mutation factory를 만든다. Pair 생성 실패는 첫 reader를 종료한다. 다른 사용자·운영자·native 진입과 main/config, 앞선 FOUR/controller/locale는 보존했다. AuthApp의 다섯 명명 변경을 역적용하면 이전 파일 byte와 같다.
+
+기존132 PASS 뒤 실제 AuthApp에 확인 버튼이 없다는 RED1을 먼저 실행했다. 새7을 포함한139 PASS, proper OIDC build90714 EXIT0, 실제 Node22.22/pnpm8.15 frozen install70671/schema18957/full89863 EXIT0를 실행했다. Lint2696/old533errors7381warnings/new0, source45/known3, 예산 불변이다. Owner/admin 진입·명시 확인 뒤 PATCH/GET, 현재editor/viewer 거부, 오래된 owner DTO와 실제viewer 권한 구분,403 뒤 실제 me/access 재확인과 차단, 초기 목록403, 무관한 native 보존을 확인했다. 이것은 소스·제어된 검사·빌드 결과다. 실제 계정·서버·DB·브라우저 수용은 남는다.
+
+[delivery6094475985](https://github.com/barocss/barocss-editor/issues/378#issuecomment-6094475985). local378-company-member-entry-v1 RESULT `4b8bc6f30ea4949d56c4bdbad790732a4f158e0d5baaa0398a1e482f167e9920`, immutable152 index `257cf2a3a5b28c01d1c7bdbc4bb8591cb14afb2bcd311d4365f7d2554ad5b6b4`, ONLY2b92→7df TWO patch `66676206c345ac36e1bc9f2664659ffe5623cba586b65c248d718b9de41fa914`. Root에 직접 인계했다. 이슈 원래 FIVE는 열린 상태다.
+
+다음 준비된 기존 작업은 #512의 hash-await 뒤 로그인 만료 경계다. Generic captureAuthorizedSession.isCurrent는 token-object/epoch만 검사한다. 기존 read-only lifetime은 expiresAt도 검사한다. 임시 lifetime을 native2 DATA 검사 구간에서만 캡처해 before/after-await를 검사하고 finally로 종료할 계획이다. 그 helper의 requestFetch는 Project endpoint를 허용하지 않으므로 호출하지 않는다. Legacyv1·auth-client·renderer·whole UI timer retirement·server-role ABA를 바꾼다고 주장하지 않는다. 실제 private memory 로그인과 held crypto의 만료 실패를 먼저 제어된 검사로 확인한다. Root의 고정4fd 소스와 공유 실행은 보존하며 별도 TWO delta로 인계한다.
