@@ -131,3 +131,10 @@ Source preparation/한 번 intake/실제 실행/Integration 원래6 인수를 �
 oversize 한 사례만 valid native2 link200/revision2를 준비로 수행한다. manifest preBaselineSetup은 type/method/path template/expectedRevision1/고정 key/full link action/status200/revision2/resultId template 전체 형식이다. 뒤의 comment action은 complete paragraphJSON/selector2/index1/fullsource를 고정하며 status413 native2_paragraph_review_too_large다. 실제 Project/result UUID는 별도 evidence에서만 해석하고 입력 manifest는 수정하지 않는다. 새 전체 table baseline 이후 comment/pin/receipt/attempt/inference 효과0을 검사한다. 다른 invalid5+missing-root link422, registry4, 정책·한도·owner는 그대로다.
 
 Root만 helper/emissions/private setup/shared runtime/develop을 소유한다. #503 직렬 우선 뒤 같은 고정 source/import/자원 checkpoint를 확인해야 한다. 실제 새 campaign은 UNRUN이고 #508 OPEN/originalsix 미완료다. Root turn의 일시 systemError와 이후 active는 원래 검사 verdict/cleanup으로 쓰지 않는다. 재시작이나 owner takeover를 하지 않는다. 상세 원래 기준·순서·한계와 RESULT70063099/selected22 MANIFEST3b6c3ce8은 Agent-Delivery-Roadmap 최신 v2 checkpoint다.
+
+
+### #508 다음 직렬 실행 조건 — #503 bounded actual checkpoint 수신
+
+Root는6eaf ONE driver와c0a helper를 수신했다. Agent의 소스 준비 책임은 완료됐으며 새 코드 lease는 없다. Root의 exact-base one-time intake·final #503 same-tree gate/안전한 자원 checkpoint 뒤 fresh 보호 manifest/current OIDC/privatePG/API/Schema/modeldisabled negative run을 이어간다. 기존 token 획득·재사용이나 공유 runtime 시작은 Agent가 하지 않는다. 일시 read-only 검토는 새 승인 gate나 owner가 아니다.
+
+Agent는 #503 source/wholecompiled 각 한 시나리오 RESULT/selected37을 받아74 full artifact hashes와 두 실제 report stats를 검증했다. Producer의 source3646/compiled144/cleanup·PID·port 기록은 새 Agent runtime 검사로 쓰지 않는다. 원래503six와508six·develop acceptance는 pending이며 hold와 기존 파일 lease를 그대로 유지한다. 자세한 시작 조건과 exact receipt2292069f는 Agent-Delivery-Roadmap 최신 dependency checkpoint다.

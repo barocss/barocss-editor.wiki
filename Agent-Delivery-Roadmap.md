@@ -507,3 +507,21 @@ Root helper의 immutable c0a0cd03b028939657f5fb9d09c5c164c66f3df7/tree567fe81228
 Frozen `/Users/user/.codex/visualizations/2026/10/10/508-registered-negative-source-v2/RESULT-v2.json` SHA70063099a9f76dbdf19513cdd6e452ad4d8288ea88efcea74134ac39f2e871b0, selected22 MANIFEST-v2 SHA3b6c3ce81e76ac0111769105561118a200e7608539bf9e2ae8accb0ba0483262. 원래 six/첫 실패/이전 후보는 유지한다.
 
 **실제 새 campaign UNRUN / #508 OPEN.** Integration cursor99는 이전 turn의 systemError/content-policy interruption을 기록했다. Planner에 전달했다. 이후 cursor100에서는 채팅이 다시 active다. 이 상태 변화는 실제 negative 검사 결과나 cleanup 완료 증거가 아니다. Root가 현재 source/resource/cleanup checkpoint를 확인한 뒤 직렬 실행을 이어가야 한다. Agent는 runtime·build/emission·PG/API/SchemaServer/OIDC/browser/model을 시작하거나 재시작하지 않았다. 단독 Integration 책임·기존 후보/첫 실패/holds/자동화 설정을 유지한다.
+
+
+## #508 선행 #503의 실제 시나리오 checkpoint — 2026-10-10
+
+Root가 #508 final ONE driver6eaf와 helperc0a를 수신했다. 정확한 현재 base에서 각 delta를 한 번만 소비한다. d332/903/v1/DATA12와 원래 six는 보존한다. 일시 read-only 검토는 기존 입력·경계를 확인하는 작업이며 새 승인 gate·owner·runtime 권한을 추가하지 않는다.
+
+[#503 공개 checkpoint](https://github.com/barocss/barocss-editor/issues/503#issuecomment-6092410627)를 조회했다. 고정 b921b087/tree5f7105ef에서 source58011과 wholecompiled15392가 각각 한 시나리오를 통과했다. 두 Playwright 결과의 expected1/skipped0/unexpected0/flaky0와 exit0를 확인했다. 각32 JSON은 단계별 checkpoint이며32 tests가 아니다. compiled Office AuthApp과 SDK factories가 같은 compiled auth-client graph를 썼다는 Root 기록을 보존한다.
+
+Agent는 source RESULT8d55082b/selected37 manifest1468db89, compiled RESULTb82709a1/selected37 manifest89d9e7cd의 full files **74개**를 독립 hash 검증했다. Root의3646 tracked sources/144 compiled hashes 동일 기록과 정상 API·Schema 종료/PGstop/PID·port 부재 기록은 producer evidence다. Agent가 공유 자원에 다시 접근하거나 cleanup을 재실행하지 않았다. 고정 intake `/Users/user/.codex/visualizations/2026/10/10/508-dependency-503-pass-checkpoint-v1/DEPENDENCY-INTAKE-v1.json` SHA2292069f7ea70c821a71eee1228c31479cdd76dda94a189a81ffb92e436c0579. 기존 세 실제 실패는 보존한다.
+
+| 다음 결과물 | 현재 결과와 선행 | 정확한 owner·시작 조건 |
+|---|---|---|
+| #503 안전한 종료 checkpoint | source/wholecompiled bounded scenario 두 건 통과. Root final same-tree preflight66267과 originalsix 대조·직렬 develop 인수는 아직 완료로 주장하지 않음 | Root 단독. 현재 gate 결과와 실제 자원·cleanup checkpoint를 고정한 뒤 다음 직렬 작업을 선택 |
+| #508 ONE source intake | Agent6eaf final gate32963/pure42와 Root helperc0a 고정 receipt를 전달. Root 수신 확인 | Root가 fdd→final driver 또는 정확한 successor delta 하나 및 helper delta를 한 번만 검증·소비. read-only reviewer를 새 승인 조건으로 쓰지 않음 |
+| #508 fresh 실제 registered negatives | 아직 UNRUN. valid native2 oversize comment413/full setup 및 invalid5+missing-root link422/registry4 계약 유지 | Root만 새 보호 manifest·현재 OIDC Alpha/Beta·서로 분리한 disposablePG/API/Schema/modeldisabled run을 시작. Agent는 옛 token을 획득·재사용하거나 공유 runtime을 시작하지 않음 |
+| 원래 #508 six 인수 | 기존 actual scoped receipts 재사용. held-read/account/process/recovery/exactdevelop 원래 검사 미완료 | Integration exact receipt와 원래 AC 충족 때만 완료 처리. parent503·native504·495/Goal/alpha/release 완료로 확대하지 않음 |
+
+#503과 #508은 OPEN이다. 선행 시나리오 통과는 #508 실행·완료 승인이 아니다. 필요한 작업은 기존 이슈에 모두 있으므로 새 명목·중복·우회 이슈를 만들지 않았다. 자동화와 모든 hold/owner/원래 완료 기준은 유지한다.
