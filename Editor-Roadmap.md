@@ -15,7 +15,7 @@ Editor 결과물은 실제 원본의 전체 native와 렌더링된 모델, 마�
 | 순서 | 작업 | 결과물 | 시작·진행 조건 | 현재 상태 |
 |---|---|---|---|---|
 | 1 | [#497](https://github.com/barocss/barocss-editor/issues/497) authenticated readonly Note 단계 | 전체 A1/A2/B 읽기·권한 종료·원본 보존 | accepted local develop c7d91d9f/tree879와 원래 FIVE 수용 | CLOSED. 별도 source/compiled 실제 캠페인·final Node22 gate·serial local integration·post-FF50을 독립 수용. 최초 실패/controlled timing/물리IME 한계를 보존. 일반 native2 writer·504채택·513copy·495/Goal/release는 포함하지 않음 |
-| 2 | [#449](https://github.com/barocss/barocss-editor/issues/449) 기존 버튼 검증 목록의 mixed receipt 오류 | legacy·native 결과가 함께 있어도 기존 버튼 검증을 재열 수 있는 엄격한 클라이언트 | 정확한 source-only 기준 aae0d0e; 합의한 Word 세 파일 | 후보141394ad의 다섯 suite29 검사와 실제 full preflight0 통과. Integration에 전달됨. 실제 혼합 목록·재열기 인수는 남음 |
+| 2 | [#449](https://github.com/barocss/barocss-editor/issues/449) 기존 버튼 검증 목록의 mixed receipt 오류 | legacy·native 결과가 함께 있어도 기존 버튼 검증을 재열 수 있는 엄격한 클라이언트 | 원래 bounded SEVEN 수용: local a76f571d/treeed056479; 독립 Verification 기록 | CLOSED. 정확35-path serial 통합·22 artifact·Node22 gate53988 exit0·affected 및 phase-bound 실제 증거를 원래7에 대조. 새 final-tree genuine mixed-list UI replay를 주장하지 않음. #428/#431·부모 Goal/release는 별도 |
 | 3 | [#504](https://github.com/barocss/barocss-editor/issues/504) 한 native2 스키마 채택의 미리보기·확인 | 원본 전체 native를 보존한 단일 pin 후보, advisory validation, 명시적 확인, 정확한 receipt recovery와 A2 재열기 | 독립 소스는 고정503/506/507 계약과 정확한 baseline을 사용한다. 실제 host/native 인수는497 현재 source·auth 증거와 Integration 검증이 필요하다. [#503](https://github.com/barocss/barocss-editor/issues/503) 실제 고정 요청·현재 권한·복구 계약. #502 실제 선택 pin 검증 재사용 | Preview546/journaled217/controller681/operation122/panel3f/host3e/exactretrya502/UI007 SOURCE+CONTROLLED 완료. Final278/fullNode22gate0. Root serial 실제 adoption/원래six와495eight/accepted/released는 남음 |
 | 4 | [#446](https://github.com/barocss/barocss-editor/issues/446) 한 Note 블록의 의견·수정 요청 | 실제 블록 선택, 저장·재열기·위치 찾기, 역사적 버전 및 별도 revision request | durable block locator, codec/history/copy 계약과 현재 feedback 저장 인터페이스 | 조건부 후속. transient SID·동일 문장으로 재연결하지 않음 |
 | 5 | [#312](https://github.com/barocss/barocss-editor/issues/312) Note 호스트 문서 | 실제 지원 명령·저장 위치·복구·권한 종료·native 제한을 실행 예와 함께 설명 | 수용된 제품 흐름과 정확한 source/build/consumer 결과 | 실제 지원 범위를 확인한 뒤 기존 이슈를 재사용 |
@@ -301,3 +301,14 @@ Integration 불변 후보 `e4e26b21c8bfbbf78107519e8bad64175f3f2497`/tree `bc10c
 정확한 불변007에서 새 managed 경로 `/Users/user/.codex/worktrees/504-retry-panel-recovered/barocss-editor`, branch `codex/504-retry-panel-recovered`를 복구했다. HEAD/tree가 원래와 같고 clean이다. 현재 네 source bytes가007와 Roote4에 모두 일치한다. 복구는 새 구현이나 새 검사 PASS가 아니다. RECOVERY-RESULT `/Users/user/.codex/visualizations/2026/10/10/504-retry-recovery-v1/RECOVERY-RESULT.json` SHA239cc760fdbbfcedda137b9e191c6635cc031a3cb49ca597df8edbf55702d22c.
 
 다음 행동: Integration은 별도 실제 쓰기 fixture의 registered 전체 A1/A2/B·현재 권한·DB audit·실제 응답 전달 제어를 소유한다. Verification은 기존 단일 mutation authspec를 소유한다. Editor는 실제 결함이 나타나면 이 복구된 정확한 소스의 기존 소유 파일에서 최소 successor를 만든다. #504 원래 여섯 조건은 유지하며 shared develop을 바꾸거나 ordinary native2 write를 활성화하지 않는다. 다른 독립 승인된 Editor 작업은 현재 roadmap·중복·선행 계약을 확인한 뒤 이어간다.
+
+
+## 현재 순서 교정과 #504 중앙 locale 준비 — 2026-10-10
+
+#449는 원래 bounded7을 accepted local a76f571d0a9dcce4dc576a813b0a9047eee94b79/treeed05647990cd6485d53b25a22eb3153ff6f2426d에서 독립 수용하고 CLOSED다. 과거141394 source handoff와 원래 실패는 아래 이력으로 보존한다. #497도 위의 원래 FIVE readonly 범위만 CLOSED/acceptedc7이며 #504채택·#513copy·#495eight·Goal/release 수용이 아니다. 현재 표와 과거 당시 상태를 구분한다.
+
+#505의 c324ef6382579e540f79f2a95aeb77d1b6d8c3e1 SIX 소스는 이미 Integration에 전달했다. 현재 Issue의 다음 행동을 원래7의 exactjoined currentauth/native source+compiled UI/save-reopen/copy/restart 검증으로 수정하고 원격 bytes를 확인했다. 기존495/497 mixedmetadata 준비는 완료된 과거 순서다. 이를 다시 구현하지 않는다. c324/모든 실패·검사 이력은 보존하며 원래505seven은 OPEN이다.
+
+Planner 감사REPORT-v1(20261010-015356)은007 패널69–117의 한국어 display/status/label/aria/button을 기존504/470의 좁은 locale 후속으로 연결했다. 새 Issue나 전체 번역 sweep은 없다. Editor ONLY 기존 native2-schema-adoption-panel.tsx/.test.tsx TWO, exact007/tree3449028에서 codex/504-adoption-locale를 준비했다. 기존 Office host locale/useOfficeLocale와 shared JSON typed keys를 사용하고 display message는 키로 보관한다. Locale 전환·held completion이 operation/native/session/journal/source/fixedkeybody/laterdraft/lifetime/currentauthority를 바꾸지 않아야 한다. Machine error code와 persistence는 유지한다.
+
+Workspace는 현재 en/ko 및378 companyTEN 단일 writer다. note.schemaAdoption23키(선택pin prior/next params만)를 직접 제안했다. 실제 catalog parent-child 소스·키 합의 전 consumer code는 시작하지 않는다. Editor가 catalog를 쓰거나 atomic company 작업을 중단하지 않는다. Scope504댓글6092434516은 원래 baseline/meaningful held locale regression/full Node22 frozen gate·handoff를 요구한다. 이 행은 준비이며 새 locale source/PASS/실제 browser 인수가 아니다. 기존504six/470/495eight/Goal/release는 남는다.
