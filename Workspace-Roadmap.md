@@ -807,3 +807,24 @@ Private role 변화·ONE eligible-unidentified DB row·감사 거부 trigger는 
 **고정 근거:** local377-http-matrix-v1 RESULT `2f22cb5ec276b89b06310b784ffe777b500cf5123c62fa4e90630117c1bfc1d8`, immutable25index `c9eb06931b80146c8a7289c1ba9ce35f8dfb2fd47a37381b78ae49ce5afec22b`, ONEpatch `f1d529296cd1abac73a54cb751ae1fee0e16156652b99f4e18dd4f728be197ee`; publication은 index 밖이다. [Issue 인계6093458006](https://github.com/barocss/barocss-editor/issues/377#issuecomment-6093458006). 원래 criteria suffix는 byte 보존·OPEN readback했다.
 
 다음 실제 producer는 Integration이다. `WONFFICE_377_DIRECTORY_EVIDENCE_DIR`에 private700 parent 아래 **아직 없는 child**를 지정한다. Driver가 700/wx600로 만들고 정상 PG stop/log/cleanup을 기록한다. Integration은 실제 source/compiled trace, 모든 phase evidence와 PID 정리를 별도로 확인한다. 구현·source/control 완료이며 genuine/integrated/accepted/released가 아니다. #377 원래4와 #378 human-target controls, 전체 #495 eight/Goal/출시는 계속 미완료다. 다음 ready Workspace source 결손은 현재 소유자와 고정 기준을 확인해 기존 이슈에서 진행한다.
+
+
+## #468 현재 보류와 #493 원래 목표 대조 — 2026-10-10
+
+#377 ONE source/gate/commit 인계가 끝난 안전 checkpoint에서 기존 #468 기록만 정정했다. #468은 OPEN/PAUSED, #479도 PAUSED다. 기존 Execute Integration/root 책임과 역사 source를 보존한다. Workspace는 현재 기록·범위 Wiki만 관리하며 새로운 #468 파일/runtime 권한을 받지 않는다. 오래된 running·sole-Execute 설명은 현재 실행 허가가 아니다. [정정6093489996](https://github.com/barocss/barocss-editor/issues/468#issuecomment-6093489996)에 원래 기준과 기존 증거의 남은 조건을 기록했다. 원래 scope/AC suffix는 byte 보존·readback했다.
+
+Git에서 역사 checkpoint `1b648d255dda345af3b10347791c7ac4ed8ee48a` / tree `f2955e2f0dcbb24df685ddc92a2038fb2703393c` 존재를 확인했다. 당시3532+13 binding/lostACK/laterdraft/API-child restart/samebrowser reload/기존 gate는 이전 source-bound 자료다. 새 raw rehash·native/runtime 인수로 재사용하지 않는다. 현재 local develop `9ad7597d410478e0bcf0a2fd0d13fd004463d658` / tree `f12b5dbf2c78a8ddcb4b5e7ff81c9f01ca2c97b1`은 별도 정적 관찰이다. 사람의42 checkout도 clean이며 변경하지 않았다.
+
+#493의 첫 후보 방향은 **Note 요청 → 제안 → 검토 → 명시 적용 → 저장 ACK 확인 → 재열기**다. #494의 이미 수용한 모델/task 근거를 다시 구현하지 않는다. #504 채택과 #513 사본·receipt는 이 전체 흐름을 대신하지 않는다. #420 Apply unavailable을 유지한다. 모든4 제품이 첫 Note 후보 gate는 아니지만, #468의 원래 all4/native/navigation 기준은 삭제하지 않는다.
+
+| #468 원래 기준 | 현재 사실과 #493 연결 | 남은 결과물 |
+| --- | --- | --- |
+| AC1 catalog/all4 open-return/view·path·filter/full native feature | PARTIAL, DA1/DA5의 Note target/task navigation에서 기존 shell 재사용 | 모든4 light/dark opening/return·기능 도달 증거 |
+| AC2 Project/My 같은 original/multi-project/unlinked | PARTIAL, DA1/DA2/DA4의 canonical target/version/result로 연결 | identity/전체 native bytes와 native write·복제 없음 대조 |
+| AC3 owner/shared editor/viewer/revoked/cross-tenant discovery | PARTIAL, DA1/DA3/DA5 current authority | 실제 두 사용자 OIDC/API/privatePG와 denied title/child/count 비노출. #377 driver source는 이 native 증거가 아님 |
+| AC4 마지막·깊은 input/native IDs·attrs·marks·resources·refs/selection·focus·scroll·history/save/reopen | PARTIAL, DA3/DA5 | 모든4 원본의 완전한 native 보존과 failed flush/stale callback 거부 |
+| AC5 lostACK/fixed retry/conflicting keys/reload/sameDB restart | PARTIAL, DA4/DA5. 기존 bounded Note checkpoint 보존 | 정확한 source/request/canonical native를 현재 경계에서 검증. 별도 권위 content store 없음 |
+| AC6 geometry/실제 hit target/contrast/keyboard/layeredEscape | PARTIAL, DA5 | 모든4 one48px header/기존 명령 도달/desktop native 상호작용. Mobile off·physical IME 별도 |
+| AC7 고정 candidate/integration/source-test/failures/Node22-pnpm/affected integrated gates | 기존 bounded receipt만 있음, DA6 | 이후 실제 scope마다 unchanged gate와 정확한 source/검사/통합 근거. 전체 #468 완료로 확대하지 않음 |
+
+local468-current-record-reconciliation-v1에 fresh468/493/479 body+comment, Git checkpoint/current tree, 원래 suffix hash와 정확한 readback을 저장했다. 이 작업은 metadata-only이며 새 코드/검사/브라우저/프로필/PG/사용자 데이터를 실행하거나 읽지 않았다. 문서만 위해 새 QA/copy/task Issue를 만들지 않는다. #493/#290/#273/#446/#469의 기존 계약을 재사용한다. Research/Yorkie PAUSED, #434 hold와 Goal13/privacy/account/operator/backup/install/release 미완료를 유지한다. 현재 ready source는 기존 #513 Editor retry/history 다음의 panel/host scope와 Integration의 #377 실제 producer다. 그 뒤 Workspace가 실제 독립 결손을 확인하면 기존 이슈·소유·기준·의존성을 기록하고 진행한다.
