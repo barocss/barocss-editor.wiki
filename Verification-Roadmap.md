@@ -431,5 +431,20 @@
 - 두 exact case의 collector ONEfile/TWOcases EXIT0이다. collector는 실행이 아니다. 정확한 최종 frozen84 Node22.22/pnpm8.15 wholepreflight15043 EXIT0·allbudgets unchanged·Note/Office0/0·clean/Git bytes85001f 동일이다. `ACKLOSS-TWO-CASE-RESULT-v1.json` SHA `a253b22500e2693c8d88eee0da51fff588c48b08089e81b8ea3172ddbbf04781`, INDEX SHA `81b41783e7892278d3c5fbc5947aa71955c65be3eb19d58f9506556b47315393`, ONLY0b80→84 patch SHA `f10c8dfea398b5457ed228c702365a075b6afddb1eda092dba41f35bbc34ddd2`를 Root에게 전달했다. SOURCE/wholecompiled 실제 두 본문은 미실행이다. original six OPEN이다.
 - 이 SECOND는 durable receipt가 있는 retry의 원래 key GET/추가PUT 거절을 검사한다. receipt 없는 UI exactretry·same-key differentcandidate·authority/source negatives·roleABA·root/nested 마지막 input/returnfocus-scroll·wholecompiled는 추가 원래 검사다. reload 뒤 **journal**의 불완전 후보 raw 보존을 검사하며 textarea 재표시까지 했다고 추론하지 않는다. Root가 exact 현재 graph/필수 검사/serial develop를 고정한 뒤 전체 원래6을 독립 수락한다.
 
+
+#### #504 영수증 없음(404)과 같은 키의 후속 후보: 제3 검사 소스
+
+- clean frozen `340dc0063508398531b7abd48bc92730a715ea0f` / tree `57d4e68cc6fe8e8f80a2ff19ebbff630fdd851bc` / 실제 parent84는 sole Office UI spec ONE +136/-4다. 앞의 FIRST/SECOND 함수 바이트는84 그대로다. exact effect helper에 attemptedPUTs 기본1을 두고 THIRD만 literal2를 사용한다. 모든 시도 body/path를 선언한 original과 비교한다. 첫 시도는 서비스 전달 전 중단, 두 번째는 실제 재시도이며 durable effect 하나를 별도로 검사한다. 두 effects로 표시하지 않는다.
+- THIRD 고정 이름: `actual Note UI retries its original request after pre-delivery loss without using the later same-key candidate`. Root에게 기존 UI/private interface만 사용하는 준비 범위와 exact 별도 fresh fixture 계약을 알렸다. 새 helper/config/producer/SDK writer/storage·model setter/fake404는 없다. current THREE를 한 fixture에서 함께 실행하지 않는다. Root가 case별 새 supervisor/privatePG/OIDC로 한 case만 선택한다.
+
+| 실제 사용자 단계(본문 미실행) | 독립 조건과 결과물 |
+| --- | --- |
+| 별도 S 편집·Undo/Redo·확인 저장 후 B/A1을 읽고 전체A2 미리보기·구조 검사·별도 확인을 누른다. | 기존 fullnative/model/context/raw/pins/defs/source/history/input/selection oracle를 재사용한다. UI가 original9/path/generation/hash/base/raw journal을 고정한 뒤 첫 실제 browser request를 proxy/service 전달 **전** abort한다. HEAD·25테이블·receipt/registry는 불변이고 journal은 honestunknown이다. SECOND의 durable ACKloss와 다른 경계다. |
+| 같은 원래 key를 그대로 둔 채 textarea를 불완전 후보로, path를9,9로 바꿔 초안을 보관한다. | latestCandidate generation2/새 raw만 바뀐다. fixed originalA2/key/hash/path/generation1과 completebase는 그대로다. 현재 후보의 별도 채택 확인은 disabled이며 source/native/history/currentinput refs는 유지된다. |
+| 고정 원래 요청 재시도를 따로 누른다. | 실제 원래 receipt GET **404** 뒤 freshcurrent validation과 원래A2/key/prior-pin/revision/hash의 PUT만 발생한다. 후속 same-key incomplete raw/path를 사용하지 않는다. 실제 A revision1→2·fullA2 currentreadonly reread·한 receipt/soleA ledger effect·B/S/registry/나머지22테이블 불변을 비교한다. Browser PUT 시도2개와 durable effect1개를 구분한다. |
+| 재시도 결과와 후속 초안을 함께 확인한다. | UI의 fullcurrentA2와 generation2 incomplete textarea/key/path, exact fixed journal을 별도로 비교한다. receipt-current read가 확인되면 재시도 버튼은 disabled다. journal을 saved/adopted grant로 직렬화하지 않는다. |
+
+- lint0/configuredOffice0/collector ONEfileTHREEcases EXIT0이다. 정확한 frozen Node22.22/pnpm8.15 fullpreflight25973 EXIT0·allbudgets unchanged·Note/Office0/0·clean/Git source e1223d byte-equal이다. `NO-RECEIPT-THIRD-RESULT-v1.json` SHA `6c22bd8dcc4df866d967d0197564cd06be8453a550af3544a94ae5865544293c`, INDEX SHA `48e7dc12b83380b1278489491fed160028c959849c5d9aa9ab9429d63793967b`, ONLY84→340 patch SHA `c24225d391f3afd31da8028d2bf1b850001d4b190344cdebe2eef7924804802f`를 Root에게 전달했다. collection은 본문 실행이 아니다. source와 exact SourceBeforeGate artifact `NO-RECEIPT-THIRD-SOURCE-FROZEN-v1.json`을 고정했다. actual SOURCE/wholecompiled THREE는 미실행이다. 권한/source negatives·roleABA·마지막 root/nested input·returnfocus-scroll·wholecompiled/serial integration·원래6 전체 수락은 남아 있다. Root의 별도84 실행과340 증거를 구분한다.
+
 선행 관계: accepted #497 lifetime/read, #503 transport SIX, #506 current-login receipt SIX와 기존 #501/#502 service 계약을 재사용한다. #507 real host와 Editor #504 preview·confirm·reopen는 별도 원래 기준을 유지한다. Verification은 독립 map/oracle와 합의한 sole driver만 맡고 Workspace module·Editor UI·shared API/PG/browser/config를 중복 수정하거나 실행하지 않는다. 새 이슈가 필요하지 않아 Planner에게 알림을 보내지 않는다.
 
