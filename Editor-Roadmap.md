@@ -312,3 +312,12 @@ Integration 불변 후보 `e4e26b21c8bfbbf78107519e8bad64175f3f2497`/tree `bc10c
 Planner 감사REPORT-v1(20261010-015356)은007 패널69–117의 한국어 display/status/label/aria/button을 기존504/470의 좁은 locale 후속으로 연결했다. 새 Issue나 전체 번역 sweep은 없다. Editor ONLY 기존 native2-schema-adoption-panel.tsx/.test.tsx TWO, exact007/tree3449028에서 codex/504-adoption-locale를 준비했다. 기존 Office host locale/useOfficeLocale와 shared JSON typed keys를 사용하고 display message는 키로 보관한다. Locale 전환·held completion이 operation/native/session/journal/source/fixedkeybody/laterdraft/lifetime/currentauthority를 바꾸지 않아야 한다. Machine error code와 persistence는 유지한다.
 
 Workspace는 현재 en/ko 및378 companyTEN 단일 writer다. note.schemaAdoption23키(선택pin prior/next params만)를 직접 제안했다. 실제 catalog parent-child 소스·키 합의 전 consumer code는 시작하지 않는다. Editor가 catalog를 쓰거나 atomic company 작업을 중단하지 않는다. Scope504댓글6092434516은 원래 baseline/meaningful held locale regression/full Node22 frozen gate·handoff를 요구한다. 이 행은 준비이며 새 locale source/PASS/실제 browser 인수가 아니다. 기존504six/470/495eight/Goal/release는 남는다.
+
+
+### #504 locale 원래 baseline와 새 의미 회귀 — 2026-10-10
+
+같은007 생산소스에서 실제Node22.22/pnpm8.15 offline frozen install0 및 schema build0 후 원래3suites56 PASS다. 첫 baseline은 emitted registry-contract가 없어 collection 전 실패했으며 PASS로 세지 않는다. 설정·패키지·lock·budget 변경은 없다. BASELINE.json SHA48b9447d32a150a24241cd6c0fceb8f9171facf60d84f282c168886655d3149a, folder504-adoption-locale-v1.
+
+ONLY 기존 panel.test.tsx WIP에 OfficeLocaleProvider의 runtime locale switch 의미 회귀2개를 준비했다. 기존14PASS/new2FAIL(영어로 전환해도 제목이 한국어)을 보존했다. Held validation의 후속 textarea·focus/selection·완전 source/native/history/journal와 current receipt read-view/fixed original의 언어 전환 보존을 요구한다. React/jsdom geometry의 controlled regression이며 genuine browser/UI 인수가 아니다. Production panel은007 hash ec489942 그대로다. WIP test SHA2a11f895b5c67f0a27b39df3cc010e0314c731b9019366b38266d2b550959efb, RED log SHA530041f9bcc2cf5230a33631d0065ed31920d006608631a009f5374fdaefc2d6.
+
+Workspace는 회사TEN의 원자 소스·최종gate·불변 인계를 먼저 끝낸 후 독립 중앙23키 THREE를 제공하기로 직접 기록했다. Namespace 충돌은 없다고 보고했다. 실제 source parent-child/key/byte receipt는 아직 받지 않았다. 소비자 production/new-key code는 그 의존성을 받은 뒤 이어간다. 새 검증 PASS·전체preflight·완료 커밋은 아직 없다. 현재 branch codex/504-adoption-locale와 WIP/backup/실패 evidence를 보존한다.
