@@ -223,3 +223,10 @@ Issue513 comment6092927188의 exactbase5d14e636은 acceptedb921 plus immutable c
 Root81498 controlled privatePG/store/SQL guard/race/auditrollback/restart EXIT0. Workspace는 RESULT135fd7c2/indexc7750fe6 selected18 hashes·8출력·4선택25table ledger를 읽기 전용 대조했다. Root22666 mandatory RUNNING/격리 WIP와 sharedb921를 구분한다. 원래4의 currentOIDC/API/HTTP negatives/two-tenant/same-token/restart/secret-freeaudit/exactcandidate acceptance는 남았으며 Root에 prerequisite mapping cc1ae962를 직접 인계했다. 기존 두OIDCdriver callback18200은 직렬 소유다. No source/runtime/newIssue/acceptance lease.
 
 e6 normal-path capture만 증명된다. earlier lock/commit/provisioning/rename status/audit assert.rejects/restart equality·migrate·refusal 실패가 after ledger 저장을 건너뛸 수 있다는 한계를 명시했다. 현재 실제 성공graph를 바꾸거나 action을 다시 호출하지 않는다. 이전51575누락phase는 unavailable로 보존하며 재구성하지 않는다. 실제 필요한 후속 수정은 Root 안전 checkpoint에서 기존ONE exactdelta로 합의한다.
+
+
+## #377 회사 OIDC fixture prerequisite ONE 고정
+
+Root가 기존 actual usernames와 logical alias 차이 및 company profile autofill을 확인하고 exactONE을 직접 지정했다. Directory BOTH-autofill courier는 수정 전에 정정됐으며 directory는 byteexact다. Scope6093075720, c34534cb/treee0a4ddb8/parente6, existing company-member.oidc.integration.mjs ONLY 5insert/7delete. Configuredusername fallback과 required-profile named prerequisite refusal; 계정/profile 쓰기 없음. Login inverse 전체byteexact/controlledold2FAIL3PASS/final5PASS/syntax0/actualNode22-pnpm8.15 full55346 EXIT0/예산불변. immutable14index7282dfb8/resulta8ca01ef/ONEpatched92724a. Root b7에 ONE만 적용하고 sharedproduction/0017/46emissions/기존실패를 보존한다. 아직 실제OIDC/API/PG/browser/원래4 인수 아님.
+
+Rootb7 mandatory22666 EXIT0/clean은 별도 joined local checkpoint이며 shareddevelopFF가 아니다. 기존 OIDC company→directory serial18200 다음에 실제 HTTP 결손용 directory driver ONE 제안44910f49를 검토한다. 그 제안은 현재source lease가 아니다. #378human-target controls unavailable 유지. Editor513journalc3bb newTWO source/control 및 next newcopy-operationTWO는 Editor 소유이고 Workspace가 쓰지 않는다.

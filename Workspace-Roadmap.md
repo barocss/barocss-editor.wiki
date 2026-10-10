@@ -728,3 +728,22 @@ Root의 exactb921 + production1d + 검사e6 + Root0017 격리 graph에서 실제
 **기록 한계:** e6은 정상 완료 경로의 full ledger를 후속 비교 전에 저장한다. 앞선 lock/commit/provisioning error, rename status error, audit assert.rejects 실패와 restart equality/migrate/refusal 실패는 after ledger를 건너뛸 수 있다. 모든 실패 경로의 자료 보존을 보장한 것은 아니다. 이 한계를 Issue와 Root에 명시했고 현재 rerun은 변경하지 않았다. 이전51575의 없는 completed phase는 복원하지 않는다. 이번 성공 자료가 이전 실패를 지우지 않는다.
 
 읽기 전용 대조 보고서 local377-genuine-prerequisites-v1/REPORT.json SHA `cc1ae96248f245bd5a12e51dee5413277d6ad260a8983a679f3b6f1e0fe4ced3`에 six source hashes/원래4/serial prerequisites를 고정했다. Root에 직접 인계했고 Issue377 원래 suffix는 byte 보존·OPEN readback했다. #378 human-target controls, 전체 #495/Goal/출시는 계속 미완료다.
+
+
+## #377 기존 실제 OIDC 계정 보존을 위한 검사 ONE 인계
+
+Root의 비공개 fixture 확인에서 기존 실제 username이 logical alpha-editor/beta-viewer alias와 달랐다. Company driver는 alias를 직접 입력했고 required-profile 화면에서 email/name을 자동 입력·submit했다. Directory driver는 이미 configured username을 사용하고 profile autofill이 없다. Root의 최초 BOTH-autofill 전달은 수정 전에 정정됐으며 두 파일 변경으로 확대하지 않았다. 실제 계정·프로필은 변경하지 않았다.
+
+**정확한 source:** `c34534cbd8d47cb82f8fedc895b82972e6a7a959`/tree `e0a4ddb81756459019335b9972d7aa4c7849d311`/parent `e6d0c798`, clean/easylogic-cyberulsboth. [수정 전 scope6093075720](https://github.com/barocss/barocss-editor/issues/377#issuecomment-6093075720)의 existing `apps/office-api/test/company-member.oidc.integration.mjs` ONLY이며 5삽입/7삭제다. `fixture.users[alias].username ?? alias`를 사용한다. callback 또는 required-action 경로를 기다리고, profile prerequisite이 없으면 `synthetic_oidc_profile_prerequisite_missing`으로 field 입력·submit 전에 중단한다. Login 함수만 이전 함수로 치환하면 전체 원래 파일과 byte 일치한다. Directory 소스·issuer/client/audience/PKCE/state/two-subject/independent-context/tenant/role/displayed-revision/same-token/restart 단언은 그대로다.
+
+**실제 source/control 검사:** 원래 실제 login 함수를 VM에서 controlled page/issuer로 검사해 configured alias와 profile 자동 변경을 2FAIL/3PASS로 재현했다. 수정 후 5PASS, syntax0/diff0이다. 이는 실제 IdP 계정 로그인·브라우저·API·PG 결과가 아니다. Actual Node22.22/pnpm8.15 frozeninstall0와 same-final-source 전체preflight55346 EXIT0: lint2688/기존533errors7381warnings/new0, source45/known3, test budgets 불변/API-service0/0/Word7/7이다. 실제 계정/프로필·runtime/listener·생산 설정은 사용하지 않았다.
+
+**고정 근거:** local377-oidc-fixture-guard-v1 RESULT `a8ca01ef6ddf5859361665b990bfed839d656104e90fd787bc2c2afee2f6e3e2`; immutable14index `7282dfb86cc6555809ef2ff329c8f3ead2e278c69a5cff6703e6407ca6de684d`; ONEpatch `ed92724a340d8c1282184d8a9078f928030ace67e4a3d9a00c5f7aca88db4101`. Issue 게시 자료는 별도 publication 디렉터리다. Root에 e6→c345 ONE만 직접 전달했다. Root b7의0017와 다른 생산 소스·46emissions를 전체 branch 재생으로 덮지 않는다.
+
+Root의 별도 `b7cfd4bc7b6ecaaf4fdbe07d22d7fc836eb6f784`/tree `46ad9eeeb3d6819898bccdf111c16849ac4b6b46`/parentb921 joined mandatory22666은 EXIT0이며 clean/easylogic다. 이전 전달 당시 RUNNING 기록은 역사 상태다. 아직 shared develop FF나 원래4 인수는 아니다. 다음은 Root가 기존 company→directory OIDC driver를 callback18200에서 직렬 실행하는 것이다. 실제 부족한 HTTP 행렬은 existing directory OIDC ONE의 별도 최소 범위 제안으로 고정했다: local377-http-matrix-intake-v1/PROPOSAL.json SHA `44910f492d6c6daa5f9b23594409c5db29c3f85068524eecf1c552dfc0958be5`. 현재 이 제안은 새 write lease나 실행 근거가 아니다. #377은 OPEN이며 #378 human-target UI는 활성화하지 않는다.
+
+### 기존 #513 Editor 소비자 후속 상태
+
+Editor가 original journal NEW TWO `native2-copy-pending.ts/.test.ts`를 `c3bb8267d5f78d6cf1474195672958f9a3d05ac8`/tree `e0ff3e0730e2997c9792aeaa8c1e75f199326ef2`/parent5d14로 고정해 직접 인계했다. Editor 보고는 original82/final124/newjournal28/전체89616preflight0의 source/control이며 Workspace의 독립 재실행이나 genuine 인수가 아니다. 1MiB 기존 strict durable limit이 큰 원본을 futurePOST 전에 거부할 수 있고 원문을 자르지 않는다. Fixed original6/fullsource/hash와 별도 나중 불완전 draft, CAS/origin guards, DATA-only/no writer/native 권한이 유지된다.
+
+Editor의 다음 범위는 같은 c3bb 기준의 NEW `native2-copy-operation.ts/.test.ts` ONLY다. Initial explicit recordDraft/submit·독립 현재 private readonly destination 확인과 own cleanup을 준비하며 retry/history/panel/host는 아직 범위 밖이다. Receipt destination ID는 expected scope DATA다. 기존 Workspace producer FOUR와 adoption original9는 보존한다. Root만 main/policy/vite/ONEprefix와 실제 자원을 소유한다. 다음 ready Workspace 수정은 실제 필요와 exact 파일 합의를 확인해 같은 기존 이슈에서 진행하며 중복 Issue를 만들지 않는다.
