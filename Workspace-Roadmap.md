@@ -828,3 +828,23 @@ Git에서 역사 checkpoint `1b648d255dda345af3b10347791c7ac4ed8ee48a` / tree `f
 | AC7 고정 candidate/integration/source-test/failures/Node22-pnpm/affected integrated gates | 기존 bounded receipt만 있음, DA6 | 이후 실제 scope마다 unchanged gate와 정확한 source/검사/통합 근거. 전체 #468 완료로 확대하지 않음 |
 
 local468-current-record-reconciliation-v1에 fresh468/493/479 body+comment, Git checkpoint/current tree, 원래 suffix hash와 정확한 readback을 저장했다. 이 작업은 metadata-only이며 새 코드/검사/브라우저/프로필/PG/사용자 데이터를 실행하거나 읽지 않았다. 문서만 위해 새 QA/copy/task Issue를 만들지 않는다. #493/#290/#273/#446/#469의 기존 계약을 재사용한다. Research/Yorkie PAUSED, #434 hold와 Goal13/privacy/account/operator/backup/install/release 미완료를 유지한다. 현재 ready source는 기존 #513 Editor retry/history 다음의 panel/host scope와 Integration의 #377 실제 producer다. 그 뒤 Workspace가 실제 독립 결손을 확인하면 기존 이슈·소유·기준·의존성을 기록하고 진행한다.
+
+
+## #377 실제 HTTP 근거의 원래4 대조 — 2026-10-10
+
+Root의 matrix60188 EXIT0는 `f4cf2a6a5eaeb4a0f4cbfd715550f536e2c70f83` + ONLY4bf driver의 실제 두 합성 OIDC 로그인·두 tenant·HTTP·privatePG 실행이다. Workspace는 실행을 반복하지 않고 correctedv2 summary/index의 106 hash, 실제 Root source17/emitted46 hash, **HTTP80개 모두**를 별도 Python 비교로 확인했다. 결과는 200=20,403=27,401=4,400=20,409=4,503=4,404=1이다. 46 요청의 감사 ONE과 34 요청의 감사 포함 zero-effect를 모든25 table의 모든 행/열/값/중복/nested 순서로 대조했다. 변경 허용은 선언한 membership role/revoked time과 정확한 신규 감사뿐이다. Actor/tenant/target/action/prior/requested role/outcome·새 UUID/requestID/time과 모든 이전 감사가 일치했다.
+
+재시작 전후25 table과 before migration rows ↔ after.rows/applied[]가 동일하다. Cleanup failures[]·PG stop/data 제거와 PID77186/77224 부재도 확인했다. 같은 token·두 실제 로그인·password/token secrecy는 고정 source/compiled producer의 통과 단언이며 Workspace가 비공개 credential을 읽은 것은 아니다. Synthetic actor role/identity/trigger setup은 여전히 private fixture다. V1 None-status 및 migration wrapper projection 오류는 summary reader 오류로 보존됐고 source/runtime/action replay는 없었다.
+
+| 원래377 기준 | 현재 대조 결과 |
+| --- | --- |
+| AC1 two OIDC/two tenant/owner-admin allowed/editor-viewer-foreign-revoked403/noauth401 | 실제 행렬의 해당 기능 근거를 대조했다. Admin 실제 변경·복원과 owner 기존 역할·회수가 포함된다. |
+| AC2 protected owner/admin/last owner/elevation/refusal/DB failure | 실제400/403와 stale/unidentified409, audit503rollback의 전체 상태를 대조했다. 별도 SQL81498 guard/race/rollback/restart 근거도 보존한다. |
+| AC3 same token revocation/secret-free audit/restart | 고정 producer 단언 + 독립 감사12열/전체25·이전 감사/migrations 대조를 확인했다. 실제 관리자 UI/Goal 근거로 확대하지 않는다. |
+| AC4 정확한 commit/Node gate/API-PG checks/QA-Security | **남음:** Root 최종45393 mandatory, final immutable commit/tree/source+compiled binding, current accepted9ad 또는 successor로 정확한 직렬 결합과 affected evidence, 원래4의 정확한 최종 QA/Security 인수. 새 gate/새 QA Issue는 추가하지 않는다. |
+
+current9ad와 isolatedf4는 company-member routes/store/confirmation migration/registration 네 production 경로가 다르다. 격리 producer의 PASS를 currentdevelop에 자동 상속하지 않는다. 이전 author12605 또는 Rootb7 gate로 final45393을 대신하지 않는다. local377-original-four-qualified-v1/REPORT.json SHA `b984282de718b4833ed4d78b7257d1f0b2205d2a0e5f60ce628a1591c898de9f`; correctedv2 summarySHA `3700cd00600b9bc89a5d739c15c7c1b4aa74970166421f4590c0154be322bdfd`, indexSHA `6881482de01416003a3ec6c6a60adadae2115f1c01aedb6debf5dbec5292c6a7`. Root에 이 대조와 남은 조건을 직접 전달했다. Whole377은 아직 OPEN이다. #378 UI/full495eight/Goal/release는 별도다.
+
+### 기존 child 수용 근거 재사용
+
+현재 accepted9ad에서 original506 SIX는 CLOSED/accepted다. Verification FINAL-ORIGINAL-SIX-ACCEPTANCE.json SHA `90d3757b59f22809543a8f7a9781d29c92052dd3c16f22c9d6738343d7bac76d`를 읽기 전용 hash 대조했다. Source69861/wholecompiled97179·exact9ad/기존frozen4022 gate 재사용은 그 원래 child 범위다. 기존503 SIX의 acceptedb921 근거도 유지한다. 이것은 full504/507/512/513/495eight의 완료가 아니다. 495 stale506 pending 기록의 writer는 Root와 직접 확인 중이다. 290 header는 이미 accepted9ad/Planner writer를 명시하므로 수정하지 않았다.

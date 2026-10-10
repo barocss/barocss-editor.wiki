@@ -251,3 +251,8 @@ ONE audit403/409와 zeroaudit401/400/503, full25·nested arrays·모든 과거 r
 ## #468 기록 정정: 구현 재개 아님
 
 2026-10-10 safe completed377 source checkpoint에서 current header를 PAUSED/Execute Integration(root)로 정정하고 원래 suffix와 역사 receipts를 보존했다. Workspace는 metadata/Wiki owner다. 1b648 역사 Git object는 존재하고 현재 develop9ad/tree f12b는 별도 정적 관찰이다. Full468 AC1–6 PARTIAL/AC7 bounded, 479 PAUSED와 493 Note-first direction을 유지한다. 과거 running/sole-Execute 문구, 현재 OPEN이나 새로운 child green은 all4/native/ACL/history/recovery/geometry 인수 또는 새 runtime lease가 아니다. 새 Issue/gate/소유권 전환/코드·runtime 실행은 없다. 기존 accepted494/290/273/446/469와 원래 DA1–6을 재사용한다.
+
+
+## #377 원래4 실제 근거 대조와 final 남은 경계
+
+Workspace READONLY: correctedv2 106hash/source17/emits46/HTTP80 전체25 ledger, 46exactONEaudit/34zeroeffect, restart table+migration projection/cleanup/PID 부재를 독립 대조했다. Runtime 재실행이나 source 변경은 없다. Root가 final45393/immutable candidate/tree/current9ad composition/정확한 원래4 acceptance를 맡는다. 기존 SQL81498/OIDC81718·38717은 각각의 고정 source에 보존한다. 378UI/495eight/Goal 인수로 확대하지 않는다. 506SIX accepted9ad의 Verification90d3757b 근거를 재사용하며 새 검사를 만들지 않는다. 290 parent header는 Planner 소유/current9ad로 이미 정정됐으므로 쓰지 않는다. 495 headerwriter는 직접 조정한다.
