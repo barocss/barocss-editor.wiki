@@ -781,3 +781,29 @@ Actual translator10PASS, exact additive12/old-values/parity/zero-placeholder 계
 | 실제 OIDC / API / PG / 브라우저 — Integration | 원래 #513 seven 인수 전 | 선언한 전체 A/B 복사, 원본 보존, 응답 손실·원래 영수증·권한 소멸·재시작을 같은 고정 joined graph에서 검사한다. |
 
 586d source RESULT `505f2da362e2a538afa1f37560c45dae1b7abd1f0c912c6bc5a6083ecdeb7b08` / index `ac9a2db8286043ff67dbadff47f82ee023751fcd920dd52e387b1942716f3e97`는 Editor가 보고한 자료다. 원래 첫 malformed-null busy-lock 실패도 보존한다. source/control·integrated·accepted·released는 별도 상태다. #513 seven/#470/#504 six/#495 eight/Goal/출시는 계속 미완료다.
+
+
+## #377 HTTP 행렬 driver ONE 인계 — 2026-10-10
+
+Root가 company81718/directory38717 실제 OIDC baseline EXIT0 뒤 exact source lease를 확인했다. 이 baseline은 전체 HTTP 행렬 인수가 아니다. Workspace는 scope6093238743을 기록하고, 완료한 mandatory57691 안전 checkpoint 뒤 admin의 실제 역할 변경·복원과 eligible-unidentified 공개 DTO 검사를 scope6093402382에 추가했다.
+
+**후보:** `4bf37a78199a3e66223db6c041a6dff3ae7c3e4a` / tree `609c0d72606c82fe8ba8cb9ecc49be52a589d7ab` / parent `c34534cbd8d47cb82f8fedc895b82972e6a7a959`. Existing `apps/office-api/test/member-directory.oidc.integration.mjs` ONLY, clean/easylogic. Root에 ONE delta와 정확한 실행 조건을 직접 인계했다. Company c345·Root0017·production16·e6·다른 후보를 전체 branch replay로 덮지 않는다.
+
+| 실제 producer가 확인할 행 | source가 요구하는 정확한 대조 |
+| --- | --- |
+| 유효한 형식·무인증401 / 잘못된 revision·승격400 | 감사까지 포함한 25 table의 모든 기존 행·열·값이 동일해야 한다. |
+| owner/admin 허용 | admin editor→viewer→editor의 실제 변경·복원, owner 기존 role/revoke 변경. 선언한 membership delta와 정확한 기존 감사 ONE만 허용한다. |
+| editor/viewer/foreign/revoked403 | 같은 실제 token으로 현재 권한을 조회한다. 기존 감사 ONE 외 상태는 동일해야 한다. 보호 owner/admin·마지막 owner 대상도 포함한다. |
+| stale / unidentified409 | 처음 target2를 고정하고 승인 rename2→3 뒤 old2를 거부한다. freshGET3과 명시3 요청은 별도다. target별 owner1을 사용한다. |
+| audit 실패503 | 별도 private trigger 아래 list/stale/정상 role/revoke를 각 한 번 실행한다. role·directory·과거 감사·다른 모든 table을 rollback 상태로 확인한다. |
+| API/PG 재시작 | close 전·재open 후 full25와 migration/checksum equality를 저장하고 비교한다. 이후의 감사 요청과 구분한다. 같은 beta token의 alpha403와 beta owner 독립을 확인한다. |
+
+전체 HTTP 응답 status/headers/raw body/parsed body/read·parse·transport error와 before/after를 단언 전에 저장한다. 각 요청은 한 번만 호출한다. 감사는 12열 전체, 독립 선언한 9값, 새 UUID/requestID/time과 모든 과거 행을 확인한다. 외부 행·object key 순서만 무관하다. nested array 순서·열·중복·platform table은 그대로 비교한다. Ledger capture 실패는 after:null/captureError로 남기며 action 재호출로 복원하지 않는다. 비밀이 응답에 들어오면 redact 후 실패하므로 그 raw를 완전한 비밀 없는 자료로 주장하지 않는다.
+
+Private role 변화·ONE eligible-unidentified DB row·감사 거부 trigger는 fixture다. Product grant나 세 번째 IdP 계정이 아니다. SQL WHERE의 created_at/revoked_at은 to_jsonb의 원래 microseconds 문자열을 ::timestamptz로 전달한다. Directory login 함수·기존 두 login/context/tenant·callback18200/API14208·duplicate label/provenance/replay 원래 단언은 보존했다. 선언한 추가 rename에 따라 target3/owner1/directory events4만 명시 변경했다.
+
+**검사:** actual extracted helper/control31PASS, 기존 TypeScript provisioning normalizer와 독립 선언 hash-order 대조, syntax/diff0. Actual Node22.22/pnpm8.15 frozeninstall81462 EXIT0, final same-source fullpreflight12605 EXIT0: lint2688/기존533errors7381warnings/new0, source45known3, test budgets 불변. 첫 runner/import failure, helper fixture injection failure, finally lint failure와 완료한 이전 source checkpoint를 보존했다. Workspace는 실제 OIDC/API/PG/browser를 실행하지 않았다.
+
+**고정 근거:** local377-http-matrix-v1 RESULT `2f22cb5ec276b89b06310b784ffe777b500cf5123c62fa4e90630117c1bfc1d8`, immutable25index `c9eb06931b80146c8a7289c1ba9ce35f8dfb2fd47a37381b78ae49ce5afec22b`, ONEpatch `f1d529296cd1abac73a54cb751ae1fee0e16156652b99f4e18dd4f728be197ee`; publication은 index 밖이다. [Issue 인계6093458006](https://github.com/barocss/barocss-editor/issues/377#issuecomment-6093458006). 원래 criteria suffix는 byte 보존·OPEN readback했다.
+
+다음 실제 producer는 Integration이다. `WONFFICE_377_DIRECTORY_EVIDENCE_DIR`에 private700 parent 아래 **아직 없는 child**를 지정한다. Driver가 700/wx600로 만들고 정상 PG stop/log/cleanup을 기록한다. Integration은 실제 source/compiled trace, 모든 phase evidence와 PID 정리를 별도로 확인한다. 구현·source/control 완료이며 genuine/integrated/accepted/released가 아니다. #377 원래4와 #378 human-target controls, 전체 #495 eight/Goal/출시는 계속 미완료다. 다음 ready Workspace source 결손은 현재 소유자와 고정 기준을 확인해 기존 이슈에서 진행한다.
