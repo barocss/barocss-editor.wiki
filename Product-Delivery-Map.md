@@ -8,6 +8,29 @@
 
 Planner owns this map. Updated2026-10-08 under the direct human instruction to keep creating necessary Issues/Wiki contracts and to create actual implementation Executes where responsibility is missing. Current task claims/results remain in Issues. This is neither a release commitment nor permission to discard original acceptance.
 
+## Delivery by completed milestones — human decision, 2026-10-10
+
+ALL six Executes are STOPPED while milestone/Issue organization is reviewed. Agent, Editor, Workspace and Verification saved continuation automations are PAUSED with original prompts/cadences/targets unchanged. Integration and Storage have no saved heartbeat on this host; their stop checkpoints report no active owned producer. Existing code, dirty worktrees, candidates and failed/partial tests remain preserved. No automatic resumption follows from the membership edits below. Planner continues coordination only; implementation requires explicit resume routing after organization.
+
+The first delivery train has six stages. Complete and accept one stage before starting implementation for the next. Existing completed foundation evidence may be reused by a later stage without replay. Membership grants no file lease, unpauses no hold and changes no original acceptance. A milestone closes only after all of its original Issue scopes and its complete user outcome pass on the applicable exact local integration. Green source subsets or closed Issue counts are insufficient.
+
+| Order | Milestone | Primary Issues | Open now | End state |
+| --- | --- | --- | --- | --- |
+| 1 | [Note task to reviewed saved result](https://github.com/barocss/barocss-editor/milestone/15) | #493, #494, #497, #498, #500, #501, #502, #503, #504, #506, #507, #508, #512, #513 | 5 | Original493 DA1–6: request, genuine proposal, explicit supported native change, confirmed save/reopen and refusal/recovery |
+| 2 | [Meaning/evidence/confirmed verification](https://github.com/barocss/barocss-editor/milestone/7) | #423, #428, #431, #449, #450, #505, #444 | 2 | Original stable IDs, typed links/pins, design rule, human criterion and independent result |
+| 3 | [Four products/accounts/private assets](https://github.com/barocss/barocss-editor/milestone/16) | #369, #377, #378, #468, #479, #470, #412, #416, #509, #510, #511 | 10 | Original four-product native use, current accounts/admin and private raster flows |
+| 4 | [Four-product collaboration/recovery](https://github.com/barocss/barocss-editor/milestone/17) | #366, #367, #368, #371, #372, #373 | 6 | Original four-product/two-user realPG/API/UI/Yorkie convergence, restart, history and ACL |
+| 5 | [Installation/backup/operations](https://github.com/barocss/barocss-editor/milestone/18) | #414, #419 | 2 | Original capture/restore/install and privacy/account/operator readiness |
+| 6 | [Alpha acceptance/parent reconciliation](https://github.com/barocss/barocss-editor/milestone/1) | #322, #495, #290, #273, #262 | 5 | Original322 external alpha plus complete parent acceptance reconciliation; no inferred release |
+
+Stage1 is existing milestone15, with14 Issues:9 closed scoped foundations and5 open (#493/#504/#507/#512/#513). This is the current focus after resume; the other25 open train Issues are queued.45 primary Issues are connected across the train;36 milestone fields changed. All edited Issue bodies, titles and states were checked byte-identical. Former membership and milestone descriptions are preserved in the Planner migration audit; accepted evidence is retained. Existing Research milestones5/10/11/12/13/14, advanced/post-alpha backlog and holds remain outside the train. Board/Diagram AND Sheet stay adopted planning commitments with bounded scope/order undecided; they are not newly added first-alpha gates. #417 optional publication stays separate.
+
+Supported Apply is explicit: #508/#512 review-only and #504 schema adoption do not satisfy #493 task-native Apply/save. Reuse #494 and the supported #273 contract and prove DA3–4. #420 unsafe Apply remains unavailable. #444 whole Word preview/reject/accept/save/reopen belongs to Stage2; its necessary authority contract may be reused in Stage1. Later-stage Note access/route/host/locale foundations (#369/#468/#479/#470) are reused in Stage1 without pretending their entire four-product scopes are accepted.
+
+Feature addition rule: while a stage is active, add only a reproduced blocker or a confirmed gap in that stage's already fixed outcome after duplicate checking. General improvements and new products wait. Do not keep enlarging completion by importing every research result or open Issue. Keep one integration/resource owner; no technical Review/ACK gate. If a prerequisite is held or human-dependent, state the blocked stage explicitly rather than replace acceptance with an easier test. Yorkie Stage4 remains paused; #434 stays held; mobile QA off; physical IME distinct. External alpha retains original two-deployment-form/privacy/account/operator/backup/release requirements.
+
+Evidence: `planner-milestone-delivery-v1/DELIVERY-STAGES.json` and `ISSUE-ASSIGNMENT-AUDIT.json`. This is a scope/ordering decision and real GitHub membership update, not completion or a release date.
+
 ## Product outcome
 
 People and Agents carry out company work, link meaning/evidence, review proposed changes and explicitly confirm criteria. Word/Sheet/Board are representations; reuse full Note/Word/Slides/Site native engines rather than rebuild them. Original authored source, interpretation/proposal, human-confirmed criterion and independently executed verification remain different.
