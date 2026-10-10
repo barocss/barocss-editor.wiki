@@ -24,7 +24,7 @@ Project에서는 저장된 원본의 의견과 수정 요청을 정확한 원본
 | 0 | #495/#497 혼합 native1/native2 metadata 발견 | Workspace08d1 TEN과 Root0cf 의존성이 c7d91d9f/tree879c2832에 결합됨. 원래 #497 읽기·stage5는 실제 source/compiled/currentOIDC/PG 증거로 수락·CLOSED | 이 수락은 readonly staging 범위다. 전체 #495eight/일반native2open/edit/save/다제품 발견·copy·backup은 별도 남음 |
 | 0b | [#512](https://github.com/barocss/barocss-editor/issues/512) Project의native2 검토전용결과표시 | 고정579b75bc/treed66a3b92/parentmetadata08, own14한delta 직접인계. faithfultext/fullwitnessDATA/ceiling1/allactiondeny/currentobservation;243affected/build0/finalpreflight0 | Root실제joinedsource/currentOIDC/API/PG/browser/readonly-lifetime/noeffects와원래6AC전OPEN. No native2Apply/save/authority/modelproducer변경 |
 | 1 | #497 읽기 수명 종료 시 별도 native2 화면 닫기 | c7d91d9f에서 원래5 수락·CLOSED. Workspace4f lifetime/read source와 Editor 소비자, Root 실제 source/compiled OIDC/API/SchemaServer/privatePG 검증·필수48063gate0·serial clean develop 확인 | local clock/공개activation/ACK-delay interventions와 일부 reference-ledger/physicalOSIME 한계 보존. mutation/adoption/copy나전체495/release 수락으로 확대하지 않음 |
-| 2 | [#503](https://github.com/barocss/barocss-editor/issues/503) 현재 Office 로그인으로 정확한 native2 검증·채택 요청 전달 | 고정 로컬 후보 `4ab90400`, focused54/정확한 관련188/전체 preflight 통과. 현재 private context의 고정 ACK 복구 구현, 직접 인계 | Root cdd6a3a9에서 명시proxy와503/506/507/504 source 결합·관련212/필수gate94636/build0 기록. 실제 current API/privatePG A/B/CAS/권한/단일효과 인수는 남음; OPEN |
+| 2 | [#503](https://github.com/barocss/barocss-editor/issues/503) 현재 Office 로그인의 native2 검증·채택 transport | originalSIX independentaccepted/CLOSED, cleanlocaldevelopb921b087/tree5f7105ef. Source58011+compiled15392 individuallyqualified/final66267gate0; immutable4ab source와첫3실패보존 | boundedSDK/protocol인수다. 전체504nativeUI/506freshnegative/507host/495eight/Goal/release는별도OPEN |
 | 2b | [#506](https://github.com/barocss/barocss-editor/issues/506) 새 현재 로그인에서 원래 native2 update 영수증 회수 | 고정135eaa53/관련249/실제전체preflight0. 원래9fields SHA 재계산과 historical GET-only 데이터/terminal 수명 구현·직접 인계 | Integration의 원래AC5/6 compiled/currentJWT/privatePG/browser reload/한 durable 효과/나중 draft 불변 검사. 이슈OPEN |
 | 2c | [#507](https://github.com/barocss/barocss-editor/issues/507) 현재 Note host에 private mutation/recovery callbacks 연결 | read-only main seam만 존재하는 별도 결손을 현재 source/owner/이슈 검색으로 확인·등록. exactbase506135eaa53, 초기4+late-body결함2=Office6files. Editor exactReturnType seam 합의. 고정8afadb02/source63·관련265·Office0/0·실제전체preflight0, 직접 인계 | 원래AC5/6 joinedconsumer/runtime/currentJWT/privatePG는 Integration. 이슈OPEN, 아직 전체 인수 아님 |
 | 2d | [#508](https://github.com/barocss/barocss-editor/issues/508) 현재 exactnative2 bundle의 문단검토제안 | Workspace2aa source271/fullgate0 인계. Root3468의7checks/4responses 뒤 fdd58의 실제 source/pin 거부3checks/추론0 및 응답 유실·API 재생성2checks/실제 모델1call 기록됨; c7 develop와 별도 | malformed/registry·held-read/account·coherentProjectUI와 원래6AC 남음. API 재생성은 PG 재시작/모델 process death가 아님; OPEN |
@@ -605,3 +605,33 @@ Root가현재사용자의중앙JSON다국어/파일별한국어·legacyCodes금�
 Artifacts local `378-operator-i18n-v1`: RESULT `93e1281f49b064ec10c12f6da3ff73b55aa0d2a9e242fa7b116ec34c9b4ce934`; immutable165 index `31bba28ea7119749d52284b80a3383669226f90b10adfbf28d4b8df3edc82c2f`; 26bf→TENpatch `021c62aa7d071a742f56841a59a210f93a51683e5b188dfa2f75341e41b976b7`. Issue원래suffix는byte보존/currentrecord readback확인했다. productpush/PR/실제listener/PG/browser/모델/native실행없음.
 
 **다음단계조건갱신:** 회사READ-ONLY seven-path intent는Root가원칙적으로직접확인했다. base는이수정의7b4b/tree23521로갱신한다. 다음explicit범위는기존companyclient/panel7와같은중앙en/ko,필요한새parameter선언만이며,모든새회사문구도중앙catalog를쓴다. 아직다음product/worktree/runtime은없다. read-only목록/식별표시만지원하며human-targetrole/revoke는actual377인수전까지Unavailable이다. Plannerdispatch/495closure를기다리지않고실제다음source범위를기록해진행한다.
+
+
+## #378 회사 READ-ONLY 구성원 목록 인계 — 2026-10-10
+
+**사용자 결과:** 현재serverowner/admin이자기회사구성원과현재role/active/self를읽는다. 승인된displaylabel·stablememberCode·directoryrevision/timestamp를그대로표시하고,동명이인은code로구분한다. unidentified에는추정이름/email/법적신원을추가하지않는다. 텍스트렌더,명시재조회/다음page와조회완료시각을제공한다. 역할변경·회수·초대/owner승격·고객본문·native/model은없다.
+
+**새불변소스:** `6dc3fd56f344012f71069a339bad24ab1bda8ef9`/tree `b43e57ba79af23b2f6d5614e4a456d2679a21993`/parent7b4b, clean/easylogic-cyberulsboth, codex/378-company-members-read. [수정 전TEN범위](https://github.com/barocss/barocss-editor/issues/378#issuecomment-6092294775): newcompanyclient/test/panel/test,기존auth-client의tenant-boundGETsibling/auth-appadminplaceholder/README,centralen/ko와newparameter1선언. oldoperator/native/AuthClientbodies·oldcatalogkeys/values는exact7b4b로보존했고,company화면선택만돌리면AuthAppexact7b4b다.
+
+| 단계 | 실제 근거·남은 조건 |
+| --- | --- |
+| 수정전반증 | actualAuthAppcontrolledowner/admin회사선택과currentaccess확인뒤기존placeholder에서구성원name/code없음:87375EXIT1. 실제OIDC/PG/browser아님 |
+| 새읽기 | tenantUUID는address이며grant아님. current-memorycapture는bodylessmembersGET만;token/principal/role/fetcher입력/변경method없음. 최대50/explicitafterUUID,strictidentified-unidentifiedDTO/privateextra·role·cursor·date-time·overflowrefusal |
+| 로컬검사 | companyowned33/client22+panel11;operator32/translator10/native13/frame7/proxy3와8files98PASS64582EXIT0. 숫자겹침합산안함. synchronousretireDOMhide/newreaderbeforelayout/history/tab/pagehide/latebody/expiry/loginABA/401403/503/refusal·ENKOlocale변경무재조회·data불변 |
+| 중앙문구 | 각locale companynew28keys/ONLYtablelimitparameter1,기존operator/기타key값모두유지. 모든newcompany문구·오류centralJSON/OfficeLocale. role/identification/statuscodes그대로 |
+| 실제compile/gate |AUTH_MODE=oidc65798buildEXIT0/한currentmemory+operator모듈/newcompanypanel/centralbilingualcontent. actualNode22.22/pnpm8.15 same-source96913preflightEXIT0/최종10SHA불변/예산configlock불변 |
+| 실제인수 | currentowner/admin/viewer/revoked/foreign/operator-only/serveraudit/currenttoken·실제API/PG/browser/history/focus·두계정QA는Root만실행. 원래3785/회사·operator별도인수와377human-targetgate/Goal/releaseOPEN |
+
+GET는기존필수companylist audit를추가한다. 이것을전체table no-effects로표시하지않는다. 조회완료시각은client관찰이며현재권한/atomicDBsnapshot을증명하지않는다. 다른authority/목록요청이옛결과를닫고,403은companyread만끝내며기존nativelease/login을grant하거나종료하지않는다. 401의기존privateSessionclear는그대로다.
+
+Artifacts local `378-company-read-v1`: RESULT `2b0dd61460b2802ae4a6012a6decf32f48ba9a0396e5db2ae48a6655ec0b87d0`; immutable165index `fdc414627256b673458cc3a25d8b664ca238865d2ae90810afe4ce70391ecaae`; 7b4b→TENpatch `3372a72163239fde0de34db1bcb329f05eec561a0cdcf18cca0abaf0508f43b6`. 원래Issuecriteria suffix는byte보존·게시readback확인했고OPEN유지. Root에각parent→childdelta를별도로인계했다. #512579의en/ko변경도각원래parentdelta에서한번적용하며어떤기존key도교체하지않는다.
+
+### 현재 기록과 실제 수락의 대조
+
+Planner요청에따라503/506/507/495currentrecord만새사실로고쳤다. 506GETloader와507actualmaincallbacks는이미구현된135/8af다;옛준비문장을새구현대기로읽지않는다. 495의502boundedfourCLOSED58ba/497readonlyfiveCLOSEDc7를현재header에표시하고모든옛출력은history로유지했다.
+
+최신freshGit/GH/Verificationreceipt에서503originalSIX가CLOSED이며shareddevelop이b921/tree5f7105로확인됐다. source58011/compiled15392/finalRoot66267EXIT0은Verification의독립인수다. `FINAL-ORIGINAL-SIX-ACCEPTANCE.json` SHA `5669b630e4e963fb9e769c95262bb90a3bd037e52bd8f64ab14afadf69220fef`를재사용했다. Workspace는새runtime/3646hash독립검사를실행했다고주장하지않는다. 506wholefreshloginnegative/507host/full504nativeUI/495eight/Goal/release는아직OPEN이다. Verification의새506driver는별도확정경로이고Workspaceclaim없다.
+
+### 다음 기존 #504의 중앙키 소비 의존성
+
+새Issue를만들지않는다. Editor는기존504 exact007 panel/test TWO의좁은locale수정을맡고old14PASS/newEnglish2FAIL·기대accessiblelabels를직접보냈다. companyTEN원자쓰기가끝난지금Workspace는별도centralen/ko/catalogs.tsTHREE만맡아 `note.schemaAdoption`정확23키와`selectedPin`의prior/nextparameters를준비한다. Noteproduct/operation/persistence/lifetime/keybody/native/history는Editor소유로보존한다. 선언한Englishtitle='Schema adoption',candidate='Full candidate document',currentReadonly='Current document matching the receipt',ko는007원문이다. 별도parent6dc→catalog-onlychild/key/byte증거를직접Editor와Root에전달한뒤소비한다. 기존operator/company/512keys를지우거나전체470/alpha인수로확대하지않는다.
