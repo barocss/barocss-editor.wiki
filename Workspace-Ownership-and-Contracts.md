@@ -216,3 +216,10 @@ Latest513designonly RootoptionalcopyFlag/defaultdisabled/separateVITE_OFFICE_NAT
 Issue513 comment6092927188의 exactbase5d14e636은 acceptedb921 plus immutable copybeb TWO/host9b TWO만 포함한 Editor 기준이다. Editor가 NEW Note native2-copy-pending.ts/.test.ts ONLY를 맡는다. Workspace는 기존 Office producer를 보존하며 Note journal에 쓰지 않는다. 기존 strict Storage/scope/base/freeze helpers, full source head/raw/original6/requestHash fixed-before-POST, 별도 불완전 title/key draft, generation/CAS/origin-current, JSON에서 privateattempt 복구 불가가 계약이다. 이 TWO는 read/writeDraft/fix/markUnknown DATA 전용이며 POST/GET/receipt/native/UI/host 활성화가 없다. 아직 완성 후보/최종 검사 인계가 아니다.
 
 기존 adoption original9/locale48e/centralc526/native원본은 불변이다. Editor의 후속 coordinator/panel와 Notehost는 다음 exactscope이며 Root alone main/policy/vite/ONEprefix/실제runtime을 유지한다. Root가 e6 ONE/17index/result/patch intake를 확인했고 새 #377 guarded 검사를 직렬 실행한다. Workspace의 추가 PG/API/browser producer는 없다. 원래 criteria와 모든 실패 자료를 보존하며 source 인계를 whole acceptance로 바꾸지 않는다.
+
+
+## #377 새 실제 guarded checkpoint와 evidence 한계
+
+Root81498 controlled privatePG/store/SQL guard/race/auditrollback/restart EXIT0. Workspace는 RESULT135fd7c2/indexc7750fe6 selected18 hashes·8출력·4선택25table ledger를 읽기 전용 대조했다. Root22666 mandatory RUNNING/격리 WIP와 sharedb921를 구분한다. 원래4의 currentOIDC/API/HTTP negatives/two-tenant/same-token/restart/secret-freeaudit/exactcandidate acceptance는 남았으며 Root에 prerequisite mapping cc1ae962를 직접 인계했다. 기존 두OIDCdriver callback18200은 직렬 소유다. No source/runtime/newIssue/acceptance lease.
+
+e6 normal-path capture만 증명된다. earlier lock/commit/provisioning/rename status/audit assert.rejects/restart equality·migrate·refusal 실패가 after ledger 저장을 건너뛸 수 있다는 한계를 명시했다. 현재 실제 성공graph를 바꾸거나 action을 다시 호출하지 않는다. 이전51575누락phase는 unavailable로 보존하며 재구성하지 않는다. 실제 필요한 후속 수정은 Root 안전 checkpoint에서 기존ONE exactdelta로 합의한다.

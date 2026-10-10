@@ -710,3 +710,21 @@ Editor가 [수정 전 TWO 범위](https://github.com/barocss/barocss-editor/issu
 기존 adoption original9 journal, Workspace copy `bebff553`/host `9b43b55f`, Editor locale `48e10317`, 중앙23키 `c526d6e1`과 현재 원본 selection/history를 보존한다. Workspace는 이 Note TWO에 쓰지 않는다. sourceDocumentId는 client DATA이며 서버 create hash 밖에 있다. client source 권한과 server destination 권한은 별도다. entered POST 뒤의 종료가 rollback을 보장하지 않는다. 원래 #513seven/#504six/#495eight와 운영·출시 인수는 OPEN이다.
 
 현재 Workspace가 맡은 완료 source 후보에는 추가 수정 요청이 없다. Root는 #377 새 guarded 실행과 #508 직렬 검사를 맡고, Verification은 #506 실제 복구 검사를 맡는다. #479/#468은 여전히 PAUSED이며 읽은 이슈가 OPEN이라는 이유로 재개하지 않는다. 같은 범위의 journal/transport/검사 이슈를 추가하지 않는다. 다음 독립 Workspace 구현은 실제 결손과 소유권이 확인되면 기존 이슈에서 바로 진행한다.
+
+
+## #377 새 guarded DB 검사와 원래 인수의 남은 조건 — 2026-10-10
+
+Root의 exactb921 + production1d + 검사e6 + Root0017 격리 graph에서 실제 guarded81498은 EXIT0이다. 여덟 출력 관찰에는 stale 거부, unidentified 거부, legacy/PUBLIC 권한 폐쇄, 두 잠금 순서, 감사 실패 rollback과 PostgreSQL 재시작이 포함된다. RESULT `135fd7c276b7a97888efd41dc10c74095c576a031daf5409d3a247c7d4babf0a`와 selected18index `c7750fe63e528a4f4efe0cc2ee4c01372155e7a7589f335ec60bd7ca9892675b`의 18 파일 hash를 독립 대조했다. 출력과 선택한 네 before/after ledger의 각 25 table도 읽었다. Workspace의 재실행이나 전체 인수는 아니다. Root mandatory22666은 전달 당시 RUNNING이며 shared develop은 b921 그대로다.
+
+| 원래 기준 | 아직 필요한 정확한 통합 근거 |
+| --- | --- |
+| 1 두 계정·두 tenant | 실제 합성 OIDC auth-code/PKCE 현재 로그인, owner/admin의 자기 회사 목록·허용 mutation, editor/viewer/foreign/revoked403와 무인증401 |
+| 2 보호 대상·실패 거부 | owner/admin 대상·승격·삭제·마지막 owner 거부, HTTP stale/missing directory409·명시 재확인, invalid revision400, DB/audit503와 실제 전체 상태 대조 |
+| 3 같은 token·지속·감사 | 회수 뒤 같은 token 다음 보호 요청403, 다른 tenant의 권한 독립, API/PG 재시작 뒤 role/directory/audit 보존·고객 본문/token/비밀 없는 감사 |
+| 4 고정 후보·검사·인수 | Root same-source 전체preflight 완료, joined commit/tree/source/emissions 고정과 정확한 원래4 독립 인수 |
+
+기존 company-member.oidc와 member-directory.oidc는 displayed revision과 restart를 이미 사용한다. 둘의 callback은 loopback18200이므로 Root가 직렬로 실행한다. Company login은 logical username을 직접 사용하고 directory login은 fixture username fallback을 사용한다. 현재 승인한 alias와 맞는지는 Root의 protected fixture 조건이며 이 차이는 static source 관찰이다. Workspace는 계정·fixture 비밀을 읽거나 새 계정을 구성하지 않았다. 기존 browser-OIDC driver에 전체 stale HTTP/mutation-role/503 행렬이 없으므로 controlled suite 결과를 그 실제 근거로 대신하지 않는다. 실제 결손이 드러나면 같은 이슈에서 exact 최소 scope로 진행한다.
+
+**기록 한계:** e6은 정상 완료 경로의 full ledger를 후속 비교 전에 저장한다. 앞선 lock/commit/provisioning error, rename status error, audit assert.rejects 실패와 restart equality/migrate/refusal 실패는 after ledger를 건너뛸 수 있다. 모든 실패 경로의 자료 보존을 보장한 것은 아니다. 이 한계를 Issue와 Root에 명시했고 현재 rerun은 변경하지 않았다. 이전51575의 없는 completed phase는 복원하지 않는다. 이번 성공 자료가 이전 실패를 지우지 않는다.
+
+읽기 전용 대조 보고서 local377-genuine-prerequisites-v1/REPORT.json SHA `cc1ae96248f245bd5a12e51dee5413277d6ad260a8983a679f3b6f1e0fe4ced3`에 six source hashes/원래4/serial prerequisites를 고정했다. Root에 직접 인계했고 Issue377 원래 suffix는 byte 보존·OPEN readback했다. #378 human-target controls, 전체 #495/Goal/출시는 계속 미완료다.
