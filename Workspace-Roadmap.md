@@ -747,3 +747,37 @@ Root의 별도 `b7cfd4bc7b6ecaaf4fdbe07d22d7fc836eb6f784`/tree `46ad9eeeb3d68198
 Editor가 original journal NEW TWO `native2-copy-pending.ts/.test.ts`를 `c3bb8267d5f78d6cf1474195672958f9a3d05ac8`/tree `e0ff3e0730e2997c9792aeaa8c1e75f199326ef2`/parent5d14로 고정해 직접 인계했다. Editor 보고는 original82/final124/newjournal28/전체89616preflight0의 source/control이며 Workspace의 독립 재실행이나 genuine 인수가 아니다. 1MiB 기존 strict durable limit이 큰 원본을 futurePOST 전에 거부할 수 있고 원문을 자르지 않는다. Fixed original6/fullsource/hash와 별도 나중 불완전 draft, CAS/origin guards, DATA-only/no writer/native 권한이 유지된다.
 
 Editor의 다음 범위는 같은 c3bb 기준의 NEW `native2-copy-operation.ts/.test.ts` ONLY다. Initial explicit recordDraft/submit·독립 현재 private readonly destination 확인과 own cleanup을 준비하며 retry/history/panel/host는 아직 범위 밖이다. Receipt destination ID는 expected scope DATA다. 기존 Workspace producer FOUR와 adoption original9는 보존한다. Root만 main/policy/vite/ONEprefix와 실제 자원을 소유한다. 다음 ready Workspace 수정은 실제 필요와 exact 파일 합의를 확인해 같은 기존 이슈에서 진행하며 중복 Issue를 만들지 않는다.
+
+
+## #513 복사 화면 문구와 실행 단계 — 2026-10-10
+
+### 중앙 문구 의존성: 구현·검사 완료, 제품 연결 전
+
+Workspace 후보 `c69ddaeaff4b4a8bcf00a52ba09697fa0a3e80ca` / tree `42709e5cee5ab26cfa6c38619229fbae25191f16` / parent `c526d6e1ac44d4b7e7f8f733bfc5f498562dafbc`는 기존 en/ko JSON TWO만 변경한다. `note.native2Copy` 문구 11개와 `common.close` 1개를 추가했다. 실제 기준에는 generic close 키가 없었다. Editor와 이 사실을 확인한 뒤 범위를 정정했다. 기존 키·값과 catalogs.ts는 byte 그대로이며 새 placeholder/params는 없다. Scope6093225358, 정정6093228468, 인계6093299585는 기존 #513 안에 있다. 새 이슈를 만들지 않았다.
+
+| 키 | 화면에서 뜻하는 결과 |
+| --- | --- |
+| title / description | 전체 스냅샷으로 별도 문서를 만든다. 원본은 열린 상태를 유지한다. 복사본은 읽기 전용으로 연다. |
+| titleLabel / keyLabel | 복사본 제목과 원래 요청 키를 명시한다. |
+| keepDraft / draftRecorded | 제목과 키만 로컬 초안으로 보관한다. 이 동작은 복사 요청을 보내지 않는다. |
+| submit | 사용자가 복사본 생성을 명시한다. 자동 실행은 없다. |
+| retryFixed | 고정된 원래 요청만 다시 시도한다. 나중 초안·새 키로 바꾸지 않는다. |
+| recoverHistorical / historicalReady | 원래 생성 영수증만 확인한다. 현재 복사본 읽기·쓰기 권한을 뜻하지 않는다. |
+| currentReadReady | 전체 복사본을 새로 읽고 영수증과 일치함을 확인한다. 읽기 전용이다. |
+| common.close | 기존 표시 상태를 닫는 공통 문구다. 복사·쓰기 권한을 주지 않는다. |
+
+Actual translator10PASS, exact additive12/old-values/parity/zero-placeholder 계약 PASS, Node22.22.0/pnpm8.15.0 frozeninstall48633 EXIT0, 전체preflight82758 EXIT0. Lint2693/기존533errors7381warnings/new0, source45known3, test budgets 불변. local513-copy-catalog-v1 RESULT `1608ac00e993482d3f9d88b89061863d02702715a831cde0b9d6a97747758855`, immutableindex `4d219c67f8ca5a877d30880360de2b11baa5540df085e2593b495a811902eae1`, TWOpatch `67d550d80d871de821f06641dc61541f05fd515d5ddd30e6d1f1844b0ca33de2`. Editor와 Integration에 직접 인계했다. 다른 기준에는 additive12만 적용하고 기존 company/adoption JSON 전체나 parent branch를 재생하지 않는다.
+
+### 다음 구현과 실제 인수 순서
+
+| 단계 / 소유자 | 현재 확인한 상태 | 다음 완료 조건 |
+| --- | --- | --- |
+| Office private copy / host — Workspace | beb TWO / 9b TWO의 구현·통제 검사와 고정 근거 인계 완료 | Root가 정확한 delta를 한 번만 결합한다. |
+| 원래 요청 journal — Editor | c3bb NEW TWO source/control 보고 | 전체 원문·원래6/hash와 나중 불완전 초안을 구분한다. JSON 복구는 writer 권한이 아니다. |
+| 명시 submit / 독립 readonly read — Editor | 586d5fe5d6585ba4c8f935e40ffe34ef3704f1e7 / parentc3bb NEW TWO 인계 보고. 원래136/final154 통제 PASS, 전체4353 EXIT0 | 저장 원문·sourceS/A1·native/history를 보존하고, 실제 private destination reader가 전체 head/raw를 확인한다. Workspace는 이 검사를 재실행하지 않았다. |
+| 고정 retry / historical GET — Editor | 다음 exact TWO 후속 범위 | 원래 고정 요청만 재시도한다. 현재 확인과 과거 영수증을 분리하고 자동 재시도를 금지한다. |
+| 명시 title/key 패널 — Editor | 중앙 문구 c69 의존성 준비 완료. 제품 호출은 아직 없음 | locale 표시 변경이 원래 요청·초안·native 상태를 바꾸지 않는다. 실제 consumer 검사로 입증한다. |
+| main / policy / config — Integration | 단일 prefix와 명시 copy capability의 별도 exact scope | default deny를 유지하며 기존 read/update 경계를 보존한다. |
+| 실제 OIDC / API / PG / 브라우저 — Integration | 원래 #513 seven 인수 전 | 선언한 전체 A/B 복사, 원본 보존, 응답 손실·원래 영수증·권한 소멸·재시작을 같은 고정 joined graph에서 검사한다. |
+
+586d source RESULT `505f2da362e2a538afa1f37560c45dae1b7abd1f0c912c6bc5a6083ecdeb7b08` / index `ac9a2db8286043ff67dbadff47f82ee023751fcd920dd52e387b1942716f3e97`는 Editor가 보고한 자료다. 원래 첫 malformed-null busy-lock 실패도 보존한다. source/control·integrated·accepted·released는 별도 상태다. #513 seven/#470/#504 six/#495 eight/Goal/출시는 계속 미완료다.
