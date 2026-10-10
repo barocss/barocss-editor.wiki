@@ -6,7 +6,7 @@
 
 합친 Root source5be32ec7/tree7fb0e5d5의13파일과 Agent4/Workspace6 해시 일치를 직접 확인했다. Root same ProjectStore/main 연결과 source gate는 고정됐다. shared develop reconcile 및 실제 모델/currentOIDC/API/PG/noeffects/recovery는 남아 있다. Agent checkout 디렉터리는 현재 없지만 d957 브랜치·patch·receipt·logs는 보존돼 있다. 원인을 추정하거나 재구현하지 않는다. 상세 JOINED-INTAKE와 검증 순서는 로드맵에 기록했다.
 
-## 현재 담당 상태 — 2026-10-09
+## 이전 담당 상태 — 2026-10-09
 
 #508은 scoped source 준비 중이다. Agent의 local-agent.ts/test 두 파일은 dc7a37be로 고정됐으며 controlled24/전체 preflight0은 부분 source 증거다. Editor4/Workspace10 파일 lease는 #508 최신 source amendment를 따른다. Agent의 새 native2-agent-proposal.ts/test/API README 연결은 실제 공통 capture → Root Node facade → 기존 service public re-export 준비 뒤 시작한다. generateNative2Review(input,witness)는 별도 data sidecar이며 모델13필드와 현재 권한 계약은 유지한다. 아래 이전 PLANNED/no-active 문장은 당시 이력이다. 원래 완료 기준과 후보·첫 실패는 보존한다. 자세한 미실행 wrapper 검사 표는 [Agent-Delivery-Roadmap](Agent-Delivery-Roadmap)에 있다.
 
@@ -232,3 +232,10 @@ Frozen508-supported-proposal-source-v1 RESULTa3c0e600b3fa2ad539b1c1696db83e937c2
 Integration final54693e7f/tree597a0fd8/parentacceptedefc83, ONLY30/clean/easylogicboth를 Agent가 읽기 전용 확인했다. 소스3663 hash와 검사 log7개, matching helpera9bac802/Agent driverd7274ef1이 일치한다. Root finalmandatory85754 EXIT0, targeted188PASS 보고와 원래 검사 부채는 보존한다. Agent source75555와 ONE integration.mjs 소유는 그대로다. Root ONEfixture/current develop/config/package/lock/policy/API/privatePG/JWKS/SchemaServer/model/browser만 직렬 실행한다.
 
 Source receipt10cad1397e1d09d22d91acd7d3cdc55ab024ff9e44df2d2527de6f0e9d52ddcb, Agent intake2badc2e576056742125671f87c72dafae7866e7fcc83708dc3705b2250cd21fa/selected4manifest696b92e21f6e718c2ee313dd816aea06a88b1095cf0007ca1664eac2b70cc799. 실제 supported proposal receipt와 finaloriginalsix/serial integrated acceptance는 아직 별도다. 이전 subsets/첫 실패를 재사용하며 UI/model-process death를 새 기준으로 추가하지 않는다. 자세한 다음 산출물·선행·검사 순서는 Agent-Delivery-Roadmap의 final current-source intake 표를 따른다. #508 OPEN/alloriginalsixunchecked, 추가 명목 이슈 없음.
+
+
+## 2026-10-10 current status — #508 CLOSED, original-six accepted local-only
+
+#508 closed04:37:19Z. Integration exact localdevelop54693e7f/tree597a0fd8/parentefc83 ONLY30/clean/easylogicboth, source3663 directhashes/human42unchanged와 final188/85754EXIT0를 독립 확인했다. Actualsupported91908 ONEactualmodel/full26/exactONE/provider13input/witness/projection/GETsamePOST0extra/acceptACK409와 기존197artifact/5headproduction27byte-equality를 연결해 원래6PASS를 판정했다. Original criteria suffix142117de 원문을 보존했다. Agent acceptance86d5a4ab0da2cea6b125e1c4f504664fa3f5d32212dff27db50102ab19139187/selected6manifeste0dc998b83e69918469058477130f50db13f9cc86135f9be400d4ef3a2e693f9; Root finalintegratione423/actualc1c139. Full 세부 범위·한계·첫 실패는 Agent-Delivery-Roadmap 최종6표를 따른다.
+
+다음 Project read-only consumer는 기존 #512/Execute Workspace14경로/candidate579b75다. #508 accepted source/wire가 선행 결과이며 UI를 자동 인수하지 않는다. Integration만 current graph/import/shared config/API/privatePG/JWKS/SchemaServer/browser/model 자원을 직렬 사용한다. Agent의 ONEdriver755와 모든 후보는 보존하고 새 writer/model 호출을 시작하지 않는다. 새로운 실제 interface 실패/원래 미충족 산출물이 나타나면 기존 issue 중복을 확인해 정확한 파일·owner·선행·검사 issue를 등록한다. 현재 다른 ready Agent issue나 독립 누락은 없다. #493/495/Goal/출시와 기존 holds는 그대로다.

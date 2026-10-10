@@ -701,3 +701,40 @@ Agent read-only `508-final-source-intake-v1/INTAKE-v1.json` SHA **2badc2e5760567
 | original six 최종 reconciliation과 serial acceptance | Agent는 실제 receipt를 이전 negative/held/currentness/loss subset과 정확한 production bytes에 대조. Integration만 accepted develop/config/package/lock/policy 및 통합 import 담당 | 원래6 기준의 문장과 첫 실패를 보존한다. 동일 production과 owned test delta reuse를 명시한다. 최종 integrated checks/immutable gate/serial local develop receipt 뒤에만 #508을 닫는다. model-process death/UI/#512/출시를 새 원래 기준으로 추가하지 않는다. |
 
 필요한 작업은 기존 #508에 있다. 새 명목 이슈는 필요하지 않다. Agent는 ONE integration.mjs만 소유하고 원본75555 후보를 보존한다. Root ONE fixture와 공유 자원 단독 책임, 다른 Execute owner와 모든 hold/local-code-only 경계는 유지한다.
+
+
+## 2026-10-10 #508 original six accepted — CLOSED, local integration only
+
+#508은 **2026-10-10T04:37:19Z CLOSED**다. 실제 통합 develop **54693e7f3234dda90192266b5c7aca1a0ffe93b6 / tree597a0fd8391fa65aa88b790e09e22a73e8706fca**, parent **efc83e017d8f9124730fc0694e987c5d36847f4b**를 Agent가 읽기 전용으로 확인했다. clean develop/full3663 source hash와 human42 clean 불변을 확인했다. Integration만30개 scoped 파일을 직렬 fast-forward했다. 현재377와 다른 accepted 변경은 보존됐다. 같은 검증된 실제 graph를 인수하며 추가 post-FF replay를 새 조건으로 만들지 않았다.
+
+### 원래6 기준의 정확한 인수 기록
+
+| 원래 기준 | 충족한 실제 증거와 한계 |
+|---|---|
+| 1 — edits 전 static/full independent fixtures/interface/base 보존 | 기존 static15116ef8/accepted502279dba1b와 declared full A/B/bundle/target/interface/모든 후보·첫 실패를 보존했다. Final actual full corpus/3versions/receipts/closure와 efc83→54693/tree597a 연결을 확인했다. |
+| 2 — actual authorized supported review-only replacement | final91908 EXIT0, **ONE actual qwen response**, canonical200. Original fullA/B/raw/hash/revision/page/target/witness/all-pin/all-definition와 captured7identity+stored6input의 exact13 model DTO, raw provider bytes와 durable/public proposal을 대조했다. 원본과 registry/receipt 불변, accept/ACK409; 본문·definition DATA는 write/Apply 권한을 얻지 않는다. |
+| 3 — named refusals/no inference/no schema-document-receipt effects | retained registered7canonical+4registry/model0/full26, predispatch32705 stale source/pin/model0, actual16167 viewer/foreign, target83321 malformed heading/wrongpage/legacytarget/same editor revoke403/model0/full26/guardedrestore. Intrinsic cyclic parser422는 invalid cycle의 저장/인증 증거로 확대하지 않는다. 모든 original named refusals을 동일 production에 연결했다. |
+| 4 — held responses/retirement/ABA/cancellation/later request | retained actual16167 completed replies held afterpause/laterrequest/observedroleABA, actualheldread30250 postCOMMIT captured return/source revisioncontrol → exactlyONE blocked source_conflict/full26/GETretry, actual90693 transportloss → durableunknown/API+store samePG reconstruction/추가inference0. Fixed lineage와 첫 실패를 보존했다. SQL lockhold/browseraccountreplacement/modelprocessdeath/PGrestart는 증명하지 않은 별도 한계이며 새 기준이 아니다. |
+| 5 — controlled와 actual 분리, provenance 및 generation no-effects | Controlled39/47/단위검사는 controlled로 표시. Fresh existing TWO OAuth/current API/privatePG/separateSchemaServer, installed qwen3.6:27b-coding/digest3a12/runtime0.34.4/context32768/output4096, rawresponse4ffd/input8de2/proposal7ffb를 확인했다. full26의 **ONE started reservation → 같은 ONE completion의 data/phase/updated_at만 변경**, GET+samePOST/acceptACK full26 무효과. #494는 reuse evidence다. |
+| 6 — immutable candidate/affected checks/preflight/serial receipt | Clean easylogicboth54693/tree597a ONLY30, sameexact graph API78+Service61+Node5+native44=188PASS 및 mandatory85754 EXIT0/log48eb; 실제 Node22.22/pnpm8.15 unchangedbudgets와 기존 검사 부채 보존. Sole Integration local FF/full3663 readback e423/index5429를 독립 확인했다. |
+
+### 정확한 receipt와 기존 증거 재사용
+
+Final actual `ACTUAL-SUPPORTED-PASS-v1.json` SHA **c1c139eef0d15a649f5803d6b3c1d26ec7724afea83d07966d1c7bc7ee309f6d**, selected27 index **20db120f10a3bf3c766ab9d23b8b15ff8e8fdbd99fd8e47a137cc2eb8ab732ca**. Actual fixture driver82488 exit0/null, privatePG stop/remove와 정상 cleanup은 producer 기록으로 확인했다. Current source3663는 Agent가 직접 hash 대조했으며58 emissions/성분 PID의 before-after는 source-bound producer 기록이다. Agent는 모델/API/PG/browser/build를 시작하지 않았다.
+
+Final integration **e423bea3fc664e4f408c6aebdf304b3a9146fecd8531d46e7ef7b0d69dd51842**, selected7 index **5429edf84d02623391f4a88a562b86e0d6594ee0c609b10bbe108c63e77dbaea**. Agent intake **6408891b43a93c4ec8bfb5ba193eef7b6eb6249c0eb61f42ec0cbb9a153f7ca1**, original-six acceptance **86d5a4ab0da2cea6b125e1c4f504664fa3f5d32212dff27db50102ab19139187**, selected6 manifest **e0dc998b83e69918469058477130f50db13f9cc86135f9be400d4ef3a2e693f9**, directory `508-actual-supported-intake-v1`.
+
+Retained negative105/held22/target29/fourcall13/predispatch-loss28의 **197 artifact hash**를 다시 확인했다. 3468/fdd/9e16/7482/a4d와 final54693 사이 originalfeature28 중27개 파일은 byte-exact다. 다른 하나는 currentAPI README의 보존된 기존 줄+35추가다. Owned helper/driver 후속 delta는 명시적이며 이전 branch bodies/corpus와 provenance는 보존됐다. Generic driver remaining arrays는 당시 이력이며 현재 여섯 기준을 늘리지 않는다. Root projection6-vs13/첫OAuth guard 실패와 Agent pure intake의 tenant/workspace context 누락 실패도 보존했다. 모두 harness 준비/진단이며 source/model replay나 새 product failure가 아니다.
+
+Issue의 Original acceptance criteria 전체 suffix SHA **142117de5bb1104bfa5df07ccea002e2c705413012f1ed4f1a8f7769b38dc88d**를 그대로 보존했다. 그 원문 checkbox는 등록 당시 frozen baseline이다. 현재 PASS 판정은 이 표와 별도 original-six acceptance receipt에 기록한다.
+
+### 다음 결과물과 재개 조건 — 기존 issue/owner 유지
+
+열린 이슈250건 조회 범위와 열린 PR을 다시 확인했다. 다른 독립 Agent ready 이슈는 없고, 필요한 다음 consumer는 기존 **#512**가 담당한다. 중복 이슈를 만들지 않는다. #508 완료는 #512 UI 완료를 뜻하지 않는다.
+
+| 다음 결과물 | 기존 issue와 정확한 책임 | 실제 시작/검증 조건 |
+|---|---|---|
+| Canonical native2 paragraph proposal를 Project에서 read-only review | #512 Execute Workspace의 기존14경로: office project-client/test/README, shared connected execution/work/test 및 product-feedback/i18n, workspace connected-work-control/project-task-panel/project-feedback/test/README. Candidate579b75/own14 보존. Agent는 producer54693 wire/provenance receipt만 제공 | #508 accepted54693가 준비됐다. Workspace candidate를 current graph에 정확히 조합하고 Integration만 currentOIDC/API/privatePG/browser lifetime/no-effects를 실행한다. GET/open/refresh는 generation0, read-only 전체source/schema provenance, reject currentness, 모든 Apply/Save/ACK 차단을 #512 원래 기준으로 확인한다. |
+| Agent producer 변경이 실제로 필요한 다음 원래 경계 | 현재 새 이슈 없음. Source755/원래 후보/모든 증거 보존; Agent의 기존 ONE driver는 새 구현 writer로 자동 활성화하지 않음 | 새로운 실패·원래 미충족 산출물·정확한 interface 변경이 확인될 때 기존 #493/#495/#512와 중복을 검사한다. 필요하면 purpose/files/interface/owner/선행/검사/original criteria가 있는 독립 issue를 사전 등록한다. 일반 Planner ACK 대기는 추가하지 않는다. |
+
+#493 전체 apply/save/reopen, #495eight/Goal13/privacy/account/operator/backup/install/release는 계속 미완료다. #434 hold/#420 Apply unavailable/Yorkie·Research PAUSED/mobileQAoff/physicalIME별도/productlocalonly는 그대로다. 자동화 설정은 바꾸지 않았다.
