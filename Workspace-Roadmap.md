@@ -555,3 +555,33 @@ Artifacts `377-directory-reconfirmation-implementation-v1`: RESULT `e67720995a8d
 | 5 gate/인수 | Node22/pnpm8.15 same-source·관련unit/build/sourceboundchecks | Root실제두계정이상browser/API/PG,QA/Securityexactcommit;전체378와release별도 |
 
 이준비는377 source전달을wholeclosure로바꾸지않는다. 470은현재waiting acceptance-reconciliation,479 remainder는paused기록이므로불필요하게활성화하지않았다. 운영조회준비가현재파일/인터페이스에충돌하면독립새file seam을직접조율한다. Plannerdispatch/495closure대기는하지않는다.
+
+
+## 기존 #378 운영자 읽기 소스 인계 — 2026-10-10
+
+**완성한 사용자 흐름:** 회사 membership이0개인operator-only도현재서버의회사준비상태와live/ready를읽는다. 첫owner설정과전체준비완료를분리하고, ready503은미준비로표시한다. 조회완료시각과명시재조회/다음page가있다. 실패·초기미준비·권한없음은이전성공정보로대체하지않는다. 고객문서/배포/계정grant/회사변경버튼은없다.
+
+**불변 로컬 후보:** `26bf7c81fdebf0884ba7feaba52abe4d72b5e993`/tree `90b7fd6386da65425f3ec293a0dbf2def9338d1d`/parentacceptedc7. branchcodex/378-operator-status, clean/easylogic-cyberulsboth. [수정 전정확한7파일](https://github.com/barocss/barocss-editor/issues/378#issuecomment-6091462256)을기록하고Root와직접합의했다. NEWoperator-status-client/test,NEWoperator-status-panel/test,기존auth-client sibling/auth-app operatorplaceholder/OfficeREADME다. Root가c7→26bf의7delta를한번소비한다.
+
+| 단계 | 실제 근거 | 상태·한계 |
+| --- | --- | --- |
+| 원래 문제 | corrected77049EXIT1: actualAuthApp의controlledoperator-only/0memberships로그인이기존placeholder에도달했지만tenantstatus없음 | 수정전의미있는React/jsdom실패. 실제OIDC/PG/browser아님. 첫missingSchema산출물은setup실패로별도보존 |
+| 새private읽기 | current memory/session-terminal sibling; `/operator/status`,`/operator/tenants?after`의bodylessGET만,callercredential/role/fetcher없음 | currentservergrant가API마다판정. 두독립GET은atomicDBsnapshot아님 |
+| 원래consumer불변 | AuthApp의operator변경을되돌리면exactc7byte; auth-client39순수삽입/기존line삭제0 | user/admin/native와503/513인터페이스불변. operator403은기존nativelease/login을종료하지않음 |
+| 로컬 검사 | client17/panel10,기존readonly/native/frame/proxy 포함5files50PASS(session35282EXIT0),Officetesttypes0/0 | 겹치는27/50을합산하지않음. malformed/partial/lateJSON/expiry/same-tokenloginABA/401403/sibling취소nameddenial보존 |
+| UI 수명 | 재조회/nextpage/새readerlayout전에olddata없음; retire중Reactcommit전DOMhidden; pagehide/history/tabhidden/latecompletion과blockedheadingfocus | 실제Tab/physicalIME/브라우저BackForward는Root인수에남음 |
+| 실제compile |45469AUTH_MODE=oidc빌드0,140distfiles/56JSfrozen;fixedoperatorGET/privateMemorySession이한auth-clientchunk,한panelchunk | 초기두빌드는AUTH_MODE없어ordinarybuild로만표시. 현재그오류를감추거나authproof로쓰지않음 |
+| 필수gate | 실제Node22.22/pnpm8.15,final23765preflightEXIT0;최종7SHA불변/예산·config/package/lock불변 |45checked/3known-broken및기존lint부채그대로. 실제runtime인수아님 |
+| 실제 인수 | Root의currentoperator-only/no-grant/multiple/401403/customerdoc403/readiness503/권한회수/재접속/history/focus·두계정browser | 아직미실행·원래3785OPEN. 회사UI/377guard/release별도 |
+
+**기록:** local `378-operator-read-v1/RESULT.json` SHA `db3db9dbf06b16e1195c04d75ba0f1e181395a7cdc64395561939e3d4a227f43`; immutable166 source/check/build index `1117a7ab7e16ee2a4df70c99d6e45cf1bfec0979fbfd0e646b03814ac638bb93`; c7→7patch `6e8b8dcbcdf366ce16c8ffd22405044c9effed119a6d0967dc82ddf74442e1d2`. Issue원래suffix는byte보존·currentrecord readback확인,OPEN유지. Root에직접인계했다. productpush/PR/deploy/실제listener/PG/browser는없다. 기존377/503/506/507/508/512/513후보를보존한다.
+
+### 다음같은 #378의 회사 READ-ONLY 준비
+
+다음이슈를확인한뒤새이슈를만들지않고378의독립회사목록읽기를선택했다. 기존408은CLOSED/acceptedc7이다. 기존clarification은verified377전에도read-onlymembership/status를허용한다. 사람대상role/revoke는여전히actual377인수전불가다.
+
+**제안base:** operator후보26bf7c81/tree90b7의새isolatedsourcebranch. operator7은불변으로보존하고새delta만인계한다. Proposed다음7paths는NEWcompany-members-client.ts/test.ts,NEWcompany-members-panel.tsx/test.tsx,기존auth-client의tenant-boundmembersGETcapture,auth-app adminplaceholder읽기consumer,OfficeREADME다. Root에중복writer/interface를직접확인요청했다. 아직다음product수정/worktree/실제runtime을시작하지않았다.
+
+**필요한 결과:** 현재serverowner/admin만자기tenant의기존member/role/active/self를읽는다. 식별된entry는approvedlabel+stablememberCode+revision을보존하고,unidentified는추정이름/email로대체하지않는다. Unicode/동명이인을텍스트와code로분리표시한다. 페이지/재조회/조회완료시각과401403/503/currentlogin/roleloss/lifetime을구분한다. 초대·승격·회수·변경controls나고객본문은추가하지않는다.
+
+**원래criterion대조:** 378#1의현재server회사role경계와#2의목록부분만준비한다. #2의사람확인/변경/재조회/회수는377의실제contract를소비할별도회사쓰기단계다. #3운영자UI와회사UI는독립판정한다. #4모든계정/이력/다른탭과focus, #5정확한통합gate/실제browser/QA/Security는별도남는다. OPEN이라는이유로humanhold·470waiting·479paused를활성화하지않는다.

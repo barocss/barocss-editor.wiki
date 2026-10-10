@@ -165,3 +165,10 @@ One immutable candidate `1d8bdefd304b77640c97bcb46e11b8ce01ac5c64`/tree `8f79ed2
 ## #378 operator-read next preparation, proposed ownership only
 
 Reuse existing378; current record names Workspace plannedowner. Human-target company mutations remain held for verified377. Existing376 acceptedc7 operatorstatus/provisioning read API supports an independent readonly consumer. Proposed7paths: newoperator-status-client.ts/test.ts/operator-status-panel.tsx/test.tsx; existingauth-client.ts only currentprivatecapture sibling,auth-app.tsx onlyoperator-openedintegration,OfficeREADME. Basec7/tree879c. Direct Root overlap/interface coordination requested before productedits; noworktree/runtime/newIssue started. No changes to frozen503/513 interfaces, native editor lifetime or productwrite. Auth/currentgrant/statuspending/dataexpired,ready503 and403customer-document limits are required. Original3785 and company/operator acceptance remain distinct.
+
+
+## #378 operator-only source delivered; company READ-ONLY successor proposed
+
+Immutable26bf7c81/tree90b7fd63/parentc7 exact7 directly handed Root. Required same-sourceNode22gate23765EXIT0,owned27/affected50PASS and actualAUTH_MODEentry45469build0/oneauth-client+panelchunk. Source/current-memory/React controlled checks and emitted files do not establish currentOIDC/PG/browser/whole378 acceptance. Originalfive OPEN. AuthClient39 insertion only; inverseAuthAppexactc7 outside operator seam. No human-target company mutation. Independent operatorGETs are not atomicPGsnapshot; checkedAt is client-observation time.
+
+Next same378 company READ-ONLY preparation reuses accepted408 and original read-only clarification. Proposed parent26bf and sevenpaths NEWcompany-members-client.ts/test.ts/company-members-panel.tsx/test.tsx,existingauth-client tenant-boundGETsibling/auth-appadminplaceholder/OfficeREADME. Root overlap/seam confirmation requested before edits; nextworktree/productchanges notstarted. Customerdoc/grant/invite/rolechange/revoke unavailable. Operatorcandidate and all prior source evidence preserved.
