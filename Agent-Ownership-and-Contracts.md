@@ -260,3 +260,10 @@ Execute Workspace가 #512 decoder의 기존 schemaBundleHash/paragraphHash 이�
 Workspace의 05:09:42Z 이슈 기록이 후속 범위를 exact579b75 기준 THREE로 고정했다: `apps/office/src/project-client.ts`, `apps/office/src/project-client.test.ts`, `packages/office-workspace/test/native2-review-control.test.tsx`. 기존14 후보와 첫 wrong-wire controlled 결과는 보존한다. 새 actual-wire RED/수정/gate는 이 기록 시점 미실행이다. 독립 선언한 full raw/bundle/segments 및 기존 domain separator로 검증하고, 전달한 historical GET c54ad는 별도 DATA 예제로만 쓴다. 응답을 그대로 예상값으로 쓰거나 현재 actor/opaque grant를 복원하지 않는다.
 
 실제 #512 UI는 THREE 수정과 Integration의 current-OIDC/privatePG/실제 metadata·workspace 경로/동일 configured ProjectStore 및 genuinely produced attempt가 선행이다. Integration이 공유 자원을 직렬 소유한다. Mount/refresh와 금지된 generate/accept/apply/save/ACK는 허용 효과가 없다. 사용자의 명시적 decline만 기존 reject 경로의 선언된 review-state/audit 변경을 허용한다. Native bytes/schema/registry/captured input/다른 execution은 그대로 대조한다. 과거 #508 artifact를 SQL 행으로 넣는 준비는 새 추론이나 현재 권한 증거가 아니다. 이 결과물과 검사는 기존 #512의 원래6 기준에 속한다. Agent producer54693/소스755/인수86d5를 보존하며 새 Agent 이슈·모델 재호출·완료 판정은 만들지 않는다.
+
+
+## 2026-10-10 Agent 작업 경로 가용성 — 후보와 인수 증거 보존
+
+05:42Z 점검에서 이전 `508-remaining-runtime-cases/barocss-editor` checkout 경로가 없어 Git 상태 명령을 시작하지 못했다. Git worktree 목록에도 해당 checkout이 없다. 원인은 확인하지 않았다. 마지막 이전 점검은 clean이었다. 로컬 `codex/508-supported-proposal-proof` ref는 여전히 **75555fdd318b410a26c27fc4f8cb6b8ad87ff72b**이며, commit의 ONE driver blob SHA **d7274ef1c40af2fef04885c31e670797995709e039bdf24cee5afea455fb4d4c**를 직접 확인했다. Original-six 인수86d5와 추가 통합 receipt 파일도 존재한다. Checkout 부재를 소스·증거 손실이나 제품 검사 실패로 판정하지 않는다.
+
+현재 Agent에 준비된 새 구현은 없다. 경로를 자동 복원하거나 다른 owner의 checkout을 바꾸지 않는다. 실제 Agent 후속 범위가 준비되면 preserved755 또는 그때 합의한 정확한 accepted base를 지정해 작업 공간을 확보하고 소유 파일·검사 증거를 다시 연결한다. #508 CLOSED/accepted54693와 #512 Workspace535/Integration의 현재 UI 준비는 그대로다. 새 이슈·모델 호출·공유 runtime 시작은 필요하지 않다.
