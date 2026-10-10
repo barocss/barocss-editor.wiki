@@ -635,3 +635,20 @@ Planner요청에따라503/506/507/495currentrecord만새사실로고쳤다. 506G
 ### 다음 기존 #504의 중앙키 소비 의존성
 
 새Issue를만들지않는다. Editor는기존504 exact007 panel/test TWO의좁은locale수정을맡고old14PASS/newEnglish2FAIL·기대accessiblelabels를직접보냈다. companyTEN원자쓰기가끝난지금Workspace는별도centralen/ko/catalogs.tsTHREE만맡아 `note.schemaAdoption`정확23키와`selectedPin`의prior/nextparameters를준비한다. Noteproduct/operation/persistence/lifetime/keybody/native/history는Editor소유로보존한다. 선언한Englishtitle='Schema adoption',candidate='Full candidate document',currentReadonly='Current document matching the receipt',ko는007원문이다. 별도parent6dc→catalog-onlychild/key/byte증거를직접Editor와Root에전달한뒤소비한다. 기존operator/company/512keys를지우거나전체470/alpha인수로확대하지않는다.
+
+
+## 기존 #504 소비자의 중앙23키 dependency 인계 — 2026-10-10
+
+Editor의기존504localeTWO는그대로이며Workspace는centralen/ko/catalogs.tsTHREE만별도작성했다. [수정 전scope](https://github.com/barocss/barocss-editor/issues/504#issuecomment-6092548170), [immutable 인계](https://github.com/barocss/barocss-editor/issues/504#issuecomment-6092642163).
+
+**후보:** `c526d6e1ac44d4b7e7f8f733bfc5f498562dafbc`/tree `12011e44a6814c6e2db9f4cab626d37153164cc6`/parent6dc3, clean/easylogic-cyberulsboth, codex/504-adoption-catalogs. 정확23 `note.schemaAdoption`키와selectedPin prior/nextparameter하나만추가했다. ko는immutable007panel의기존원문과같고selectedPin변수위치만placeholder로표시한다. 선언한ENaccessible title='Schema adoption',candidate='Full candidate document',currentReadonly='Current document matching the receipt'를지켰다. 기존operator/company/모든다른key-value/parameter를보존했다.
+
+**의미 경계:** 구조검사는채택확인이아니다. historicalreceipt확인은현재save상태와별개다. fixedretry는원래request/key를쓰고laterdraft를유지한다. 중앙문구만으로Editor operation/persistence/lifetime/fixedbody/native/history를변경하지않는다.
+
+**실제검사:** Node22.22의actualexisting sharedplaceholderformatter로23names/ko원문/en-ko/keyparity/prior-next순서를검사0;sharedtranslator10PASS7303EXIT0. sameTHREEsourceSHA/actualNode22.22-pnpm8.15 whole76551preflightEXIT0/예산·config/package/lock불변/diff0. Editor의old56/14PASS+English2FAIL은그소비자의독립근거이며Workspace가consumer/native/runtime를재실행하거나PASS라고하지않는다.
+
+Artifacts local `504-adoption-catalog-v1`: RESULT `3cda93f4c9ae5f184fe4954edd69f4833468226a993d4475abfade67d5e15daa`; immutable20index `6cc67b03f9e917010472a4311905ec0c0c27650adb127205f7f92c6feb8b4f33`; THREEpatch `3d16ebc977760350e3b75e0c4730e1fa4539454e11363aabff510760ef1bd07b`; additiveJSON-keydelta `6de25fa25676a5470215bc86a50334a72c023ea399afe6b0644d95f6e721b5d0`. 다른parent의Editor/Root는새23+typedparam만추가하고이미있으면정확value동일을요구한다. 어떤catalog도통째로교체하지않으며512579/378operator→translation→company/Editor504원래delta를한번씩보존한다. Source dependency를직접Editor/Root에인계했다. 원래504six/470fulli18n/495eight/Goal/release는별도OPEN이다.
+
+### 다음기존 #513 실제소비seam 준비
+
+다음matchinggap은기존513의Office main/Noteconsumer다. copybeb2/host9b2는이미있으므로새복제Issue나producer중복을만들지않는다. Scope는아직구현lease가아니다. 현재main안전parent,typedprivatecopyReturnType/Noteoptionalprop이름·파일소유와Rootsingleprefixcreate+receipt계약을직접조율한뒤Office-onlyassembly를기록한다. Editor현재504locale원자작업은보호하며Note/UI/native/currentrootclose/history를침범하지않는다. Sourcecopyscope의actualauth/currentwriter/PG/browser와원래513seven은Root인수에남는다. 아직다음copyUI/main/proxy/runtime수정은없다. historicalreceipt는DATA이고자동mount/원본교체나writergrant가아니다.
