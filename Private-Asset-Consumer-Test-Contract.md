@@ -7,7 +7,7 @@
 ## 고정 입력과 책임 경계
 
 - #412 source candidate: `1e6f4b9229cf8c871e52fbf8dff0a1bb2a83fb51`, tree `d8918c41e5cd911d0fdba45635737e929daca3c6`. branch와 기존 첫 실패 기록을 보존한다.
-- 이번 local develop 확인: `c7d91d9f1a4a6999be55b4d8057193fdc26e2083`. #503 source/controlled/build successor와 genuine mutation 인수는 별도다. 현재 serial priority는 Root의 #503 writer fixture이며 #412 wiring은 안전한 checkpoint 뒤의 다음 후보다.
+- 현재 checkpoint — 2026-10-10: local develop `9ad7597d410478e0bcf0a2fd0d13fd004463d658`를 고정 확인했고 #503은 CLOSED다. 이전 c7/#503 writer-fixture 기록은 당시 준비 이력이다. 마지막 compact owner 관측에서 Integration은 #377 통합 후보의 최종 preflight를 진행하고 #504의 실패·재시도·재열기 검사를 준비하고 있었다. 그 관측은 최종 gate 통과나 다음 runtime 배정 증거가 아니다. #412는 원래 통합·실제 인수가 남아 있고 Root의 다음 안전 checkpoint와 wiring/resource 상태를 다시 확인한다.
 - #513 copy source: `bebff553310820884f3bad223d99a79c8d3a620c`; host successor: `9b43b55fbe49e0548c0954a48c126a0253908d4b`. 둘 다 source preparation이며 genuine 통합 인수는 아직 남아 있다.
 - Storage는 asset DTO·byte/hash·attempt/failure 계약과 이 fixture 표를 관리한다. Editor는 제품 native mapping/model/target lifetime/export 파일, Workspace는 현재 Office identity/host/document transport 파일을 맡는다. 정확한 product 파일 범위와 private interface 합의가 source 변경 전에 필요하다.
 - Integration은 migration/package/config/policy/local develop과 shared API/PG/OIDC/browser/private-object 실행 자원을 단독 관리한다. 이 준비는 source checkout 복구, 공유 runtime 실행, 새 file lease 또는 priority 변경을 수행하지 않는다.
@@ -42,6 +42,25 @@
 실제 준비 artifact: `/Users/user/.codex/visualizations/2026/10/10/412-consumer-fixture-preparation-v1/manifest.json`과 같은 폴더의 `seed.png`, `seed.jpeg`, `seed.gif`, `seed.webp`. Manifest SHA256: `624577523064d3630b0dfa7ec095aa0587851b9c5ef89c2db9b939c4f128dfe8`. 기존 commit의 seed를 decode하고 모든 파일을 다시 읽어 원본 bytes/count/hash를 비교했다. 상태는 PREPARATION_ONLY이며 full native fixture와 실제 UI/OIDC/API/PG/S3 campaign은 미실행이다. 이 manifest version/hash는 fixture artifact 식별이며 public SDK/wire hash 계약이 아니다.
 
 ## 제품별 full native fixture
+
+### Site A/B/C source fixture packet — 2026-10-10
+
+실제 artifact: `/Users/user/.codex/visualizations/2026/10/10/416-site-native-fixtures-v1/manifest.json`. SHA256: `473b14328d8c4f47e988bc8e07145bfb164bbae76368fe24f318ca1c0a1cbf3f`. 분류는 SOURCE_NATIVE_FIXTURE_VALIDATION_ONLY다. 고정 baseline `9ad7597d410478e0bcf0a2fd0d13fd004463d658`의 실제 Site schema/codec/reference/server-file gate를 private Git source extraction에서 Node 22.22.0/esbuild 0.27.7로 사용했다. 재작성한 validator나 fake backend를 쓰지 않았다. 52개 artifact 파일과 실제 bundled source 입력 428개의 해시를 기록했다.
+
+| fixture | 전체 native 내용·정확한 참조 | UTF-8 bytes | Source SHA256 |
+| --- | --- | --- | --- |
+| A | 단일 `/`, `asset:logo-a` PNG hero/component, `asset:photo-a` GIF dataset, catalog-A의 두 stable row, `text:body-A` rich body, inline rich content, absent/empty/bold marks와 ordered nested metadata | 11390 | c3cf2694848a750fea65e0392c0c45ceb5937d93f4118edeab46630aaa2786d7 |
+| B | `/`와 `/about/`, `asset:brand/logo`·`asset:brand:logo`, catalog-B/image/rich body/component 참조. 서로 다른 name/label이 같은 검증된 PNG 바이트를 가짐 | 12843 | 08dbb39ce1c5cdf2c78bcf1c357a34d115b4b3e2c43272cdda4dbc4ac602f61c |
+| C | local native에서 지원하는 SVG 원본 `asset:logo-a`와 GIF·dataset·full rich body. private raster 업로드는 거부해야 함. API 거부는 아직 미실행 | 11430 | 3e0051e4c403889f570618e73b83613b1a18142951383860f50e83a9ffb76a30 |
+| C-unresolved | C의 전체 원본에 exact `asset:missing-native-file` 참조를 추가. local codec는 원본을 보존하고 strict source server-file gate는 unresolved_site_reference로 거부 | 원본 파일로 별도 기록 | 3830bcc76bad87155582fa4b80f8cc78f49fce3c0ddb87b89c77898fb3973c2c |
+
+각 fixture에 완전한 `source.site.json`, 독립적으로 미리 선언한 `expected-materialized-copy.site.json`·`expected-native-export.site.json`, 참조의 exact JSON pointer·원본 MIME/count/hash·필요한 static file 목록·권한/부분 실패 기대값을 담은 `expectations.json`이 있다. 실제 copy/export 구현으로 기대값을 생성하지 않았다. 이 fixture는 native rename/title/page remap을 요청하지 않는다. 대상 server IDs는 실제 receipt에서 확인하며 native aliases를 권한으로 쓰지 않는다. 실제 server-bound codec mapping은 Editor/Workspace와 정확히 합의한 뒤 확정한다.
+
+기대 출력: A는 `index.html`과 필요한 PNG/GIF·dataset/carried 바이트를 가진 완전한 단일 page 출력이다. B는 `index.html`·`about/index.html`을 포함하며 두 이름이 기존 projection에서 `assets/brand-logo.png`로 충돌한다. 명시적으로 lossless 참조-to-file 매핑 또는 incomplete/refusal이어야 하며 silent overwrite/name/ref 소실을 성공으로 처리하지 않는다. 같은 바이트를 명시적으로 공유할 경우에도 두 native identity/label/ref 의미를 유지한다. C는 unsupported private-upload 시 source/native를 유지하고, C-unresolved는 참조를 조용히 삭제하거나 빈 이미지로 바꾸지 않는다. 고정 timestamp template와 실제 명시적 envelope export timestamp 차이만 구분하고, 전체 native/metadata/array order/image bytes는 비교한다.
+
+실행 결과: source fixture 3개를 fixed strict native gate에서 full-tree 대조했고, materialized-copy/native-export 기대 template 6개를 같은 codec로 확인했다. 미해결 참조 1개를 거부하면서 전체 local native를 유지했다. 이것은 실제 Site copy/export/렌더링, 두 계정, OIDC/API/privatePG/S3 또는 OS restart 인수가 아니다. `authority-stage-expectations.json`은 기존 current source-read/destination-create-write/다른 reader/입력 거부와 생성 receipt→asset ready→binding→snapshot 부분 실패 기대값을 선언한다.
+
+첫 실패도 보존했다. 최초 bundle의 source/import 해석 오류, import-condition-only math-editor 경로, 최초 fixture의 잘못된 root 순서·미등록 stack 노드를 setup/fixture 작성 오류로 분류했다. 검증기를 바꾸지 않고 원래 모델 순서와 frame으로 fixture만 수정했다. 추가 기존 Site PNG seed의 CRC 불일치 관측도 보존하고 positive B에는 사용하지 않았다. 원래 #416 제품 실패나 genuine PASS로 표시하지 않는다.
 
 각 제품은 A=정상 작은 이미지, B=같은 이미지 바이트를 가진 서로 다른 native 위치/참조, C=지원하지 않는 입력을 보존한 거부 fixture를 준비한다. 실제 raw source와 independently declared expected destination/export 전체를 private 파일로 보존하고 각각 해시를 기록한다.
 
@@ -89,7 +108,7 @@ native2 copy를 지원할 때만 기존 #513을 입력으로 재사용한다. #5
 
 | 실제 owner | 합의할 입력·출력 | 현재 상태 |
 | --- | --- | --- |
-| Storage ↔ Integration | immutable #412 code/DTO/attempt, exact migration/export/config/registrar transaction, 실제 ready/read 객체 대조와 실패 위치 | candidate 보존. #503 안전 checkpoint 뒤 source wiring/실제 resources 조정 필요 |
+| Storage ↔ Integration | immutable #412 code/DTO/attempt, exact migration/export/config/registrar transaction, 실제 ready/read 객체 대조와 실패 위치 | #503 CLOSED; candidate/0018 예약 보존. 실제 현재 serial 작업의 안전 checkpoint와 #412 wiring/resource 준비를 Root가 조정 |
 | Storage ↔ Editor | full native fixture/expected transform, ready asset mapping, current target lifetime, native/export 완전성 | 준비 문서. 각 product exact files와 mapping은 직접 합의 전 미확정 |
 | Storage ↔ Workspace | 현재 verified host request/document create/update/recovery, account/document lifetime, #511 지원 native mode | #513 source/host seam 확인. 실제 bridge/policy/authority join과 accepted dependencies는 미검증 |
 | Integration ↔ 실제 campaign | protected current actor/source/destination, canonical before/after, stage failure/held reply/control, 같은 DB/object restart | owner가 실제 실행 자원과 control을 제공한 뒤 실행. 가짜 backend/authority/global을 만들지 않음 |
