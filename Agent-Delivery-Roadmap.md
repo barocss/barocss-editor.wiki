@@ -71,7 +71,7 @@ Node22.22/pnpm8.15 final unchanged-budget preflight50895 exit0. serial develop �
 
 ## 2단계 — #508 정확한 native2 bundle을 사용하는 문단 제안
 
-[#508](https://github.com/barocss/barocss-editor/issues/508)은 사전 등록된 Agent 구현 이슈다. 현재 **trusted factory source checkpoint 완료 / 공통 helper·consumer·실제 통합 미완료**다. 사전 등록 당시 PLANNED/blocked 기록은 이력으로 남긴다. 합의한 scoped 소스 준비만 진행하며 등록이나 unit 통과로 모델 호출·공유 검사를 시작하지 않는다. 기준 관찰 소스는 local develop `d33f06c5bded496f87f0544d2076d1143c4d0c8e`다. 실제 작업 시작 시 최신 accepted base/tree를 다시 고정한다.
+[#508](https://github.com/barocss/barocss-editor/issues/508)은 사전 등록된 Agent 구현 이슈다. 현재 **registered-source negative ONE driver6eaf/helperc0a0 소스 준비 완료 / 새 실제 campaign과 원래 six 통합 미완료**다. 최신 v2 checkpoint에서 exact 입력·결과물·owner·검사 순서를 확인한다. 사전 등록 당시 PLANNED/blocked 기록은 이력으로 남긴다. 합의한 scoped 소스 준비만 진행하며 등록이나 unit 통과로 모델 호출·공유 검사를 시작하지 않는다. 기준 관찰 소스는 local develop `d33f06c5bded496f87f0544d2076d1143c4d0c8e`다. 실제 작업 시작 시 최신 accepted base/tree를 다시 고정한다.
 
 ### 등록·계약 협의 당시의 기록
 
@@ -462,9 +462,9 @@ Workspace가 사전 등록한 #513은 source-preparation 상태이며 frozen5078
 #434 hold, #420 Apply unavailable, Yorkie PAUSED, mobile QA off, physical IME 별도 상태를 유지한다. Research는 PAUSED lifecycle을 유지하고 연구 결과를 자동 구현 승인으로 바꾸지 않는다. product code는 로컬에 유지한다. privacy/account/operator/backup/install/release의 미검증 기준을 삭제하지 않는다. 실제 모델, 통제된 계정, genuine 사용자, 제품 UI, 통합·인수·출시 증거를 구분한다.
 
 
-## #508 등록·원본 거부 검사 — 고정 소스 준비
+## #508 등록·원본 거부 검사 — v1 소스 준비 이력
 
-Root가 exact fdd58fa3/tree8caa에서 새 `registered-source-negative` subset과 보호 입력 계약을 합의했다. Agent는 별도 managed `codex/508-registered-source-negatives`에서 **apps/office-api/test/native2-agent-proposal.integration.mjs ONE**만 작성했다. 후보 **d3328dcea7f964f2eefd97ac9ad112e877d08b3c / tree60b419d474a93139b539419e7124e9cb46309d0b / parentfdd58fa326994dee24d9fa843dc11b5cfc269ccc**다. clean/easylogic author+committer를 확인했다. source SHA256 `74808c019ad801528421e819e6da4c56f5090a8818d394f82549bdd2a23e7ec2`, exactfdd→ONE patch `429e3b0adec53aa21001b9b688cc42545ebd7acbc58bbd600e92273138daa018`이다. 기본 four-call·predispatch·response-loss 전체 본문과 full A/B baseline oracle을 byte-exact 유지했다.
+**v1 이력이며 oversize422 가정은 다음 v2 checkpoint로 수정됐다.** Root가 exact fdd58fa3/tree8caa에서 새 `registered-source-negative` subset과 보호 입력 계약을 합의했다. Agent는 별도 managed `codex/508-registered-source-negatives`에서 **apps/office-api/test/native2-agent-proposal.integration.mjs ONE**만 작성했다. 후보 **d3328dcea7f964f2eefd97ac9ad112e877d08b3c / tree60b419d474a93139b539419e7124e9cb46309d0b / parentfdd58fa326994dee24d9fa843dc11b5cfc269ccc**다. clean/easylogic author+committer를 확인했다. source SHA256 `74808c019ad801528421e819e6da4c56f5090a8818d394f82549bdd2a23e7ec2`, exactfdd→ONE patch `429e3b0adec53aa21001b9b688cc42545ebd7acbc58bbd600e92273138daa018`이다. 기본 four-call·predispatch·response-loss 전체 본문과 full A/B baseline oracle을 byte-exact 유지했다.
 
 Root helper의 추가 필드는 `fixture.registeredSourceNegativeManifestFile`이다. 새 subset에서만 absolute/realpath/current uid/600-file/700-parent JSON을 요구한다. 기존 fixture kind v1을 유지한다. 새 manifest kind `wonffice.native2-agent.registered-source-negatives.v1`, 동일 lease/database generation, immutable DATA12 manifest hash, full raw A/B/caseA·metadata/revision/hash, 전체 실제 registry rows/receipts, 실제 membership/정확한 정책/순서가 있는 setup events를 검사한다. heads SQL projection과 full versions/receipts to_jsonb·dependency edges·각 receipt 요청 hash·full dependency closure를 독립 source 기준과 대조한다. canonical 경로 template은 원래 manifest에 그대로 두고, 실제 signed Project 생성 결과의 UUID/경로/revision1을 별도 request evidence에 기록한다. Root가 nested wire와 이 경로 계약에 동의했다.
 
@@ -481,3 +481,29 @@ Root helper의 추가 필드는 `fixture.registeredSourceNegativeManifestFile`�
 실제 Node22.22.0/pnpm8.15.0의 frozen whole **preflight73012 EXIT0**다. lint2698/기존533 errors·7381 warnings/new0, source45/known3, test budgets 그대로다. syntax0·focused ESLint0·pure source/guard26 PASS·exactfdd patch apply-check0를 확인했다. 필수 최종 gate 동안 source와 commit/tree가 그대로다. RESULT-v1.json SHA256 `a0316864accc57139caf3a8a4f24ea90e5934faa693f750e06c68bff90a76968`, selected14 MANIFEST-v1.json SHA256 `49de5476b3543871ca8ae43f5d356fb2bad25bb7386e063df0dc62d29446cfdb`를 `/Users/user/.codex/visualizations/2026/10/10/508-registered-negative-source-v1`에 고정했다. Node18 PATH 누락으로 lint 실행 전 중단된 환경 오류와 /tmp realpath를 잘못 준 pure harness 실패를 PREPARATION-FAILURES-v1에 보존했다. 이후 Node22/정규 경로로 통과했다. 두 intermediate whole gate도 보존하며 final source receipt로 사용하지 않는다.
 
 이는 소스 준비 결과다. 새 API/SchemaServer/privatePG/OIDC/browser/model/제품 build를 Agent가 시작하지 않았다. Root가 helper·emissions·실제 runtime을 단독 소유한다. **#508 OPEN / 새 actual campaign dependency blocked(#503 직렬 우선)**다. 기존 #508에 모든 미완료 기준이 있으므로 새 우회 이슈를 만들지 않았다. 이전 후보·first failures·accepted receipts·holds·자동화 설정을 모두 유지한다.
+
+
+## #508 크기 초과 거부 경계 수정 — 2026-10-10
+
+**현재 소스 준비 후보: 6eaf16378e56fdc3b0b6ff5adbcebe975fd9c86d / treeaac1bfb87d569df43a2488a7bfd338cad874973f / parent903e4120.** Agent는 기존 ONE driver만 수정했다. sourceSHAa70b26acfa0340943966219d2e1d8c8693ae99bde5df79f7b55eec0a06a1f638. d332/v1/DATA12와 이전 actual receipts를 보존한다. fdd→6eaf ONEpatch188be96672e6a4565f9c0263f71d0744f002c01dd0fbecccd1bef5dbe99df7e2 또는 d332→6eaf successor5292dfcbb057b8d2326dafb68e09c9f25e2522e246436c80c693d550ceff24db 중 정확한 현재 base에 맞는 하나만 소비한다. old+full 재적용을 하지 않는다.
+
+### 바로잡은 경계와 실제 증거 한계
+
+Root의 source-bound emitted pure reader는 74,572바이트 oversize 원문을 native2로 읽었다. 같은 원문의 pure capture는 native2_paragraph_review_too_large로 거부했다. 과거 DATA pureCodecError는 v1-only reader의 newer-version 답변이었다. native2 admission 증거가 아니므로 **v1의 native six 전부 link-result422 가정 중 oversize 하나를 수정**한다. 문서 자체를 강제로 invalid로 만들거나 한도를 높이지 않는다. ROOT-CONTRACT-v2 SHA4f1a8e528cb2d4b6e8bebd1bc47f52de4885ac99685737161672855ebceb9b98와 ACTUAL-BOUND-EMITTED-PURE-ADMISSION-v1을 보존했다. 이 pure 결과는 실제 HTTP/PG 수락·거부 증거가 아니다.
+
+### 다음 결과물·owner·검증 순서
+
+| 결과물 | 파일·인터페이스 owner | 선행·검사·원래 완료 경계 |
+|---|---|---|
+| ONE helper와 보호 입력 v2 | Root fixture.mjs/private manifest/emissions; Agent integration.mjs 고정 후보 | 기존 v1 보호 입력 유지. oversize만 preBaselineSetup(type link-result,method PATCH,path template,expectedRevision1,full link action,status200,revision2,key negative-review-capture-oversize-link-setup-v1,resultId template)와 comment target/full quote/selector/source를 추가. resultId는 literal {resultId}; 실제 UUID는 별도 evidence에서만 해석 |
+| oversize 실제 canonical 거부 | Root의 fresh disposable PG/current Alpha/Beta와 serial runtime | signed empty Project201/revision1 → 정확한 link-result200/revision2 → actual resultUUID/document/SQL data 및 full A/B·registry3 closure 확인 → 새 전체 table baseline → 정확히 한 comment PATCH413 native2_paragraph_review_too_large → 모든 table 동일, comment/pin/receipt/attempt/inference 효과0. 보호 manifest는 변경하지 않음 |
+| native invalid5 + missing-root6 및 registry4 | 기존 Root/Agent 범위 유지 | invalid5의 link-result422 invalid_snapshot, missing-root422 dependency_missing, registry409/422/422/413는 그대로. full3/3 vs root 제외2/2, B shared-root admission 미주장, intrinsic cycle/size와 authority proof 구분 유지 |
+| 남은 원래 six 및 develop 인수 | Integration sole runtime/develop, Editor capture, Workspace canonical, Agent scoped oracle | #503 직렬 우선과 기존 actual receipts 유지. held-read/account/process/recovery/exact-develop 미완료를 해소하고 원래 기준 대조. Issue 생성이나 소스 gate로 완료를 우회하지 않음 |
+
+고정6eaf에서 실제 Node22.22.0/pnpm8.15.0 **final preflight32963 EXIT0**, lint2698/기존533 errors·7381 warnings/new0, source45/known3, test budgets/API·Service·SchemaServer0/0 그대로다. syntax0·focused ESLint0·pure42 PASS·exactfdd patch apply-check0다. gate 중 source/commit/tree는 같았다. 중간903 gate5846 EXIT0 뒤 helper가 full preBaselineSetup을 기록한다는 형식 차이를 발견했다. strict full shape로 수정하고 final gate를 다시 실행했다. 903 로그·소스·patch를 중간 증거로 보존하며 최종 후보 gate로 바꾸지 않는다.
+
+Root helper의 immutable c0a0cd03b028939657f5fb9d09c5c164c66f3df7/tree567fe8122806d3b580289e65d36f7b7007203460/sourceSHA3c6a239a48159ae58d655ce7ce3cfaf52597029119ada53496b245fa733c433f와 indexed19 full files를 검증했다. pure wire 검사에서 읽은 helper bytes는 이 고정 source와 같다. Root full input 형식 동의를 받았다. Root producer gate receipt는 재실행하지 않고 exact source/index에 묶어 재사용한다.
+
+Frozen `/Users/user/.codex/visualizations/2026/10/10/508-registered-negative-source-v2/RESULT-v2.json` SHA70063099a9f76dbdf19513cdd6e452ad4d8288ea88efcea74134ac39f2e871b0, selected22 MANIFEST-v2 SHA3b6c3ce81e76ac0111769105561118a200e7608539bf9e2ae8accb0ba0483262. 원래 six/첫 실패/이전 후보는 유지한다.
+
+**실제 새 campaign UNRUN / #508 OPEN.** Integration cursor99는 이전 turn의 systemError/content-policy interruption을 기록했다. Planner에 전달했다. 이후 cursor100에서는 채팅이 다시 active다. 이 상태 변화는 실제 negative 검사 결과나 cleanup 완료 증거가 아니다. Root가 현재 source/resource/cleanup checkpoint를 확인한 뒤 직렬 실행을 이어가야 한다. Agent는 runtime·build/emission·PG/API/SchemaServer/OIDC/browser/model을 시작하거나 재시작하지 않았다. 단독 Integration 책임·기존 후보/첫 실패/holds/자동화 설정을 유지한다.
