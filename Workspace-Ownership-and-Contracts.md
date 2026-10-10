@@ -230,3 +230,12 @@ e6 normal-path capture만 증명된다. earlier lock/commit/provisioning/rename 
 Root가 기존 actual usernames와 logical alias 차이 및 company profile autofill을 확인하고 exactONE을 직접 지정했다. Directory BOTH-autofill courier는 수정 전에 정정됐으며 directory는 byteexact다. Scope6093075720, c34534cb/treee0a4ddb8/parente6, existing company-member.oidc.integration.mjs ONLY 5insert/7delete. Configuredusername fallback과 required-profile named prerequisite refusal; 계정/profile 쓰기 없음. Login inverse 전체byteexact/controlledold2FAIL3PASS/final5PASS/syntax0/actualNode22-pnpm8.15 full55346 EXIT0/예산불변. immutable14index7282dfb8/resulta8ca01ef/ONEpatched92724a. Root b7에 ONE만 적용하고 sharedproduction/0017/46emissions/기존실패를 보존한다. 아직 실제OIDC/API/PG/browser/원래4 인수 아님.
 
 Rootb7 mandatory22666 EXIT0/clean은 별도 joined local checkpoint이며 shareddevelopFF가 아니다. 기존 OIDC company→directory serial18200 다음에 실제 HTTP 결손용 directory driver ONE 제안44910f49를 검토한다. 그 제안은 현재source lease가 아니다. #378human-target controls unavailable 유지. Editor513journalc3bb newTWO source/control 및 next newcopy-operationTWO는 Editor 소유이고 Workspace가 쓰지 않는다.
+
+
+## #513 central display dependency c69와 #377 matrix ONE 소유권
+
+Workspace: en/ko additive12 ONLY c526→c69, catalogs.ts byte-exact/no params. Editor 확인으로 없는 common.close를 ONE generic 추가했다. 새 소비자는 정확한 별도 패널 범위에서만 이 계약을 사용한다. Root는 semantic additive merge를 하며 pending company/adoption JSON whole-file 또는 parent graph 재생을 하지 않는다. Actual translator10/full82758 EXIT0, 원래 기준 인수와 분리한다.
+
+Editor: copy journal c3bb NEW TWO와 coordinator586d NEW TWO는 고정 source/control. 다음 fixed retry/historical GET amendment 후 패널/Notehost를 따로 선언한다. Workspace는 Note producer·consumer에 쓰지 않는다. Main/policy/vite/ONEprefix와 실제 runtime은 Root가 단독 소유한다.
+
+Root의 company81718/directory38717 실제 OIDC baseline EXIT0 보고 뒤 Workspace는 exactc345 기준 existing member-directory.oidc.integration.mjs ONE source lease를 받았다. Scope6093238743 전후로 계정/profile/18200/API/PG 실행을 변경하지 않는다. Driver의 full25 HTTP captures/ONE audit or zeroaudit/고정2→3 revision/guarded microsecond SQL fixture/503 rollback/restart equality source 준비만 맡는다. Root alone genuine producer after candidate. #377 original4/#378 human-target UI 인수·활성화는 별도이며 아직 완료가 아니다.
