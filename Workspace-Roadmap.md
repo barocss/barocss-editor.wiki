@@ -652,3 +652,25 @@ Artifacts local `504-adoption-catalog-v1`: RESULT `3cda93f4c9ae5f184fe4954edd69f
 ### 다음기존 #513 실제소비seam 준비
 
 다음matchinggap은기존513의Office main/Noteconsumer다. copybeb2/host9b2는이미있으므로새복제Issue나producer중복을만들지않는다. Scope는아직구현lease가아니다. 현재main안전parent,typedprivatecopyReturnType/Noteoptionalprop이름·파일소유와Rootsingleprefixcreate+receipt계약을직접조율한뒤Office-onlyassembly를기록한다. Editor현재504locale원자작업은보호하며Note/UI/native/currentrootclose/history를침범하지않는다. Sourcecopyscope의actualauth/currentwriter/PG/browser와원래513seven은Root인수에남는다. 아직다음copyUI/main/proxy/runtime수정은없다. historicalreceipt는DATA이고자동mount/원본교체나writergrant가아니다.
+
+
+## 기존 #513 정확한 copy typed seam·경로 대조 — 2026-10-10
+
+**현재 소유:** Root가safeacceptedmain `b921b08785370d2d7ef5cfa83abb7a00098d640c`/tree `5f7105ef1568dbe3a0a60cf993df6c50ecc03d42`를명명했다. main.tsx/native2-proxy-policy/vite config는Integration만소유한다. 이전“Office-only assembly를Workspace가진행”제안은현재lease가아니다. Workspace는immutablebebcopy2/9bhost2를보존하고읽기전용source/typed분석만했다. Editor의current504locale원자작업뒤Noteconsumeroptionalprop을직접합의한다.
+
+**실제 타입:** `noteCopyLeaseFactory(tenantId,workspaceId,binding?:NativeEntryBinding): () => Promise<ReturnType<typeof createAuthenticatedNative2Copy>>`가9b의actualexport다. trustedhostisAuthorized/subscribeAuthority가필수이며caller token/role/fetcher는없다. factorycreation은작업을실행하지않는다. `open(exacttenant/workspace/document)`은capturedsource와prepare(title,key),opaqueprivateattemptsubmit/recover,terminalmethods를준다. factoryrecoverOriginal(exactoriginal6)은`historical_create_acknowledgment`DATA만돌려준다. original6=tenant/workspace/sourceDocumentId/fullraw/title/key. JSON은writerbrand나nativegrant를복원하지않는다.
+
+| 경로 | 실제 source 계약·분리할 조건 |
+| --- | --- |
+| SDK POST `/api/v1/tenants/<uuid>/note-native2/documents` | SchemaServer의기존 `/v1/tenants/:tenantId/note-native2/documents` POST201;exactwire7 workspaceId/title/barocss-note/fileVersion2/fullraw/new-page-copy/key. server가productnote와verifiedprincipal을사용 |
+| SDK GET `/api/v1/tenants/<uuid>/note-native2/receipts/create/<originalKey>` | 기존genericreceiptsoperationcreate/update GET를재사용. noquery/body. currentactorownidentity/tenant/operation/key/snapshotmode/readpolicy확인. historicalDATA는현재writer/원본문서신원증명이아님 |
+| body/key | SDKraw512KiB/전체payload1MiB,actualFastifybodyLimit1MiB. key `[A-Za-z0-9][A-Za-z0-9._:-]{0,119}` |
+| create hash | SHA256 UTF8JSON `['note-native2-create-v1',tenant,workspace,'note',title,'barocss-note',2,'new-page-copy',fullraw]`. sourceDocumentId는wire/hash밖의clientDATA며server-attestedsource가아님 |
+| server 권한 | actualcurrentSchemaActor(write),admitpreserve/ownactorreservation/copyNoteSnapshotFile/freshdoc-page-documentKey/receiptactor-epoch;clientcurrentsource-read와serverdest권한은별도이며atomic둘권한으로확대불가 |
+| 현재 결손 | acceptedb921main/Note는read/mutation/recoverycallbacks가있지만copyprop은없다. 기존ONEprefixread/mutationpolicy는validationPOST/snapshotPUT/updateGET까지이며copyPOST/createGET은staticrefusal. serverendpoint/store는이미있음 |
+
+Root가explicitseparatecapabilityflag/defaultdeny를기존ONEprefix에추가할계약을제안한다. 이보고서는flagname/그랜트/새store/proxy활성화를제안하거나수정하지않았다. readonlySDK source/report이며새unit/actualHTTP/PG/browser실행도없다. human42checkout에는schema-server가없어처음glob조회가실패했으며이를endpoint결손/productRED로표시하지않았다. currentserver/main/Note/policy는exactGitb921에서읽었다;9b의더오래된Note-only-read상태는현재결손근거가아니다.
+
+**직접 전달:** Editoroptionaltypedshape `createNative2CopyLease?: () => Promise<ReturnType<typeof createAuthenticatedNative2Copy>>`는이름/파일/실제소비를아직합의할제안이다. 현재Note파일수정/강제중단/prop활성화가없다. copy/historicalreceipt를자동mount/원본A1교체/close/selection-history/nativewriter로바꾸지않는다. enteredPOST후retirement는currentdelivery를거부하지만rollback을보장하지않는다. Root508/Verification506resource우선순위와original513seven/currentauthority/fullindependentcopy/lostACK/oneeffect/wholeoriginalstate/source+compiledgates는유지한다.
+
+Artifacts local `513-copy-seam-readonly-v1`: REPORT `8e5c41f4084160a233d86163403c188aa06bbcbf604f4fcebbefe87cba914afc`; RESULT `8479eb9df48e2c641f0171a7947ac9583364c4e4488b6a7c25111bed2a38ceac`; source11index `91fa89a5538c400f6c5270b00ad2bd95725efe46acd821210f8f5c37d6dbe966`. Root와Editor에직접type/경로/결손을전달했고Issue513원래seven suffix는byte보존/currentrecord readback확인·OPEN이다. 다음은Rootboundedpolicyproposal과Editorsafepropconsumer합의이며새Workspaceeditlease나implementationPASS를추정하지않는다.
