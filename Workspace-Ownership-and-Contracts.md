@@ -268,3 +268,6 @@ Workspace READONLY: correctedv2 106hash/source17/emits46/HTTP80 전체25 ledger,
 512 scope6094073983 THREE currentwire decoder/independentfixtures를 Workspace가 맡는다. Root는 source57914 compatibility/current546 composition/runtime를 맡고 production decoder와 동시 쓰지 않는다. 378AuthClient/centralJSON과 분리한다. ActualbundleHash/witnessHash domains·fullraw/pins/defs/segments/currentepoch·readonlydeny/legacyv1를 유지한다. Actualmodel 재생성/newbackend/schemaAlias 없음. Source/private identity는 DATA이며 권한이 아니다.
 
 416 Storage NEW office-site FOUR에는 Workspace claim 없음. Binary stream post-await currentness는 existing JSON wrapper의 자동 보장이 아니며 실제Site/account/doc/root/target owner가 확인해야 한다. 512KiB snapshot/4MiB binary/inlineoriginal+rends/fullnative는 보존한다. Editor Sitefiles와Rootstore/policy/0018/API/privatePG-S3/browser는 별도. 이 read-only 합의는 activation/wholeacceptance를 주지 않는다.
+
+
+512 THREE535f0b81 source/control91/full23900 EXIT0가 고정됐다. Root는 current546/successor 위 별도57914+ONLY535THREE·semanticlocale/docs+runtime를 소유한다. Workspace3785ecc FIVE/AuthClient/newcentral2와 분리한다. Epoch guard는 cryptowaits 뒤에도 유지하며 UI original scope/project/work/observation guard는 불변이다. 508SIX actualmodel receipt86d5를 재사용하고 새 producer/Actorgrant를 만들지 않는다. Explicit decline의 canonicalreview/audit 변화와 zero-native/gen/Apply/Save/ACK를 구별한다. Original512six/378five/513seven/495eight/Goal/release 미완료.

@@ -894,3 +894,26 @@ local378-member-mutation-interface-v1 RESULT `ca9826a2b42c6a8f9fe429d08e337ab4f8
 Storage의 신규 office-site FOUR source/data/export-plan 경로에는 Workspace 경쟁 claim이 없다. Exact54693의 Site host/client/current generation/role+permission/access/authority/hostSlot/deepest input/recovery와 SourceFile/DocumentStore512KiB를 읽기 전용 확인했다. JSON decode 보호를 arrayBuffer/stream에 자동 상속하지 않는다. Binary materialization에는 실제 current account/document/root/target guard를 각 await 전후에 확인하고 held body를 취소해야 한다. Full4MiB raster를 base64로512KiB native snapshot에 넣는 것은 불가능하다. Inline 원본/rendition을 자르거나 empty/sentinel v1으로 바꾸지 않는다. 내부 tagged transport/hash/receipt/full materialization의 진짜 store 경계는 Root/Editor와 별도 exact source 합의가 남는다.
 
 local416-workspace-seam-readonly-v1 REPORTSHA `e0517db988aeefd2936d6a4576202cde66cfa63040ada281a7270e1e12c1aa03`를 Storage에 직접 전달했다. 첫 courier의 literal placeholder는 실제 hash가 아니며 즉시 정정·보존했다. 보고서/source/runtime은 변경하지 않았다. B filename plan은 HTML/srcset/dataset/carried references와 file writer가 같은 plan을 사용해야 한다. 이 동의는 FOUR data helper만의 disjoint boundary이며 native/consumer/PG/S3/runtime 수용이나 활성화가 아니다.
+
+
+## #512 actual-wire decoder THREE 인계 완료 — 2026-10-10
+
+Source `535f0b81063a918793a66bf804059e255a95680d` / tree `7b0243aa4812446f9889bc0632695e4b1a6b121f` / parent `579b75bcc89b2271d0b3036df82973847fdd52f3`를 로컬 커밋했다. Project client/test와 기존 native2-review-control.test THREE만 바꿨다. Root에 ONLY579→535 delta와 현재546 composition 조건을 직접 인계했다. 이전14/다른11/legacyv1/UI action·generation·observation·Project/work/scope·auth/locale/Company378/sharedconfig는 보존한다. [인계6094239333](https://github.com/barocss/barocss-editor/issues/512#issuecomment-6094239333). 원래512six suffix는 byte 보존·OPEN readback했다.
+
+**검증한 의미:** complete raw UTF8 SHA가 source/input/witness hash와 같다. Bundle SHA는 공개 기존 Note file codec이 원래 raw에서 인정한 complete ordered bundle과 `wonffice.note.paragraph.review.bundle.v1` domain이다. Witness SHA는 pageId/[paragraphIndex]/exactparagraphJSON과 `wonffice.note.paragraph.review.witness.v1` domain이다. 이름 변경·paragraph-only hash·legacy aliases로 처리하지 않는다. 코드 검사에만 codec DATA admission을 쓰며 schema/model/native/current actor/writer를 설치·복원하지 않는다. 추가 WebCrypto await 뒤 원래 캡처 login epoch를 확인한다.
+
+Originalclient24/UI12 PASS는 wrong-wire fixture의 역사 근거다. 독립 A/B actual-wire fixture를 먼저 바꿔2FAIL22SKIP을 얻고 decoder를 수정했다. 최종client33/affected Workspace50/shared8 합계91PASS, properOIDCbuild77199 EXIT0, Node22.22/pnpm8.15 frozeninstall/schema50395와 same-source whole23900 EXIT0. Lint2682/old533errors7381warnings/new0/source45known3/test budgets 불변. Wrong64hex/paragraph-only/wrongdomain/rawhash/ordereddefs/definitiontext/alias·JSONB keyorder·realheldcrypto account replacement를 확인했다. Direct schema import는 Office의 미선언 dependency라 suite0으로 실패했고 기존 선언 OfficeNote/file로 수정했다. Shell glob no-match도 NoRun으로 보존하고 실제 knownpaths50PASS로 확인했다. 기준·timeout·package/export/config는 변경하지 않았다.
+
+local512-current-witness-v1 RESULT `0305a31b35122be080d696bce83516ae38c577151adf1ac0c41a0e68b8417276`, immutable29index `a923b35abfc0d34f6090c3d1f9e0796b170574b7746ff6e1cfe4c3d52d682997`, THREEpatch `2e3a3229c4d8ef86d17079f5f16eb1b89fe1e9469c62e9969b421ead4295a288`. Publication은 index 밖이다. 실제 모델/OIDC/API/PG/browser를 재실행하지 않았다. Source/control/build 완료이며 currentRoot source+compiled/current OIDC/native/noeffects/genuineUI acceptance는 아직 남는다.
+
+### 현재 의존성과 다음 결과물
+
+| 기존 이슈 | 현재 사실 | 다음 소유/결과 |
+| --- | --- | --- |
+| 508 producer SIX | CLOSED/accepted54693, existing actual model·provenance·recovery receipt86d5 hash 대조 | 추가 모델 실행 없이 canonical already-generated DATA를 사용한다. |
+| 512 readonly Project SIX | old14+current535 THREE source/control 완료, 전체 UI 미수용 | Integration이 정확한 current546/successor source14+THREE와 별도 central keys/docs를 결합한다. 실 OIDC/GET/reject/late-lifetime·no native/gen/Apply/Save/ACK·wholecompiled를 기존512 안에서 확인한다. |
+| 378 member FIVE | current5ecc source/control109+full9208 완료, product UI readonly | 같은 기존378에서 exactcompanypanel/test와 중앙 displaylabels 범위를 다음으로 정한다. 실 factory ReturnType, fullhuman identity/newrefresh/reconfirmation/currentdenial·Unknown를 연결한다. AuthApp/runtime 활성화는 별도 Root 결합·검사다. |
+| 513 copy SEVEN | Editor source hostb12b 포함 pipeline 보고, actualcopy UI 미수용 | Source/read-only/proposal/native authoring과 writer·historical DATA를 분리한다. Root ownmain/policy/ONEprefix/runtime. |
+| 416 assets | Storage FOUR51d33a7 source/data/export-plan 보고, Workspace readonly e051 seam 확인 | inlinefullnative/Bfilename sharedplan 유지. Binary post-await currentness와 실제 large private snapshot transport/store 경계는 미해결로 보존한다. |
+
+495 current implementation record의 Workspace writer를 확인하고 accepted503/506/508 dependency 상태를 반영했다. 원래eight와 Goal/420Applyhold/backup/install/operator/privacy/account/release는 미완료이며 OPEN이다. 290은 Planner header writer/current546 전후 고정 source 문맥을 별도로 유지하므로 쓰지 않는다. 다음 준비는 기존 이슈의 실제 결손만 다루며 새 QA/복사/모델 이슈를 만들지 않는다.
