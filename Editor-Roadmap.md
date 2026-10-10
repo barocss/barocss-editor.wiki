@@ -149,7 +149,7 @@ Verification은 해당 package source/test에 active lease 또는 의미 충돌�
 
 Integration에 exact parent→child 여섯 파일을 직접 전달했다. 기존 compiled criterion facade/build와 genuine current writer/viewer/revocation/cross-tenant/source+compiled UI, 같은 API/privatePG save/reopen/restart/copy/no-inherited-confirmation/work/PASS, 전체 입력·포커스·이력 조건은 남았다. 원래 일곱 조건과 전체 Goal은 OPEN이다.
 
-## 다음 현재 우선순위: 기존 #495/#497 mixed Note 목록
+## 과거 완료 구현 순서: 기존 #495/#497 mixed Note 목록
 
 Planner와 Verification이 actual genuine 원본을 준비하다 v1 source S와 native2 A1/A2/B가 섞인 목록을 service/Office/Note가 거절하는 선행 결손을 확인했다. Workspace는 기존495/497에서 DocumentStore.list와 Office metadata/catalog/refusal의 정확한 아홉 파일을 소유한다. Editor는 새 이슈를 만들지 않고 다음 안전한 단계에서 `server-documents.ts`/test와 `server-workspace.tsx`/navigation.test 네 Note 파일을 기록한다. Workspace08d1의 frozen10/Root0cf를 수신한 뒤 Note4 후보70715029와 권한 종료 successor35a97255를 구현·검사해 Root/Verification에 전달했다. Actual integrated/genuine 인수는 남았다.
 
@@ -393,3 +393,25 @@ Verification은 Root의 exactlocale48e+c526central23 join 뒤 기존504SIX 실�
 Workspacec69ddaeaff4b4a8bcf00a52ba09697fa0a3e80ca/tree42709e5cee5ab26cfa6c38619229fbae25191f16,parentc526의 exacten/ko TWO를 수신했다. 11 note.native2Copy + common.close =12 additive키, no params/catalogs.ts byte 유지/기존 keys·values 유지. 17 indexed artifacts/Gitbytes/easylogicmetadata를 독립 확인했다. RESULT1608ac00e993482d3f9d88b89061863d02702715a831cde0b9d6a97747758855/index4d219c67f8ca5a877d30880360de2b11baa5540df085e2593b495a811902eae1/ONLYc526→c69patch67d550d80d871de821f06641dc61541f05fd515d5ddd30e6d1f1844b0ca33de2, translator10/actualNode22.22 gate82758EXIT0 로그를 byte index로 보존했다.
 
 이는 SOURCEdependency READY이며 Editor의 새 실행 PASS나 소비·UI 활성화가 아니다. 586d source는 unchanged이다. Exactpanel scope/base/originalbaseline 뒤 additive12만 한 번 가져와 충돌과 기존키를 검사한다. WholeJSON/company/adoption 부모를 재생하지 않는다. 현재 다음 source는 existing513의 exactretry/history operation/test amendment이며 실제 부모의 genuine closure를 넓게 기다리지 않는다. 앞의 pending키 기록은 당시 이력으로 보존한다.
+
+## Editor #513 fixed original retry/history TWO 소스 고정 — 2026-10-10
+
+Immutable e9a702b048122ad3e7450d3eb56810c0c55856a2/tree1b388bf2b03f6b3b33aab56a4dff0caa88087c9c,parent586d5fe5d6585ba4c8f935e40ffe34ef3704f1e7, clean/easylogic both. ONLY existing native2-copy-operation.ts/.test.ts TWO; scope6093356636 BEFOREsource/original154. 586/c3bb/Workspacecopy-host/catalogc69/locale48와 원래 모든 이력은 보존했다.
+
+ZERO-current-input retryFixed/recoverHistorical을 추가했다. NEW actual private original6 GET의 concrete same-module Native2CopyError(not_found,404)만 새로운 exactretry의 근거다. 403/5xx/network/다른code404/plainJSON404/retired/knownreceipt는 POST를 거절한다. 새로운 actual current source/context full head/raw/file이 original journal.base와 stagedA1에 모두 맞아야 한다. NEW opaque prepare의 original6/requestHash가 같아야 동일 원래 key/body만 POST한다. Retry는 writeDraft/fix/newkey/latest rebase를 하지 않는다. Later incomplete draft는 GET와 실제 prepare crypto hold 중에도 별도로 보존된다.
+
+Historical GET는 원래 receipt/original DATA만 반환한다. JSON은 private WeakMap writer나 현재 head/native writer를 복원하지 않는다. Known receipt는 POST를 막고 receipt-current-read 성공을 만들지 않는다. 새 instance의 no-receipt retry도 fresh GET와 fresh private source/prepare를 거친다. 현재 whole readonly destination read는 별도의 실제 reader다. SourceS/A1/native/history/root input/scope는 그대로이며 own lifetime만 정리한다. Journal/privateproducer/host/helper/catalog 등 다른11 source bytes는586과 같다.
+
+Original7suite154PASS85253. 첫retry46878은31PASS/1FAIL: 잘못된 fixture가 realHTTP404의 malformed body를 거절한다고 기대했다. 기존 privateproducer는 body parse 전에 HTTP404를 concrete not_found404로 매핑한다. 실제 다른code404와 별도의 plainJSON404 refusal fixture로 수정했고 privateproducer/guard/timeout/budget는 바꾸지 않았다. Module reset/login fixture는 actual browser의 single-module identity와 같이 actual operation/copy namespace를 함께 import한다. Second32PASS63868. Final7suites172PASS30590(operation36/journal28/copy27/host22/adopt33/preserve14/readstage12). ActualNode22.22/pnpm8.15 fullpreflight19467EXIT0,2708files/기존533errors7381warnings/new0/source45known3/NoteOffice0/0/allbudgets13hashesunchanged.
+
+Actual private Office auth/host/copy/readers와 native/model을 CONTROLLEDHTTP에서 실행했다. Committed lostACK1effect historicalGET-only, no-effect failure 뒤 typed404 exactretry1effect, 실제 branded changedkey/samehash refusal, newerhead/hash, heldGET/actual opaqueprepare/laterdraft/source input/close, latehistorical refusal, instance reload의 noJSONbrand/noautoPOST를 확인했다. Genuine browser reload/currentOIDC/API/privatePG/sourcecompiled/DOM focus-selection/physicalIME acceptance는 아니다. 원래513seven/504six/507host/495eight/Goal/release는 OPEN이다.
+
+RESULT5eb64bdb6f826648ec6458995f52a2521c95d370a9eae656784b51834786daec/MANIFESTf9eb06b6bf7ab20d634bcd38296c4dd29dbf13274ab26fe46e67a1eb91dbd7ba at513-copy-retry-history-v1. ONLY586→e9 TWO patch6bee8ed384c089c212654610c54f823f76e7ae2cea79c0919957e64be5063d61을 Root/Workspace에 직접 전달한다. Wholebranch/dependency replay/newIssue/routineACK/sharedruntime/ordinaryactivation은 없다.
+
+다음 existing513 source는 exactpanel/test lease/base/originalbaseline이다. Actualcatalogc69의 additive12/enko만 한 번 소비하며 oldvalues/collisions를 검사하고 wholeJSON/company/adoption 부모를 재생하지 않는다. Current useOfficeLocale와 stable display keys, explicit submit/history/ZERO-arg retry, later title/key draft·source/native/history/lifetime 보존을 확인한다. 다음 existing Notehost/stage-test가 actual optional createNative2CopyLease와 idle close disposal을 연결한다. Root alone main/policy/vite/ONEprefix/runtime. Genuine504 소유 결함이 오면 그 measuredfix를 먼저 처리한다.
+
+### 현재 header와 과거 triage 문장 구분 — Planner 감사 반영
+
+Planner report42db99500d507130b572ada862e7763f05907fa5208afbad0c0c101260c4465d를 읽고 안전한 source checkpoint에서 own504/505 current record를 수정했다. 504의 latest007 header는48 localeTWO/4e12 additivecentral23/별도 accepted503·506/current9ad 의존성으로 현재상태를 갱신했다. 원래007/source baseline/계획 경로는 historical로 표시했다. 505의 completedc324 Word6/nativeUI controlledsource와 scope6082445022/72→93/gate97943을 currentheader로 명시했다. 예전 observed927/triage/proposedcontract/no-file-lease/ownershiptransition 문장은 historical로 표시했고 oldvalues/criteria/source/실패·receipt는 보존했다. 현재 다음 행동은 exactjoined 원래7 genuine verification이며 새로운 Word source triage가 아니다. Both Issue records 원격 bytes를 확인하고 원래 completioncriteria/body after currentrecord가 unchanged임을 확인했다.
+
+새 Issue/QA child/Planner ACK gate는 없다. 현재513 exactpanel/test와 후속host/stage scope는 기존이슈에서 직접 조정한다. Source/control과 genuine/accepted/released를 구분하고 Root/Verification의 현재504검사와 공유 리소스를 보호한다.
