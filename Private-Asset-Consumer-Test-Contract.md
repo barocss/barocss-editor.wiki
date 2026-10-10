@@ -141,6 +141,12 @@ Actual checks: new helper 13, affected 40 across five files PASS; final amended 
 
 Source/check receipt `/Users/user/.codex/visualizations/2026/10/10/416-private-binding-interface-v1/RESULT.json` SHA256 `49ad27d6198ce5ca4016d6b8d7a8bbb0a6762844551bca0f2d766091d28e06e3`; 25-file manifest `f34896366a3a7cdcca502c2f81483af38ca36db4186eb0f9dc3a3dc5365e5b6d`; exact FOUR patch `c4a71658ff3bda6a9320811cd5ca119e9a4c3fcade6ed447f74bd6a5f1c3513a`. Source-only handoff delivered directly to Editor/Workspace/Integration. Actual consumer/current-authority/backend/copy/export/PG/S3/browser/restart acceptance remains unrun. #4121e6f/0018 and original #416 criteria stay intact.
 
+### Editor consumer lease amendment — EIGHT, separate from Storage FOUR
+
+Editor declared its next exact slice on immutable51d: existing package office-site `src/assets.ts`, `src/export-html.ts`, `src/renderers.ts`, `src/publish-commands.ts`, `test/assets.test.ts`, new `test/asset-export-consumer.test.ts`, plus existing app Site `src/app.tsx` and `test/input-readiness.test.tsx`. These eight paths do not overlap Storage's four. The earlier immutable SIX gate94543 covers only that earlier tree; Editor waits for its terminal result before adding the TWO and runs the original App baseline5 before those writes. This is a scope/chronology record, not an EIGHT acceptance result.
+
+The added App boundary is needed because digest planning introduces an await between flush and output delivery. Capture the existing lifecycle.captureInputIntent after flushBodies; enforce its owner/currentness and hasPendingInput across command preparation and package/host delivery. New composition/input, editor/root/model replacement, permission epoch or disposal must refuse stale output without losing the original or newer draft. The package and host must share this captured boundary, not rely only on editor/root equality. Preserve synchronous public APIs, full source/operated/native/history and all binary data; no format/auth/backend/shared-loader takeover follows this lease. The measured loadedAt gap stays separately unresolved.
+
 | 실제 owner | 합의할 입력·출력 | 현재 상태 |
 | --- | --- | --- |
 | Storage ↔ Integration | immutable #412 code/DTO/attempt, exact migration/export/config/registrar transaction, 실제 ready/read 객체 대조와 실패 위치 | #503 CLOSED; candidate/0018 예약 보존. 실제 현재 serial 작업의 안전 checkpoint와 #412 wiring/resource 준비를 Root가 조정 |

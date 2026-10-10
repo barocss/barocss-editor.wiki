@@ -61,6 +61,8 @@
 
 #416 현재 native 경계: Editor의 B 실제 consumer 검사에서 unchanged loader가 metadata.loadedAt을 모든 노드에 추가하고 root 사용자 값을 덮어써 원본과의 전체 native 대조가 exporter 전에 실패했다. 기존 이슈의 full-native/raw/hash 계약 공백으로 추적한다. Filename slice의 complete operated model/history export 전후 불변을 original load-roundtrip PASS로 바꾸지 않는다. Source/pre-load materialized/operated model/export artifact를 각각 대조하고, shared loader와 private snapshot hash domain은 Root/정확한 owner와 별도 합의한다. FOUR51d/SIX 범위 밖 loader는 수정하지 않았다.
 
+#416 후속 Editor 범위는 EIGHT로 선언됐다. 기존 package assets/export-html/renderers/publish-commands/assets.test와 new asset-export-consumer.test의 SIX에 app.tsx/input-readiness.test.tsx TWO가 추가된다. Storage FOUR와 경로 충돌은 없다. 기존 SIX gate terminal 뒤 original App baseline5를 먼저 기록한다. Flush 후 input intent/hasPendingInput을 async plan과 package/host delivery에서 확인하는 Source 동작이며, actual private snapshot/auth/backend/shared loader 활성화는 아니다.
+
 ## 네 제품의 자산 결과물 지도
 
 | 제품 | 이슈 | 실제 결과물의 범위 | 추가 확인할 보존 경계 |
